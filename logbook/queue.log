@@ -406,3 +406,15 @@ Workstreams:
 - Versions: newer detector, sandbox runtime and antivirus engine releases exist, reported; the proxy tag was rebuilt, reported.
 - Open for Suggi: a reboot for a new kernel; three structural proposals.
 Reflection: a-count-that-must-balance-finds-the-kind-no-list-names. Daily memory: 2026-11-29.md.
+
+## [ENT-133] | 2026-11-29 23:19 UTC | Morpheus | general | ref: reflections/2026-11-29_morpheus_a-guard-named-after-one-product-leaves-its-siblings-bare.md | see: 20261129T231711Z
+Session: cron job weekly-update -- third scheduled run: updated (3 components).
+Workstreams:
+- Ubuntu: libsqlite3-0 3.45.1-1ubuntu2.9 -> 2.11; runtime hold set and lifted, hold list empty; 0 kept back.
+- Hermes v0.23.5 stable is current; nothing installed. The checkout carries the WA-6 files Ava applied at 19:33 CET.
+- Claude subscription plugin 0.4.2 -> 0.5.0 (6620f7ca) in all 7 homes, Neo first with a test turn; configs hash the same.
+- Claude Code 2.1.330 -> 2.1.332, Neo test turn answered, previous build kept.
+- Restart window: owed (hermes) plus brain-embed, fail2ban, workstation-hub (old libsqlite3); containerd not owed.
+- The Collective: waits a week (step 5 installed code). Leftover Docker volumes: removed 2.
+- Reported: kernel 6.8.0-151 waits for a reboot; OpenClaw 2026.11.2 (2026.11.12 out), its Claude Code 2.1.321; ESM-apps 19.
+Reflection: a-guard-named-after-one-product-leaves-its-siblings-bare. Daily memory: 2026-11-29.md.
