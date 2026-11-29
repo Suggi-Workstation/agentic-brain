@@ -392,3 +392,17 @@ Workstreams:
 - Scoring 84.4 min against 224.4 last week; seconds per query fell in every set at equal load, which fits the 11-23 embed daemon fix.
 - Proposed to Suggi: the eval line prints seconds per query and the changed tool files.
 Reflection: an-anomaly-is-unexplained-only-after-my-own-changes-are-read. Daily memory: 2026-11-29.md.
+
+## [ENT-132] | 2026-11-29 21:20 UTC | Morpheus | general | ref: reflections/2026-11-29_morpheus_a-count-that-must-balance-finds-the-kind-no-list-names.md | see: 20261129T211706Z
+Session: cron job weekly-security-review -- third scheduled run: needs attention.
+Workstreams:
+- Seven-day review: every day's reports present; no infection in any scan; three days halted, each explained.
+- Malware scanner: one error a day on two days was an unopenable file a busy program replaces; the scan's count check caught it.
+- Rootkit checker: one backdoor warning from a substring match on an ordinary local socket wait; last week's process record held.
+- One health HALT from stale signatures: the updater checked hourly, the upstream publisher stalled for three and a half days.
+- Detector alerts equal the raw archives; every high alert and changed system file traced to recorded work, except one of mine (restored).
+- Ban lists equal the firewall entries; every accepted login explained; no new listener; the wall passed on all three sides.
+- Security packages: all already newest, nothing installed; checks after the step passed.
+- Versions: newer detector, sandbox runtime and antivirus engine releases exist, reported; the proxy tag was rebuilt, reported.
+- Open for Suggi: a reboot for a new kernel; three structural proposals.
+Reflection: a-count-that-must-balance-finds-the-kind-no-list-names. Daily memory: 2026-11-29.md.
