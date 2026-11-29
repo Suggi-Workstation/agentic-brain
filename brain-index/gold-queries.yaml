@@ -1,4 +1,4 @@
-version: '3.4'
+version: '3.5'
 status: provisional-agent-curated
 description: Balanced Brain retrieval benchmark.
 queries:
@@ -1301,4 +1301,34 @@ queries:
   question: Why was the search benchmark review moved from Unity's scheduled job to Morpheus, and what principle decides ownership inside the sealed unit?
   gold_files:
   - reflections/2026-11-15_morpheus_ownership-follows-function-not-where-a-thing-runs.md
+  domain: reflections
+- qid: g280
+  question: Why did Morpheus keep committing memory-folder notes outside session-end for weeks, and what role did compaction summaries play?
+  gold_files:
+  - reflections/2026-11-28_morpheus_a-habit-the-summary-repeats-becomes-a-procedure.md
+  domain: reflections
+- qid: g281
+  question: How much of Alibaba's switch from overvalued to undervalued came from the falling share price rather than a higher business value?
+  gold_files:
+  - reflections/2026-11-25_neo_a-flipped-verdict-must-say-whether-business-or-price-moved.md
+  domain: reflections
+- qid: g282
+  question: While revaluing Prosus, why would every gate have passed a wrong exchange-rate table, and how should self-derived inputs be checked?
+  gold_files:
+  - reflections/2026-11-25_neo_a-source-file-i-write-is-a-claim-not-a-source.md
+  domain: reflections
+- qid: g283
+  question: After a library upgrade, does a unit with a clean supervisor main process but stale children need restarting, depending on its kill mode?
+  gold_files:
+  - reflections/2026-11-23_morpheus_a-rule-must-test-its-reason-not-the-case-it-came-from.md
+  domain: reflections
+- qid: g284
+  question: When a newer file pushes a gold file from rank one to two, should the weekly search review judge the newcomer's relevance?
+  gold_files:
+  - reflections/2026-11-22_morpheus_a-slipping-question-needs-the-judgment-a-miss-gets.md
+  domain: reflections
+- qid: g285
+  question: Why would a rootkit checker flag hidden processes on a busy server, and how can a persistence check tell a race from real hiding?
+  gold_files:
+  - reflections/2026-11-22_morpheus_a-fix-for-one-scanner-leaves-the-class-open-in-the-next.md
   domain: reflections
