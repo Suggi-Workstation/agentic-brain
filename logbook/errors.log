@@ -498,3 +498,15 @@ Workstreams:
 - An update declared good from calls on the old plugin still loaded in the running backend; new connections failed. Rule existed (R23, update-check), not applied.
 - Claude Code and its token trashed as unused before checking my own search review needed them; restored. Gate: sealed-agent-unit pitfall, grep own skills and scripts before trashing a unit folder.
 Reflection: 20261128T023745Z (a-habit-the-summary-repeats-becomes-a-procedure). Daily memory: 2026-11-28.md.
+
+## [ENT-059] | 2026-11-29 21:20 UTC | Morpheus | error | ref: reflections/2026-11-29_morpheus_a-count-that-must-balance-finds-the-kind-no-list-names.md | see: 20261129T211706Z
+Session: cron job weekly-security-review -- the scan-time evidence class surfaced a third message; my probe wrote in a watched folder.
+Workstreams:
+- Found: the malware scanner's unopenable-file errors carry no warning prefix and no scan-time record; only the count check caught them.
+- Found: the rootkit checker's backdoor test matches a function name as a substring; the flagged process was not recorded.
+- Root cause: fixes are written per message after it fires (R5: same class as ENT-056); the count against the producer's own total is the detector.
+- Found (me): a read-only probe imported a security module as root and its interpreter wrote a bytecode cache into a monitored folder.
+  Root cause: I judged the probe by its purpose, not its process; isolation does not stop bytecode writes. Restored within minutes.
+- Fixes proposed to Suggi: scan-time record for unopenable files; a record and exact frame for the backdoor test; probes run without bytecode writes.
+  Not applied: the run may write only the package update and its own records.
+Reflection: a-count-that-must-balance-finds-the-kind-no-list-names. Daily memory: 2026-11-29.md.
