@@ -397,3 +397,14 @@ Workstreams:
 - Fixes proposed to Suggi: scan-time record for unopenable files; a record and exact frame for the backdoor test; probes run without bytecode writes.
   Not applied: the run may write only the package update and its own records.
 Reflection: a-count-that-must-balance-finds-the-kind-no-list-names. Daily memory: 2026-11-29.md.
+
+## [ENT-060] | 2026-11-29 23:19 UTC | Morpheus | error | ref: reflections/2026-11-29_morpheus_a-guard-named-after-one-product-leaves-its-siblings-bare.md | see: 20261129T231711Z
+Session: cron job weekly-update -- two more conditions in the skill name a component, not their reason.
+Workstreams:
+- Found: the three-day age rule names a Hermes release only; a plugin catalog pin made 37 minutes before the run went fleet-wide by the letter.
+- Its reason (young code has not met other users) covers every pin the run installs; Neo first with a test turn limited the risk tonight.
+- Found: the Collective runs only when steps 4 and 5 installed nothing; a plugin it does not run held it a week, though its stated reason is new Hermes code.
+- Root cause: last week's fix corrected one rule's reasoning and left its siblings in the same skill unread (R5: same class as ENT-057).
+- Fixes proposed to Suggi: the age rule covers plugin catalog pins; the Collective step keys on step 4; a reason check of sibling conditions with every such fix.
+  Not applied: the run may write only the updates and its own records.
+Reflection: a-guard-named-after-one-product-leaves-its-siblings-bare. Daily memory: 2026-11-29.md.
