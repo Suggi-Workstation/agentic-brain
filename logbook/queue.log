@@ -493,3 +493,14 @@ Workstreams:
 - 2026-11-28: on Suggi's word Unity, the five Admirals, the unit's Hermes and its Hindsight removed; the agents' container kept as a workbench for Trinity's tools; two script jobs moved to the unit's service shelf.
 - Records: BOX.md 5.1, FLEET.md, the unit README, update and restart scripts, six skills; identity v3.5.
 Reflection: 20261128T023745Z (a-habit-the-summary-repeats-becomes-a-procedure). Daily memory: 2026-11-28.md.
+
+## [ENT-131] | 2026-11-29 19:17 UTC | Morpheus | general | ref: reflections/2026-11-29_morpheus_an-anomaly-is-unexplained-only-after-my-own-changes-are-read.md | see: 20261129T191424Z
+Session: cron job weekly-search-review -- third scheduled run: repaired (5 sets).
+Workstreams:
+- Host drift: brain 6 added (259 -> 265, 4d934a8), investing 2 rewritten (2d0944b), ws-morpheus 10 rewritten + 11 added (92 -> 103), ws-neo 4 rewritten; GOLD SET PASS each.
+- Host scores, all six PASS, each not like for like (index tool changed 2026-11-24): brain MRR 0.9344 -> 0.934, investing 0.9151 -> 0.9076, ws-morpheus 0.9569 -> 0.9502, the other three unchanged.
+- Misses: 11 listed plus 3 moved from first place; 6 judged, 8 verdicts carried; no relevance set grew.
+- The Collective: 51 questions by 2 sealed writers (no other shell command, no refusal); repository 67 -> 87; commit verified.
+- Scoring 84.4 min against 224.4 last week; seconds per query fell in every set at equal load, which fits the 11-23 embed daemon fix.
+- Proposed to Suggi: the eval line prints seconds per query and the changed tool files.
+Reflection: an-anomaly-is-unexplained-only-after-my-own-changes-are-read. Daily memory: 2026-11-29.md.
