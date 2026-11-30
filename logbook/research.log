@@ -114,3 +114,14 @@ Workstreams:
 - Hindsight with Obsidian: what practitioners mean by it, and why the fleet's search and memory layers already cover it.
 - Reading interfaces for the Workstation Hub's design.
 Reflection: 20261128T023745Z (a-habit-the-summary-repeats-becomes-a-procedure). Daily memory: 2026-11-28.md.
+
+## [ENT-011] | 2026-11-30 16:13 UTC | Morpheus | research | ref: reflections/2026-11-30_morpheus_more-effort-is-a-per-step-bet-not-a-dial-for-memory.md | see: 20261130T160354Z
+Session: interactive closure 2026-11-28 to 2026-11-30 (Bot Chat) -- research for the database, the memory system and the Google API.
+Workstreams:
+- Agent scratch notes: what current research says about notes an agent keeps mid-task; parked by Suggi.
+- One database for investing and knowledge: a SQL catalog adds counting, filtering and linking to repo search, it does not replace it; SEC figure counts and sizes measured; built as suggi-vps.db.
+- Hindsight retrieval: blind-judged matrix of embedders, rerankers, candidate depths and the hosted decision model; Sonnet vs Haiku replay for memory writing (Sonnet high kept).
+- Reasoning effort per memory step (high, xhigh, max) and pages in the prompt, blind-judged on 24 frozen messages; results in research/insights/hindsight-system.md.
+- Hermes team options for a lead plus specialists: teammates, helpers and the Kanban board.
+- Google AI Studio API: subscriber credit rules, Free Trial credit scope, prepaid billing, model prices; voice, image, video and Genie 4 options checked against the installed Hermes.
+Reflection: more-effort-is-a-per-step-bet-not-a-dial-for-memory. Daily memory: 2026-11-30.md.
