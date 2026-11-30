@@ -248,6 +248,10 @@ There are three distinct acceptance questions: does the server advertise an oper
 
 Current Hermes documents `/reload-mcp` for refreshing changed MCP configuration. The old bundled reference claiming no hot reload is stale. After an authorized refresh or new session, verify attachment with a harmless native read; a reload success message alone was insufficient in the earlier failed session. Do not build another adapter or restart unrelated services to hide an attachment problem.
 
+### Own-bank curation
+
+Each core agent also binds its own bank's MCP endpoint (`/mcp/private-<profile>/`) with an allowlist of curating tools only: list, read, correct and invalidate memories; read documents and tags; read, create, update and refresh mental models and pages; operations. Retain, recall and reflect stay with the memory plugin, and no delete or clear tool is exposed, so every correction is reversible. Candidates come from the fleet database's read-only copy of the bank (its `review` and `screen` tools ask a small decision model); the agent confirms each against the live record before invalidating it with a dated reason.
+
 ### Mental models and knowledge pages
 
 A Hindsight mental model is a saved answer to a standing question. It is not a newly installed LLM, a persona, or automatically a Buffett/Munger reasoning framework. Its record includes the question, synthesis settings, evidence scope, generated content and freshness/provenance information. Reading stored content needs no new synthesis; creating or refreshing it uses Reflect.

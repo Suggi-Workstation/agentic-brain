@@ -21,9 +21,10 @@ copies of agentic-brain, agentic-forge and investing-hub, the fleet
 database `suggi-vps.db`, the images and videos the agents make for him,
 and the consoles of the agents' memory. It lives in `/opt/workstation-hub`,
 runs as one Python program under systemd and is reached only from Suggi's
-own devices over the tailnet; it has no login and never writes. Morpheus
-builds and keeps it; agents do not read through it, they use the
-repositories, the database and their search skills directly.
+own devices over the tailnet; it has no login and changes nothing the
+agents keep (it records only its own tool runs). Morpheus builds and
+keeps it; agents do not read through it, they use the repositories, the
+database and their search skills directly.
 
 ## Parts
 
@@ -34,7 +35,7 @@ repositories, the database and their search skills directly.
 | Layouts | `/opt/workstation-hub/layouts/<volume>.json`, or a tracked `workstation-hub.json` at a clone's root (that one wins) | The book-like Contents of each volume: tagline, parts in reading order (title, folder, grouping by folder or month, sort, pinned files) and the folders shown last as "Repository files". |
 | Look and behaviour | `static/hub.css`, `static/hub.js`, `static/theme.js`, the logo `static/icon.svg`, self-hosted fonts in `static/fonts/` (`FONTS.md` lists sources and hashes) | Muted two-theme design; the search palette, filters, live times, clock, reading position and the Studio's look for new work. Every page also works without the script. |
 | Tests | `tests/test_hub.py` | Builds throwaway git repositories, a small database and a Studio folder, starts the server and checks what it may serve and what it must refuse. |
-| Service | `workstation-hub.service` | Runs as user `hermes`, file system read-only for it, home read-only, memory capped at 1 GB. Tailscale Serve exposes the loopback port to the tailnet only. |
+| Service | `workstation-hub.service` | Runs as user `hermes`, file system read-only for it except the database folder (the tool console's run record and the connector's call log), home read-only, memory capped at 1 GB. Tailscale Serve exposes the loopback port to the tailnet only. |
 | History | local git in `/opt/workstation-hub` | Every change is a commit there; nothing of the Hub is in a public repository. |
 
 ## The Screen
@@ -56,6 +57,8 @@ at the bottom names what the page shows and where the data comes from.
 | Reflections | `/reflections` | The agents' reflections as a journal. |
 | Memory | `/memory` | One card per Hindsight server (the VPS agents and the shared bank; the PC and laptop agents) with a link to that server's official console. |
 | Database | `/database` | `suggi-vps.db` as a system: one status light per part (file, catalog, connector, snapshots, calls in the last day), the MCP connector's tools with read-only or writes badges and the agents wired to it, every call the agents made (filter by status and agent, the full query one click away), the writes to the agents' own tables, the workspaces, the sources and the tables with verified example queries. |
+| Data | `/database/data` | Every table of the database and of each agent's own file, row by row: 50 rows a page, a word search (the table's full-text index where it has one), one filter (column, rule, value), sorting, and a page per row with every value in full; the same query shown as SQL and one click from the SQL tool. |
+| Tools, Runs | `/database/tools`, `/database/runs` | The connector's read-only tools as forms built from their own input schemas, run as an agent Suggi picks; each run's input, answer, time and cost, and a history by tool. |
 | Workspace | `/database/ws/<agent>` | One agent's workspace as the database holds it: core files (SOUL.md, AGENTS.md, IDENTITY.md, ...) as cards, then memory, identity, knowledge and frameworks; filter by kind, text search; each file as a reading page. |
 | Volume | `/<volume>/` | The Contents: parts with roman numerals, groups and counts, like a book. |
 | Part, group | `/<volume>/part/...` | The files of one part or group with excerpts. |
@@ -65,7 +68,9 @@ at the bottom names what the page shows and where the data comes from.
 ## How It Works
 
 1. A request arrives through Tailscale Serve at the loopback port. Only
-   GET and HEAD are answered; every other method gets 405.
+   GET and HEAD are answered, plus one POST, a tool run sent by the Hub's
+   own form (a request from any other site is refused); every other
+   method gets 405.
 2. For a volume page the program looks at the clone's HEAD and git index
    at most every ten seconds. When either changed, it rebuilds that
    volume's catalog from `git ls-files`: titles, parts and groups from the
@@ -98,8 +103,10 @@ at the bottom names what the page shows and where the data comes from.
 
 ## Rules
 
-- Read-only, always: the Hub never writes to a clone, the database or
-  the Studio folder; its own files are read-only to the service.
+- Read-only for the agents' data: the Hub never writes to a clone, the
+  database's tables or the Studio folder; its tool console starts the
+  connector with writing switched off and its caller named, one run at a
+  time; its own files are read-only to the service.
 - Nothing loads from outside the server: fonts are self-hosted, and no
   page calls another site.
 - Design (Suggi): simple, clean and minimal, with the feel of an
@@ -136,7 +143,7 @@ memory key and links out to the console instead of embedding it. The
 memory system itself is described in `research/insights/hindsight-system.md`.
 
 Database shows the fleet database and the MCP connector through which
-Morpheus, Neo and Cassandra query it. Each agent's workspace is
+the agents query it. Each agent's workspace is
 catalogued in a database file of its own (core files, SOUL.md included,
 and the folders its workspace search indexes); the connector attaches an
 agent's own file only, and the admin's connection all of them. The desk
@@ -148,17 +155,33 @@ than one light for everything, a summary first with the raw input one
 click away, secret-looking values hidden before display, and a lasting
 record of every call and every write.
 
+Two more views make the desk a working tool, after 2026 practice in data
+browsers (Datasette: table pages with facets and paging, a page per row,
+the SQL always visible) and in tool playgrounds (MCP Inspector, the
+Anthropic Console: a form built from the tool's own input schema, the
+raw answer kept). Data pages through every table; Tools runs the same
+connector the agents run, so Suggi sees exactly what an agent would get.
+A slow run opens on a status page that he re-checks himself or lets
+re-check every few seconds; a page that reloads by itself, unasked,
+fails the accessibility rule on timing (WCAG 2.2.1). Judge answers show
+as whole percents with a word band and a bar, the item marked unsure in
+the middle band, because studies of how people read probabilities
+disagree on numbers versus words, so both are given.
+
 The connector's tools follow the search-then-read pattern: `search` (the
 query skills' hybrid search over the three repositories and the agent's
 own workspace) returns paths and passages, `read` loads one file in pages,
 and `sql` and `write` handle exact questions and the agents' own tables.
-Three tools put a fast decision model (Google's `gemini-decision-1`:
+Four tools put a fast decision model (Google's `gemini-decision-1`:
 calibrated yes/no, score or choice answers, no generated text) between
 the agent and the text: `screen` ranks many items against one question,
 `check` tests one text against a checklist or its claims, and `overlap`
 asks, before a write, whether a draft contradicts or already repeats the
 most similar files, both questions at once so a near-duplicate cannot
-hide a contradiction. Their answers are marked as calibrated guesses,
+hide a contradiction, and `review` holds an agent's memories on one
+subject against a current file and asks of each, in one request, whether
+the file agrees, shows it outdated or says nothing, whether it records a
+passing state, and how much it will matter later. Their answers are marked as calibrated guesses,
 middle-band answers as unsure, and every answer is logged so thresholds
 can be set from the fleet's own traffic, because 2026 tests found such
 models overconfident outside vendor benchmarks. A running chat keeps its
@@ -181,7 +204,15 @@ the split: in APEX-MEM a SQL tool over memory gained most when used next
 to search rather than instead of it, and similarity alone cannot tell
 which version of a fact is current (StaleBench). On its first day the
 screen found a superseded fact still in memory, which was then
-invalidated at the source.
+invalidated at the source. Retired memories stay listed with when and
+why, and each agent curates its own bank with the memory system's own
+tools (retire with a reason, correct, restore; no deletion): the judge
+flags, the agent reads the candidate and checks the live record, and
+only then retires it. An observation is never retired itself; its
+facts are, and the memory system recomputes it. Suggi's decisions sit in
+a register table (in force, replaced or withdrawn, with what replaced
+them), because a list that says which version is current answers that
+question better than any similarity search.
 
 ## Operations
 
@@ -200,8 +231,9 @@ invalidated at the source.
 
 ## Limits
 
-- It shows and searches; it does not edit, comment, approve or run
-  agents.
+- It shows and searches, and runs the agents' read-only tools; it does
+  not edit, comment, approve or run agents. Tool runs wait in line, one
+  at a time.
 - Search by meaning depends on the shared embedding service and handles
   one query at a time.
 - Large files and binary files stay on GitHub.
