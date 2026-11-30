@@ -408,3 +408,13 @@ Workstreams:
 - Fixes proposed to Suggi: the age rule covers plugin catalog pins; the Collective step keys on step 4; a reason check of sibling conditions with every such fix.
   Not applied: the run may write only the updates and its own records.
 Reflection: a-guard-named-after-one-product-leaves-its-siblings-bare. Daily memory: 2026-11-29.md.
+
+## [ENT-061] | 2026-11-30 16:13 UTC | Morpheus | error | ref: reflections/2026-11-30_morpheus_more-effort-is-a-per-step-bet-not-a-dial-for-memory.md | see: 20261130T160354Z
+Session: interactive closure 2026-11-28 to 2026-11-30 (Bot Chat) -- scars of the memory tuning.
+Errors:
+- A max-effort test arm ran into the 300 s wall for reflect-class work in the Hindsight worker; the limit was read only after the failure. Gate: memory skill reference.
+- A candidate cap sized for the hosted decision model also bounds the CPU fallback reranker; caught before going live. Gate: hermes-memory-providers pitfall (size the cap for the fallback; decide timeout plus fallback under the 8 s wait).
+- A model pre-fetch through docker exec without -i exited 0 and downloaded nothing. Gate: same skill.
+- The session-end boundary was first taken from a scheduled job's closure entry. Gate: the session-end closure recipe now skips `Session: cron job` entries.
+- A Hermes update across three machines took over an hour; Suggi's preference for quick updates was already recorded.
+Reflection: more-effort-is-a-per-step-bet-not-a-dial-for-memory. Daily memory: 2026-11-30.md.
