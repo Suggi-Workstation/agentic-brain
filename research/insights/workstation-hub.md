@@ -162,9 +162,26 @@ hide a contradiction. Their answers are marked as calibrated guesses,
 middle-band answers as unsure, and every answer is logged so thresholds
 can be set from the fleet's own traffic, because 2026 tests found such
 models overconfident outside vendor benchmarks. A running chat keeps its
-tool list, so a changed connector reaches it only through the backend's
-MCP reload for that chat, which waits until the chat is idle; a minute
-job does this for every agent's chat.
+tool list: a new connector version reaches it because the server
+announces changed tools after its first call, while a changed server
+entry needs the backend's MCP reload for that chat (a minute job sends it
+once the chat is idle) and, for a chat open in the desktop app, a backend
+restart.
+
+Each agent's memory bank is mirrored read-only into the same database,
+in the file only that agent and the admin can open: facts, experiences
+and consolidated observations with their dates, entities and sources,
+plus mental models and pages. The memory system stays the source and the
+only search by meaning. The copy, read through its official API every
+two minutes with a count check and an hourly full read, serves what
+similarity search does poorly: lists by date and type, counts, the facts
+behind an observation, and decision-model checks such as whether a new
+fact contradicts something already remembered. 2026 research supports
+the split: in APEX-MEM a SQL tool over memory gained most when used next
+to search rather than instead of it, and similarity alone cannot tell
+which version of a fact is current (StaleBench). On its first day the
+screen found a superseded fact still in memory, which was then
+invalidated at the source.
 
 ## Operations
 
