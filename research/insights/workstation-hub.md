@@ -32,7 +32,7 @@ repositories, the database and their search skills directly.
 | Program | `/opt/workstation-hub/hub.py` | The whole server: reading the clones, building pages, routing, search. Python standard `http.server` (threaded) with markdown-it-py, PyYAML and Pygments from the watcher's virtual environment `/opt/repo-tools/venv`. |
 | Configuration | `/opt/workstation-hub/config.json` | Title shown ("Suggi's Workstation Hub"), the loopback address it listens on, the volumes (one entry per clone: key, name, link prefix, path, GitHub URL, search tool, layout), the database path, the Studio folder and the memory console links. |
 | Layouts | `/opt/workstation-hub/layouts/<volume>.json`, or a tracked `workstation-hub.json` at a clone's root (that one wins) | The book-like Contents of each volume: tagline, parts in reading order (title, folder, grouping by folder or month, sort, pinned files) and the folders shown last as "Repository files". |
-| Look and behaviour | `static/hub.css`, `static/hub.js`, `static/theme.js`, self-hosted fonts in `static/fonts/` (`FONTS.md` lists sources and hashes) | Muted two-theme design; the search palette, filters, live times, clock, reading position and the Studio's look for new work. Every page also works without the script. |
+| Look and behaviour | `static/hub.css`, `static/hub.js`, `static/theme.js`, the logo `static/icon.svg`, self-hosted fonts in `static/fonts/` (`FONTS.md` lists sources and hashes) | Muted two-theme design; the search palette, filters, live times, clock, reading position and the Studio's look for new work. Every page also works without the script. |
 | Tests | `tests/test_hub.py` | Builds throwaway git repositories, a small database and a Studio folder, starts the server and checks what it may serve and what it must refuse. |
 | Service | `workstation-hub.service` | Runs as user `hermes`, file system read-only for it, home read-only, memory capped at 1 GB. Tailscale Serve exposes the loopback port to the tailnet only. |
 | History | local git in `/opt/workstation-hub` | Every change is a commit there; nothing of the Hub is in a public repository. |
@@ -100,7 +100,11 @@ at the bottom names what the page shows and where the data comes from.
 - Nothing loads from outside the server: fonts are self-hosted, and no
   page calls another site.
 - Design (Suggi): simple, clean and minimal, with the feel of an
-  operating system (top bar, panes, status line); muted colours that only
+  operating system (top bar, panes, status line); soft and rounded: one
+  clean sans typeface for all text, one radius scale (small controls,
+  default surfaces, larger cards, pills for tabs, chips and buttons), and
+  quiet card shadows; a small hub logo marks the name and the browser tab;
+  muted colours that only
   code meaning, one per volume, in both themes; reading pages use the full
   width between the panes; images and video appear only in Studio; a
   book-like Contents opens every volume; anything new takes a name in the
