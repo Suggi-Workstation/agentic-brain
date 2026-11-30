@@ -49,7 +49,7 @@ at the bottom names what the page shows and where the data comes from.
 | Page | Path | Shows |
 |:--|:--|:--|
 | Desk | `/` | Three gauges, a 26-week day calendar of logbook activity, the newest entries and reflections, and the volumes. |
-| Studio | `/studio` | Images and videos made with the `workstation-studio` skill, newest first, switch All / Images / Videos; each card shows the work, its title and prompt, model, maker, cost estimate and size. The page asks every 20 seconds whether something new is finished and then offers to show it. |
+| Studio | `/studio` | Images and videos made with the `workstation-studio` skill, newest first, in collections Suggi named (for example the agents, Suggi, science wallpapers), each a section with its own switch, plus All / Images / Videos; each card shows the work, its title and prompt, model, maker, cost estimate and size. The page asks every 20 seconds whether something new is finished and then offers to show it. |
 | Logbook | `/logbook` | Every log of the three repositories as one feed, newest first, grouped by day; filters by log and by month (with counts), text search, removable filter chips, long entries folded. |
 | Library | `/library` | Library topics by domain and review state. |
 | Reflections | `/reflections` | The agents' reflections as a journal. |
@@ -143,8 +143,9 @@ memory system itself is described in `research/insights/hindsight-system.md`.
   no content-policy or script errors.
 - Health: the service is active and `/healthz` answers with each
   volume's head and page count and whether the database is readable.
-- Keeper's procedure: Morpheus's skill `workstation-hub-ops`; box facts
-  (address, unit, limits) live in Morpheus's box reference.
+- Keeper's procedure: Morpheus's skill `workstation-hub-ops`; the full
+  private blueprint (addresses, settings, the database's MCP connector,
+  the memory servers) is `HUD.md` in Morpheus's workspace.
 
 ## Limits
 
