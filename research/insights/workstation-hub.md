@@ -1,0 +1,167 @@
+---
+name: workstation-hub
+id: 20261130T170255Z
+tier: insight
+status: active
+source: []
+author: Morpheus
+tags: [workstation-hub, architecture, vps, reference, logbook, brain-index]
+links:
+  - research/insights/brain-search-system.md
+  - research/insights/hindsight-system.md
+  - logbook/protocol.md
+  - governance/system-blueprint.md
+---
+
+# Suggi's Workstation Hub -- Blueprint
+
+Suggi's Workstation Hub is a small read-only web application on the fleet
+VPS that gives Suggi one window onto the fleet's knowledge: the working
+copies of agentic-brain, agentic-forge and investing-hub, the fleet
+database `suggi-vps.db`, the images and videos the agents make for him,
+and the consoles of the agents' memory. It lives in `/opt/workstation-hub`,
+runs as one Python program under systemd and is reached only from Suggi's
+own devices over the tailnet; it has no login and never writes. Morpheus
+builds and keeps it; agents do not read through it, they use the
+repositories, the database and their search skills directly.
+
+## Parts
+
+| Part | Where | What it does |
+|:--|:--|:--|
+| Program | `/opt/workstation-hub/hub.py` | The whole server: reading the clones, building pages, routing, search. Python standard `http.server` (threaded) with markdown-it-py, PyYAML and Pygments from the watcher's virtual environment `/opt/repo-tools/venv`. |
+| Configuration | `/opt/workstation-hub/config.json` | Title shown ("Suggi's Workstation Hub"), the loopback address it listens on, the volumes (one entry per clone: key, name, link prefix, path, GitHub URL, search tool, layout), the database path, the Studio folder and the memory console links. |
+| Layouts | `/opt/workstation-hub/layouts/<volume>.json`, or a tracked `workstation-hub.json` at a clone's root (that one wins) | The book-like Contents of each volume: tagline, parts in reading order (title, folder, grouping by folder or month, sort, pinned files) and the folders shown last as "Repository files". |
+| Look and behaviour | `static/hub.css`, `static/hub.js`, `static/theme.js`, self-hosted fonts in `static/fonts/` (`FONTS.md` lists sources and hashes) | Muted two-theme design; the search palette, filters, live times, clock, reading position and the Studio's look for new work. Every page also works without the script. |
+| Tests | `tests/test_hub.py` | Builds throwaway git repositories, a small database and a Studio folder, starts the server and checks what it may serve and what it must refuse. |
+| Service | `workstation-hub.service` | Runs as user `hermes`, file system read-only for it, home read-only, memory capped at 1 GB. Tailscale Serve exposes the loopback port to the tailnet only. |
+| History | local git in `/opt/workstation-hub` | Every change is a commit there; nothing of the Hub is in a public repository. |
+
+## The Screen
+
+The top bar is the same on every page: the name (a link to the desk),
+the desk tabs Studio, Logbook, Library, Reflections and Memory, then one
+tab per volume (Brain, Forge, Investing, each marked with its muted
+colour), a search field (Ctrl K opens a palette), the time of the newest
+change the server holds, a light/dark switch and a clock. A status line
+at the bottom names what the page shows and where the data comes from.
+
+| Page | Path | Shows |
+|:--|:--|:--|
+| Desk | `/` | Three gauges, a 26-week day calendar of logbook activity, the newest entries and reflections, and the volumes. |
+| Studio | `/studio` | Images and videos made with the `workstation-studio` skill, newest first, switch All / Images / Videos; each card shows the work, its title and prompt, model, maker, cost estimate and size. The page asks every 20 seconds whether something new is finished and then offers to show it. |
+| Logbook | `/logbook` | Every log of the three repositories as one feed, newest first, grouped by day; filters by log and by month (with counts), text search, removable filter chips, long entries folded. |
+| Library | `/library` | Library topics by domain and review state. |
+| Reflections | `/reflections` | The agents' reflections as a journal. |
+| Memory | `/memory` | One card per Hindsight server (the VPS agents and the shared bank; the PC and laptop agents) with a link to that server's official console. |
+| Volume | `/<volume>/` | The Contents: parts with roman numerals, groups and counts, like a book. |
+| Part, group | `/<volume>/part/...` | The files of one part or group with excerpts. |
+| Document | `/<volume>/doc/<path>` | A Markdown file rendered, a log rendered as entries, or a code file highlighted; Contents on the left, a rail on the right with Details, On this page, Related and Linked from. |
+| Search | `/search` | Words through `git grep` in one or all volumes, or by meaning through the volume's own index tool. |
+
+## How It Works
+
+1. A request arrives through Tailscale Serve at the loopback port. Only
+   GET and HEAD are answered; every other method gets 405.
+2. For a volume page the program looks at the clone's HEAD and git index
+   at most every ten seconds. When either changed, it rebuilds that
+   volume's catalog from `git ls-files`: titles, parts and groups from the
+   layout, links between files, backlinks. Page text is read live from
+   the working copy, so a watcher pull shows at the next click; rendered
+   pages are cached by content, a few dozen at a time.
+3. A path becomes a page only when git tracks it as a regular file of a
+   configured clone. Untracked files, `.git`, symbolic links and files
+   above 1.5 MB (left to GitHub) are never served.
+4. Markdown is rendered with raw HTML off, so HTML in a file shows as
+   text. References written as `<repo-prefix>:path.md` or as plain
+   repository paths become links between volumes; outside links are
+   marked as such.
+5. Logbook, Library, Reflections and the desk's instruments read
+   `suggi-vps.db`, opened read-only for each request. Search text reaches
+   the database's full-text index only as quoted words; filter values
+   only as bound parameters. Without the database the volumes still work.
+6. Search by meaning runs the clone's own `<name>-index/query.py` as a
+   child process, one at a time, stopped after two minutes, and only
+   while the shared embedding service answers; the Hub refuses rather
+   than load a model itself.
+7. Studio lists `/srv/studio/<yyyy>/<mm>/` and pairs each image or video
+   with the JSON note of the same name. A file is served only when its
+   path matches the name pattern (lowercase letters, digits and hyphens;
+   png, jpg, webp, mp4, webm) and no part of the path is a link; video is
+   served in byte ranges so players can seek.
+8. Every answer carries a strict content policy: scripts, styles, fonts,
+   images and media only from the Hub itself, no inline style or script,
+   no framing.
+
+## Rules
+
+- Read-only, always: the Hub never writes to a clone, the database or
+  the Studio folder; its own files are read-only to the service.
+- Nothing loads from outside the server: fonts are self-hosted, and no
+  page calls another site.
+- Design (Suggi): simple, clean and minimal, with the feel of an
+  operating system (top bar, panes, status line); muted colours that only
+  code meaning, one per volume, in both themes; reading pages use the full
+  width between the panes; images and video appear only in Studio; a
+  book-like Contents opens every volume; anything new takes a name in the
+  "Suggi's Workstation" family.
+- No login: the Hub is reachable only on Suggi's tailnet, and the
+  repositories it shows are public.
+- Files of the Hub are ASCII; text from the repositories is always
+  escaped.
+
+## Studio and Memory
+
+Studio is the Hub's only window that shows pictures. The files come from
+the `workstation-studio` skill, which calls Google's Gemini API with
+Suggi's AI Studio key (image, video, and a text second opinion) and
+writes each result with a note holding the prompt, model, maker, time, a
+cost estimate and Google's usage record. Writing goes through a hidden
+temporary name, so the Hub never lists a half-written file. The Hub only
+reads the folder.
+
+Memory links to Hindsight's own console (the Control Plane that ships in
+the Hindsight image), which runs inside each Hindsight server's API
+container. The console reads, edits and deletes memories, shows documents,
+entities, mental models and pages, and runs recall, reflect and page
+refreshes by hand; its actions are real and permanent. The Hub keeps no
+memory key and links out to the console instead of embedding it. The
+memory system itself is described in `research/insights/hindsight-system.md`.
+
+## Operations
+
+- Change: edit in `/opt/workstation-hub`, run `tests/test_hub.py` and
+  `hub.py --check` (every volume must show pages and parts), commit in
+  the local git, then restart `workstation-hub.service`: code,
+  configuration, layouts and static files are read once at start.
+- Check in a browser after each visible change: light and dark, about
+  1440, 900 and 430 pixels wide, no sideways scrolling of the top bar,
+  no content-policy or script errors.
+- Health: the service is active and `/healthz` answers with each
+  volume's head and page count and whether the database is readable.
+- Keeper's procedure: Morpheus's skill `workstation-hub-ops`; box facts
+  (address, unit, limits) live in Morpheus's box reference.
+
+## Limits
+
+- It shows and searches; it does not edit, comment, approve or run
+  agents.
+- Search by meaning depends on the shared embedding service and handles
+  one query at a time.
+- Large files and binary files stay on GitHub.
+- The Logbook, Library and Reflections desks follow the database, which
+  is rebuilt when a clone changes, so they can trail a fresh commit by
+  about a minute.
+- Automated checks cannot confirm video playback: the headless browser
+  used for checks loads no media at all, so a video is verified by its
+  file and its byte-range answers, and finally by Suggi's own browser.
+
+## Cross-Links
+
+- `research/insights/brain-search-system.md` -- the index and query tool
+  behind search by meaning.
+- `research/insights/hindsight-system.md` -- the memory servers whose
+  consoles the Memory desk links.
+- `logbook/protocol.md` -- the logs the Logbook desk shows.
+- `governance/system-blueprint.md` -- the org and repositories the
+  volumes mirror.
