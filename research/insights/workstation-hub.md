@@ -40,9 +40,10 @@ repositories, the database and their search skills directly.
 ## The Screen
 
 The top bar is the same on every page: the name (a link to the desk),
-the desk tabs Studio, Logbook, Library, Reflections and Memory, then one
-tab per volume (Brain, Forge, Investing, each marked with its muted
-colour), a search field (Ctrl K opens a palette), the time of the newest
+three groups of tabs set apart by thin lines (the desks on the
+repositories: Logbook, Library, Reflections; one tab per volume: Brain,
+Forge, Investing, each marked with its muted colour; the services:
+Studio, Memory, Database), a search field (Ctrl K opens a palette), the time of the newest
 change the server holds, a light/dark switch and a clock. A status line
 at the bottom names what the page shows and where the data comes from.
 
@@ -54,6 +55,8 @@ at the bottom names what the page shows and where the data comes from.
 | Library | `/library` | Library topics by domain and review state. |
 | Reflections | `/reflections` | The agents' reflections as a journal. |
 | Memory | `/memory` | One card per Hindsight server (the VPS agents and the shared bank; the PC and laptop agents) with a link to that server's official console. |
+| Database | `/database` | `suggi-vps.db` as a system: one status light per part (file, catalog, connector, snapshots, calls in the last day), the MCP connector's tools with read-only or writes badges and the agents wired to it, every call the agents made (filter by status and agent, the full query one click away), the writes to the agents' own tables, the workspaces, the sources and the tables with verified example queries. |
+| Workspace | `/database/ws/<agent>` | One agent's workspace as the database holds it: core files (SOUL.md, AGENTS.md, IDENTITY.md, ...) as cards, then memory, identity, knowledge and frameworks; filter by kind, text search; each file as a reading page. |
 | Volume | `/<volume>/` | The Contents: parts with roman numerals, groups and counts, like a book. |
 | Part, group | `/<volume>/part/...` | The files of one part or group with excerpts. |
 | Document | `/<volume>/doc/<path>` | A Markdown file rendered, a log rendered as entries, or a code file highlighted; Contents on the left, a rail on the right with Details, On this page, Related and Linked from. |
@@ -114,7 +117,7 @@ at the bottom names what the page shows and where the data comes from.
 - Files of the Hub are ASCII; text from the repositories is always
   escaped.
 
-## Studio and Memory
+## Studio, Memory and Database
 
 Studio is the Hub's only window that shows pictures. The files come from
 the `workstation-studio` skill, which calls Google's Gemini API with
@@ -131,6 +134,19 @@ entities, mental models and pages, and runs recall, reflect and page
 refreshes by hand; its actions are real and permanent. The Hub keeps no
 memory key and links out to the console instead of embedding it. The
 memory system itself is described in `research/insights/hindsight-system.md`.
+
+Database shows the fleet database and the MCP connector through which
+Morpheus, Neo and Cassandra query it. Each agent's workspace is
+catalogued in a database file of its own (core files, SOUL.md included,
+and the folders its workspace search indexes); the connector attaches an
+agent's own file only, and the admin's connection all of them. The desk
+reads the connector's own code for its tools and limits, so it cannot
+describe a different connector than the agents get, and a call log the
+connector writes (kept 90 days). It follows 2026 guidance on showing
+agent tools to people: what each tool may do, one light per part rather
+than one light for everything, a summary first with the raw input one
+click away, secret-looking values hidden before display, and a lasting
+record of every call and every write.
 
 ## Operations
 
