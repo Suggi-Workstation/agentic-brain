@@ -148,6 +148,24 @@ than one light for everything, a summary first with the raw input one
 click away, secret-looking values hidden before display, and a lasting
 record of every call and every write.
 
+The connector's tools follow the search-then-read pattern: `search` (the
+query skills' hybrid search over the three repositories and the agent's
+own workspace) returns paths and passages, `read` loads one file in pages,
+and `sql` and `write` handle exact questions and the agents' own tables.
+Three tools put a fast decision model (Google's `gemini-decision-1`:
+calibrated yes/no, score or choice answers, no generated text) between
+the agent and the text: `screen` ranks many items against one question,
+`check` tests one text against a checklist or its claims, and `overlap`
+asks, before a write, whether a draft contradicts or already repeats the
+most similar files, both questions at once so a near-duplicate cannot
+hide a contradiction. Their answers are marked as calibrated guesses,
+middle-band answers as unsure, and every answer is logged so thresholds
+can be set from the fleet's own traffic, because 2026 tests found such
+models overconfident outside vendor benchmarks. A running chat keeps its
+tool list, so a changed connector reaches it only through the backend's
+MCP reload for that chat, which waits until the chat is idle; a minute
+job does this for every agent's chat.
+
 ## Operations
 
 - Change: edit in `/opt/workstation-hub`, run `tests/test_hub.py` and
