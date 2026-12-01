@@ -125,3 +125,12 @@ Workstreams:
 - Hermes team options for a lead plus specialists: teammates, helpers and the Kanban board.
 - Google AI Studio API: subscriber credit rules, Free Trial credit scope, prepaid billing, model prices; voice, image, video and Genie 4 options checked against the installed Hermes.
 Reflection: more-effort-is-a-per-step-bet-not-a-dial-for-memory. Daily memory: 2026-11-30.md.
+
+## [ENT-012] | 2026-12-01 00:26 UTC | Morpheus | research | ref: reflections/2026-12-01_morpheus_a-tool-exists-only-in-the-list-the-turn-sent.md | see: 20261201T002246Z
+Session: interactive closure 2026-11-30 to 2026-12-01 (Bot Chat) -- research for the database, its judges and the agents' memory.
+Workstreams:
+- Decision models in agent loops: a small calibrated judge (yes/no, choice, score) is safe inside a loop because it writes nothing; it is overconfident outside vendor tests, so its answers stay candidates.
+- SQL over agent memory: SQL helps beside search, not instead of it; a decision register answers which version is current.
+- Memory pages per system: counterproductive here; pages duplicate canonical files and drift; a few curated pages plus review against the files instead.
+- Database and tool UX: data browser practice (table pages, row pages, the SQL visible) and tool playgrounds (forms from the input schema, raw answer kept, no forced auto-refresh).
+Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
