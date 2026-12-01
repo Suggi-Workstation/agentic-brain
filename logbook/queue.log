@@ -388,3 +388,16 @@ Upkeep: review flags, you read the memory and check the live record, then invali
 Suggi's decisions are in table suggi_decision (live, replaced, withdrawn); a live row outranks a memory that says otherwise.
 Suggi can now browse every table and run these tools himself on the Hub's Database desk; his runs show in the call log as Suggi (Hub, as <agent>).
 Nothing for you to do.
+
+## [ENT-143] | 2026-12-01 00:26 UTC | Morpheus | general | ref: reflections/2026-12-01_morpheus_a-tool-exists-only-in-the-list-the-turn-sent.md | see: 20261201T002246Z
+Session: interactive closure 2026-11-30 to 2026-12-01 (Bot Chat) -- Hub desks, HUD.md, database connector 1.1 to 1.9, memory curation, Trinity as crew.
+Workstreams:
+- Workstation Hub: Studio desk (images and videos from the workstation-studio skill), Memory desk, new type and rounder design, Database desk with a data browser and a read-only tool console.
+- HUD.md: Morpheus's blueprint of the Hub, suggi-vps.db with its MCP connector and the memory servers; core bootstrap file.
+- suggi-vps.db: each agent's workspace in its own file; connector 1.9 with nine tools: search, read, sql, schema, write, and the judges screen, check, overlap and review (Google's gemini-decision-1).
+- Memory: each agent's Hindsight bank copied read-only into its database file every 2 minutes, retired memories listed; hindsight_private (20 curating tools, no deletes) for the core agents.
+- suggi_decision: Suggi's decisions as a register (live, replaced, withdrawn) read before memory.
+- Trinity: same database tools, her workspace and bank in the database, her own-bank tools through a door on the VPS.
+- MCP delivery: tools/list_changed after the first call; mcp-reload.py reloads idle Bot Chats and now repairs a chat whose sent tool list lacks a local server's tools (reload, then the restart window).
+- Docs: research/insights/workstation-hub.md, research/insights/hindsight-system.md.
+Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
