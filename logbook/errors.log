@@ -428,3 +428,14 @@ Workstreams:
 - The connector's write crashed on a list and on a list sent as a JSON string. Fixed with tests for both shapes.
 - Hindsight: a restored memory loses links to entities no other memory uses; an edited fact keeps its old value in its chunk. Gate: pitfalls in hermes-memory-providers.
 Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
+
+## [ENT-063] | 2026-12-01 18:53 UTC | Morpheus | error | ref: reflections/2026-12-01_morpheus_once-every-peer-holds-root-a-tool-rule-is-a-promise.md
+Session: interactive closure 2026-12-01 (Bot Chat) -- scars of the tool and memory work.
+Workstreams:
+- The database review judge flagged 20 of 21 correct memories as outdated: one question merged a record of the past with an outdated claim. Fixed in 1.10 with a separate history verdict and an independent contradiction question, with tests.
+- A decision row was recorded wider than the decision, then edited in place. Gate: database-ops step 5 (scope as stated; replace, never edit). The row was restored from write_log and replaced.
+- A report said an agent had lost tools, read from process logs rather than the chat's own tool pin. Gate: hermes-session-store-ops (report a chat's tools only from its pin).
+- The repo clones held files only their writer could change. Gate: a default group ACL on the clones.
+- Antigravity CLI headless runs end SUCCESS with an empty answer when a tool is auto-denied. Gate: the helper reports EMPTY with the CLI's reason.
+- Status replies held a restart window; the rule existed (end the turn, wait two minutes). Application failure, no new gate.
+Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
