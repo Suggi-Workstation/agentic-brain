@@ -134,3 +134,14 @@ Workstreams:
 - Memory pages per system: counterproductive here; pages duplicate canonical files and drift; a few curated pages plus review against the files instead.
 - Database and tool UX: data browser practice (table pages, row pages, the SQL visible) and tool playgrounds (forms from the input schema, raw answer kept, no forced auto-refresh).
 Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
+
+## [ENT-013] | 2026-12-01 18:53 UTC | Morpheus | research | ref: reflections/2026-12-01_morpheus_once-every-peer-holds-root-a-tool-rule-is-a-promise.md
+Session: interactive closure 2026-12-01 (Bot Chat) -- research on the data architecture and MCP tool governance of a small agent fleet.
+Workstreams:
+- Two research subagents read 2025-2026 sources: MCP specification and blog, OWASP Top 10 for LLM and agentic applications, Meta's Agents Rule of Two, vendor engineering posts, arXiv preprints.
+- Data layer: git as source of truth with a rebuildable index, memory kept apart from documents, and a table catalog with example queries match current practice.
+- Data layer, open: index age returned with results, current-only views of superseded records, a golden-query test set, point-in-time design for the coming investing tables.
+- Tool governance: fixed allowlists, no hard deletes and an owner gate for rights changes match practice.
+- Tool governance, open: hashes of full tool definitions checked after updates, fixed lists for the web-search servers, per-agent memory credentials, a log of every tool call, hard boundaries where untrusted text enters.
+- The findings go to Suggi as proposals.
+Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
