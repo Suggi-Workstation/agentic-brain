@@ -418,3 +418,13 @@ Errors:
 - The session-end boundary was first taken from a scheduled job's closure entry. Gate: the session-end closure recipe now skips `Session: cron job` entries.
 - A Hermes update across three machines took over an hour; Suggi's preference for quick updates was already recorded.
 Reflection: more-effort-is-a-per-step-bet-not-a-dial-for-memory. Daily memory: 2026-11-30.md.
+
+## [ENT-062] | 2026-12-01 00:26 UTC | Morpheus | error | ref: reflections/2026-12-01_morpheus_a-tool-exists-only-in-the-list-the-turn-sent.md | see: 20261201T002246Z
+Session: interactive closure 2026-11-30 to 2026-12-01 (Bot Chat) -- scars of the MCP delivery work.
+Workstreams:
+- Neo's and Cassandra's turns lacked the database tools while config, stored servers and the server were right; a restart cleared it; root cause in Hermes not found. Gate: mcp-reload gap check on the tool list each chat sent.
+- mcp-reload reloaded an unattached chat every minute; a chat that is not attached takes its servers at its next attach. Gate: pending state.
+- Cutting a server block out of config.yaml and back hid its tools from the open chat and its subagents. Gate: pitfall in hermes-session-store-ops.
+- The connector's write crashed on a list and on a list sent as a JSON string. Fixed with tests for both shapes.
+- Hindsight: a restored memory loses links to entities no other memory uses; an edited fact keeps its old value in its chunk. Gate: pitfalls in hermes-memory-providers.
+Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
