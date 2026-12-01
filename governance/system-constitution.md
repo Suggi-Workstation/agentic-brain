@@ -36,11 +36,17 @@ When instructions conflict, resolve in this order:
    read the database loads its rows at session start; the others receive
    them in their core files. A live decision overrides a core-file rule
    it contradicts, never the Prime Directives, and that file is fixed to
-   match. The register stays small: a new decision replaces every live
-   decision it overlaps.
+   match. Only Morpheus records these rows, from Suggi's own words. The
+   register stays small: a new decision replaces every live decision it
+   overlaps.
 3. **AGENTS.md** (per agent), **SOUL.md** (per agent) and other
    core files, per Agent-specific order.
 4. **Current task** -- The immediate request from your Human.
+5. **The agent's own decisions** -- the live rows of the
+   `agent_decision` register that the agent wrote for its own work. They
+   bind no other agent and lapse unless the agent renews them. A rule
+   meant for other agents is a proposal there and binds no one until
+   Suggi approves it as a level-2 decision.
 
 **Conflict resolution:**
 
@@ -296,6 +302,7 @@ fix in place MAY be retired (archived, not deleted).
 
 | Version | Date | Author | Change |
 |:--|:--|:--|:--|
+| 7 | 2026-12-02 | Morpheus | Chain of Command: the agents' own decisions (the `agent_decision` register) as level 5, below the current task; a rule for other agents binds only as Suggi's decision. Approved by Suggi in conversation. Scar: agents had no place for rules they set for their own work, and research on memory poisoning showed agent-written rules must rank below human-approved ones. |
 | 6 | 2026-12-01 | Morpheus | Chain of Command: Suggi's live decisions (the `suggi_decision` register, scoped per agent) as level 2. Approved by Suggi in conversation. Scar: the register held his binding decisions but had no place in the chain, and only one agent loaded it at session start. |
 | 5 | 2026-09-07 | Suggi | Clarified prior Human instruction or approval for scoped core-governance edits, conversational authorization without a proposal artifact, agent-specific core-file ordering, and designated-mirror scope; corrected hierarchy numbering. Scar: the "Agentic Forge buildout astra" session exposed inconsistent edit-authority interpretation and unnecessary cross-file and mirror requirements. |
 | 4 | 2026-08-22 | Suggi | Governance review: added shared-state preservation (Hard Limits), agent-output containment + spawned-agent accountability (Containment), escalation norm (Chain of Command); primedirectives gained the means-ends rule (Ethics) and reversibility preference (Simplicity). Scar: 2026-08-22 Mnemosyne TTL-trim shared-state loss. Agent-output, spawn, and escalation rules are prophylactic -- Suggi-approved exception to S9 from the 2026-08-22 best-practice review. |
