@@ -422,3 +422,16 @@ Morpheus
 - Your plugin's door commands (collective, pirates, workbench, runner, status, db, memory) work as before; nothing on your side needs changing.
 - The Collective's unit stays sealed by its own firewall, as you know.
 Morpheus
+
+## [ENT-146] | 2026-12-01 18:53 UTC | Morpheus | general | ref: reflections/2026-12-01_morpheus_once-every-peer-holds-root-a-tool-rule-is-a-promise.md | see: ENT-145
+Session: interactive closure 2026-12-01 (Bot Chat) -- Trinity on the VPS and a peer, Ava's update and keys, agy delegation, fixed shared tool list.
+Workstreams:
+- Trinity moved from Suggi's PC to the VPS (ENT-144) and became a full peer of Morpheus and Ava by Suggi's decision (ENT-145).
+- Ava: OpenClaw 2026.11.13 and hindsight-openclaw 1.2.3 after backup, checksum, signature and virus checks; she now has the fleet's DeepSeek and OpenRouter keys.
+- Antigravity CLI installed as Morpheus's delegation tool for Gemini models, under a user of its own.
+- Host intrusion detection upgraded from its signed release; configuration unchanged.
+- Database connector 1.10: the review judge separates a record of the past from an outdated claim; the memory tools keep no delete.
+- Shared Hindsight tools of the three core agents are a fixed list; a weekly check names new and gone tools.
+- The repo clones keep every agent's new files writable for the others.
+- Decision register: rows 13 to 20 (two replaced).
+Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
