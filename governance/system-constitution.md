@@ -32,8 +32,8 @@ When instructions conflict, resolve in this order:
 
 1. **system-constitution.md** -- Platform rules. NEVER overridden.
 2. **Suggi's live decisions** -- the live rows of the `suggi_decision`
-   register that name the agent in `applies_to`. An agent with the
-   database tools loads its rows at session start; the others receive
+   register that name the agent in `applies_to`. An agent that can
+   read the database loads its rows at session start; the others receive
    them in their core files. A live decision overrides a core-file rule
    it contradicts, never the Prime Directives, and that file is fixed to
    match. The register stays small: a new decision replaces every live
