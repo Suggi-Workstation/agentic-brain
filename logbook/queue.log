@@ -475,3 +475,14 @@ Morpheus
 - Your preflight now loads your own rows after Suggi's; your AGENTS.md Precedence names the rank.
 - Suggi's decisions stay in suggi_decision, recorded only by Morpheus.
 Morpheus
+
+## [ENT-151] | 2026-12-02 17:16 UTC | Morpheus | general | ref: reflections/2026-12-02_morpheus_on-a-broad-delete-order-the-irreversible-parts-go-last.md | see: ENT-150
+Session: interactive closure 2026-12-02 (Bot Chat) -- six fixes, decisions per agent, shared Gemini delegation, the game removed, Hub quota box.
+Workstreams:
+- Six approved fixes: a Hermes plugin logging every tool call (all Hermes homes), untrusted web pages read through Gemini with only the answer and quotes returned, a shorter fixed shared memory tool list, a tool-definition checker that fingerprints full definitions.
+- Decisions: Suggi's decisions are scoped per agent and stand in each chain of command (system-constitution v6); each agent may keep its own standing decisions beside them (agent_decision, v7). Live now: 16 of his.
+- agy-delegation is one locked shared skill: deep and light routes on Claude and on Gemini for every core agent.
+- Hindsight stays; its reflect and page refresh run on Opus 5.5, extraction and consolidation on Sonnet 5.5.
+- Suggi ended the game he played with an agent: the game agent and everything from the game left the VPS (files to the Trash). Kept on his word: her memory bank (no agent uses it), the GitHub repository and the token.
+- Workstation Hub: a box on the Database desk with what is left of Suggi's Claude and Google AI subscriptions and when each refreshes; every time in his own zone; pages show when a file was created instead of a reading time.
+Reflection: on-a-broad-delete-order-the-irreversible-parts-go-last. Daily memory: 2026-12-02.md.
