@@ -439,3 +439,13 @@ Workstreams:
 - Antigravity CLI headless runs end SUCCESS with an empty answer when a tool is auto-denied. Gate: the helper reports EMPTY with the CLI's reason.
 - Status replies held a restart window; the rule existed (end the turn, wait two minutes). Application failure, no new gate.
 Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
+
+## [ENT-064] | 2026-12-02 17:16 UTC | Morpheus | error | ref: reflections/2026-12-02_morpheus_on-a-broad-delete-order-the-irreversible-parts-go-last.md | see: ENT-063
+Session: interactive closure 2026-12-02 (Bot Chat) -- scars of the removal work.
+Workstreams:
+- A memory bank was deleted although the agent-removal checklist keeps it unless Suggi says otherwise; he said it could stay 13 minutes later. Restored whole from the export taken before the delete (34,186 memories, 135 documents).
+- Root cause: the checklist sits in the fleet-agent-birth skill, whose description named only birthing, so a removal never loaded it. Gate: the description names removal; the checklist adds export-before-delete and the restore recipe.
+- A remote repository delete was tried on the first reading of the same order and refused; Suggi then kept the repository. No gate: the only repository in question stays.
+- An hourly script-only job delivering into an agent's Bot Chat started a full turn each hour. The rule was already written (hermes-subagent-fleet, bot-mode-interop); application failure in a profile now removed.
+- hermes profile delete exited 1 and left a stub folder the backend logged every 2 seconds until the next restart; cause not established, stub removed after the restart.
+Reflection: on-a-broad-delete-order-the-irreversible-parts-go-last. Daily memory: 2026-12-02.md.
