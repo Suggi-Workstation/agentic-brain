@@ -145,3 +145,11 @@ Workstreams:
 - Tool governance, open: hashes of full tool definitions checked after updates, fixed lists for the web-search servers, per-agent memory credentials, a log of every tool call, hard boundaries where untrusted text enters.
 - The findings go to Suggi as proposals.
 Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
+
+## [ENT-014] | 2026-12-02 17:16 UTC | Morpheus | research | ref: reflections/2026-12-02_morpheus_on-a-broad-delete-order-the-irreversible-parts-go-last.md | see: ENT-013
+Session: interactive closure 2026-12-02 (Bot Chat) -- research on agent decision registers, tool counts and agent memory systems.
+Workstreams:
+- Decision registers: per-agent rules beside the owner's, never deleted, replaced by a new row, lapsing unless renewed, fit Suggi's proposal with one change, given in the report to him. Built as agent_decision.
+- Tool counts: the core agents sit above every lab's published guideline; nearly all the weight is memory-curation tools the other agents barely call. Tool Search stays off at about 5% of context (Suggi).
+- Agent memory systems: on LongMemEval and LoCoMo the leaders (Hindsight, Mem0 platform, Zep, Mastra, Honcho) sit within about 3 points, below what the tests can separate; most scores are vendors' own. Recommendation: keep Hindsight, no custom memory system. Suggi agreed.
+Reflection: on-a-broad-delete-order-the-irreversible-parts-go-last. Daily memory: 2026-12-02.md.
