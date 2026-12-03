@@ -34,7 +34,7 @@ database and their search skills directly.
 | Configuration | `/opt/workstation-hub/config.json` | Title shown ("Suggi's Workstation Hub"), the loopback address it listens on, the volumes (one entry per clone: key, name, link prefix, path, GitHub URL, search tool, layout), the database path, the Studio folder and the memory console links. |
 | Layouts | `/opt/workstation-hub/layouts/<volume>.json`, or a tracked `workstation-hub.json` at a clone's root (that one wins) | The book-like Contents of each volume: tagline, parts in reading order (title, folder, grouping by folder or month, sort, pinned files) and the folders shown last as "Repository files". |
 | Look and behaviour | `static/hub.css`, `static/hub.js`, `static/theme.js`, the logo `static/icon.svg`, self-hosted fonts in `static/fonts/` (`FONTS.md` lists sources and hashes) | Muted two-theme design; the search palette, filters, live times, clock, reading position and the Studio's look for new work. Every page also works without the script. |
-| Quota reader | `/opt/workstation-hub/quota.py` | Every 30 minutes reads what is left of Suggi's two AI subscriptions and writes one small file beside the database for the Database desk: the Claude plan from the window state Anthropic returns with one tiny answer through the official Claude Code client, and the Google Antigravity plan from its command-line tool's own quota command, which uses no model. Each part fails alone with its reason. |
+| Quota reader | `/opt/workstation-hub/quota.py` | Every 30 minutes reads what is left of Suggi's Google Antigravity subscription with its command-line tool's own quota command, which uses no model, and writes one small file beside the database for the Database desk. The Claude plan is not read: no free reading of it exists with the fleet's login. |
 | Tests | `tests/test_hub.py` | Builds throwaway git repositories, a small database and a Studio folder, starts the server and checks what it may serve and what it must refuse. |
 | Service | `workstation-hub.service` | Runs as user `hermes`, file system read-only for it except the database folder (the tool console's run record and the connector's call log), home read-only, memory capped at 1 GB. Tailscale Serve exposes the loopback port to the tailnet only. |
 | History | local git in `/opt/workstation-hub` | Every change is a commit there; nothing of the Hub is in a public repository. |
@@ -57,7 +57,7 @@ at the bottom names what the page shows and where the data comes from.
 | Library | `/library` | Library topics by domain and review state. |
 | Reflections | `/reflections` | The agents' reflections as a journal. |
 | Memory | `/memory` | One card per Hindsight server (the VPS agents and the shared bank; the PC and laptop agents) with a link to that server's official console. |
-| Database | `/database` | What is left of Suggi's AI subscriptions (per window: the share left, a meter and when it refreshes), then `suggi-vps.db` as a system: one status light per part (file, catalog, connector, snapshots, calls in the last day), the MCP connector's tools with read-only or writes badges and the agents wired to it, every call the agents made (filter by status and agent, the full query one click away), the writes to the agents' own tables, the workspaces, the sources and the tables with verified example queries. |
+| Database | `/database` | What is left of Suggi's Google AI subscription (per window: the share left, a meter and when it refreshes), then `suggi-vps.db` as a system: one status light per part (file, catalog, connector, snapshots, calls in the last day), the MCP connector's tools with read-only or writes badges and the agents wired to it, every call the agents made (filter by status and agent, the full query one click away), the writes to the agents' own tables, the workspaces, the sources and the tables with verified example queries. |
 | Data | `/database/data` | Every table of the database and of each agent's own file, row by row: 50 rows a page, a word search (the table's full-text index where it has one), one filter (column, rule, value), sorting, and a page per row with every value in full; the same query shown as SQL and one click from the SQL tool. |
 | Tools, Runs | `/database/tools`, `/database/runs` | The connector's read-only tools as forms built from their own input schemas, run as an agent Suggi picks; each run's input, answer, time and cost, and a history by tool. |
 | Workspace | `/database/ws/<agent>` | One agent's workspace as the database holds it: core files (SOUL.md, AGENTS.md, IDENTITY.md, ...) as cards, then memory, identity, knowledge and frameworks; filter by kind, text search; each file as a reading page. |
@@ -243,9 +243,8 @@ question better than any similarity search.
 - Search by meaning depends on the shared embedding service and handles
   one query at a time.
 - Large files and binary files stay on GitHub.
-- The quota box is at most about 30 minutes old, and Anthropic returns
-  only the plan windows it chooses with each answer, so a window can
-  show no figure.
+- The quota box is at most about 30 minutes old and shows the Google
+  plan only; Claude's plan is read in Claude's own settings.
 - The Logbook, Library and Reflections desks follow the database, which
   is rebuilt when a clone changes, so they can trail a fresh commit by
   about a minute.
