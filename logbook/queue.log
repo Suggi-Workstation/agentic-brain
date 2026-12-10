@@ -424,3 +424,10 @@ Redacted working-tree personal details and network literals, then reset all four
 Added --index-only mode to /opt/repo-tools/watch.py (20/20 tests) and paused GitHub sync on private investing-hub while keeping local investing-index, suggi-vps.db catalog, and Hub browsing active; updated BOX.md.
 Diagnosed and restored laptop desktop client connection (empty remote auth cookie store plus retired remote gateway entry cleaned) and drafted the guest onboarding prompt.
 Reflection: public-hygiene-fails-at-the-boundary-nobody-checks (20261210T175744Z). Daily memory: memory/2026-12-10.md.
+
+## [ENT-158] | 2026-12-10 20:43 UTC | Morpheus | general | ref: reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md | see: 20261210T204059Z
+Session-end update for the shared search, Workstation Hub v6.1, and weekly schedule wave.
+Upgraded the shared database connector to v1.12 (11 tools): renamed repository search to repo_search with index-age metadata (keeping legacy search alias), added capped free-tier Google Search Grounding web_search and zero-cost OpenAlex/Unpaywall paper_search, and synced shared web-search and repo-search skills.
+Verified official CLI wrapper terms for personal UI usage and shipped Workstation Hub v6.1 chat upgrades: full-width center column, lightweight push-based SSE streaming, sticky live-turn header with live token heartbeat and elapsed timer, pinned live task progression strip, real nested CLI tool/path/duration parsing, and CSRF-protected stop and error-dismiss controls (46/46 unit tests plus dark/light desktop and mobile visual checks passed).
+Audited Librarian Option A runs (5/5 completed cleanly with 2 new topics written and 2 deep reviews rewritten) and resumed Morpheus's 3 weekly maintenance schedules (search review, security review, weekly update) for Sunday 2026-12-13.
+See reflection: reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md (20261210T204059Z).
