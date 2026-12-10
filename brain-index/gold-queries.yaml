@@ -1,4 +1,4 @@
-version: '3.6'
+version: '3.7'
 status: provisional-agent-curated
 description: Balanced Brain retrieval benchmark.
 queries:
@@ -648,6 +648,7 @@ queries:
   question: What code changes were needed to reuse the knowledge base search engine for indexing only selected folders of an agent's own workspace?
   gold_files:
   - research/insights/workspace-search-system.md
+  - research/proposals/per-agent-workspace-search.md
   domain: research
 - qid: g150
   question: Which free data sources can supply five to ten years of company fundamentals for US, EU, Chinese and Indonesian stocks?
@@ -1208,6 +1209,10 @@ queries:
   question: After committing to a watcher-synced repository clone on the VPS, how do I confirm the commit reached origin/main without pushing myself?
   gold_files:
   - governance/skills/repo-write-vps.md
+  - governance/skills/write-proposal.md
+  - governance/skills/write-reflection.md
+  - governance/skills/write-report.md
+  - governance/skills/write-evaluation.md
   domain: governance
 - qid: g262
   question: In the earlier proposal format, how long was the problem statement supposed to be and what seven gates applied?
