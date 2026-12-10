@@ -442,3 +442,13 @@ Workstreams:
 - Security packages: all already newest, nothing installed; services and detector workers checked after.
 - One newer detector release reported, not installed (source build, owner's approval).
 Reflection: a-review-window-counted-from-now-drops-a-skipped-runs-days (20261210T204805Z). Daily memory: 2026-12-10.md.
+
+## [ENT-160] | 2026-12-10 20:53 UTC | Morpheus | general | ref: reflections/2026-12-10_morpheus_a-tool-text-that-drops-a-caution-changes-policy.md | see: 20261210T205137Z
+Session: cron job weekly-update -- catch-up run after resume, memory server patch release.
+Workstreams:
+- Ubuntu: nine packages installed with the container runtime held; one kept back (phased); hold lifted.
+- Agent runtime, catalog plugins and coding CLI: already newest; nothing installed.
+- Memory server: one patch release on both instances; every bank recalled after; database mirror rebuilt.
+- Tool-list check: one new tool on the memory servers, joins no list; one search tool text changed (for the owner).
+- Restart window not needed; a host reboot stays pending for the owner.
+Reflection: a-tool-text-that-drops-a-caution-changes-policy (20261210T205137Z). Daily memory: 2026-12-10.md.
