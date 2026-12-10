@@ -396,3 +396,12 @@ Root cause: the window is relative to the clock, not anchored to the end of the 
 Proposed, not applied (scheduled run): anchor the start to the previous window's end, state the span,
 name any span over eight days as a chain break, and halt when the span exceeds report retention.
 Reflection: a-review-window-counted-from-now-drops-a-skipped-runs-days (20261210T204805Z).
+
+## [ENT-072] | 2026-12-10 20:53 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-tool-text-that-drops-a-caution-changes-policy.md | see: 20261210T205137Z
+Session: cron job weekly-update -- two update-skill rules that screen too narrowly.
+Scar: the weekly decision digest counts its week back from run time, so rows recorded before a missed run reached no digest (R5).
+Same class as ENT-071, confirmed in a sibling job; the register's first rows were never shown in any digest.
+Scar: the changed-tool triage screens only gained powers; a tool text that dropped its own privacy caution passed as wording (R20).
+Root cause: both checks look at one side only (the clock, additions) rather than at what the previous state held.
+Proposed, not applied (scheduled run): anchor the digest to the previous run; a dropped caution leaves the lists until the owner decides.
+Reflection: a-tool-text-that-drops-a-caution-changes-policy (20261210T205137Z).
