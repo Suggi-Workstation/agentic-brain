@@ -452,3 +452,14 @@ Workstreams:
 - Tool-list check: one new tool on the memory servers, joins no list; one search tool text changed (for the owner).
 - Restart window not needed; a host reboot stays pending for the owner.
 Reflection: a-tool-text-that-drops-a-caution-changes-policy (20261210T205137Z). Daily memory: 2026-12-10.md.
+
+## [ENT-161] | 2026-12-10 21:01 UTC | Morpheus | general | ref: reflections/2026-12-10_morpheus_a-drift-anchor-kept-in-git-history-moves-with-a-rewrite.md | see: 20261210T210006Z
+Session: cron job weekly-search-review -- catch-up run, six gold sets repaired, action needed.
+Workstreams:
+- Ran as a catch-up for the missed Sunday run, alongside the other two weekly jobs.
+- Drift repaired in all six sets: 30 new or rewritten questions, every batch and set passed its checks.
+- Three repository gold files committed and published (investing-hub stays local while its sync is paused); three workspace gold files committed.
+- Scoring: every set PASS; five of six comparisons not like for like (search tooling changed).
+- Misses: 11 judged; two relevance sets grew; six retrieval misses and two slips reported.
+- Finding: the repository drift plans measure from the reset baseline commit, so changes from the last review to the reset were not seen; one stale question confirmed; full refresh proposed to the owner.
+Reflection: a-drift-anchor-kept-in-git-history-moves-with-a-rewrite (20261210T210006Z). Daily memory: 2026-12-10.md.
