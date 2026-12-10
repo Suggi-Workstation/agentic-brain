@@ -1,6 +1,6 @@
 # Macro Micro -- Topics
 
-18 topics. Anchor: [anchor-macro-micro.md](anchor-macro-micro.md)
+19 topics. Anchor: [anchor-macro-micro.md](anchor-macro-micro.md)
 
 - [Auction Design Makes Private Information Usable Only When Rules Align Incentives](auction-design-and-mechanism-design.md) -- [reviewed: 2026-09-30] -- Mechanism design works backward from a desired allocation to rules under which self-interested participants reveal enough information for that allocation to emerge. Auction design is its most visible application: the bidding language, sequence, information policy, winner rule, and payment rule jointly determine participation, strategy, efficiency, revenue, and vulnerability to collusion [1][5][6].
 
@@ -29,6 +29,8 @@
 - [Monetary Policy and Central Banking -- How Central Banks Steer the Economy Through Interest Rates, Money Supply, and Financial Stability](monetary-policy-and-central-banking.md) -- [reviewed: never] -- Monetary policy is the process by which central banks manage the supply of money, the cost of credit, and the stability of the financial system to achieve macroeconomic goals -- primarily price stability and maximum employment. Central banks such as the Federal Reserve, the European Central Bank (ECB), and the Bank of Japan are not ordinary banks: they are public institutions with legal mandates,...
 
 - [Productivity Growth Is the Durable Source of Rising Output per Worker](productivity-measurement-and-economic-growth.md) -- [reviewed: never] -- Productivity measures how much real output an economy produces from its inputs, and sustained productivity growth is the durable route to higher output and income per person when labor-force participation and hours cannot keep rising indefinitely. Labor productivity is observable but partial, while total factor productivity is a model-dependent residual whose interpretation requires explicit assumptions about output, capital, labor, prices, utilization, and technology.
+
+- [Real Interest Rates and the Term Structure -- The Neutral Rate Is Inferred, Not Observed, and Long Yields Mix Expectations With Risk Premia](real-interest-rates-and-the-term-structure.md) -- [reviewed: never] -- A nominal interest rate bundles three things that cannot be observed separately: expected inflation, the expected path of real short-term rates, and a term premium paid for bearing interest-rate risk [6]. The natural or neutral real rate, often called r-star, is the real short rate consistent with full employment and stable inflation; it must be inferred from models or market prices, and the main estimates differ by a percentage point or more and are revised as data arrive [1][2][14].
 
 - [Sovereign Debt Dynamics -- Debt Is Sustainable Only When Fiscal Capacity, Market Access, and Credibility Move Together](sovereign-debt-dynamics.md) -- [reviewed: never] -- Sovereign debt dynamics describe how a government's debt burden changes with the primary fiscal balance, the effective interest rate, nominal economic growth, and the terms on which lenders will refinance maturing claims. A debt ratio is therefore not a verdict by itself: sustainability depends on the joint path of fiscal capacity, debt structure, monetary arrangements, transparency, and market access.
 
