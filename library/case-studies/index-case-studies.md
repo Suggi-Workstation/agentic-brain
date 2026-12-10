@@ -1,6 +1,6 @@
 # Case Studies -- Topics
 
-18 topics. Anchor: [anchor-case-studies.md](anchor-case-studies.md)
+19 topics. Anchor: [anchor-case-studies.md](anchor-case-studies.md)
 
 - [The 2008 Financial Crisis -- How Housing Losses Became a Global Funding Emergency](2008-financial-crisis.md) -- [reviewed: 2026-09-09] -- The 2007-2009 financial crisis turned a downturn in U.S. housing into a global funding and credit emergency through weak underwriting, leveraged exposures, and fragile short-term financing. Lehman Brothers' bankruptcy and AIG's near-failure in September 2008 intensified an already developing crisis, with severe consequences for production, employment, and household wealth.
 
@@ -21,6 +21,8 @@
 - [Berkshire Hathaway's See's Candies Acquisition -- The Deal That Taught Buffett to Pay for Quality](berkshire-sees-candies-acquisition.md) -- [reviewed: never] -- In January 1972, Berkshire Hathaway -- acting through its affiliate Blue Chip Stamps -- purchased See's Candies, a California-based manufacturer and retailer of boxed chocolates, for $25 million. The deal was modest by any standard: the company had roughly $30 million in annual sales, $4.2 million in pre-tax earnings, and $8 million in net tangible assets.
 
 - [Berkshire Hathaway's Washington Post Investment -- Market Mispricing, Governance, and a Shrinking Media Moat](berkshire-washington-post-investment.md) -- [reviewed: never] -- Berkshire Hathaway's 1973 purchase of Washington Post Company stock at roughly one-quarter of estimated intrinsic business value is one of the purest documented examples of Graham-and-Dodd value investing ever executed at scale. Warren Buffett paid about $10.6 million for a position the market had priced near $80 million while informed buyers would have valued the underlying assets at $400 to $500 million.
+
+- [Boeing 737 MAX -- A Compliant Airplane That Was Not Safe: How Derivative Certification, Delegated Oversight, and Untested Pilot-Response Assumptions Failed Together](boeing-737-max-certification-delegation-and-safety-culture.md) -- [reviewed: never] -- The Boeing 737 MAX was certified in March 2017 as an amended version of a 1967 design, and within two years two of them crashed after a flight-control function called MCAS repeatedly pushed their noses down on the strength of one faulty sensor, killing 346 people [5][9]. The investigations describe a combined failure rather than a single cause: a hazard classification built on optimistic...
 
 - [The Challenger Disaster -- How Organizational Silence Turned a Known Flaw Into a National Tragedy](challenger-disaster-organizational-silence.md) -- [reviewed: never] -- On January 28, 1986, the Space Shuttle Challenger broke apart 73 seconds after liftoff, killing all seven crew members on board. The immediate cause -- failure of a rubber O-ring seal in the right solid rocket booster -- was not a mystery on launch day; Morton Thiokol engineers had warned their management and NASA the night before that cold weather posed a catastrophic risk.
 
