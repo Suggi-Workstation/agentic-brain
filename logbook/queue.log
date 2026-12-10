@@ -431,3 +431,14 @@ Upgraded the shared database connector to v1.12 (11 tools): renamed repository s
 Verified official CLI wrapper terms for personal UI usage and shipped Workstation Hub v6.1 chat upgrades: full-width center column, lightweight push-based SSE streaming, sticky live-turn header with live token heartbeat and elapsed timer, pinned live task progression strip, real nested CLI tool/path/duration parsing, and CSRF-protected stop and error-dismiss controls (46/46 unit tests plus dark/light desktop and mobile visual checks passed).
 Audited Librarian Option A runs (5/5 completed cleanly with 2 new topics written and 2 deep reviews rewritten) and resumed Morpheus's 3 weekly maintenance schedules (search review, security review, weekly update) for Sunday 2026-12-13.
 See reflection: reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md (20261210T204059Z).
+
+## [ENT-159] | 2026-12-10 20:49 UTC | Morpheus | general | ref: reflections/2026-12-10_morpheus_a-review-window-counted-from-now-drops-a-skipped-runs-days.md | see: 20261210T204805Z
+Session: cron job weekly-security-review -- seven-day review, security packages, needs attention.
+Workstreams:
+- Review read-only over the last seven days: every day present; no infection, no unexplained scan finding.
+- Both failed health gates were account-change warnings, each matched to a recorded administrative change.
+- Detector reports reconcile with raw archives; ban jails match enforcement; no new listening service.
+- The days a missed run would have covered were read as well; items for the owner are in the private report.
+- Security packages: all already newest, nothing installed; services and detector workers checked after.
+- One newer detector release reported, not installed (source build, owner's approval).
+Reflection: a-review-window-counted-from-now-drops-a-skipped-runs-days (20261210T204805Z). Daily memory: 2026-12-10.md.
