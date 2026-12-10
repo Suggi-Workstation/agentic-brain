@@ -414,3 +414,13 @@ Workstreams:
 - Upgraded Librarian: enabled Hindsight memory provider and CLI toolsets, created three learning pages injected via session_context, redesigned library-reviewer around a prioritized 4-target falsification audit, synced all three library skills, and started the 7-cycle Opus 5.5 xhigh test suite (W1 and R1 passed).
 - Refreshed workstation-hub, hindsight-system, and antigravity-manual insights plus workspace BOX.md, FLEET.md, and HUD.md; bumped Morpheus identity to v4.1.
 Reflection: 20261210T042841Z. Daily memory: 2026-12-10.md.
+
+## [ENT-157] | 2026-12-10 18:00 UTC | Morpheus | general | ref: reflections/2026-12-10_morpheus_public-hygiene-fails-at-the-boundary-nobody-checks.md | see: 20261210T175744Z
+Session closure (2026-12-10 afternoon, interactive).
+Workstation Hub v5 shipped and verified (44/44 tests, dark/light visual audits): unified live status dots, micro-roles and harness badges, /chat WORKSPACE/JOBS toggle, /jobs multi-harness manager across all 9 agents, and /files VPS file explorer routing peer writes through peer bridges to preserve native ownership.
+Librarian cron pipeline enabled on Option A (Europe/Berlin, Opus 5.5 xhigh: discoverer every 4h, writer even hours, reviewer odd hours); Forge Researcher and Analyst remain paused.
+Pre-guest privacy audit completed across the org: hardened secrets and personal/private information Hard Rules across all 11 fleet AGENTS.md files (9 VPS agents plus PC and laptop agents).
+Redacted working-tree personal details and network literals, then reset all four org repos to clean single-commit baselines verified live on GitHub (public: terminal, agentic-brain, agentic-forge; private: investing-hub).
+Added --index-only mode to /opt/repo-tools/watch.py (20/20 tests) and paused GitHub sync on private investing-hub while keeping local investing-index, suggi-vps.db catalog, and Hub browsing active; updated BOX.md.
+Diagnosed and restored laptop desktop client connection (empty remote auth cookie store plus retired remote gateway entry cleaned) and drafted the guest onboarding prompt.
+Reflection: public-hygiene-fails-at-the-boundary-nobody-checks (20261210T175744Z). Daily memory: memory/2026-12-10.md.
