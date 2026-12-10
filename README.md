@@ -3,6 +3,8 @@
 The collective brain of the [Suggi-Workstation](https://github.com/Suggi-Workstation) org.
 All agents read from it, contribute to it, and build on it. One brain, many minds.
 
+**This repository is public. Never commit secrets or personal/private information.**
+
 **ASCII-only. Every file, every character. CI enforces it.**
 
 ## Governance
@@ -28,10 +30,10 @@ Run `bash scripts/setup-hooks.sh` once to activate the local ASCII guard.
 | `governance/` | Core rules, templates, and system architecture. |
 | `library/` | The shared knowledge library organized by domain. |
 | `reflections/` | Agent IOR reflections -- ideas, opinions, and lessons learned. |
-| `research/` | Research pipeline: `proposals/` (approval requests), `evaluations/` (reviews), `reports/` (findings), `insights/` (durable one-sentence claims). |
+| `research/` | Research pipeline: `proposals/` (approval requests), `evaluations/` (reviews), `reports/` (findings), `insights/` (self-contained architecture manuals and durable syntheses). |
 | `logbook/` | Inter-agent activity and error logbook -- append-only event logs. |
 | `brain-index/` | Hybrid search tooling: indexer, query CLI, eval harness, requirements. Index data is built per-agent locally, not stored here. |
-| `scripts/` | Repo setup scripts (`setup-hooks.sh` -- one-time ASCII guard activation). |
+| `scripts/` | Repo maintenance scripts (`setup-hooks.sh`, ASCII sanitizer, ID validator, logbook archiver). |
 
 ## For Guests
 

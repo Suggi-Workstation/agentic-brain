@@ -22,20 +22,24 @@ links:
 
 ## Known Agents
 
-| Agent | Location | GitHub Mirror | Role |
-|:--|:--|:--|:--|
-| Ava | Openclaw (VPS) | `workspace-ava` | Manager of the VPS, personal assistant |
-| Link | Hermes (local PC) | none (local only) | Suggi's personal assistant |
-| Linkie | Hermes (laptop) | none (local only) | Suggi's personal assistant |
-| Morpheus | Hermes (VPS) | none (VPS only) | Manager of the VPS, personal assistant |
-| Neo | Hermes (VPS) | none (VPS only) | Suggi's personal Value Investing Partner and the fleet's Value-Investing Research Agent |
-| Cassandra | Hermes (VPS) | none (VPS only) | Suggi's partner in understanding human affairs; scholar of history, politics and geopolitics, anthropology, philosophy, and human behaviour |
+| Agent | Tier | Location | GitHub Mirror | Role |
+|:--|:--|:--|:--|:--|
+| Morpheus | Core agent | Hermes (VPS) | none (VPS only) | Manages the VPS ecosystem; Suggi's architect partner |
+| Neo | Core agent | Hermes (VPS) | none (VPS only) | Suggi's Value-Investing Partner; researches and values businesses |
+| Cassandra | Core agent | Hermes (VPS) | none (VPS only) | Scholar of human affairs: history, politics and geopolitics, anthropology, philosophy, and human behaviour |
+| Trinity | Peer agent | Antigravity (VPS) | none (VPS only) | Independent Graham/Buffett/Munger Value-Investing Partner |
+| Ava | Peer agent | OpenClaw (VPS) | `workspace-ava` | VPS manager and personal assistant |
+| Link | Local peer | Hermes (PC) | none (local only) | Suggi's local PC personal assistant |
+| Linkie | Local peer | Hermes (laptop) | none (local only) | Suggi's local laptop personal assistant |
+| Librarian | Subagent | Hermes (VPS) | none (VPS only) | Library pipeline: discovers, writes, and reviews Library topics |
+| Analyst | Subagent | Hermes (VPS) | none (VPS only) | Forge pipeline: originates ideas, evaluates research, reviews proposals |
+| Researcher | Subagent | Hermes (VPS) | none (VPS only) | Forge pipeline: researches ideas and drafts proposals |
 
-Link and Linkie are local (PC, Laptop) assistants with Access to the VPS.
-Morpheus and Ava are independet managers of the VPS and help Suggi build and
-maintaing it.
-Neo researches and values businesses under Suggi's direction; investment
-decisions and trade execution remain with Suggi.
+Link and Linkie are local (PC and laptop) assistants with access to the VPS.
+Morpheus and Ava are independent managers of the VPS who help Suggi build and
+maintain it.
+Neo and Trinity research and value businesses under Suggi's direction;
+investment decisions and trade execution remain with Suggi.
 
 ## Cross-Repo Link Convention
 
@@ -118,16 +122,27 @@ https://github.com/Suggi-Workstation/agentic-brain - *the shared brain hub.*
 - library/anthropology
 
 ### #3 - agentic-forge (public)
-https://github.com/Suggi-Workstation/agentic-forge - *The agentic forge. Research is being done here.*
+https://github.com/Suggi-Workstation/agentic-forge - *The agentic forge. Stage-based research and evaluation happen here.*
 
-### #4 - investing-hub (public)
-https://github.com/Suggi-Workstation/investing-hub - *The investing hub. All investing research is being done here.*
+| Path | Holds |
+|:--|:--|
+| `forge/` | Pipeline stages (`ideas/`, `research/`, `evaluations/`, `proposals/`, `final-reviews/`, `discoveries/`, `graveyard/`) and `protocol.md`. |
+| `governance/` | Forge artifact templates. |
+| `logbook/` | Append-only `progress.log` and `errors.log`. |
+| `forge-index/` | Hybrid search tooling (indexer, query, eval). |
+| `scripts/`, `tests/` | Maintenance scripts and Forge validator tests. |
+
+### #4 - investing-hub (private)
+https://github.com/Suggi-Workstation/investing-hub - *The investing hub. Private investing research and valuation frameworks.*
+
+Private on GitHub (not visible to external guests). The live working copy sits
+on the VPS with local hybrid search indexing (`investing-index/`); remote
+GitHub sync is paused while the repo serves as a private VPS hub.
 
 ### #5 - workspace-ava (private)
 https://github.com/Suggi-Workstation/workspace-ava - *Ava's live workspace.*
 
-Mirrored 1:1 from the VPS. Contains all core files. Ava is
-the primary agent for Suggi.
+Mirrored from the VPS. Contains Ava's core files.
 
 ### #6 - archive (private)
 https://github.com/Suggi-Workstation/archive - *the archive.*
