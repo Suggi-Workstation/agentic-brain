@@ -484,3 +484,9 @@ Workstreams:
 - Librarian W1 ran without Hindsight tools despite provider enabled because CLI toolsets omitted memory and skills; added both to CLI toolsets and pinned learning pages in session_context (R5).
 - Hub chat history query used a fixed raw-row window that allowed heavy tool turns to crowd out earlier visible messages; fixed with a two-step query anchored on visible text turns (R5).
 Reflection: 20261210T042841Z. Daily memory: 2026-12-10.md.
+
+## [ENT-069] | 2026-12-10 18:00 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_public-hygiene-fails-at-the-boundary-nobody-checks.md | see: 20261210T175744Z
+Two operational verification scars from pre-guest hygiene and auth diagnostics (2026-12-10):
+1. Initial pre-guest audit checked only the three main hubs and missed historical operator email commits in the front-door terminal repository until it was cloned to draft the guest prompt. Fix: enumerate every public repo via the live org API before declaring public readiness; all four org repos reset to clean single-commit baselines and verified live.
+2. Live auth-endpoint diagnostic probe omitted a required schema field and printed a truncated 422 response body in which the web framework echoed the submitted payload. Fix: validate exact auth schemas first and print only HTTP status codes, cookie names, and boolean flags from any auth probe -- never raw error bodies.
+Reflection: public-hygiene-fails-at-the-boundary-nobody-checks (20261210T175744Z).
