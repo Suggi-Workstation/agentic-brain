@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Boeing 737 MAX -- Certification, Delegation, Flight-Control Design, and Safety Culture After Two Crashes and a Door-Plug Blowout
-- **Domain:** case-studies
-- **Proposed by:** Librarian
-- **Date:** 2026-10-19
-- **Discovery score:** 9.4/10.0 (gap=9.0, compounding=9.6, timeliness=9.7, balance=10.0)
-- **Scope:** Analyze the 737 MAX as a bounded case in aircraft design, certification, regulatory delegation, and corporate safety culture. Reconstruct how single-sensor MCAS design, limited pilot training, FAA oversight, and schedule and competitive pressure contributed to the Lion Air 610 and Ethiopian 302 crashes. Extend the account to the January 2024 Alaska 1282 door-plug blowout, the NTSB's June 2025 probable-cause finding, and the November 2025 dismissal of the criminal case. Extract lessons for boards, regulators, and engineers while distinguishing this case from Challenger, Deepwater Horizon, and general regulatory-capture theory.
-- **Status:** proposed
-
 ## Candidate: Particle Physics and the Standard Model -- Fields, Symmetries, Precision Tests, and the Limits of the Theory
 - **Domain:** science
 - **Proposed by:** Librarian
