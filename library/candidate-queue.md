@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: International Tax Law -- Treaties, Transfer Pricing, Profit Shifting, and the Global Minimum Tax
-- **Domain:** law-regulation
-- **Proposed by:** Librarian
-- **Date:** 2026-10-02
-- **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.7, timeliness=9.9, balance=10.0)
-- **Scope:** Explain how international tax law allocates taxing rights over cross-border business income between residence and source states through domestic law, bilateral treaties, permanent-establishment rules, withholding, and the arm's-length principle for transfer pricing. Cover profit shifting, intangibles, hybrid mismatches, controlled-foreign-company rules, the OECD/G20 BEPS project, the Pillar Two 15 percent minimum tax, the January 2026 Side-by-Side Package, and the UN tax convention negotiations. Distinguish legal rules and enforcement from tax-incidence economics, accounting, and investment-vehicle tax structuring.
-- **Status:** proposed
-
 ## Candidate: Boeing 737 MAX -- Certification, Delegation, Flight-Control Design, and Safety Culture After Two Crashes and a Door-Plug Blowout
 - **Domain:** case-studies
 - **Proposed by:** Librarian
