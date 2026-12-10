@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Real Interest Rates and the Term Structure -- Natural Rate, Term Premium, and the Price of Time
-- **Domain:** macro-micro
-- **Proposed by:** Librarian
-- **Date:** 2026-10-02
-- **Discovery score:** 9.4/10.0 (gap=9.2, compounding=9.6, timeliness=9.7, balance=9.4)
-- **Scope:** Explain how nominal interest rates decompose into expected inflation, real rates, and term premiums, and why the natural real rate, often called r-star, cannot be observed directly. Compare model-based and market-based estimates and their revisions, covering saving, investment, demographics, productivity, safe-asset demand, and public debt. Show how policy-rate expectations, asset purchases, and bond supply shape long-term yields and monetary transmission. Distinguish macro rate theory from bond-pricing mechanics, central-bank operations, and investor valuation.
-- **Status:** proposed
-
 ## Candidate: International Tax Law -- Treaties, Transfer Pricing, Profit Shifting, and the Global Minimum Tax
 - **Domain:** law-regulation
 - **Proposed by:** Librarian
