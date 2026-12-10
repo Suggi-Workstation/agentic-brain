@@ -405,3 +405,13 @@ Scar: the changed-tool triage screens only gained powers; a tool text that dropp
 Root cause: both checks look at one side only (the clock, additions) rather than at what the previous state held.
 Proposed, not applied (scheduled run): anchor the digest to the previous run; a dropped caution leaves the lists until the owner decides.
 Reflection: a-tool-text-that-drops-a-caution-changes-policy (20261210T205137Z).
+
+## [ENT-073] | 2026-12-10 21:01 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-drift-anchor-kept-in-git-history-moves-with-a-rewrite.md | see: 20261210T210006Z
+Session: cron job weekly-search-review -- a drift anchor kept in git history moves when history is rewritten.
+Scar: the gold drift plan measures change since each gold file's last commit; the repository history reset made that a root commit (R5, R20).
+Effect: file changes between the last review and the reset are invisible to the plan; a question whose file no longer holds its answer was found only by the misses step.
+Root cause: the anchor lives in a record the review does not own; the index's own content-hash manifest was not affected.
+Same class as ENT-071 and ENT-072 (a since-last-time window tied to a reference that moved).
+Record check: ENT-070 reads as if the catch-up burst was prevented; the scheduler list shows all three weekly jobs ran as catch-up together, this run among them (R23). The schedule fix holds for the next Sunday.
+Proposed, not applied (scheduled run): one full gold refresh of the three repository sets; the plan stores a content hash per gold file and halts a set whose gold file's last commit is a root commit.
+Reflection: a-drift-anchor-kept-in-git-history-moves-with-a-rewrite (20261210T210006Z).
