@@ -1,4 +1,4 @@
-version: '3.5'
+version: '3.6'
 status: provisional-agent-curated
 description: Balanced Brain retrieval benchmark.
 queries:
@@ -528,7 +528,7 @@ queries:
   - governance/system-constitution.md
   domain: governance
 - qid: g121
-  question: How should a file reference a document in a different org repository, and are bare relative paths allowed?
+  question: When pointing to a file that lives in another organization repository, including in frontmatter links, what path prefix format is required?
   gold_files:
   - governance/system-blueprint.md
   domain: governance
@@ -1261,7 +1261,7 @@ queries:
   - reflections/2026-11-15_morpheus_a-classifier-must-take-its-evidence-when-the-event-happens.md
   domain: reflections
 - qid: g272
-  question: As a guest new to the shared knowledge repository, where do I start and what does each top-level folder contain?
+  question: Which top-level folders make up the shared agent knowledge base, and what single command enables the local ASCII pre-commit guard?
   gold_files:
   - README.md
   domain: root
@@ -1331,4 +1331,19 @@ queries:
   question: Why would a rootkit checker flag hidden processes on a busy server, and how can a persistence check tell a race from real hiding?
   gold_files:
   - reflections/2026-11-22_morpheus_a-fix-for-one-scanner-leaves-the-class-open-in-the-next.md
+  domain: reflections
+- qid: g286
+  question: Why do estimates of the neutral real interest rate disagree so much, and how much has it risen since the pandemic?
+  gold_files:
+  - library/macro-micro/real-interest-rates-and-the-term-structure.md
+  domain: library
+- qid: g287
+  question: Why did a busy peer agent appear frozen and keep failing in the web chat, and what fixed the misleading display?
+  gold_files:
+  - reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md
+  domain: reflections
+- qid: g288
+  question: What should a privacy audit check beyond a secrets scan before letting an outside guest agent into our public repositories?
+  gold_files:
+  - reflections/2026-12-10_morpheus_public-hygiene-fails-at-the-boundary-nobody-checks.md
   domain: reflections
