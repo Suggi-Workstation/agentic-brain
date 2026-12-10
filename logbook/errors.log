@@ -497,3 +497,12 @@ Root-cause fixes for three observability and scheduling defects caught during li
 2. Live elapsed timer initially queried a remembered column name (session_id) on session_turn_leases instead of conversation_id inside a broad try/except, silently displaying 0:00 until screenshot review caught it. Verified schema via PRAGMA table_info and corrected the query.
 3. Resuming paused weekly cron jobs preserved stale past next_run_at timestamps that would have fired a simultaneous catch-up burst; recomputed next_run_at cleanly to the next Sunday schedule window via cron update.
 See reflection: reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md (20261210T204059Z).
+
+## [ENT-071] | 2026-12-10 20:49 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-review-window-counted-from-now-drops-a-skipped-runs-days.md | see: 20261210T204805Z
+Session: cron job weekly-security-review -- a review window counted from now skips a missed run's days.
+Scar: the review cutoff is run time minus seven days, so a missed weekly run left days no review read (R5, R20).
+Caught by hand this run: the per-day table and the job's last-run record showed the gap; it was then read.
+Root cause: the window is relative to the clock, not anchored to the end of the last completed review.
+Proposed, not applied (scheduled run): anchor the start to the previous window's end, state the span,
+name any span over eight days as a chain break, and halt when the span exceeds report retention.
+Reflection: a-review-window-counted-from-now-drops-a-skipped-runs-days (20261210T204805Z).
