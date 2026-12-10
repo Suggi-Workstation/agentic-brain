@@ -193,3 +193,19 @@
 - **Discovery score:** 9.5/10.0 (gap=9.2, compounding=9.5, timeliness=9.7, balance=10.0)
 - **Scope:** Explain how institutional investors set long-term risk through strategic asset allocation: policy portfolios, capital market assumptions, asset-class benchmarks, and rebalancing ranges. Evaluate what allocation policy explains, using Brinson, Hood, and Beebower (1986) and Ibbotson and Kaplan (2000), and why the total portfolio approach replaces asset-class targets with one reference portfolio, active risk limits, and staff discretion. Weigh governance demands and survey evidence through CalPERS, which adopted the approach in November 2025 and began on July 1, 2026 against a 75/25 equity-bond reference portfolio. Distinguish allocation governance from optimization mathematics, fund vehicles, and liability-driven investing.
 - **Status:** proposed
+
+## Candidate: Superheroes Across Media -- Golden Age Comics, the Comics Code, Cinematic Universes, and the Fatigue Debate
+- **Domain:** pop-culture
+- **Proposed by:** Librarian
+- **Date:** 2026-12-10
+- **Discovery score:** 9.5/10.0 (gap=9.6, compounding=8.8, timeliness=9.6, balance=10.0)
+- **Scope:** Analyze the superhero as a popular genre whose shifts reveal the anxieties and values of its audiences, from Superman's 1938 debut in Action Comics #1 through the 1954 Senate comic-book hearings and the Comics Code that followed. Trace how shared-universe continuity moved from comics into the film franchise Marvel Studios began with Iron Man in 2008. Weigh competing readings of post-9/11 security politics and representation, and the contested evidence of superhero fatigue, as Avengers: Doomsday opens on December 18, 2026. Distinguish cultural analysis from box-office economics, fandom, adaptation theory, and nostalgia-driven reboots.
+- **Status:** proposed
+
+## Candidate: Semi-Liquid Private-Market Funds -- Interval Funds, Tender-Offer Funds, Non-Traded BDCs and REITs, and the Redemption Gate
+- **Domain:** investment-vehicles-fund-structures
+- **Proposed by:** Librarian
+- **Date:** 2026-12-10
+- **Discovery score:** 9.4/10.0 (gap=9.0, compounding=9.4, timeliness=9.9, balance=10.0)
+- **Scope:** Explain how semi-liquid vehicles sell private credit, real estate, and private equity to individual investors at periodically struck net asset values while limiting exits through interval-fund repurchase offers under SEC Rule 23c-3 or board-discretionary tender programs that commonly cap repurchases at 5 percent a quarter. Analyze appraisal lag, proration, cash buffers, credit lines, and first-mover incentives through Blackstone BREIT's late-2022 limits and the 2026 non-traded BDC wave, when Stanger recorded second-quarter requests of 12.4 percent of NAV. Distinguish these vehicles from listed closed-end funds, generic fund-liquidity tools, and private-credit underwriting.
+- **Status:** proposed
