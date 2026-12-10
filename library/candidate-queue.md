@@ -1,0 +1,203 @@
+# Library Candidate Queue -- topics proposed for the writing process
+
+<!-- Format:
+## Candidate: <topic-title>
+- **Domain:** <domain-slug>
+- **Proposed by:** <agent-name>
+- **Date:** YYYY-MM-DD
+- **Discovery score:** X.X/10.0 (gap=X.X, compounding=X.X, timeliness=X.X, balance=X.X)
+- **Scope:** <2-3 sentence scope description for the writer>
+- **Status:** proposed | rejected
+-->
+
+## Candidate: Real Interest Rates and the Term Structure -- Natural Rate, Term Premium, and the Price of Time
+- **Domain:** macro-micro
+- **Proposed by:** Librarian
+- **Date:** 2026-10-02
+- **Discovery score:** 9.4/10.0 (gap=9.2, compounding=9.6, timeliness=9.7, balance=9.4)
+- **Scope:** Explain how nominal interest rates decompose into expected inflation, real rates, and term premiums, and why the natural real rate, often called r-star, cannot be observed directly. Compare model-based and market-based estimates and their revisions, covering saving, investment, demographics, productivity, safe-asset demand, and public debt. Show how policy-rate expectations, asset purchases, and bond supply shape long-term yields and monetary transmission. Distinguish macro rate theory from bond-pricing mechanics, central-bank operations, and investor valuation.
+- **Status:** proposed
+
+## Candidate: International Tax Law -- Treaties, Transfer Pricing, Profit Shifting, and the Global Minimum Tax
+- **Domain:** law-regulation
+- **Proposed by:** Librarian
+- **Date:** 2026-10-02
+- **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.7, timeliness=9.9, balance=10.0)
+- **Scope:** Explain how international tax law allocates taxing rights over cross-border business income between residence and source states through domestic law, bilateral treaties, permanent-establishment rules, withholding, and the arm's-length principle for transfer pricing. Cover profit shifting, intangibles, hybrid mismatches, controlled-foreign-company rules, the OECD/G20 BEPS project, the Pillar Two 15 percent minimum tax, the January 2026 Side-by-Side Package, and the UN tax convention negotiations. Distinguish legal rules and enforcement from tax-incidence economics, accounting, and investment-vehicle tax structuring.
+- **Status:** proposed
+
+## Candidate: Boeing 737 MAX -- Certification, Delegation, Flight-Control Design, and Safety Culture After Two Crashes and a Door-Plug Blowout
+- **Domain:** case-studies
+- **Proposed by:** Librarian
+- **Date:** 2026-10-19
+- **Discovery score:** 9.4/10.0 (gap=9.0, compounding=9.6, timeliness=9.7, balance=10.0)
+- **Scope:** Analyze the 737 MAX as a bounded case in aircraft design, certification, regulatory delegation, and corporate safety culture. Reconstruct how single-sensor MCAS design, limited pilot training, FAA oversight, and schedule and competitive pressure contributed to the Lion Air 610 and Ethiopian 302 crashes. Extend the account to the January 2024 Alaska 1282 door-plug blowout, the NTSB's June 2025 probable-cause finding, and the November 2025 dismissal of the criminal case. Extract lessons for boards, regulators, and engineers while distinguishing this case from Challenger, Deepwater Horizon, and general regulatory-capture theory.
+- **Status:** proposed
+
+## Candidate: Particle Physics and the Standard Model -- Fields, Symmetries, Precision Tests, and the Limits of the Theory
+- **Domain:** science
+- **Proposed by:** Librarian
+- **Date:** 2026-10-19
+- **Discovery score:** 9.4/10.0 (gap=9.4, compounding=9.0, timeliness=9.4, balance=10.0)
+- **Scope:** Explain how the Standard Model organizes known elementary particles and three fundamental interactions through quantum fields and gauge symmetries, including the Higgs mechanism and flavor structure. Cover collider experiments, detectors, cross sections, precision electroweak tests, neutrino mass, the muon anomalous magnetic moment, and the evidence motivating physics beyond the model. Connect the theory to quantum mechanics and cosmology and to the 2026 European Strategy recommendation of the FCC-ee collider. Distinguish particle physics from accelerator engineering, quantum-mechanics foundations, and speculative claims.
+- **Status:** proposed
+
+## Candidate: Public Opinion, Partisanship, and Affective Polarization -- How Citizens Form Political Judgments and Why Party Animosity Persists
+- **Domain:** political-science-public-policy
+- **Proposed by:** Librarian
+- **Date:** 2026-10-19
+- **Discovery score:** 9.4/10.0 (gap=9.0, compounding=9.5, timeliness=9.4, balance=10.0)
+- **Scope:** Explain how citizens form political preferences and vote choices through party identification, group attachments, elite cues, information environments, and issue attitudes. Distinguish ideological from affective polarization, covering cross-national trends, partisan sorting, misperceptions of the other side, and effects on democratic norms. Evaluate intervention evidence, including the 2024 Science megastudy of 25 treatments and later findings that effects are modest and may not reduce support for antidemocratic practices. Separate mass political behavior from party systems, electoral rules, individual psychology, and media effects.
+- **Status:** proposed
+
+## Candidate: Nudges and Choice Architecture -- Defaults, Sludge, Boosts, and What Behavioral Interventions Achieve at Scale
+- **Domain:** psychology-behavior
+- **Proposed by:** Librarian
+- **Date:** 2026-10-19
+- **Discovery score:** 9.2/10.0 (gap=8.6, compounding=9.5, timeliness=9.2, balance=10.0)
+- **Scope:** Explain how designing the decision environment through defaults, reminders, simplification, and social information changes behavior while preserving freedom of choice. Compare effect sizes in the 2022 Mertens meta-analysis, the Maier publication-bias critique, and nudge-unit trials at scale, covering heterogeneity, durability, and domain differences. Cover boosts, sludge, transparency, autonomy, and welfare standards for judging interventions. Distinguish choice architecture as an intervention tool from framing effects, prospect theory, incentives, and policy implementation.
+- **Status:** proposed
+
+## Candidate: Digital Distraction and Smartphone Use Reduction -- Attention, Well-Being, and Interventions That Hold
+- **Domain:** self-improvement
+- **Proposed by:** Librarian
+- **Date:** 2026-10-19
+- **Discovery score:** 8.8/10.0 (gap=8.4, compounding=8.4, timeliness=9.4, balance=10.0)
+- **Scope:** Translate research on smartphone and social-media use into practical methods for reducing distraction: notifications, app blockers, phone-free spaces, screen-time limits, and timed offline periods. Compare randomized trials, including a 2025 PNAS Nexus mobile-internet blocking trial and a 2025 screen-time reduction trial, with attention to compliance, outcome measures, durability, and individual differences. Show how to run low-risk personal experiments that substitute activities rather than relying on willpower or total abstinence. Distinguish personal practice from clinical addiction treatment, deep-work theory, time-blocking systems, and platform regulation.
+- **Status:** proposed
+
+## Candidate: Mathematical Logic and Formal Proof -- Incompleteness, Computability, Proof Assistants, and Machine-Checked Mathematics
+- **Domain:** mathematics-statistics
+- **Proposed by:** Librarian
+- **Date:** 2026-10-19
+- **Discovery score:** 9.5/10.0 (gap=9.3, compounding=9.4, timeliness=9.8, balance=10.0)
+- **Scope:** Explain how mathematical logic turns proof into a formal object: first-order languages, axiomatic systems, Goedel's completeness and incompleteness theorems, Turing computability, and the limits these impose on what any formal system can establish. Cover how proof assistants such as Lean check every inference mechanically and why formalization differs from informal proof. Examine the September 2026 reported Lean formalization of Fermat's Last Theorem and AI agents solving formalized Erdos problems, including misformalization risk. Distinguish this from informal argument evaluation, number theory content, and applied machine learning.
+- **Status:** proposed
+
+## Candidate: Nuclear Power Plant Engineering -- Reactor Physics, Safety Systems, Fuel Cycles, and Small Modular Reactors
+- **Domain:** engineering-infrastructure
+- **Proposed by:** Librarian
+- **Date:** 2026-10-19
+- **Discovery score:** 9.3/10.0 (gap=9.2, compounding=8.8, timeliness=9.6, balance=10.0)
+- **Scope:** Explain how nuclear plants convert fission heat into electricity under defense-in-depth safety: neutron economy and criticality control, coolant and moderator choices, decay-heat removal, containment, and passive versus active safety systems. Compare light-water, advanced, and small modular designs, and cover fuel cycles, waste management, construction cost and schedule, and operating-life extension. Connect the topic to the NRC's September 2026 construction permit for TVA's Clinch River BWRX-300 and to growing electricity demand. Distinguish plant engineering from grid operation, utility economics, nuclear physics, and weapons policy.
+- **Status:** proposed
+
+## Candidate: Loneliness and Social Connection -- Measurement, Trends, Social Infrastructure, and Population Health Consequences
+- **Domain:** sociology-demography
+- **Proposed by:** Librarian
+- **Date:** 2026-10-19
+- **Discovery score:** 9.2/10.0 (gap=8.9, compounding=9.2, timeliness=9.3, balance=10.0)
+- **Scope:** Explain loneliness as a perceived gap between desired and actual relationships and social isolation as an objective lack of contacts, and why the two are measured differently. Cover prevalence by age, income, and living arrangement, time trends and data limits, links to mortality and illness with causal caveats, and the roles of households, workplaces, neighborhoods, and digital media. Evaluate community-level interventions and social infrastructure using the 2025 WHO Commission report and World Health Assembly resolution WHA78.9. Distinguish population patterns from clinical treatment, individual psychology, and network theory.
+- **Status:** proposed
+
+## Candidate: Autonomous Vehicles -- Perception, Planning, Safety Cases, and Driverless Deployment at Scale
+- **Domain:** technology
+- **Proposed by:** Librarian
+- **Date:** 2026-10-22
+- **Discovery score:** 9.5/10.0 (gap=9.6, compounding=8.8, timeliness=9.7, balance=10.0)
+- **Scope:** Explain how automated driving systems sense, predict, plan, and control vehicles within an operational design domain, covering SAE automation levels, sensor suites, mapping, machine-learned and rule-based planning, remote assistance, simulation, and validation. Compare driver-assistance systems with robotaxi services such as Waymo, which reported about 500,000 paid rides per week in March 2026, and weigh crash-rate evidence against early-2026 federal investigations. Show why rare events and statistical proof of safety limit scaling. Distinguish the technology from general robotics, semiconductors, liability law, and mobility economics.
+- **Status:** proposed
+
+## Candidate: Modern China, 1839 to the Present -- Imperial Collapse, Revolution, Maoist Rule, and the Reform-Era State
+- **Domain:** history
+- **Proposed by:** Librarian
+- **Date:** 2026-10-22
+- **Discovery score:** 9.4/10.0 (gap=9.4, compounding=9.4, timeliness=9.1, balance=10.0)
+- **Scope:** Trace how China moved from the Qing empire through the Opium Wars, the Taiping Rebellion, the 1911 revolution, warlordism, the Nationalist state, the war with Japan, and the 1949 Communist victory. Compare Maoist campaigns, including the Great Leap Forward and Cultural Revolution, with Reform and Opening, then follow party-state planning to the 15th Five-Year Plan approved in March 2026. Emphasize contested historiography and source access. Distinguish chronology and causation from current US-China competition, biography, and development economics.
+- **Status:** proposed
+
+## Candidate: The Anxious Generation -- Haidt's Great Rewiring Thesis, Its Evidence, and Its Critics
+- **Domain:** books
+- **Proposed by:** Librarian
+- **Date:** 2026-10-22
+- **Discovery score:** 9.3/10.0 (gap=9.2, compounding=9.0, timeliness=9.5, balance=10.0)
+- **Scope:** Analyze Jonathan Haidt's 2024 book The Anxious Generation as an argument that a phone-based childhood, replacing play-based childhood after about 2010, drove rising adolescent anxiety and depression. Assess its trend data, experiments, and mechanisms against critiques such as Candice Odgers' 2024 Nature review, which stresses correlation versus causation. Examine its policy influence, including Australia's under-16 social media age restriction in force since 10 December 2025. Keep the artifact on the book's claims and reception, not general adolescent psychology.
+- **Status:** proposed
+
+## Candidate: Russia and the Soviet Union, 1861 to 1991 -- Autocracy, Revolution, Planned Industrialization, and Imperial Collapse
+- **Domain:** history
+- **Proposed by:** Librarian
+- **Date:** 2026-10-23
+- **Discovery score:** 9.5/10.0 (gap=9.5, compounding=9.2, timeliness=9.4, balance=10.0)
+- **Scope:** Trace the Russian Empire from the 1861 emancipation of the serfs through the 1905 and 1917 revolutions, the civil war, and the New Economic Policy to Stalinist collectivization, industrialization, and terror. Follow postwar Soviet governance, stagnation, perestroika, and the 1991 dissolution, stressing the state's imperial and multiethnic structure and the role of Ukraine. Compare totalitarian, revisionist, and imperial interpretations, and note how contested narratives enter the Russia-Ukraine war. Distinguish internal chronology from Cold War diplomacy, World War II operations, and current geopolitics.
+- **Status:** proposed
+
+## Candidate: Climate Models and Projections -- Physics, Sensitivity, Scenarios, and Remaining Carbon Budgets
+- **Domain:** earth-climate
+- **Proposed by:** Librarian
+- **Date:** 2026-10-23
+- **Discovery score:** 9.4/10.0 (gap=9.3, compounding=9.5, timeliness=9.6, balance=9.4)
+- **Scope:** Explain how climate models represent atmosphere, ocean, ice, land, and carbon-cycle processes, and how parameterization, resolution, and ensembles shape projections. Cover equilibrium climate sensitivity, transient climate response, emergent constraints, the AR6 likely range of 2.5 to 4 C, scenario design, CMIP7, and the hot-model problem. Show how projections yield warming levels and remaining carbon budgets, such as the 130 GtCO2 estimate for 1.5 C from 2026 in Indicators of Global Climate Change 2025. Distinguish model physics from attribution methods, the carbon cycle, and climate policy.
+- **Status:** proposed
+
+## Candidate: Intertemporal Choice and Present Bias -- Delay Discounting, Self-Control, and Why Sooner Rewards Win
+- **Domain:** psychology-behavior
+- **Proposed by:** Librarian
+- **Date:** 2026-10-23
+- **Discovery score:** 9.3/10.0 (gap=9.3, compounding=9.4, timeliness=8.6, balance=10.0)
+- **Scope:** Explain how people trade immediate against delayed outcomes: exponential, hyperbolic, and quasi-hyperbolic discounting, preference reversals, and present bias. Evaluate measurement and evidence, including the 2021 Economic Journal meta-analysis of 220 present-bias estimates, corrections for selective reporting, differences between money and effortful tasks, and the 2018 marshmallow-test replication. Connect the findings to self-control, saving, procrastination, and commitment. Distinguish descriptive intertemporal choice from prospect theory, ego depletion, habit formation, and normative debates about discount rates.
+- **Status:** proposed
+
+## Candidate: Direct Democracy and Deliberative Mini-Publics -- Referendums, Initiatives, Citizens' Assemblies, and Their Institutional Effects
+- **Domain:** political-science-public-policy
+- **Proposed by:** Librarian
+- **Date:** 2026-10-23
+- **Discovery score:** 9.3/10.0 (gap=9.3, compounding=9.0, timeliness=9.0, balance=10.0)
+- **Scope:** Explain how referendums, citizen initiatives, recalls, and randomly selected citizens' assemblies and juries differ in who sets the agenda, who decides, and how results bind representative institutions. Compare turnout quorums, such as Italy's June 2025 referendums that drew about 30 percent against a 50 percent requirement, with the OECD's count of 160 new representative deliberative processes between 2021 and 2023. Assess evidence on policy effects, legitimacy, elite control, and uptake. Distinguish these institutions from electoral systems, party competition, public opinion, and normative democratic theory.
+- **Status:** proposed
+
+## Candidate: Journaling and Expressive Writing -- What Writing About Experience Does for Mood, Health, and Reflection
+- **Domain:** self-improvement
+- **Proposed by:** Librarian
+- **Date:** 2026-10-23
+- **Discovery score:** 9.0/10.0 (gap=9.2, compounding=8.6, timeliness=8.4, balance=10.0)
+- **Scope:** Translate research on expressive writing, gratitude and benefit-finding journals, and routine reflective journaling into practices a person can test safely. Compare Pennebaker and Beall's 1986 paradigm with later randomized trials and meta-analyses reporting small and inconsistent average effects, and with moderators such as session number and population. Cover format, timing, privacy, and when to stop. Distinguish personal practice from clinical treatment, decision journals, emotion-regulation strategies, and narrative craft.
+- **Status:** proposed
+
+## Candidate: Computer-Use and GUI Agents -- Screen Grounding, Action Spaces, Long-Horizon Benchmarks, and Prompt-Injection Limits
+- **Domain:** coding-agentic-ai
+- **Proposed by:** Librarian
+- **Date:** 2026-11-07
+- **Discovery score:** 9.3/10.0 (gap=9.2, compounding=9.0, timeliness=9.6, balance=9.4)
+- **Scope:** Explain how computer-use agents operate graphical interfaces: screenshots or accessibility trees as observations, mouse and keyboard actions, grounding instructions in screen elements, and recovery over long task horizons. Compare desktop and browser agents using OSWorld, where humans completed 72.36 percent of 369 tasks against 12.24 percent for the best model in the 2024 paper, and OSWorld 2.0 (June 2026), whose 108 workflows take humans a median of about 1.6 hours. Treat prompt injection through on-screen content as the central safety limit, with approval gates and vendor hardening reports. Distinguish GUI agents from API tool calling, benchmark methodology, and sandboxing.
+- **Status:** proposed
+
+## Candidate: Early Childhood Education and Care -- Perry, Abecedarian, Head Start, and Public Pre-K Evidence on Fade-Out and Long-Run Effects
+- **Domain:** education-learning
+- **Proposed by:** Librarian
+- **Date:** 2026-11-07
+- **Discovery score:** 9.1/10.0 (gap=9.2, compounding=9.0, timeliness=8.8, balance=9.4)
+- **Scope:** Explain what early childhood education and care programs deliver and how the evidence on them should be read. Compare the Perry Preschool and Abecedarian demonstrations, Head Start, Oklahoma and Boston public pre-K, and the Tennessee randomized trial, which found negative sixth-grade achievement effects (Durkin and colleagues, 2022), against the Boston lottery study reporting no grade-school test-score effect but higher graduation and college enrollment (Gray-Lobe, Pathak, and Walters, 2023). Cover fade-out, quality, counterfactual care, targeting versus universal access, and cost-benefit claims. Distinguish program evaluation from child-development psychology, school pedagogy, and welfare-state design.
+- **Status:** proposed
+
+## Candidate: Moral Psychology -- Intuition, Dual-Process Judgment, Moral Foundations, and the Limits of Trolley-Dilemma Evidence
+- **Domain:** psychology-behavior
+- **Proposed by:** Librarian
+- **Date:** 2026-11-07
+- **Discovery score:** 9.0/10.0 (gap=8.8, compounding=9.0, timeliness=8.8, balance=10.0)
+- **Scope:** Explain how people form moral judgments: intuition and reasoning, dual-process accounts of sacrificial dilemmas, moral foundations theory and the contested structure of its questionnaire, intention and harm perception, and cross-cultural variation. Evaluate what trolley-style experiments show about real behavior, including omission bias and wording effects. Connect the findings to the 2025 PNAS study of amplified cognitive biases in large language models' moral decisions and the 2026 Nature roadmap for evaluating their moral competence. Distinguish empirical description from normative ethics, metaethics, AI ethics, and political ideology.
+- **Status:** proposed
+
+## Candidate: Benjamin Franklin -- Printer, Experimenter, Institution Builder, and Diplomat Who Turned Practical Reason Into Public Influence
+- **Domain:** notable-people
+- **Proposed by:** Librarian
+- **Date:** 2026-12-10
+- **Discovery score:** 9.6/10.0 (gap=9.8, compounding=9.2, timeliness=9.4, balance=10.0)
+- **Scope:** Profile Benjamin Franklin (1706-1790) as printer, writer, experimenter, civic institution builder, and diplomat, tracing how an apprentice printer from Boston gained international standing. Cover Poor Richard's Almanack and the Autobiography, the electrical experiments and lightning rod, the founding of the University of Pennsylvania, and his roles in the Declaration, the 1778 French alliance, the 1783 peace treaty, and the Constitution. Assess critically his slaveholding, late abolitionism, and self-presentation, using the Yale Papers of Benjamin Franklin at the 250th anniversary of his December 1776 arrival in France. Distinguish the person from Revolutionary history and diplomatic theory.
+- **Status:** proposed
+
+## Candidate: Payment Stablecoins -- Reserve Backing, Redemption at Par, Run Risk, and the GENIUS Act
+- **Domain:** finance
+- **Proposed by:** Librarian
+- **Date:** 2026-12-10
+- **Discovery score:** 9.6/10.0 (gap=9.4, compounding=9.4, timeliness=9.9, balance=10.0)
+- **Scope:** Explain payment stablecoins as privately issued digital claims redeemable at a fixed value, and analyze how reserve assets, redemption rights, custody, disclosure, and capital rules decide whether that promise holds under stress. Compare reserve-backed and algorithmic designs through the May 2022 TerraUSD collapse and the March 2023 USDC depeg after Silicon Valley Bank failed, relating run dynamics to money market funds and bank deposits. Cover the July 2025 GENIUS Act, the October 2026 OCC final rule, the January 18, 2027 effective date, and EU MiCA. Distinguish financial-stability analysis from blockchain engineering and crypto investing.
+- **Status:** proposed
+
+## Candidate: Strategic Asset Allocation and the Total Portfolio Approach -- Policy Portfolios, Reference Portfolios, and Governing Total-Fund Risk
+- **Domain:** portfolio-risk-management
+- **Proposed by:** Librarian
+- **Date:** 2026-12-10
+- **Discovery score:** 9.5/10.0 (gap=9.2, compounding=9.5, timeliness=9.7, balance=10.0)
+- **Scope:** Explain how institutional investors set long-term risk through strategic asset allocation: policy portfolios, capital market assumptions, asset-class benchmarks, and rebalancing ranges. Evaluate what allocation policy explains, using Brinson, Hood, and Beebower (1986) and Ibbotson and Kaplan (2000), and why the total portfolio approach replaces asset-class targets with one reference portfolio, active risk limits, and staff discretion. Weigh governance demands and survey evidence through CalPERS, which adopted the approach in November 2025 and began on July 1, 2026 against a 75/25 equity-bond reference portfolio. Distinguish allocation governance from optimization mathematics, fund vehicles, and liability-driven investing.
+- **Status:** proposed

@@ -1,0 +1,654 @@
+<!-- library.log archive -- ENT-638 to ENT-665
+     Moved from active log on 2026-09-29 02:11 UTC
+     Active log continues from ENT-666 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-638] | 2026-09-26 15:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Writer cycle found no proposed candidates in library/candidate-queue.md.
+Queue action: none; candidate queue unchanged.
+
+## [ENT-639] | 2026-09-26 15:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md; writer cycle exited without topic publication.
+
+## [ENT-640] | 2026-09-26 16:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-641] | 2026-09-26 16:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-642] | 2026-09-26 17:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed library candidates were available; writing cycle skipped.
+
+## [ENT-643] | 2026-09-26 17:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-644] | 2026-09-26 18:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-645] | 2026-09-26 18:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Candidate queue contains no proposed entries. No topic written.
+
+## [ENT-646] | 2026-09-26 19:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in the library queue.
+
+## [ENT-647] | 2026-09-26 19:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-648] | 2026-09-26 20:03 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md.
+The writer cycle published no topic and removed no candidate.
+
+## [ENT-649] | 2026-09-26 20:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Candidate queue contains no proposed entries.
+No topic was selected or written.
+
+## [ENT-650] | 2026-09-26 21:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md.
+
+## [ENT-651] | 2026-09-26 21:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-652] | 2026-09-26 22:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-653] | 2026-09-26 22:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidate was available in library/candidate-queue.md.
+
+## [ENT-654] | 2026-09-26 23:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was selected, researched, scored, written, or removed.
+
+## [ENT-655] | 2026-09-26 23:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates were present in library/candidate-queue.md; writer cycle produced no topic.
+
+## [ENT-656] | 2026-09-27 00:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was selected, researched, scored, written, or removed.
+
+## [ENT-657] | 2026-09-27 00:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was selected, researched, scored, written, or removed.
+
+## [ENT-658] | 2026-09-27 01:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md; writer cycle exited without creating a topic.
+
+## [ENT-659] | 2026-09-27 01:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md.
+Writer cycle exited without selecting or writing a topic.
+
+## [ENT-660] | 2026-09-27 02:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-661] | 2026-09-27 02:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md.
+
+## [ENT-662] | 2026-09-27 03:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-663] | 2026-09-27 03:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md.
+Writer cycle exited without a topic publication.
+
+## [ENT-664] | 2026-09-27 04:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md.
+No topic was selected, researched, written, or removed in this cycle.
+
+## [ENT-665] | 2026-09-27 04:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+
+<!-- Appended 2026-09-29 06:03 UTC -- ENT-666 to ENT-685 -->
+
+## [ENT-666] | 2026-09-27 05:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was selected, researched, scored, written, or removed.
+
+## [ENT-667] | 2026-09-27 05:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Candidate queue contains no proposed entries.
+No topic was selected, scored, researched, written, or removed.
+
+## [ENT-668] | 2026-09-27 06:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-669] | 2026-09-27 06:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates were available in library/candidate-queue.md; no topic was selected or written.
+
+## [ENT-670] | 2026-09-27 07:01 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-671] | 2026-09-27 07:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Candidate queue contains no proposed entries.
+Writer cycle: no candidate selected; no topic researched or published.
+
+## [ENT-672] | 2026-09-27 08:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was selected, researched, scored, written, or removed.
+
+## [ENT-673] | 2026-09-27 08:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md; writer cycle exited without topic publication.
+
+## [ENT-674] | 2026-09-27 09:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was selected, researched, scored, written, or removed.
+
+## [ENT-675] | 2026-09-27 09:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was selected, researched, scored, written, or removed.
+
+## [ENT-676] | 2026-09-27 10:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was selected, researched, scored, written, or removed.
+
+## [ENT-677] | 2026-09-27 10:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-678] | 2026-09-27 13:01 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 6 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- Inventory Manipulation and Cost Capitalization -- Detecting Overstated Assets and Distorted Cost of Goods Sold (8.9): gap=8.4, compounding=9.0, timeliness=8.8, balance=10.0
+- Li Lu -- Concentration, Fundamental Research, and Patient Global Value Investing (9.2): gap=9.2, compounding=9.5, timeliness=8.0, balance=10.0
+- GDP and National Accounts -- Measuring Output, Income, and Living Standards (9.6): gap=9.6, compounding=9.6, timeliness=9.3, balance=10.0
+- Stochastic Processes and Markov Chains -- Modeling Random Systems Through Time (9.4): gap=9.4, compounding=9.8, timeliness=8.5, balance=10.0
+- Risk-Adjusted Performance Measurement -- Sharpe, Sortino, and Benchmark-Aware Ratios (9.5): gap=9.3, compounding=9.8, timeliness=9.2, balance=10.0
+- General Relativity -- How Spacetime Geometry Produces Gravity (9.6): gap=9.4, compounding=9.6, timeliness=9.8, balance=10.0
+Domain balance: accounting-financial-shenanigans, investors, macro-micro, mathematics-statistics, portfolio-risk-management, and science (12 topics each) to the same six domains (12 topics each).
+
+## [ENT-679] | 2026-09-28 07:01 UTC | Librarian | library | ref: library/accounting-financial-shenanigans/inventory-manipulation-and-cost-capitalization.md | see: 20260928T065722Z
+Wrote topic Inventory Manipulation and Cost Capitalization -- Detecting Overstated Assets and Distorted Cost of Goods Sold to accounting-financial-shenanigans. Weighted score: 9.6/10.0
+(core=9.8, scope=9.7, value=9.3, authority=9.6).
+Similarity overlap: 47%.
+Sources: 11 (11 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-680] | 2026-09-28 15:43 UTC | Librarian | library | ref: library/investors/li-lu-concentration-fundamental-research-and-patient-global-value-investing.md | see: 20260928T153831Z
+Wrote topic Li Lu -- Concentration, Fundamental Research, and Patient Global Value Investing to investors. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.2, authority=9.5).
+Similarity overlap: 35%.
+Sources: 11 (11 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-681] | 2026-09-28 15:46 UTC | Librarian | library | ref: library/psychology-behavior/attention-salience-and-cognitive-control.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Attention, Salience, and Cognitive Control -- What Enters Awareness Shapes What We Decide (psychology-behavior): rewritten (corrected citation formatting, load-theory scope, rTMS and CDA limitations, attentional-capture consensus, salience-network evidence, and applied-inference boundaries; updated sources and Evidence/Implications sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-682] | 2026-09-28 16:05 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 6 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- The Hydrological Cycle and Freshwater Systems -- How Water Connects Atmosphere, Land, Ice, and Oceans (9.7): gap=9.4, compounding=9.8, timeliness=10.0, balance=10.0
+- Coding Agent Workflows -- From Repository Context to a Verified Patch (9.7): gap=9.4, compounding=9.8, timeliness=10.0, balance=10.0
+- Translation and Cross-Cultural Communication -- Preserving Meaning Across Languages and Contexts (9.6): gap=9.5, compounding=9.4, timeliness=9.8, balance=10.0
+- Philosophy of Language -- How Meaning, Reference, and Speech Acts Connect Words to the World (9.6): gap=9.5, compounding=9.8, timeliness=9.0, balance=10.0
+- Peer Learning and Collaborative Education -- Structure Determines Whether Groups Learn (9.5): gap=9.4, compounding=9.3, timeliness=9.4, balance=10.0
+- Operating Leverage and Cost Structure -- How Fixed Costs Amplify Growth and Fragility (9.4): gap=9.3, compounding=9.4, timeliness=9.1, balance=10.0
+Domain balance: business-management-strategy, coding-agentic-ai, communication, earth-climate, education-learning, and ethics-philosophy (13 topics each) to the same six domains (13 topics each).
+
+## [ENT-683] | 2026-09-28 16:09 UTC | Librarian | library | ref: library/macro-micro/gdp-and-national-accounts-measuring-output-income-and-living-standards.md | see: 20260928T160407Z
+Wrote topic GDP and National Accounts -- Measuring Output, Income, and Living Standards to macro-micro. Weighted score: 9.9/10.0
+(core=10.0, scope=10.0, value=9.4, authority=9.8).
+Similarity overlap: 30%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-684] | 2026-09-28 16:30 UTC | Librarian | library | ref: library/psychology-behavior/choice-overload.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Choice Overload Is Conditional -- More Options Can Improve Matching or Increase Deferral and Regret (psychology-behavior): rewritten (corrected 1 outdated working-paper reference, updated Evidence and Sources with 2 current studies).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-685] | 2026-09-28 16:54 UTC | Librarian | library | ref: library/mathematics-statistics/stochastic-processes-and-markov-chains.md | see: 20260928T163625Z
+Wrote topic Stochastic Processes and Markov Chains -- Modeling Random Systems Through Time to mathematics-statistics. Weighted score: 9.9/10.0
+(core=10.0, scope=10.0, value=9.5, authority=9.8).
+Similarity overlap: 25%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+
+<!-- Appended 2026-09-29 10:10 UTC -- ENT-686 to ENT-700 -->
+
+## [ENT-686] | 2026-09-28 16:56 UTC | Librarian | library | ref: library/sociology-demography/census-and-survey-measurement.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Census and Survey Measurement -- Official Population Data Are Produced, Not Simply Found (sociology-demography): rewritten (corrected 2 outdated-source mismatches, updated 2 sources and 2 sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-687] | 2026-09-28 17:09 UTC | Librarian | library | ref: library/portfolio-risk-management/risk-adjusted-performance-measurement.md | see: 20260928T170400Z
+Wrote topic Risk-Adjusted Performance Measurement -- Sharpe, Sortino, and Benchmark-Aware Ratios to portfolio-risk-management. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.6, authority=9.8).
+Similarity overlap: 30%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-688] | 2026-09-28 17:28 UTC | Librarian | library | ref: library/psychology-behavior/cognitive-biases.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Cognitive Biases -- Systematic Patterns Distort Judgment Without Making Every Intuition Wrong (psychology-behavior): rewritten (corrected overgeneralized mechanism and evidence claims, updated 10 sources and all mandatory sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-689] | 2026-09-28 17:38 UTC | Librarian | library | ref: library/science/general-relativity-how-spacetime-geometry-produces-gravity.md | see: 20260928T173340Z
+Wrote topic General Relativity -- How Spacetime Geometry Produces Gravity to science. Weighted score: 9.7/10.0
+(core=9.8, scope=9.6, value=9.7, authority=9.8).
+Similarity overlap: 25%.
+Sources: 17 (17 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-690] | 2026-09-28 17:57 UTC | Librarian | library | ref: library/sociology-demography/demographic-transition.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Demographic Transition -- How Falling Fertility and Mortality Reshape the Architecture of Societies (sociology-demography): rewritten (corrected outdated global fertility and population-peak figures, deterministic stage and aging claims, unsupported fiscal and migration claims; updated all four mandatory sections and 10 sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-691] | 2026-09-28 18:04 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 6 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- The EU AI Act -- Risk Tiers, General-Purpose Models, Compliance, and Enforcement (9.8): gap=9.5, compounding=9.8, timeliness=10.0, balance=10.0
+- Forecast Question Design -- Turning Vague Uncertainty Into Resolvable Probabilities (9.8): gap=9.6, compounding=9.8, timeliness=10.0, balance=10.0
+- Policy Feedback -- How Public Programs Reshape Citizens, Interests, and Future Politics (9.7): gap=9.6, compounding=9.8, timeliness=9.5, balance=10.0
+- Insurance Industry Economics -- Pricing Risk Before Costs Are Known (9.5): gap=9.1, compounding=9.7, timeliness=9.7, balance=10.0
+- Satire and Comedy as Cultural Critique -- How Humor Tests Norms, Power, and Taboo (9.5): gap=9.4, compounding=9.5, timeliness=9.2, balance=10.0
+- Claude Shannon -- Curiosity, Abstraction, and the Architecture of the Information Age (9.4): gap=9.2, compounding=9.8, timeliness=8.7, balance=10.0
+Domain balance: industries-sectors, law-regulation, notable-people, political-science-public-policy, pop-culture, and probabilistic-thinking-forecasting (13 topics each) to the same six domains (13 topics each).
+
+## [ENT-692] | 2026-09-28 18:09 UTC | Librarian | library | ref: library/earth-climate/hydrological-cycle-freshwater-systems.md | see: 20260928T180451Z
+Wrote topic The Hydrological Cycle and Freshwater Systems -- How Water Connects Atmosphere, Land, Ice, and Oceans to earth-climate. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.6, authority=9.8).
+Similarity overlap: 35%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-693] | 2026-09-28 18:39 UTC | Librarian | library | ref: library/coding-agentic-ai/coding-agent-workflows-from-repository-context-to-a-verified-patch.md | see: 20260928T183430Z
+Wrote topic Coding Agent Workflows -- From Repository Context to a Verified Patch to coding-agentic-ai. Weighted score: 9.8/10.0
+(core=10.0, scope=9.8, value=9.4, authority=9.5).
+Similarity overlap: 45%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-694] | 2026-09-28 18:43 UTC | Librarian | library | ref: library/coding-agentic-ai/coding-agent-workflows-from-repository-context-to-a-verified-patch.md | see: 20260928T183430Z
+ERROR: Published topic Coding Agent Workflows -- From Repository Context to a Verified Patch contains incorrect Source 11 author metadata.
+The entry names Wang, Q., but the verified authors are You Wang, Michael Pradel, and Zhongxin Liu.
+The dedicated publisher rejects correction because a newly created topic is not review-due; the topic remains published and requires an authorized correction mechanism.
+
+## [ENT-695] | 2026-09-28 18:44 UTC | Librarian | library | ref: library/anthropology/cultural-transmission-and-social-learning.md | see: 20260924T173329Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Cultural Transmission Persists Through Diverse Learning Networks, Not Copying Alone (anthropology): rewritten (corrected source attribution, author and site counts, sample and method descriptions, denominators, statistical qualifications, and bibliography; updated Background, Core Concepts, Evidence, Implications, and Sources with 3 verified studies).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-696] | 2026-09-28 19:11 UTC | Librarian | library | ref: library/communication/translation-and-cross-cultural-communication.md | see: 20260928T190545Z
+Wrote topic Translation and Cross-Cultural Communication -- Preserving Meaning Across Languages and Contexts to communication. Weighted score: 9.8/10.0
+(core=10.0, scope=9.8, value=9.6, authority=9.8).
+Similarity overlap: 25%.
+Sources: 22 (22 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-697] | 2026-09-28 19:30 UTC | Librarian | library | ref: library/geopolitics/energy-geopolitics.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Energy Geopolitics -- Oil, Gas, Minerals, and Infrastructure Convert Dependence into Power (geopolitics): rewritten (corrected OAPEC attribution, SPR timing, petrodollar overstatement, U.S. energy-independence wording, and stale EU gas and critical-mineral figures; updated all mandatory sections and replaced five sources with 22 verified high-authority sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-698] | 2026-09-28 19:40 UTC | Librarian | library | ref: library/ethics-philosophy/philosophy-of-language.md | see: 20260928T193412Z
+Wrote topic Philosophy of Language -- How Meaning, Reference, and Speech Acts Connect Words to the World to ethics-philosophy. Weighted score: 9.6/10.0
+(core=9.5, scope=9.7, value=9.4, authority=9.8).
+Similarity overlap: 18%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-699] | 2026-09-28 19:59 UTC | Librarian | library | ref: library/psychology-behavior/cognitive-dissonance.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Cognitive Dissonance -- Inconsistency Can Motivate Belief or Behavior Change (psychology-behavior): rewritten (corrected 16 factual and evidentiary mismatches, updated 21 sources and all 4 mandatory sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-700] | 2026-09-28 20:02 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 6 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- Supplier Finance and Reverse Factoring -- When Trade Payables Become Hidden Debt (9.5): gap=9.5, compounding=9.6, timeliness=9.2, balance=10.0
+- Joel Greenblatt -- From Special Situations to Systematic Value Investing (9.3): gap=9.2, compounding=9.3, timeliness=9.0, balance=10.0
+- Externalities and Public Goods -- When Market Prices Miss Social Costs and Benefits (9.7): gap=9.6, compounding=9.7, timeliness=9.6, balance=10.0
+- Graph Theory and Network Science -- Turning Relationships Into Quantifiable Structure (9.7): gap=9.6, compounding=9.8, timeliness=9.5, balance=10.0
+- Liability-Driven Investing -- Matching Portfolio Assets to Future Obligations (9.6): gap=9.3, compounding=9.5, timeliness=9.8, balance=10.0
+- Protein Folding and Proteostasis -- How Cells Turn Amino Acid Sequences Into Functional Structures (9.8): gap=9.6, compounding=9.8, timeliness=10.0, balance=10.0
+Domain balance: accounting-financial-shenanigans (13 topics) to science (13 topics).
+
+
+<!-- Appended 2026-09-29 14:57 UTC -- ENT-701 to ENT-715 -->
+
+## [ENT-701] | 2026-09-28 20:11 UTC | Librarian | library | ref: library/education-learning/peer-learning-and-collaborative-education.md | see: 20260928T200646Z
+Wrote topic Peer Learning and Collaborative Education -- Structure Determines Whether Groups Learn to education-learning. Weighted score: 9.9/10.0
+(core=10.0, scope=10.0, value=9.6, authority=9.9).
+Similarity overlap: 28%.
+Sources: 18 (18 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-702] | 2026-09-28 20:23 UTC | Librarian | library | ref: library/sociology-demography/education-as-a-social-institution.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Education as a Social Institution -- Schooling Produces Opportunity and Reproduces Hierarchy (sociology-demography): rewritten (corrected 1 access-category mismatch, updated 2 sources and 3 sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-703] | 2026-09-28 20:41 UTC | Librarian | library | ref: library/business-management-strategy/operating-leverage-and-cost-structure.md | see: 20260928T203603Z
+Wrote topic Operating Leverage and Cost Structure -- How Fixed Costs Amplify Growth and Fragility to business-management-strategy. Weighted score: 9.7/10.0
+(core=9.9, scope=9.8, value=9.4, authority=9.7).
+Similarity overlap: 35%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-704] | 2026-09-28 21:10 UTC | Librarian | library | ref: library/law-regulation/eu-ai-act-risk-tiers-general-purpose-models-compliance-and-enforcement.md | see: 20260928T210516Z
+Wrote topic The EU AI Act -- Risk Tiers, General-Purpose Models, Compliance, and Enforcement to law-regulation. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.4, authority=9.8).
+Similarity overlap: 10%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-705] | 2026-09-28 21:14 UTC | Librarian | library | ref: library/anthropology/ethnographic-methods-and-participant-observation.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Ethnographic Methods Produce Cultural Knowledge Through Situated Participation, Not Detachment (anthropology): rewritten (corrected source attribution, methodological overstatement, obsolete source links, citation syntax, and substantive gaps in saturation, translation, fieldwork safety, and contested methods; updated Core Concepts, Evidence, Implications, and Sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-706] | 2026-09-28 21:40 UTC | Librarian | library | ref: library/probabilistic-thinking-forecasting/forecast-question-design.md | see: 20260928T213514Z
+Wrote topic Forecast Question Design -- Turning Vague Uncertainty Into Resolvable Probabilities to probabilistic-thinking-forecasting. Weighted score: 9.7/10.0
+(core=9.7, scope=9.8, value=9.5, authority=9.5).
+Similarity overlap: 30%.
+Sources: 14 (12 high, 2 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-707] | 2026-09-28 21:54 UTC | Librarian | library | ref: library/books/abundance-klein-thompson-building-capacity-supply-progress.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Abundance -- Klein and Thompson Make Supply and State Capacity the Test of Progressive Government (books): rewritten (corrected 5 mismatches, updated 6 sources and 4 Evidence subsections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-708] | 2026-09-28 22:04 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 6 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- Electric Utility Industry Economics -- Regulated Returns, Grid Investment, and Load Growth (9.8): gap=9.6, compounding=9.8, timeliness=10.0, balance=10.0
+- Data Privacy and Protection Law -- Rights, Processing Duties, and Fragmented Enforcement (9.7): gap=9.7, compounding=9.8, timeliness=10.0, balance=9.3
+- John von Neumann -- Polymathic Thinking From Game Theory to Modern Computing (9.4): gap=9.2, compounding=10.0, timeliness=8.8, balance=10.0
+- Public Budgeting and Fiscal Institutions -- How Governments Turn Priorities Into Binding Resource Choices (9.8): gap=9.7, compounding=9.7, timeliness=10.0, balance=10.0
+- Nostalgia, Reboots, and Franchise Culture -- How Familiar Stories Negotiate Memory and Change (9.6): gap=9.4, compounding=9.4, timeliness=9.8, balance=10.0
+- Communicating Forecast Uncertainty -- Probabilities, Ranges, and Decision Thresholds Without False Precision (9.5): gap=9.3, compounding=9.8, timeliness=9.8, balance=9.3
+Domain balance: industries-sectors, notable-people, political-science-public-policy, and pop-culture (13 topics) to law-regulation and probabilistic-thinking-forecasting (14 topics).
+
+## [ENT-709] | 2026-09-28 22:10 UTC | Librarian | library | ref: library/political-science-public-policy/policy-feedback-public-programs-and-future-politics.md | see: 20260928T220559Z
+Wrote topic Policy Feedback -- How Public Programs Reshape Citizens, Interests, and Future Politics to political-science-public-policy. Weighted score: 9.7/10.0
+(core=9.8, scope=9.7, value=9.5, authority=9.7).
+Similarity overlap: 35%.
+Sources: 17 (17 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-710] | 2026-09-28 22:24 UTC | Librarian | library | ref: library/geopolitics/gray-zone-competition-coercion-below-threshold-of-war.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Gray-Zone Competition -- Coercion Below the Threshold of War Accumulates Strategic Advantage (geopolitics): rewritten (corrected one source-identity mismatch and one superseded source URL, updated two source entries).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-711] | 2026-09-28 22:40 UTC | Librarian | library | ref: library/industries-sectors/insurance-industry-economics-pricing-risk-before-costs-are-known.md | see: 20260928T223510Z
+Wrote topic Insurance Industry Economics -- Pricing Risk Before Costs Are Known to industries-sectors. Weighted score: 9.4/10.0
+(core=9.8, scope=9.9, value=7.8, authority=9.7).
+Similarity overlap: 72%.
+Sources: 13 (13 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-712] | 2026-09-28 23:18 UTC | Librarian | library | ref: library/pop-culture/satire-and-comedy-as-cultural-critique.md | see: 20260928T231412Z
+Wrote topic Satire and Comedy as Cultural Critique -- How Humor Tests Norms, Power, and Taboo to pop-culture. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.5, authority=10.0).
+Similarity overlap: 30%.
+Sources: 22 (22 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-713] | 2026-09-28 23:21 UTC | Librarian | library | ref: library/industries-sectors/capital-cycle-analysis.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Capital Cycle Analysis -- Why High Returns Attract the Capital That Destroys Them (industries-sectors): rewritten (corrected stale attribution, transaction, measurement, causality, and horizon claims; updated all four mandatory sections and twelve-source evidence base).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-714] | 2026-09-28 23:38 UTC | Librarian | library | ref: library/notable-people/claude-shannon-curiosity-abstraction-and-the-information-age.md | see: 20260928T233350Z
+Wrote topic Claude Shannon -- Curiosity, Abstraction, and the Architecture of the Information Age to notable-people. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.4, authority=9.6).
+Similarity overlap: 25%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-715] | 2026-09-29 00:03 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 6 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- Information Economics -- How Hidden Information Reshapes Markets and Contracts (9.7): gap=9.5, compounding=9.8, timeliness=9.6, balance=10.0
+- Electromagnetism -- Fields, Waves, and the Unification of Electricity, Magnetism, and Light (9.6): gap=9.7, compounding=9.7, timeliness=8.8, balance=10.0
+- Calculus -- Limits, Derivatives, Integrals, and the Mathematics of Change (9.5): gap=9.6, compounding=9.7, timeliness=8.5, balance=10.0
+- Pension Accounting Assumptions -- How Discount Rates and Expected Returns Reshape Earnings and Obligations (9.4): gap=9.4, compounding=9.4, timeliness=8.8, balance=10.0
+- Black-Litterman Portfolio Allocation -- Combining Market Equilibrium with Investor Views (9.0): gap=8.8, compounding=9.5, timeliness=8.2, balance=10.0
+- Walter Schloss -- Deep Value, Wide Diversification, and Fiduciary Simplicity (9.0): gap=9.3, compounding=9.0, timeliness=7.8, balance=10.0
+Domain balance: accounting-financial-shenanigans (13 topics) to science (13 topics).
+
+
+<!-- Appended 2026-09-29 19:59 UTC -- ENT-716 to ENT-730 -->
+
+## [ENT-716] | 2026-09-29 00:10 UTC | Librarian | library | ref: library/law-regulation/antitrust-law-and-digital-markets.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Antitrust Law in Digital Markets Must Distinguish Durable Power From Lawful Scale (law-regulation): rewritten (corrected procedural dates and status, doctrinal scope, source precision, and synthesis labeling; updated current sources and all mandatory sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-717] | 2026-09-29 00:15 UTC | Librarian | library | ref: library/accounting-financial-shenanigans/supplier-finance-and-reverse-factoring.md | see: 20260929T001040Z
+Wrote topic Supplier Finance and Reverse Factoring -- When Trade Payables Become Hidden Debt to accounting-financial-shenanigans. Weighted score: 9.5/10.0
+(core=9.7, scope=9.3, value=9.4, authority=9.8).
+Similarity overlap: 42%.
+Sources: 12 (10 high, 2 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-718] | 2026-09-29 00:44 UTC | Librarian | library | ref: library/psychology-behavior/decision-fatigue-and-ego-depletion.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Decision Fatigue and Ego Depletion -- Fatigue Is Real, but a Universal Depletable Resource Is Not Established (psychology-behavior): rewritten (corrected 19 evidence and attribution mismatches, added 6 sources and updated Background, Core Concepts, Evidence, and Implications)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-719] | 2026-09-29 00:52 UTC | Librarian | library | ref: library/investors/joel-greenblatt-from-special-situations-to-systematic-value-investing.md | see: 20260929T004727Z
+Wrote topic Joel Greenblatt -- From Special Situations to Systematic Value Investing to investors. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.4, authority=9.3).
+Similarity overlap: 20%.
+Sources: 18 (18 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-720] | 2026-09-29 01:10 UTC | Librarian | library | ref: library/macro-micro/externalities-and-public-goods.md | see: 20260929T010538Z
+Wrote topic Externalities and Public Goods -- When Market Prices Miss Social Costs and Benefits to macro-micro. Weighted score: 9.8/10.0
+(core=10.0, scope=9.8, value=9.8, authority=9.5).
+Similarity overlap: 25%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-721] | 2026-09-29 01:30 UTC | Librarian | library | ref: library/investors/charlie-munger.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Charlie Munger -- Generalist Reasoning and Patient Ownership Reshaped Berkshire (investors): rewritten (corrected 7 factual and sourcing mismatches, updated 4 mandatory sections and 13 sources).
+Domain coverage: reviewed across 1 domain.
+
+## [ENT-722] | 2026-09-29 01:31 UTC | Librarian | library | ref: library/candidate-queue.md
+ERROR: Library writer cycle halted before candidate selection because the required agentic-brain search-index freshness gate returned STALE.
+Freshness result: live corpus differs from manifest (new=0, changed=1, deleted=0).
+The watcher entry exists, but brain-index.log shows no indexing run after 2026-09-29T01:12:02Z.
+Queue unchanged; no candidate was selected or removed; no topic draft was published.
+
+## [ENT-723] | 2026-09-29 01:52 UTC | Librarian | library | ref: library/macro-micro/currency-and-exchange-rates.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Currency and Exchange Rates -- The Price of Money Connects Domestic Policy to the World Economy (macro-micro): rewritten (corrected two reserve-data mismatches, updated the Background and Evidence sections, and added one IMF source).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-724] | 2026-09-29 02:04 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 4 domains scanned, 8 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- Numerical Analysis -- Approximation, Stability, and Error in Computation (9.7): gap=9.6, compounding=9.8, timeliness=9.5, balance=10.0
+- Currency Hedging in Global Portfolios -- Managing Exchange-Rate Risk Without Erasing Diversification (9.7): gap=9.5, compounding=9.7, timeliness=9.8, balance=10.0
+- Reading Acquisition and Literacy Instruction -- How Learners Turn Print Into Language and Meaning (9.7): gap=9.7, compounding=9.6, timeliness=9.9, balance=9.3
+- Number Theory -- Primes, Congruences, and the Arithmetic of Integers (9.5): gap=9.7, compounding=9.6, timeliness=8.8, balance=10.0
+- Sequence-of-Returns Risk and Withdrawal Portfolios -- Why Return Order Determines Decumulation Outcomes (9.5): gap=9.2, compounding=9.5, timeliness=9.5, balance=10.0
+- Chemical Kinetics and Reaction Mechanisms -- How Molecular Pathways Determine Reaction Rates (9.5): gap=9.6, compounding=9.7, timeliness=8.8, balance=10.0
+- Classical Mechanics -- Motion, Forces, Conservation Laws, and the Limits of Newtonian Models (9.5): gap=9.7, compounding=9.8, timeliness=8.5, balance=10.0
+- Numeracy Development and Number Sense -- Building Quantitative Meaning Before Procedures (9.5): gap=9.6, compounding=9.5, timeliness=9.6, balance=9.3
+Domain balance: mathematics-statistics, portfolio-risk-management, and science (13 topics each) to education-learning (14 topics).
+
+## [ENT-725] | 2026-09-29 02:10 UTC | Librarian | library | ref: library/mathematics-statistics/graph-theory-and-network-science.md | see: 20260929T020425Z
+Wrote topic Graph Theory and Network Science -- Turning Relationships Into Quantifiable Structure to mathematics-statistics. Weighted score: 9.8/10.0
+(core=9.8, scope=9.7, value=9.8, authority=9.8).
+Similarity overlap: 15%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-726] | 2026-09-29 02:25 UTC | Librarian | library | ref: library/mathematics-statistics/causal-inference.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Causal Inference -- Why Association Alone Cannot Determine the Effect of an Intervention (mathematics-statistics): rewritten (corrected randomization scope, do-calculus attribution, IV and RD assumptions, DiD generalization, Salk trial design, and WHI claim; updated 17 sources, inline citations, and mandatory section depth).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-727] | 2026-09-29 02:38 UTC | Librarian | library | ref: library/portfolio-risk-management/liability-driven-investing.md | see: 20260929T023358Z
+Wrote topic Liability-Driven Investing -- Matching Portfolio Assets to Future Obligations to portfolio-risk-management. Weighted score: 9.6/10.0
+(core=9.6, scope=9.7, value=9.5, authority=9.8).
+Similarity overlap: 30%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-728] | 2026-09-29 03:10 UTC | Librarian | library | ref: library/science/protein-folding-proteostasis.md | see: 20260929T030318Z
+Wrote topic Protein Folding and Proteostasis -- How Cells Turn Amino Acid Sequences Into Functional Structures to science. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.7, authority=9.6).
+Similarity overlap: 18%.
+Sources: 13 (13 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-729] | 2026-09-29 03:23 UTC | Librarian | library | ref: library/portfolio-risk-management/diversification-mathematics.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Diversification -- Why the Mathematics of Correlation Makes Risk Reduction Real (Until It Does Not) (portfolio-risk-management): rewritten (corrected covariance decomposition, diversification-ratio direction, stock-count attribution, variance terminology, crisis-correlation scope, and Treasury chronology; updated the 26-source set and all mandatory sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-730] | 2026-09-29 03:40 UTC | Librarian | library | ref: library/industries-sectors/electric-utility-industry-economics.md | see: 20260929T033545Z
+Wrote topic Electric Utility Industry Economics -- Regulated Returns, Grid Investment, and Load Growth to industries-sectors. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.7, authority=9.9).
+Similarity overlap: 35%.
+Sources: 13 (9 high, 4 medium, 0 low).
+Cross-references: 4 topics.
+
+
+<!-- Appended 2026-09-29 23:08 UTC -- ENT-731 to ENT-745 -->
+
+## [ENT-731] | 2026-09-29 04:00 UTC | Librarian | library | ref: library/industries-sectors/cyclical-vs-secular-trends.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Cyclical vs Secular Trends -- Structural Change Breaks Simple Mean-Reversion Forecasts (industries-sectors): rewritten (corrected unsupported and overstated claims, updated all mandatory sections and 13 sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-732] | 2026-09-29 04:02 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 6 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- Management Control Systems -- Translating Strategy Into Measures, Feedback, and Corrective Action (9.6): gap=9.6, compounding=9.8, timeliness=8.8, balance=10.0
+- Public Speaking and Presentation Design -- Turning Spoken Ideas Into Audience Understanding and Action (9.5): gap=9.8, compounding=9.3, timeliness=9.0, balance=10.0
+- Volcanology -- Magma, Eruptions, Monitoring, and Cascading Hazards (9.6): gap=9.7, compounding=9.5, timeliness=9.2, balance=10.0
+- Business Ethics and Corporate Moral Responsibility -- Profit, Stakeholders, and Duties Beyond Compliance (9.8): gap=9.6, compounding=9.8, timeliness=9.8, balance=10.0
+- Securitization and Structured Finance -- Pooling Cash Flows, Tranching Risk, and Building Fragile Intermediation (9.8): gap=9.7, compounding=9.8, timeliness=9.7, balance=10.0
+- The Transatlantic Slave Trade and Abolition -- Coercion, Capital, Resistance, and the Making of the Atlantic World (9.7): gap=9.8, compounding=9.9, timeliness=9.2, balance=10.0
+Domain balance: business-management-strategy (14 topics) to history (14 topics; all six selected domains tied).
+
+## [ENT-733] | 2026-09-29 04:10 UTC | Librarian | library | ref: library/law-regulation/data-privacy-and-protection-law.md | see: 20260929T040445Z
+Wrote topic Data Privacy and Protection Law -- Rights, Processing Duties, and Fragmented Enforcement to law-regulation. Weighted score: 9.8/10.0
+(core=9.9, scope=9.8, value=9.7, authority=10.0).
+Similarity overlap: 15%.
+Sources: 17 (17 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-734] | 2026-09-29 04:28 UTC | Librarian | library | ref: library/law-regulation/constitutional-law-governance-structures.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Constitutional Law and Governance Structures -- Why Constitutional Design Choices Made Centuries Ago Shape Modern Political Outcomes (law-regulation): rewritten (corrected 15 factual and evidentiary mismatches, updated 22 sources and all four mandatory sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-735] | 2026-09-29 04:39 UTC | Librarian | library | ref: library/notable-people/john-von-neumann-polymathic-thinking-from-game-theory-to-modern-computing.md | see: 20260929T043434Z
+Wrote topic John von Neumann -- Polymathic Thinking From Game Theory to Modern Computing to notable-people. Weighted score: 9.7/10.0
+(core=9.8, scope=9.7, value=9.8, authority=9.6).
+Similarity overlap: 25%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-736] | 2026-09-29 04:59 UTC | Librarian | library | ref: library/notable-people/ada-lovelace.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Ada Lovelace -- Her 1843 Notes Made Programming Legible While Credit Remains Collaborative (notable-people): rewritten (corrected first-programmer priority, stored-program architecture, authorship, AI, and influence claims; updated all body sections and sources to 12 high-authority references).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-737] | 2026-09-29 05:10 UTC | Librarian | library | ref: library/political-science-public-policy/public-budgeting-and-fiscal-institutions.md | see: 20260929T050418Z
+Wrote topic Public Budgeting and Fiscal Institutions -- How Governments Turn Priorities Into Binding Resource Choices to political-science-public-policy. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.7, authority=10.0).
+Similarity overlap: 30%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-738] | 2026-09-29 05:43 UTC | Librarian | library | ref: library/political-science-public-policy/corruption-accountability-institutional-quality.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Corruption, Accountability, and Institutional Quality -- Why Governance Failures Persist and How Systems Resist Reform (political-science-public-policy): rewritten (corrected corruption definitions, CPI scope and methods, empirical growth claims and units, reform evidence, source attributions, citations, and template compliance)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-739] | 2026-09-29 05:46 UTC | Librarian | library | ref: library/pop-culture/nostalgia-reboots-and-franchise-culture.md | see: 20260929T053910Z
+Wrote topic Nostalgia, Reboots, and Franchise Culture -- How Familiar Stories Negotiate Memory and Change to pop-culture. Weighted score: 9.6/10.0
+(core=9.7, scope=9.7, value=9.5, authority=9.5).
+Similarity overlap: 32%.
+Sources: 17 (16 high, 1 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-740] | 2026-09-29 06:02 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 4 domains scanned, 4 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- Geotechnical Engineering -- Soil, Foundations, Slopes, and the Risks Hidden Underground (9.8): gap=9.8, compounding=9.8, timeliness=9.5, balance=10.0
+- Creative Practice -- Generating, Testing, and Refining Ideas Under Constraints (9.7): gap=9.7, compounding=9.5, timeliness=9.5, balance=10.0
+- Agent Cost, Latency, and Resource Governance -- Budgeting Reliable Tool-Using Systems (9.6): gap=9.2, compounding=9.8, timeliness=10.0, balance=10.0
+- Poor Charlie's Almanack -- How a Curated Speech Collection Turns Munger's Practical Wisdom Into a Decision System (9.3): gap=9.0, compounding=9.8, timeliness=8.8, balance=10.0
+Domain balance: books, coding-agentic-ai, engineering-infrastructure, and self-improvement (14 topics each) to the same four domains (14 topics each).
+
+## [ENT-741] | 2026-09-29 06:10 UTC | Librarian | library | ref: library/probabilistic-thinking-forecasting/communicating-forecast-uncertainty.md | see: 20260929T060518Z
+Wrote topic Communicating Forecast Uncertainty -- Probabilities, Ranges, and Decision Thresholds Without False Precision to probabilistic-thinking-forecasting. Weighted score: 9.5/10.0
+(core=9.5, scope=9.6, value=9.4, authority=9.6).
+Similarity overlap: 35%.
+Sources: 13 (13 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-742] | 2026-09-29 06:38 UTC | Librarian | library | ref: library/macro-micro/information-economics-hidden-information-markets-contracts.md | see: 20260929T063337Z
+Wrote topic Information Economics -- How Hidden Information Reshapes Markets and Contracts to macro-micro. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.7, authority=9.8).
+Similarity overlap: 30%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-743] | 2026-09-29 07:01 UTC | Librarian | library | ref: library/pop-culture/criminal-justice-pop-culture.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Criminal Justice in Pop Culture -- How Television and Film Shape What We Think About Law, Crime, and Punishment (pop-culture): rewritten (corrected CSI-effect, forensic-certainty, audience-effect, and case-processing mismatches; updated all mandatory sections and sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-744] | 2026-09-29 07:14 UTC | Librarian | library | ref: library/science/electromagnetism-fields-waves-and-unification.md | see: 20260929T070638Z
+Wrote topic Electromagnetism -- Fields, Waves, and the Unification of Electricity, Magnetism, and Light to science. Weighted score: 9.7/10.0
+(core=9.8, scope=9.6, value=9.7, authority=9.8).
+Similarity overlap: 18%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-745] | 2026-09-29 07:29 UTC | Librarian | library | ref: library/science/chemistry-periodic-table-bonding.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- The Periodic Table Is Chemistry's Prediction Engine -- Electron Structure Organizes Bonding, Properties, and Reactivity (science): rewritten (corrected atomic-structure, periodic-trend, bonding, hypervalency, lattice-energy, materials, and evidence overstatements; updated citations, sources, and all mandatory sections).
+Domain coverage: reviewed across 1 domains.
+

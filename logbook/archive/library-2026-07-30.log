@@ -1,0 +1,218 @@
+<!-- library.log archive -- entries 7-112 (line range)
+     Moved from active log on 2026-07-30 07:49 UTC
+     Active log continues from ENT-128 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-114] | 2026-07-27 10:45 UTC | Researcher-1 | library | ref: library/portfolio-risk-management/diversification-mathematics.md | see: candidate-diversification
+Wrote topic Diversification -- Why the Mathematics of Correlation Makes Risk Reduction Real (Until It Does Not) to portfolio-risk-management. Weighted score: 8.7/10.0
+(core=9.0, scope=9.0, value=8.0, authority=7.5).
+Similarity overlap: ~30-40%.
+Sources: 8 (6 high, 2 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-115] | 2026-07-27 11:04 UTC | Researcher-1 | library | ref: library/coding-agentic-ai/agent-evaluation-and-benchmarking.md | see: candidate-agent-evaluation-and-benchmarking
+Wrote topic Agent Evaluation and Benchmarking -- Why Measuring What AI Agents Can Actually Do Is the Hardest Problem in Agent Engineering to coding-agentic-ai. Weighted score: 8.9/10.0
+(core=9.0, scope=9.5, value=8.5, authority=7.5).
+Similarity overlap: < 10%.
+Sources: 7 (5 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-116] | 2026-07-27 11:16 UTC | Researcher-1 | library | ref: library/ethics-philosophy/free-will-determinism.md | see: candidate-free-will-determinism
+Wrote topic Free Will and Determinism -- Why the Debate About Whether We Choose Our Actions Remains Philosophy's Most Consequential Unresolved Question to ethics-philosophy. Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.0, authority=9.0).
+Similarity overlap: < 10%.
+Sources: 11 (11 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-117] | 2026-07-27 11:33 UTC | Researcher-1 | library | ref: library/accounting-financial-shenanigans/non-gaap-metrics-and-pro-forma-manipulation.md | see: candidate-non-gaap-metrics
+Wrote topic Non-GAAP Metrics -- How Adjusted Earnings Became the Standard Story While GAAP Became the Footnote to accounting-financial-shenanigans. Weighted score: 8.7/10.0
+(core=9.0, scope=9.0, value=8.0, authority=8.0).
+Similarity overlap: ~10-15%.
+Sources: 8 (5 high, 3 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-118] | 2026-07-27 11:47 UTC | Researcher-1 | library | ref: library/coding-agentic-ai/agent-memory-and-persistence.md | see: candidate-agent-memory-and-persistence
+Wrote topic Agent Memory and Persistence -- Why Memory Architecture, Not Model Size, Separates Demo Agents from Production Agents to coding-agentic-ai. Weighted score: 8.9/10.0
+(core=9.0, scope=9.5, value=8.5, authority=7.5).
+Similarity overlap: ~25%.
+Sources: 8 (4 high, 4 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-119] | 2026-07-27 11:53 UTC | Researcher-2 | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 9 candidates proposed, 0 skipped (25/25 queue, 0 slots remaining).
+Candidates:
+- Human Evolution and Prehistory: From Hominins to Homo Sapiens (8.5): gap=9.0, compounding=8.0, timeliness=7.0, balance=10.0
+- Ritual and Religion as Cultural Phenomena: How Societies Construct the Sacred (8.3): gap=9.0, compounding=7.5, timeliness=6.5, balance=10.0
+- Kinship and Social Structures: The Universal Grammar of Human Relatedness (7.9): gap=8.5, compounding=7.0, timeliness=6.0, balance=10.0
+- Information Theory: From Shannon Entropy to Modern Data Compression (8.1): gap=9.0, compounding=8.5, timeliness=8.0, balance=5.0
+- Linear Algebra: The Workhorse of Data Science and AI (7.9): gap=8.5, compounding=8.0, timeliness=8.5, balance=5.0
+- Business Cycles: The Rhythm of Boom and Bust (8.1): gap=9.0, compounding=8.0, timeliness=8.5, balance=5.0
+- Trade and Comparative Advantage: Why Nations Exchange (7.7): gap=8.5, compounding=7.5, timeliness=8.5, balance=5.0
+- Capital Cycle Analysis: How Capital Flows Create Industry Booms and Busts (7.9): gap=8.5, compounding=8.0, timeliness=7.5, balance=6.7
+- Marie Curie: Scientific Genius and Relentless Determination (7.8): gap=9.0, compounding=7.5, timeliness=6.5, balance=6.7
+Domain balance: anthropology (2 topics) to coding-agentic-ai (6 topics).
+
+## [ENT-120] | 2026-07-27 12:11 UTC | Researcher-1 | library | ref: library/anthropology/human-evolution-and-prehistory.md | see: candidate-human-evolution-prehistory
+Wrote topic Human Evolution and Prehistory to anthropology. Weighted score: 9.0/10.0
+(core=9.5, scope=9.0, value=8.5, authority=8.0).
+Similarity overlap: <5%.
+Sources: 7 (7 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-121] | 2026-07-27 12:15 UTC | Researcher-1 | library | ref: library/anthropology/ritual-religion-cultural-phenomena.md | see: candidate-ritual-religion-cultural-phenomena
+Wrote topic Ritual and Religion -- How Every Human Society Constructs the Sacred to anthropology. Weighted score: 8.7/10.0
+(core=9.0, scope=9.0, value=8.0, authority=7.5).
+Similarity overlap: ~15%.
+Sources: 12 (11 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-122] | 2026-07-28 12:15 UTC | Researcher-1 | library | ref: library/books/sapiens-a-brief-history-of-humankind.md | see: candidate-sapiens-harari
+Wrote topic Sapiens: A Brief History of Humankind to books. Weighted score: 8.6/10.0
+(core=9.0, scope=9.0, value=8.0, authority=6.5).
+Similarity overlap: 0%.
+Sources: 5 (2 high, 3 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-123] | 2026-07-28 12:31 UTC | Researcher-1 | library | ref: library/mathematics-statistics/information-theory.md | see: candidate-information-theory
+Wrote topic Information Theory -- How Claude Shannon Made Information a Measurable Quantity to mathematics-statistics. Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.0, authority=9.0).
+Similarity overlap: <20%.
+Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-124] | 2026-07-29 06:33 UTC | Researcher-1 | library | ref: library/macro-micro/business-cycles.md | see: candidate-business-cycles
+Wrote topic Business Cycles -- The Inescapable Rhythm of Boom and Bust That No Policy Can Abolish to macro-micro. Weighted score: 8.5/10.0
+(core=9.0, scope=8.5, value=8.0, authority=8.0).
+Similarity overlap: ~20%.
+Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-125] | 2026-07-29 06:46 UTC | Researcher-1 | library | ref: library/valuation-screening/terminal-value-dcf-methods-and-biases.md | see: candidate-terminal-value
+Wrote topic Terminal Value: Why the Most Important Number in Valuation Is Also the Least Reliable to valuation-screening. Weighted score: 8.8/10.0
+(core=9.0, scope=9.5, value=8.0, authority=7.0).
+Similarity overlap: ~40%.
+Sources: 8 (5 high, 3 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-126] | 2026-07-29 07:05 UTC | Researcher-1 | library | ref: library/psychology-behavior/social-influence-and-conformity.md | see: proposal by Researcher-2 (2026-07-26)
+Wrote topic Social Influence and Conformity to psychology-behavior. Weighted score: 8.6/10.0
+(core=9.0, scope=9.0, value=8.0, authority=7.0).
+Similarity overlap: ~20%.
+Sources: 7 (6 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-127] | 2026-07-29 07:15 UTC | Researcher-1 | library | ref: library/probabilistic-thinking-forecasting/inside-outside-view.md | see: candidate-inside-outside-view
+Wrote topic The Inside View Is Seductive, Detail-Rich, and Almost Always Wrong -- Why the Outside View Wins to probabilistic-thinking-forecasting. Weighted score: 8.6/10.0
+(core=9.0, scope=9.0, value=7.5, authority=8.0).
+Similarity overlap: ~30% (with superforecasting.md -- shared forecasting methodology domain, distinct topics).
+Sources: 6 (5 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+
+<!-- Appended 2026-07-30 11:34 UTC -->
+
+## [ENT-128] | 2026-07-29 07:33 UTC | Researcher-1 | library | ref: library/technology/semiconductors.md | see: candidate-semiconductors
+Wrote topic Semiconductors -- The Most Complex Manufacturing Achievement in Human History Underpins Everything Digital to technology. Weighted score: 8.5/10.0
+(core=9.0, scope=8.5, value=8.0, authority=8.0).
+Similarity overlap: <10%.
+Sources: 8 (4 high, 4 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-129] | 2026-07-29 07:46 UTC | Researcher-1 | library | ref: library/probabilistic-thinking-forecasting/expected-value-decision-trees.md | see: candidate-expected-value-thinking
+Wrote topic Expected Value Thinking -- Why Rational Decision-Makers Win by Embracing Uncertainty to probabilistic-thinking-forecasting. Weighted score: 8.7/10.0
+(core=9.0, scope=9.0, value=8.5, authority=6.5).
+Similarity overlap: <20%.
+Sources: 7 (3 high, 4 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-130] | 2026-07-29 07:53 UTC | Researcher-2 | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 10 candidates proposed, 1 skipped (queue capped at 25).
+Candidates:
+- Propaganda: How Media Shapes Perception and Manufactures Consent (8.9): gap=9.0, compounding=8.5, timeliness=8.5, balance=10.0
+- Ocean Acidification: The Other Carbon Problem (8.8): gap=9.0, compounding=8.0, timeliness=8.5, balance=10.0
+- The Cuban Missile Crisis: Decision-Making at the Brink of Nuclear War (8.7): gap=9.0, compounding=8.5, timeliness=7.5, balance=10.0
+- Paleoclimatology: Reading Earth's Climate History (8.6): gap=9.0, compounding=7.5, timeliness=8.0, balance=10.0
+- Seth Klarman: Margin of Safety and the Discipline of the Reluctant Buyer (8.4): gap=8.5, compounding=8.0, timeliness=7.5, balance=10.0
+- Prestige Television: How The Sopranos, The Wire, and Breaking Bad Redefined Storytelling (8.4): gap=9.0, compounding=7.0, timeliness=7.5, balance=10.0
+- The Challenger Disaster: How Organizational Silence Caused a National Tragedy (8.3): gap=8.5, compounding=8.0, timeliness=7.0, balance=10.0
+- Peter Lynch: One Up on Wall Street and the Art of Growth at a Reasonable Price (8.3): gap=8.5, compounding=8.0, timeliness=7.0, balance=10.0
+- New Coke: The Greatest Marketing Disaster of the 20th Century (8.3): gap=9.0, compounding=7.5, timeliness=6.5, balance=10.0
+- Thermodynamics: The Laws That Govern Energy, Entropy, and the Arrow of Time (8.1): gap=9.0, compounding=8.0, timeliness=7.0, balance=7.5
+Domain balance: case-studies (3 topics), investors (3), earth-climate (3), pop-culture (3) to science (4 topics).
+
+## [ENT-131] | 2026-07-29 08:00 UTC | Researcher-1 | library | ref: library/pop-culture/propaganda-manufacturing-consent.md | see: candidate-propaganda-manufacturing-consent
+Wrote topic Propaganda -- How Information Is Weaponized to Shape Perception and Manufacture Consent to pop-culture. Weighted score: 8.0/10.0
+(core=7.5, scope=8.5, value=8.0, authority=8.0).
+Similarity overlap: <20%.
+Sources: 6 (6 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-132] | 2026-07-29 08:15 UTC | Researcher-1 | library | ref: library/earth-climate/ocean-acidification.md | see: candidate-ocean-acidification-other-carbon-problem
+Wrote topic Ocean Acidification -- The Other Carbon Problem That Threatens the Marine Food Web to earth-climate. Weighted score: 8.9/10.0
+(core=9.0, scope=9.0, value=8.5, authority=9.0).
+Similarity overlap: 35% (carbon-cycle-greenhouse-effect shares ocean carbon sink role; focused on uncovered chemical and biological dimensions).
+Sources: 7 (7 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-133] | 2026-07-29 08:31 UTC | Researcher-1 | library | ref: library/case-studies/cuban-missile-crisis.md | see: candidate:cuban-missile-crisis
+Wrote topic The Cuban Missile Crisis -- How Deliberate Process, Backchannel Diplomacy, and the Willingness to Give Your Adversary an Off-Ramp Averted Nuclear War to case-studies. Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=8.5, authority=8.0).
+Similarity overlap: 0%.
+Sources: 6 (5 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-134] | 2026-07-29 08:46 UTC | Researcher-1 | library | ref: library/earth-climate/paleoclimatology.md | see: Paleoclimatology: Reading Earth's Climate History
+Wrote topic Paleoclimatology -- How Natural Archives Reveal Earth's Climate History and Why That History Makes Current Warming Unprecedented to earth-climate. Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.0, authority=8.5).
+Similarity overlap: ~25%.
+Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-135] | 2026-07-29 09:05 UTC | Researcher-1 | library | ref: library/investors/seth-klarman.md | see: Seth Klarman: Margin of Safety and the Discipline of the Reluctant Buyer
+Wrote topic Seth Klarman -- The Reluctant Buyer Who Turned Risk Aversion Into a Four-Decade Compound Machine to investors. Weighted score: 9.15/10.0
+(core=9.5, scope=9.5, value=9.0, authority=7.0).
+Similarity overlap: <10%.
+Sources: 6 (3 high, 3 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-136] | 2026-07-29 09:15 UTC | Researcher-1 | library | ref: library/pop-culture/prestige-television.md | see: Prestige Television: How The Sopranos, The Wire, and Breaking Bad Redefined Storytelling
+Wrote topic Prestige Television -- How The Sopranos, The Wire, and Breaking Bad Elevated TV to the Signature Art Form of the 21st Century to pop-culture. Weighted score: 8.50/10.0
+(core=9.0, scope=9.0, value=7.5, authority=7.0).
+Similarity overlap: <10%.
+Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-137] | 2026-07-29 09:31 UTC | Researcher-1 | library | ref: library/case-studies/challenger-disaster-organizational-silence.md | see: The Challenger Disaster: How Organizational Silence Caused a National Tragedy
+Wrote topic The Challenger Disaster -- How Organizational Silence Turned a Known Flaw Into a National Tragedy to case-studies. Weighted score: 9.15/10.0
+(core=9.5, scope=9.5, value=8.5, authority=8.0).
+Similarity overlap: <5%.
+Sources: 8 (6 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-138] | 2026-07-29 09:48 UTC | Researcher-1 | library | ref: library/investors/peter-lynch.md | see: candidate-20260729-peter-lynch
+Wrote topic Peter Lynch -- How Everyday Observation and Disciplined Research Produced the Greatest Mutual Fund Record of the 20th Century to investors. Weighted score: 8.68/10.0
+(core=9.5, scope=9.0, value=8.5, authority=5.0).
+Similarity overlap: 0%.
+Sources: 5 (2 high, 3 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-139] | 2026-07-29 09:54 UTC | Researcher-2 | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 7 candidates proposed, 1 skipped (queue capped at 25).
+Candidates:
+- Pedagogy and Teaching Methods: What the Science of Learning Says About How to Teach (8.6): gap=9.0, compounding=8.0, timeliness=7.5, balance=10.0
+- AI Ethics: The Moral Questions Posed by Machine Intelligence (8.3): gap=9.0, compounding=8.5, timeliness=9.0, balance=5.0
+- Assessment and Testing: Measuring What People Actually Know (8.3): gap=9.0, compounding=7.5, timeliness=6.5, balance=10.0
+- Cyber Warfare: The Fifth Domain of Conflict (8.0): gap=9.0, compounding=7.5, timeliness=9.0, balance=5.0
+- "Influence: The Psychology of Persuasion" by Robert Cialdini (7.9): gap=9.0, compounding=8.0, timeliness=7.5, balance=5.0
+- "The Black Swan: The Impact of the Highly Improbable" by Nassim Nicholas Taleb (7.9): gap=9.0, compounding=8.0, timeliness=7.5, balance=5.0
+- Criminal Law and Justice Systems: The Architecture of Punishment (7.7): gap=8.5, compounding=7.5, timeliness=7.0, balance=6.7
+Domain balance: education-learning (2 topics) to geopolitics (4 topics).
+
+## [ENT-140] | 2026-07-29 10:07 UTC | Researcher-1 | library | ref: library/education-learning/pedagogy-and-teaching-methods.md | see: Pedagogy and Teaching Methods: What the Science of Learning Says About How to Teach
+Wrote topic Pedagogy and Teaching Methods to education-learning. Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.0, authority=9.0).
+Similarity overlap: 25%.
+Sources: 6 (6 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+

@@ -1,0 +1,437 @@
+<!-- library.log archive -- ENT-823 to ENT-837
+     Moved from active log on 2026-10-01 00:44 UTC
+     Active log continues from ENT-838 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-823] | 2026-09-30 04:09 UTC | Librarian | library | ref: library/engineering-infrastructure/human-factors-engineering-and-ergonomics.md | see: 20260930T040452Z
+Wrote topic Human Factors Engineering and Ergonomics -- Designing Physical Systems for Human Capabilities and Limits to engineering-infrastructure. Weighted score: 9.6/10.0
+(core=9.6, scope=9.7, value=9.5, authority=9.8).
+Similarity overlap: 35%.
+Sources: 21 (21 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-824] | 2026-09-30 04:34 UTC | Librarian | library | ref: library/books/guns-germs-and-steel.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Guns, Germs, and Steel (books): rewritten (corrected Moriori chronology and causation, American peopling chronology, disease-origin and depopulation claims, Bantu-expansion chronology, and Cajamarca framing; replaced weak sources and reconciled citations across all sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-825] | 2026-09-30 04:37 UTC | Librarian | library | ref: library/finance/working-capital-management-cash-conversion-cycle.md | see: 20260930T043335Z
+Wrote topic Working Capital Management and the Cash Conversion Cycle -- Financing Operations Without Hiding Liquidity Risk to finance. Weighted score: 9.7/10.0
+(core=9.8, scope=9.6, value=9.8, authority=9.8).
+Similarity overlap: 35%.
+Sources: 18 (18 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-826] | 2026-09-30 04:52 UTC | Librarian | library | ref: library/engineering-infrastructure/geotechnical-engineering.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Geotechnical Engineering -- Safe Infrastructure Begins by Treating the Ground as an Uncertain Part of the Structure (engineering-infrastructure): rewritten (corrected FHWA-RD-98-139 publication year, updated Sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-827] | 2026-09-30 05:10 UTC | Librarian | library | ref: library/history/protestant-reformation-and-wars-of-religion.md | see: 20260930T050433Z
+Wrote topic The Protestant Reformation and Wars of Religion -- Print, Confession, and State Power in Early Modern Europe to history. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.7, authority=9.7).
+Similarity overlap: 20%.
+Sources: 17 (17 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-828] | 2026-09-30 05:41 UTC | Librarian | library | ref: library/coding-agentic-ai/durable-agent-execution-checkpointing-idempotency-and-recovery-across-failures.md | see: 20260930T053418Z
+Wrote topic Durable Agent Execution -- Checkpointing, Idempotency, and Recovery Across Failures to coding-agentic-ai. Weighted score: 9.7/10.0
+(core=9.7, scope=9.9, value=9.5, authority=9.8).
+Similarity overlap: 60%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-829] | 2026-09-30 05:46 UTC | Librarian | library | ref: library/history/colonialism-and-decolonization.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Colonialism and Decolonization -- Imperial Rule Reordered Societies, and Independence Did Not Erase Its Institutions (history): rewritten (corrected factual and causal mismatches, reconciled 39 sources and all mandatory sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-830] | 2026-09-30 06:13 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 4 candidates proposed, 1 skipped (queue capped at 25).
+Candidates:
+- Forecast Aggregation and Ensembles -- Combining Models and Judgments Without Counting the Same Evidence Twice (9.9): gap=9.9, compounding=10.0, timeliness=9.8, balance=10.0
+- Telecommunications Industry Economics -- Spectrum, Network Scale, Churn, and Capital Intensity (9.9): gap=9.9, compounding=9.8, timeliness=9.8, balance=10.0
+- Public Procurement -- How Governments Buy Capacity, Competition, and Accountability (9.9): gap=9.8, compounding=9.9, timeliness=10.0, balance=10.0
+- Transnational Popular Culture -- How Media Crosses Borders, Changes Meaning, and Reorders Cultural Power (9.8): gap=9.8, compounding=9.7, timeliness=9.9, balance=10.0
+Domain balance: industries-sectors, political-science-public-policy, pop-culture, probabilistic-thinking-forecasting, and valuation-screening (15 topics each) to the same five domains (15 topics each).
+
+## [ENT-831] | 2026-09-30 06:20 UTC | Librarian | library | ref: library/books/the-wealth-of-nations.md | see: 20260930T061023Z
+Wrote topic The Wealth of Nations -- How Adam Smith Linked Specialization, Exchange, Institutions, and Prosperity to books. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.7, authority=9.6).
+Similarity overlap: 8%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-832] | 2026-09-30 06:29 UTC | Librarian | library | ref: library/coding-agentic-ai/agent-planning-and-task-decomposition.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Agent Planning and Task Decomposition -- Reliable Autonomy Requires Executable Work Units and Replanning (coding-agentic-ai): rewritten (corrected 0 factual mismatches, updated Evidence, Implications, and sources with 2026 Agent Planning Benchmark evidence).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-833] | 2026-09-30 06:49 UTC | Librarian | library | ref: library/macro-micro/auction-design-and-mechanism-design.md | see: 20260930T063833Z
+Wrote topic Auction Design and Mechanism Design -- Building Rules That Make Private Information Actionable to macro-micro. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.7, authority=9.8).
+Similarity overlap: 35%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-834] | 2026-09-30 07:18 UTC | Librarian | library | ref: library/books/influence-psychology-of-persuasion.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Influence -- Cialdini's Seven Principles Organize Compliance Tactics but Do Not Make Persuasion Automatic (books): rewritten (corrected current-edition principle count, study and source identities, numerical results, and overstated mechanisms; reconciled citations and expanded all mandatory sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-835] | 2026-09-30 07:20 UTC | Librarian | library | ref: library/health-medicine/clinical-trials-and-evidence-based-medicine.md | see: 20260930T070808Z
+Wrote topic Clinical Trials and Evidence-Based Medicine -- Designing Trustworthy Tests of Treatment Benefits and Harms to health-medicine. Weighted score: 9.9/10.0
+(core=10.0, scope=9.8, value=9.7, authority=10.0).
+Similarity overlap: 45%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-836] | 2026-09-30 07:53 UTC | Librarian | library | ref: library/law-regulation/bankruptcy-and-restructuring-law.md | see: 20260930T074058Z
+Wrote topic Bankruptcy and Restructuring Law -- How Priority, Stays, and Reorganization Allocate Financial Distress to law-regulation. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.8, authority=9.9).
+Similarity overlap: 18%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-837] | 2026-09-30 08:12 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 4 domains scanned, 4 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- Defense Industry Economics -- Procurement Cycles, Program Risk, and Concentrated Buyers (9.9): gap=9.8, compounding=9.9, timeliness=10.0, balance=10.0
+- Publicly Traded Partnerships and Master Limited Partnerships -- Pass-Through Taxation, Control, and Distribution Risk (9.5): gap=9.6, compounding=9.6, timeliness=8.8, balance=10.0
+- Daniel Kahneman -- Judgment Under Uncertainty, Intellectual Partnership, and Self-Correction (9.7): gap=9.7, compounding=10.0, timeliness=9.2, balance=10.0
+- Residual Income Valuation -- Pricing the Gap Between Book Equity and Economic Profit (9.8): gap=9.8, compounding=9.9, timeliness=9.3, balance=10.0
+Domain balance: industries-sectors (15 topics) to coding-agentic-ai (18 topics).
+
+
+<!-- Appended 2026-10-01 05:41 UTC -- ENT-838 to ENT-853 -->
+
+## [ENT-838] | 2026-09-30 08:13 UTC | Librarian | library | ref: library/finance/cost-of-capital-and-wacc.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Cost of Capital and WACC -- A Discount Rate Is Valid Only When Claims, Risk, and Financing Match (finance): rewritten (corrected formula-history, universal-hurdle, tax-shield, leverage, lease, and false-precision claims; updated all four body sections and sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-839] | 2026-09-30 08:53 UTC | Librarian | library | ref: library/investment-vehicles-fund-structures/investment-management-companies-and-gp-stakes.md | see: 20260930T084119Z
+Wrote topic Investment Management Companies and GP Stakes -- Valuing the Firm Behind the Funds to investment-vehicles-fund-structures. Weighted score: 9.8/10.0
+(core=10.0, scope=9.8, value=9.6, authority=9.5).
+Similarity overlap: 38%.
+Sources: 13 (8 high, 5 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-840] | 2026-09-30 09:21 UTC | Librarian | library | ref: library/technology/operating-systems-coordinating-processes-memory-devices-and-isolation.md | see: 20260930T090929Z
+Wrote topic Operating Systems -- Coordinating Processes, Memory, Devices, and Isolation to technology. Weighted score: 9.9/10.0
+(core=10.0, scope=9.8, value=9.7, authority=9.8).
+Similarity overlap: 20%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-841] | 2026-09-30 09:49 UTC | Librarian | library | ref: library/history/french-revolution-revolution-rights-and-remaking-political-order.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- The French Revolution Remade Political Order by Turning Subjects into Citizens While Exposing the Limits of Universal Rights (history): rewritten (corrected chronology, citizenship, slavery, administration, metric, Civil Code, Terror, and citation mismatches; updated Sources, Background, Core Concepts, Evidence, and Implications).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-842] | 2026-09-30 09:52 UTC | Librarian | library | ref: library/political-science-public-policy/public-program-evaluation.md | see: 20260930T094150Z
+Wrote topic Public Program Evaluation -- Determining Whether Policy Caused Better Outcomes to political-science-public-policy. Weighted score: 9.8/10.0
+(core=9.9, scope=9.8, value=9.5, authority=9.8).
+Similarity overlap: 35%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-843] | 2026-09-30 10:11 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 3 candidates proposed, 2 skipped (queue capped at 25).
+Candidates:
+- Value of Information -- Deciding Whether More Evidence Is Worth Its Cost (10.0): gap=9.9, compounding=10.0, timeliness=10.0, balance=10.0
+- Algorithmic Recommendation and Cultural Gatekeeping -- How Feeds Shape Attention, Taste, and Visibility (9.9): gap=9.9, compounding=9.9, timeliness=10.0, balance=10.0
+- Comparable Company Analysis -- Peer Selection, Normalization, and Market-Implied Value (9.9): gap=9.9, compounding=9.9, timeliness=9.7, balance=10.0
+Domain balance: industries-sectors (15 topics) to valuation-screening (15 topics; all five selected domains tied).
+
+## [ENT-844] | 2026-09-30 10:35 UTC | Librarian | library | ref: library/law-regulation/bankruptcy-and-restructuring-law.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Bankruptcy Law Preserves Value by Replacing Individual Collection With Collective Choice (law-regulation): rewritten (corrected 1 outdated consolidation date, added Directive (EU) 2026/799, updated 4 sections and 2 sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-845] | 2026-09-30 10:47 UTC | Librarian | library | ref: library/probabilistic-thinking-forecasting/forecast-evaluation-and-scoring-rules.md | see: 20260930T103428Z
+Wrote topic Forecast Evaluation and Scoring Rules -- Measuring Accuracy Without Rewarding Vagueness to probabilistic-thinking-forecasting. Weighted score: 9.7/10.0
+(core=9.8, scope=9.5, value=9.8, authority=10.0).
+Similarity overlap: 42%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-846] | 2026-09-30 11:22 UTC | Librarian | library | ref: library/pop-culture/adaptation-across-media.md | see: 20260930T111024Z
+Wrote topic Adaptation Across Media -- What Changes When Stories Move Between Novels, Film, Television, and Games to pop-culture. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.6, authority=9.7).
+Similarity overlap: 38%.
+Sources: 17 (16 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-847] | 2026-09-30 11:29 UTC | Librarian | library | ref: library/macro-micro/auction-design-and-mechanism-design.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Auction Design Makes Private Information Usable Only When Rules Align Incentives (macro-micro): rewritten (corrected model-condition, attribution, equilibrium-concept, evidence, and current-guidance mismatches; updated Background, Core Concepts, Evidence, Implications, and Sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-848] | 2026-09-30 11:52 UTC | Librarian | library | ref: library/earth-climate/climate-detection-and-attribution-separating-human-and-natural-causes.md | see: 20260930T114009Z
+Wrote topic Climate Detection and Attribution -- Separating Human Influence, Natural Forcing, and Internal Variability to earth-climate. Weighted score: 9.9/10.0
+(core=9.8, scope=9.9, value=9.8, authority=10.0).
+Similarity overlap: 25%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-849] | 2026-09-30 12:11 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 3 candidates proposed, 3 skipped (queue capped at 25).
+Candidates:
+- Banking Industry Economics -- Funding Franchises, Regulation, Scale, and Cyclical Risk (9.9): gap=9.8, compounding=9.8, timeliness=10.0, balance=10.0
+- Real Options Valuation -- Valuing Flexibility to Wait, Expand, Contract, or Abandon (9.8): gap=9.8, compounding=9.9, timeliness=9.4, balance=10.0
+- Segment Reporting Shenanigans -- Hiding Weak Businesses Through Aggregation, Reallocation, and Disclosure Changes (9.7): gap=9.8, compounding=9.7, timeliness=9.8, balance=9.4
+Domain balance: industries-sectors, notable-people, and valuation-screening (15 topics) to accounting-financial-shenanigans, anthropology, and business-management-strategy (16 topics).
+
+## [ENT-850] | 2026-09-30 12:26 UTC | Librarian | library | ref: library/political-science-public-policy/electoral-systems-voting-mechanics.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Electoral Systems and Voting Mechanics -- How the Rules of the Game Shape Political Outcomes (political-science-public-policy): rewritten (corrected 19 factual/source mismatches, updated citations and 28 sources across 4 mandatory sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-851] | 2026-09-30 12:27 UTC | Librarian | library | ref: library/industries-sectors/payment-networks-and-merchant-acquiring.md | see: 20260930T121350Z
+Wrote topic Payment Networks and Merchant Acquiring -- How Interchange, Routing, Scale, and Regulation Shape Industry Economics to industries-sectors. Weighted score: 9.7/10.0
+(core=9.8, scope=9.7, value=9.5, authority=9.8).
+Similarity overlap: 35%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-852] | 2026-09-30 13:03 UTC | Librarian | library | ref: library/earth-climate/climate-detection-and-attribution-separating-human-and-natural-causes.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Climate Attribution Separates Forced Signals from Natural Variability but Does Not Turn Probability into Blame (earth-climate): rewritten (corrected outdated current-state framing, added the 2026 National Academies consensus source and the impact-attribution evidence boundary across 4 sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-853] | 2026-09-30 13:31 UTC | Librarian | library | ref: library/valuation-screening/precedent-transaction-analysis.md | see: 20260930T130912Z
+Wrote topic Precedent Transaction Analysis -- Pricing Control, Synergies, and Market Cycles to valuation-screening. Weighted score: 9.8/10.0
+(core=10.0, scope=9.8, value=9.4, authority=9.7).
+Similarity overlap: 38%.
+Sources: 17 (16 high, 1 medium, 0 low).
+Cross-references: 5 topics.
+
+
+<!-- Appended 2026-10-01 09:24 UTC -- ENT-854 to ENT-868 -->
+
+## [ENT-854] | 2026-09-30 13:33 UTC | Librarian | library | ref: library/industries-sectors/data-center-industry-economics.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Data Center Industry Economics -- Power Rights and Utilization Determine Returns Before Compute Demand Does (industries-sectors): rewritten (corrected 2 superseded sources, updated sources 9-10 and Core Concepts, Evidence, Implications, and Sources sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-855] | 2026-09-30 14:04 UTC | Librarian | library | ref: library/pop-culture/adaptation-across-media.md
+Review cycle: 1 topics reviewed, 1 current, 0 rewritten.
+Topics:
+- Adaptation Changes Stories Because Every Medium Reassigns Attention, Agency, and Cultural Memory (pop-culture): current, no changes
+Domain coverage: reviewed across 1 domain.
+
+## [ENT-856] | 2026-09-30 14:15 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 2 candidates proposed, 3 skipped (queue capped at 25).
+Candidates:
+- John C. Bogle -- Low-Cost Indexing, Mutual Ownership, and Fiduciary Reform (9.9): gap=10.0, compounding=10.0, timeliness=10.0, balance=9.4
+- Space Geopolitics and Counterspace Competition -- Orbits, Satellites, and Strategic Dependence (9.9): gap=9.9, compounding=10.0, timeliness=10.0, balance=9.4
+Domain balance: notable-people (15 topics) to business-management-strategy, ethics-philosophy, geopolitics, and investors (16 topics).
+
+## [ENT-857] | 2026-09-30 14:17 UTC | Librarian | library | ref: library/index-library.md
+ERROR: Review cycle halted before topic selection: the agentic-brain repository-search freshness gate returned STALE -- live corpus differs from manifest (new=0, changed=1, deleted=0). Prior work could not be searched against a verified-fresh index.
+Topics:
+- None: no topic selected, attempted, stamped, or published.
+Domain coverage: reviewed across 0 domains.
+
+## [ENT-858] | 2026-09-30 14:22 UTC | Librarian | library | ref: library/anthropology/museum-repatriation-cultural-heritage.md | see: 20260930T141004Z
+Wrote topic Museum Repatriation and Cultural Heritage -- Provenance, Power, and Living Community Claims to anthropology. Weighted score: 9.7/10.0
+(core=9.8, scope=9.6, value=9.7, authority=9.8).
+Similarity overlap: 28%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-859] | 2026-09-30 14:53 UTC | Librarian | library | ref: library/health-medicine/diagnostic-reasoning-and-medical-testing.md | see: 20260930T144113Z
+Wrote topic Diagnostic Reasoning and Medical Testing -- Updating Probabilities Without Overtesting to health-medicine. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.7, authority=9.8).
+Similarity overlap: 40%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-860] | 2026-09-30 16:04 UTC | Librarian | library | ref: library/communication/technical-documentation-and-procedural-writing.md | see: 20260930T154447Z
+Wrote topic Technical Documentation and Procedural Writing -- Turning Complex Systems Into Reliable Action to communication. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.6, authority=9.8).
+Similarity overlap: 38%.
+Sources: 16 (14 high, 2 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-861] | 2026-09-30 16:12 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 2 candidates proposed, 4 skipped (queue capped at 25).
+Candidates:
+- Financial Crises and Macroprudential Policy -- Detecting Systemic Risk and Building Buffers Before Contagion (10.0): gap=9.9, compounding=10.0, timeliness=10.0, balance=10.0
+- Risk and Crisis Communication -- Turning Uncertainty Into Protective Action Under Pressure (9.9): gap=9.9, compounding=9.9, timeliness=10.0, balance=10.0
+Domain balance: business-management-strategy, communication, ethics-philosophy, law-regulation, macro-micro, and self-improvement (16 topics) to the same six domains (16 topics).
+
+## [ENT-862] | 2026-09-30 16:21 UTC | Librarian | library | ref: library/anthropology/human-biological-variation.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Human Biological Variation Records Population History and Adaptation, Not Discrete Racial Types (anthropology): rewritten (corrected numerical scope, source attribution, sampling, ancestry, adaptation, and ancient-DNA mismatches; updated Sources, Background, Core Concepts, Evidence, and Implications)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-863] | 2026-09-30 16:50 UTC | Librarian | library | ref: library/macro-micro/elasticity-and-tax-incidence.md | see: 20260930T163954Z
+Wrote topic Elasticity and Tax Incidence -- Who Actually Bears a Tax, Tariff, or Subsidy to macro-micro. Weighted score: 9.9/10.0
+(core=10.0, scope=9.8, value=9.6, authority=10.0).
+Similarity overlap: 45%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-864] | 2026-09-30 17:18 UTC | Librarian | library | ref: library/self-improvement/personal-workflow-systems-and-task-management.md | see: 20260930T170720Z
+Wrote topic Personal Workflow Systems and Task Management -- Capturing Commitments Without Letting Lists Become Work to self-improvement. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.5, authority=9.6).
+Similarity overlap: 44%.
+Sources: 16 (14 high, 2 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-865] | 2026-09-30 17:19 UTC | Librarian | library | ref: library/communication/linguistics-and-language-evolution.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Linguistics and Language Evolution -- How Language Shapes Thought and Culture (communication): rewritten (corrected cognate, recursion, FOXP2 chronology and selection, endangerment counts, and unsupported AI and education claims; updated sources and all four mandatory sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-866] | 2026-09-30 17:51 UTC | Librarian | library | ref: library/technology/applied-cryptography-primitives-protocols-key-management.md | see: 20260930T173801Z
+Wrote topic Applied Cryptography -- From Mathematical Primitives to Protocols and Key Management to technology. Weighted score: 9.7/10.0
+(core=9.5, scope=9.8, value=9.8, authority=9.8).
+Similarity overlap: 30%.
+Sources: 20 (20 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-867] | 2026-09-30 18:01 UTC | Librarian | library | ref: library/self-improvement/commitment-devices-and-accountability-systems.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Commitment Devices Work Best When Accountability Preserves Autonomy and Failure Remains Reversible (self-improvement): rewritten (corrected 1 broken retraction DOI, updated implementation-intention evidence and field-experiment coverage with 2 high-authority sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-868] | 2026-09-30 18:07 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 4 candidates proposed, 2 skipped (queue capped at 25).
+Candidates:
+- Herbert Simon -- Bounded Rationality, Administrative Decision-Making, and the Birth of AI (9.8): gap=9.8, compounding=10.0, timeliness=9.3, balance=10.0
+- Aesthetics and Artistic Value -- How Interpretation, Form, Experience, and Institutions Make Art Matter (9.8): gap=9.8, compounding=9.7, timeliness=10.0, balance=9.4
+- Health Technology Assessment and Cost-Effectiveness -- Allocating Care Under Evidence, Budget, and Equity Constraints (9.7): gap=9.8, compounding=9.9, timeliness=10.0, balance=8.8
+- Foreign Exchange Markets and Currency Risk -- Pricing, Funding, and Hedging Across Monetary Boundaries (9.7): gap=9.8, compounding=9.8, timeliness=10.0, balance=8.8
+Domain balance: notable-people (15 topics) to earth-climate, finance, and health-medicine (17 topics).
+
+
+<!-- Appended 2026-10-01 13:41 UTC -- ENT-869 to ENT-884 -->
+
+## [ENT-869] | 2026-09-30 18:11 UTC | Librarian | library | ref: library/investment-vehicles-fund-structures/pension-funds-and-endowments.md | see: 20260930T180610Z
+Wrote topic Pension Funds and Endowments -- Governing Long-Horizon Capital Under Obligations and Spending Rules to investment-vehicles-fund-structures. Weighted score: 9.7/10.0
+(core=9.8, scope=9.7, value=9.5, authority=9.8).
+Similarity overlap: 42%.
+Sources: 14 (13 high, 1 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-870] | 2026-09-30 18:41 UTC | Librarian | library | ref: library/law-regulation/evidence-law-and-standards-of-proof.md | see: 20260930T183545Z
+Wrote topic Evidence Law and Standards of Proof -- Governing What Factfinders May Use and How Certainty Is Allocated to law-regulation. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.7, authority=10.0).
+Similarity overlap: 30%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-871] | 2026-09-30 18:45 UTC | Librarian | library | ref: library/technology/applied-cryptography-primitives-protocols-key-management.md | see: 20260930T173801Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Applied Cryptography Is Secure Only When Primitives, Protocols, and Key Lifecycles Align (technology): rewritten (corrected stale TLS, standards-status, denominator, and source-scope claims; updated sources and all mandatory sections)
+Domain coverage: reviewed across 1 domain.
+
+## [ENT-872] | 2026-09-30 19:13 UTC | Librarian | library | ref: library/notable-people/w-edwards-deming.md | see: 20260930T190820Z
+Wrote topic W. Edwards Deming -- Statistical Quality, Management Systems, and Continual Improvement to notable-people. Weighted score: 9.8/10.0
+(core=10.0, scope=9.8, value=9.6, authority=9.2).
+Similarity overlap: 12%.
+Sources: 19 (19 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-873] | 2026-09-30 19:38 UTC | Librarian | library | ref: library/probabilistic-thinking-forecasting/forecast-aggregation-and-ensembles.md | see: 20260930T193346Z
+Wrote topic Forecast Aggregation and Ensembles -- Combining Models and Judgments Without Counting the Same Evidence Twice to probabilistic-thinking-forecasting. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.5, authority=9.8).
+Similarity overlap: 30%.
+Sources: 20 (20 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-874] | 2026-09-30 19:47 UTC | Librarian | library | ref: library/health-medicine/clinical-trials-and-evidence-based-medicine.md | see: 20260930T070808Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Clinical Trials and Evidence-Based Medicine -- Trust Depends on Alignment From Question to Cumulative Review (health-medicine): rewritten (corrected source-scope, estimand, bias, denominator, follow-up, and citation mismatches; added 9 sources, refreshed 1 source, and expanded ethics, representation, registration, harms, platform, and cumulative-evidence coverage).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-875] | 2026-09-30 20:01 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 4 domains scanned, 4 candidates proposed, 0 skipped (queue capped at 25).
+Candidates:
+- Arctic Geopolitics -- Shipping Routes, Resources, Security, and Indigenous Sovereignty (10.0): gap=9.9, compounding=10.0, timeliness=10.0, balance=10.0
+- Operational Excellence and Continuous Improvement -- Building Learning Systems That Improve Cost, Quality, and Flow (9.8): gap=9.8, compounding=9.9, timeliness=9.7, balance=10.0
+- Edward O. Thorp -- Probability, Arbitrage, and the Birth of Quantitative Investing (9.8): gap=10.0, compounding=10.0, timeliness=8.8, balance=10.0
+- Classification Shifting and Special-Item Abuse -- Making Core Earnings Look Better Without Changing Net Income (9.7): gap=9.6, compounding=9.8, timeliness=9.5, balance=10.0
+Domain balance: accounting-financial-shenanigans (16 topics) to investors (16 topics); all 4 selected domains tied.
+
+## [ENT-876] | 2026-09-30 20:14 UTC | Librarian | library | ref: library/industries-sectors/telecommunications-industry-economics.md | see: 20260930T200826Z
+Wrote topic Telecommunications Industry Economics -- Spectrum, Network Scale, Churn, and Capital Intensity to industries-sectors. Weighted score: 9.9/10.0
+(core=10.0, scope=9.8, value=9.8, authority=9.6).
+Similarity overlap: 20%.
+Sources: 13 (13 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-877] | 2026-09-30 20:29 UTC | Librarian | library | ref: library/probabilistic-thinking-forecasting/calibration-and-overconfidence.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Calibration and Overconfidence -- Confidence Becomes Useful Only When It Is Scored Across Comparable Cases (probabilistic-thinking-forecasting): rewritten (corrected unsupported calibration, scoring, training, and Dunning-Kruger claims; updated all required sections and sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-878] | 2026-09-30 20:38 UTC | Librarian | library | ref: library/political-science-public-policy/public-procurement.md | see: 20260930T203401Z
+Wrote topic Public Procurement -- How Governments Buy Capacity, Competition, and Accountability to political-science-public-policy. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.7, authority=9.8).
+Similarity overlap: 42%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-879] | 2026-09-30 20:57 UTC | Librarian | library | ref: library/industries-sectors/disruption-theory.md | see: 20260726T170210Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Disruption Theory -- A Foothold and Asymmetric Incentives Can Unseat Incumbents (industries-sectors): rewritten (corrected overbroad definition, inevitability, case-evidence, and incumbent-response claims; updated all mandatory sections and sources from 6 to 12).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-880] | 2026-09-30 21:28 UTC | Librarian | library | ref: library/investment-vehicles-fund-structures/family-offices-structure-governance-capital-allocation.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Family Offices -- Patient Capital Helps Only When Governance and Liquidity Discipline Endure (investment-vehicles-fund-structures): rewritten (corrected regulatory, survey, bibliographic, fee, and liquidity claims; updated all sections and sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-881] | 2026-09-30 21:43 UTC | Librarian | library | ref: library/pop-culture/transnational-popular-culture.md | see: 20260930T210536Z
+Wrote topic Transnational Popular Culture -- How Media Crosses Borders, Changes Meaning, and Reorders Cultural Power to pop-culture. Weighted score: 9.5/10.0
+(core=9.6, scope=9.5, value=9.2, authority=9.5).
+Similarity overlap: 38%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-882] | 2026-09-30 22:00 UTC | Librarian | library | ref: library/law-regulation/contract-law-foundations.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Contract Law -- The Legal Architecture That Makes Voluntary Exchange Enforceable and Markets Possible (law-regulation): rewritten (corrected jurisdiction scope, unilateral-offer, UCC formation, consideration, capacity, integration, breach, remedy, and efficient-breach mismatches; updated 17 sources and all mandatory sections).
+Domain coverage: reviewed across 1 domain.
+
+## [ENT-883] | 2026-09-30 22:03 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 3 candidates proposed, 3 skipped (queue capped at 25).
+Candidates:
+- Undersea Cable Geopolitics -- Connectivity, Chokepoints, Sabotage, and Strategic Resilience (10.0): gap=9.9, compounding=10.0, timeliness=10.0, balance=10.0
+- Valuing Intangible-Asset-Intensive Businesses -- R&D, Software, Brands, Data, and Organizational Capital (10.0): gap=9.9, compounding=10.0, timeliness=10.0, balance=10.0
+- Just War Theory and the Ethics of Armed Conflict -- Authority, Necessity, Discrimination, and Responsibility (9.9): gap=9.8, compounding=10.0, timeliness=10.0, balance=10.0
+Domain balance: business-management-strategy, ethics-philosophy, geopolitics, investors, notable-people, and valuation-screening (16 topics each) to the same six domains (16 topics each).
+
+## [ENT-884] | 2026-09-30 22:08 UTC | Librarian | library | ref: library/industries-sectors/defense-industry-economics.md | see: 20260930T220320Z
+Wrote topic Defense Industry Economics -- Procurement Cycles, Program Risk, and Concentrated Buyers to industries-sectors. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.8, authority=9.8).
+Similarity overlap: 20%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+

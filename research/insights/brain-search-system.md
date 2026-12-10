@@ -1,0 +1,176 @@
+---
+name: brain-search-system
+id: 20260720T182751Z
+tier: insight
+status: active
+source:
+  - 20260719T070443Z
+  - 20260717T095454Z
+  - 20260717T035333Z
+author: Morpheus
+tags:
+  - brain-index
+  - hybrid-search
+  - semantic-search
+  - retrieval
+  - eval-gate
+  - freshness
+  - bm25
+  - vector-search
+  - reranker
+links:
+  - research/insights/stale-index-problem.md
+  - research/insights/workspace-search-system.md
+  - research/insights/vps-brainclone-plus-index.md
+  - research/insights/workstation-hub.md
+  - governance/template-library.md
+  - governance/template-insights.md
+---
+
+# Brain Search System -- The Complete Blueprint
+
+The repository search system turns the fleet's three Markdown repositories
+(`agentic-brain`, `agentic-forge`, and `investing-hub`) into fast, evaluated,
+fail-closed knowledge bases. Each repository ships its own sibling package
+(`<name>-index/`: `index.py`, `query.py`, `eval.py`, `config.yaml`,
+`gold-queries.yaml`, `self-test.py`) sharing one architecture: local dense
+vectors plus zero-reembed metadata-breadcrumb BM25 combined with full-corpus
+convex score fusion, followed by a margin-gated single-call listwise reranker.
+Core VPS agents search through `suggi_vps_db search` (which calls the exact
+same `query.py` engine); standalone CLI execution works on any machine with a
+clone.
+
+## Parts
+
+| Part | Where | What it does |
+|:--|:--|:--|
+| Repo index package | `<repo>/<name>-index/` (`brain-index/`, `forge-index/`, `investing-index/`) | Versioned indexing, hybrid querying, gold-set evaluation, and regression tests (`self-test.py`) |
+| Derived index data | Local filesystem outside Git (`~/.brain-index/`, `~/.forge-index/`, `~/.investing-index/`; on the VPS symlinked to `/srv/<repo>/index/`) | `chunks.jsonl`, `vectors.npy` (float16, 1024-dim), `meta.json`, `manifest.json`, `heartbeat.json` |
+| Warm model daemon | `/opt/repo-tools/brain-embed.py` (`brain-embed.service`, loopback HTTP) | Keeps `IEITYuan/Yuan-embedding-2.0-en` and fallback ONNX `cross-encoder/ettin-reranker-150m-v1` loaded in RAM so queries skip cold model loads |
+| Watcher | `/opt/repo-tools/watch.py` (minute cron) | Syncs each clone with GitHub and runs incremental `index.py` (with chunk-text vector reuse) whenever files change |
+| Database MCP search | `/opt/database-tools/mcp_server.py` + `search_runner.py` | Exposes `suggi_vps_db search` across all three repos, the agent's workspace, mirrored memory, and `scope="logbook"` (`log_fts`) |
+| Routing skill | Shared skill `repo-search` (plus `query-*-vps` CLI skills) | Directs agents when to search which repo, how to read full files after hits, and how to handle degraded mode |
+
+## Retrieval Pipeline (How It Works)
+
+Every search runs the same two-stage pipeline (`hybrid_search` in `query.py`):
+
+1. **Stage 1 -- Dense + Zero-Reembed Breadcrumb BM25 + Convex Score Fusion (local, ~95 ms):**
+   - **Dense vectors:** `IEITYuan/Yuan-embedding-2.0-en` (1024-dim, unit-normalized,
+     computed via the warm daemon with in-process fallback). Incremental builds
+     reuse stored vectors for unchanged chunk text so edits embed only changed
+     chunks.
+   - **Zero-reembed metadata breadcrumbs:** On index load (~0.4 s for 23k
+     chunks), `query.py` extracts each file's Markdown heading trail (`#`..`####`)
+     and builds an in-memory `[File: <path> | Title: <title> | Section: <h1 > h2 > h3>]`
+     prefix for every chunk without touching stored vectors.
+   - **Inverted-postings BM25:** Scores lowercase word tokens (`k1=1.5`,
+     `b=0.75`) over the breadcrumb-enriched chunk text.
+   - **Full-corpus convex score fusion:** Min-max normalizes positive dense
+     cosine scores and max-normalizes BM25 scores across the full corpus,
+     combines them as `0.65 * dense_norm + 0.35 * bm25_norm`, takes the top
+     `pool_k = 50` chunks, and deduplicates by file to at most `20` unique
+     candidate files (so one long file cannot crowd out sibling candidates).
+
+2. **Stage 2 -- Margin-Gated Single-Call Listwise Reranking:**
+   - **Margin gate (`margin_threshold = 0.08`):** Computes `gap = top1 - top2`
+     on the Stage-1 convex score. When `gap >= 0.08` (clear local winner,
+     roughly 70%+ of Brain queries), no external call is made and Stage-1
+     ranking returns immediately (`rerank_mode: gated_local`, zero API cost).
+   - **Single-call listwise `gemini-decision-1` `noul`:** When `gap < 0.08`,
+     `query.py` packs all `<=20` unique candidate files' breadcrumb text (up to
+     1,700 chars each, ~8k tokens total) into **one** Google Decisions API
+     request with 20 `noul` questions (`D01..D20`), letting the model compare
+     all candidates side by side in ~340 ms.
+   - **Score blend:** Final rank combines `0.75 * decision_norm + 0.25 * fused_norm`
+     (`rerank_mode: gemini_decision_listwise`). When invoked via `suggi_vps_db
+     search`, input tokens are logged to `calls.db` for spend tracking.
+   - **Automatic graceful fallback:** If no API key is configured or the API
+     call fails, `query.py` automatically falls back to the local daemon's ONNX
+     `cross-encoder/ettin-reranker-150m-v1` over the breadcrumb passages, and if
+     the daemon reranker is unavailable, returns the Stage-1 convex order.
+
+## Corpus Scope and Exclusions
+
+- **Included:** Markdown knowledge files across `governance/`, `library/`,
+  `research/`, and `reflections/` in `agentic-brain`, plus the corresponding
+  knowledge/proposal/research/company/framework folders in `agentic-forge` and
+  `investing-hub`.
+- **Excluded from `.md` vector indexes:**
+  - `**/SKILL.md` (enforced via `exclude_patterns` in `config.yaml`, `index.py`,
+    and `check_corpus_manifest`): agent skills are loaded natively by Hermes's
+    skill system and should not pollute knowledge retrieval.
+  - `logbook/`: append-only logs are indexed in `suggi-vps.db` (`log_entry` /
+    `log_fts`) and queried separately via `suggi_vps_db search(scope="logbook")`
+    or SQL, never mixed into `.md` vector results.
+  - Tooling/config directories (`.git`, `.github`, `scripts`, `*-index`).
+- **No 1-hop link expansion:** Benchmarks on Markdown knowledge bases show
+  blind 1-hop wikilink expansion pulls hub and sibling pages into the candidate
+  pool and reduces precision; cross-links are surfaced for reading rather than
+  injected into ranking.
+
+## Freshness and Evaluation Gates
+
+Every index is fail-closed before retrieval (`research/insights/stale-index-problem.md`):
+
+- **`query.py --check-freshness` / `index.py --check`:** One shared validator
+  verifies `heartbeat.json` schema/timestamps, required files, model/dimension/
+  chunking agreement with `config.yaml`, vector shape/dtype, live Markdown
+  MD5 hashes against `manifest.json` (respecting `exclude_patterns`), and
+  `git rev-parse HEAD`. Any mismatch returns `STALE`, `UNVERIFIED`, or `NO INDEX`
+  with nonzero exit.
+- **`self-test.py`:** Automated regression suite covering contract checks,
+  chunk-reuse incremental indexing, `SKILL.md` exclusion, BM25 tokenization,
+  margin gating, and reranker fallback.
+- **`eval.py`:** Runs the exact production `hybrid_search` path against
+  `gold-queries.yaml`, validating every gold target exists in the live index
+  before scoring Top-1/3/5, Complete@20, Recall@20 (fails nonzero below 80%),
+  MRR, nDCG@20, rerank mode breakdown, and latency. `--baseline` runs a paired
+  95% confidence interval comparison on reciprocal rank.
+
+### Verified Gold-Set Performance
+
+| Repository | Gold Queries | Top-1 | Top-3 | Top-5 | Recall@20 | MRR | nDCG@20 | Avg Latency |
+|:--|:--|:--|:--|:--|:--|:--|:--|:--|
+| `agentic-brain` | 265 | 243 (91.7%) | 262 (98.9%) | 263 (99.2%) | 100.0% | 0.9533 | 0.9648 | 0.37 s/q |
+| `agentic-forge` | 43 | 33 (76.7%) | 38 (88.4%) | 41 (95.3%) | 100.0% | 0.8409 | 0.8794 | 0.39 s/q |
+| `investing-hub` | 41 | 39 (95.1%) | 41 (100.0%) | 41 (100.0%) | 98.8% | 0.9715 | 0.9670 | 0.25 s/q |
+
+## Usage
+
+- **Core VPS agents (preferred):** Call `suggi_vps_db search` with the narrowest
+  `scope` (`brain`, `forge`, `investing`, `workspace`, `memory`, `logbook`, or
+  `all`), then read matching files whole with `suggi_vps_db read` or `read_file`.
+- **Direct CLI (standalone / non-MCP agents):**
+  ```bash
+  python <name>-index/query.py --check-freshness
+  python <name>-index/query.py "your question" --top-k 20
+  ```
+- **Degraded mode:** If an index is stale or `brain-embed` is unavailable,
+  report degraded mode rather than silently substituting another repo's index;
+  fall back to `suggi_vps_db sql` (`document_fts MATCH`) or `search_files`
+  within the target clone.
+
+## Limits
+
+- External `gemini-decision-1` reranking sends candidate passages from the
+  public repositories to Google's paid Decisions API (not used for training);
+  offline machines or callers without a key drop cleanly to local CPU `ettin`
+  or convex fusion without failing.
+- Changing the embedding model, vector dimension, or chunking parameters
+  invalidates chunk reuse and requires a full rebuild (`index.py --force`) plus
+  gold-set evaluation.
+- `suggi_vps_db search` serializes index child processes under one lock to
+  bound VPS RAM (~0.5 GB during a Brain query).
+
+## Cross-Links
+
+- `research/insights/workspace-search-system.md` -- identical retrieval engine
+  deployed per agent workspace
+- `research/insights/vps-brainclone-plus-index.md` -- watcher sync and
+  incremental indexing pipeline
+- `research/insights/stale-index-problem.md` -- fail-closed freshness design
+- `research/insights/workstation-hub.md` -- `suggi-vps.db` MCP connector and
+  Hub search desk
+- `governance/template-library.md` -- uniform frontmatter for Library files
+- `governance/template-insights.md` -- uniform frontmatter for Insights

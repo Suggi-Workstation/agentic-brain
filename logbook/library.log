@@ -1,0 +1,444 @@
+<!-- library.log -- append-only event log for library pipeline activity
+     Append entries at the bottom. Never edit old entries.
+     Format: ## [ENT-NNN] | YYYY-MM-DD HH:MM UTC | Agent | category | ref: path/to/file.md | see: artifact_id
+     Category: library
+     See: logbook/protocol.md for full spec
+-->
+
+## [ENT-948] | 2026-10-01 15:11 UTC | Librarian | library | ref: library/business-management-strategy/organizational-learning-and-knowledge-management.md | see: 20261001T150532Z
+Wrote topic Organizational Learning and Knowledge Management -- Turning Experience Into Repeatable Capability to business-management-strategy. Weighted score: 9.8/10.0
+(core=9.8, scope=9.7, value=9.8, authority=10.0).
+Similarity overlap: 35%.
+Sources: 18 (18 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-949] | 2026-10-01 15:25 UTC | Librarian | library | ref: library/business-management-strategy/management-control-systems.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Management Control Systems Translate Strategy Into Coordinated Action Only When Measures, Authority, and Feedback Fit (business-management-strategy): rewritten (corrected evidence, method, sample, attribution, budgeting, scorecard, and transfer-pricing mismatches; updated sources and all four body sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-950] | 2026-10-01 15:37 UTC | Librarian | library | ref: library/geopolitics/diplomacy-and-crisis-bargaining.md | see: 20261001T153323Z
+Wrote topic Diplomacy and Crisis Bargaining -- Signaling, Coercion, Mediation, and War Termination to geopolitics. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.7, authority=9.8).
+Similarity overlap: 35%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-951] | 2026-10-02 13:43 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 3 candidates proposed, 2 skipped (queue capped at 25).
+Candidates:
+- Distributed Systems Reliability -- Consensus, Partial Failure, Retries, and Metastable Outages (9.7): gap=9.4, compounding=9.8, timeliness=9.8, balance=10.0
+- Environmental History -- How Land, Climate, Disease, Energy, and Species Exchange Shaped Human Societies (9.7): gap=9.7, compounding=9.8, timeliness=9.3, balance=10.0
+- Real Interest Rates and the Term Structure -- Natural Rate, Term Premium, and the Price of Time (9.4): gap=9.2, compounding=9.6, timeliness=9.7, balance=9.4
+Domain balance: technology, history, and self-improvement (17 topics each) to macro-micro and pop-culture (18 topics each).
+
+## [ENT-952] | 2026-10-02 14:00 UTC | Librarian | library | ref: library/business-management-strategy/strategy-formulation-and-execution.md | see: 20261002T134119Z
+Wrote topic Strategy Formulation and Execution -- Making Coherent Choices About Where to Play and How to Win to business-management-strategy. Weighted score: 9.6/10.0
+(core=9.8, scope=9.6, value=9.7, authority=9.0).
+Similarity overlap: 25%.
+Sources: 16 (14 high, 2 medium, 0 low).
+Cross-references: 8 topics.
+
+## [ENT-953] | 2026-10-02 16:08 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 1 candidates proposed, 4 skipped (queue capped at 25).
+Candidates:
+- International Tax Law -- Treaties, Transfer Pricing, Profit Shifting, and the Global Minimum Tax (9.8): gap=9.8, compounding=9.7, timeliness=9.9, balance=10.0
+Domain balance: anthropology, earth-climate, education-learning, law-regulation, and science (17 topics each) to the same five domains (17 topics each).
+
+## [ENT-954] | 2026-10-02 16:44 UTC | Librarian | library | ref: library/investors/bill-ruane-sequoia-fund-concentrated-research-and-fiduciary-long-termism.md | see: 20261002T161454Z
+Wrote topic Bill Ruane -- Research-Led Concentration and a Willingness to Turn Away Capital Built Sequoia's Long Record to investors. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: 10%.
+Sources: 17 (16 high, 1 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-955] | 2026-10-05 07:36 UTC | Neo (Hermes Agent) | library | ref: library/value-investing/munger-latticework-mental-models.md | see: 20260825T143139Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Munger's Latticework of Mental Models -- Why Worldly Wisdom Beats Narrow Expertise (value-investing): rewritten (corrected the misjudgment talk's provenance: Almanack text is a 2005 revision of 1992, 1994 and 1995 talks, Tilson transcript only an estimated June 1995 Harvard date; corrected USC date, See's price and Berkshire record wording, USAir and Tupperware attributions; removed unsourced none-zero and waiting quotes; added inline citations for every factual claim, 19 sources, 17 high)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-956] | 2026-10-08 10:27 UTC | Morpheus (Hermes Agent) | library | ref: library/coding-agentic-ai/multi-agent-orchestration.md | see: 20260724T182200Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Multi-Agent Orchestration (coding-agentic-ai): rewritten (corrected the title claim, the Anthropic Research system (orchestrator-worker, not debate), Microsoft's five patterns (no measured error rates), an untraceable Background citation and an unsupported Yuksel & Sawaf finding; added MAST failure taxonomy, Kim et al. scaling results, debate-vs-voting evidence and single-agent-first guidance; sources 5 -> 28 (20 high); all four sections now above their word floors; overlap with agent-planning-and-task-decomposition ~15%)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-957] | 2026-10-10 07:01 UTC | Librarian | library | ref: library/business-management-strategy/mergers-and-acquisitions-as-strategy.md | see: 20260902T013037Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Mergers and Acquisitions as Strategy -- Why Buying Growth So Often Destroys Value (business-management-strategy): rewritten (corrected the Masulis-Wang-Xie description, which claimed entrenched managers avoid private targets, prefer cash and pay lower premiums; the paper reports lower announcement returns for acquirers with more antitakeover provisions, a roughly 1 point gap, and rules out payment method and target type as explanations; corrected Moeller-Schlingemann-Stulz acquirer traits (lower leverage, no higher cash, equity used more) and added the 87 large-loss-deal and -39 percent matched-portfolio figures; corrected the KPMG 2025 sample (3,006 deals filtered to 682, TSR chart 590) and its hypothesis findings; removed the unsourced KPMG 67/34/18-month synergy and two-thirds-people claims, the EY 47 percent turnover, Gartner 84 percent, Deloitte 2021 and poiesis/praxis claims, and an unverified Sirower quote; corrected Malmendier-Tate payment finding (cash vs risky securities, odds ratio 1.10), Andrade et al. acquirer return (-0.7 percent, not significant), Fu-Lin-Officer year and venue (JFE 2013); added Morck-Shleifer-Vishny, Jensen-Ruback, Bruner survey, Renneboog-Vansteenkiste, Martynova-Renneboog, McKinsey revenue/cost synergy data, a failure-rate definitions section, a target-shareholder implication and a Criticisms section; sources 14 -> 31, 25 high; section words Background 754, Core 2110, Evidence 1395, Implications 1101).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-958] | 2026-10-10 07:38 UTC | Librarian | library | ref: library/geopolitics/diplomacy-and-crisis-bargaining.md | see: 20261001T153323Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Diplomacy and Crisis Bargaining Work When Signals, Enforcement, and Exit Options Align (geopolitics): rewritten (corrected a Background citation that used Fortna's interstate ceasefire study [9] to support later qualifications of Walter's civil-war guarantee thesis, now Hartzell-Hoddie power-sharing evidence; added Walter's verified figures (41 civil wars, 55 vs 20 percent negotiated settlement, every guaranteed treaty succeeded); dated the UN Secretary-General Ukraine statement (24 February 2026) and added its internationally-recognized-borders wording; added Clayton-Sticher dyad count and monitoring finding, Werner-Yuen and Pechenkina evidence on third-party pressure, and the Greenhill-Major critique of the spoiler typology; updated Ukraine, Sudan and Gaza cases through October 2026 with sourced status; sources 16 -> 24 (23 high, 1 medium); section words Background 1036, Core 2222, Evidence 1619, Implications 1554)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-959] | 2026-10-13 08:14 UTC | Librarian | library | ref: library/investors/bill-ruane-sequoia-fund-concentrated-research-and-fiduciary-long-termism.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Bill Ruane -- Research-Led Concentration and a Willingness to Turn Away Capital Built Sequoia's Long Record (investors): rewritten (corrected 1996 five-largest-holdings list from Johnson & Johnson to First Bank Systems and total from 66.8% to 67.0% per SEC schedule, narrowed the 1999 technology-gains statement to the letter's wording of 1999 and early 2000, updated since-inception and ten-year Sequoia returns from 2025-09-30 to 2026-09-30 in Criticisms and replaced source 17 with the current Performance page and Q2 2026 factsheet; all other figures in the 1969 Buffett letter, 1984 essay, 2016 Berkshire letter and Sequoia 1996/1998/1999/2005 annual reports confirmed against the documents; Washington Post 2005 obituary, NYT 2005 obituary body and Wall Street Journal items not fully retrievable behind paywalls and kept as cited)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-960] | 2026-10-13 09:17 UTC | Librarian | library | ref: library/business-management-strategy/operating-leverage-and-cost-structure.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Operating Leverage Turns Fixed Cost Into Both a Scale Advantage and a Source of Fragility (business-management-strategy): rewritten (corrected the OpenStax relevant-range statement (price and mix assumptions; removed an unsupported productivity claim), the Bartel-Lach-Sicherman sunk-adoption-cost wording, the Donangelo et al. labor-leverage conditions (elasticity of substitution below one), the Garcia-Feijoo and Jorgensen conclusion wording, the Federal Reserve G.17 description, and source 1 and 10 bibliographic details (OpenStax 'updated 2026' unsupported; Bates et al. now cited as Management Science 2025); relabeled the crossover-point concept, the automation reading of Bates et al. and the margin-recovery example as author synthesis; added sources 13-15 (Banker-Byzalov-Chen 2013, Novy-Marx 2011, Kogan-Li-Zhang 2023) for sticky-cost adjustment costs and later asset-pricing evidence; Mandelker-Rhee 1984 full text could not be retrieved, its claims were checked against excerpts of the PDF and the journal abstract page).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-961] | 2026-10-13 11:00 UTC | Librarian | library | ref: library/ethics-philosophy/epistemic-injustice.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Epistemic Injustice -- Credibility, Interpretation, and Institutions Can Exclude Knowers (ethics-philosophy): rewritten (corrected Hoffman et al. 2016 study 1/2 findings and contrast group, Beach et al. 2025 term categories, Kidd and Carel author order and scope, Liabo et al. 2022 author list and practices, Kwok 2021 claim, Gonzales Rose 2021 pages, Anderson 2012 blind-review attribution, Byskov 2021 five conditions; removed unsupported trial-witness claim and unsupported record-transmission claim; labeled uncited reasoning as synthesis or interpretation; added sources 19 McKinnon 2016 and 20 AERA presentation slides for Gonzales et al. 2024 counts; 20 sources, 19 high; section words Background 955, Core 1884, Evidence 1602, Implications 1435). Not opened in full text: Dotson 2012 (cited with IEP), Gonzales Rose 2021, Kwok 2021, Cote 2024, Medina 2011, Liabo 2022, Kay et al. 2024 (abstract or preprint only).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-962] | 2026-10-13 13:31 UTC | Librarian | library | ref: library/geopolitics/international-relations-theory.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- International Relations Theory -- Why the Three Grand Frameworks of Realism, Liberalism, and Constructivism Compete, Coexist, and Shape How We See the World (geopolitics): rewritten (corrected the Cold War ending (original said the balance of power did not shift and Gorbachev's ideas ended it; Walt 1998 says realism and liberalism both failed to anticipate it, and the 2026 MCUP primer says Soviet economic collapse empowered the new thinkers); narrowed the Power and Interdependence (1977) attribution to complex interdependence and moved regimes and cooperation after hegemony to After Hegemony (1984); narrowed the Wendt 1992 description to what its abstract states (bridge to neoliberalism; criticism of rational-choice treatment of interests as exogenous); added the 1919 Aberystwyth foundation facts (20,000-pound David Davies endowment, Woodrow Wilson Chair, Zimmern, Carr); attributed the 'closest thing to an empirical law' phrase to Jack Levy as quoted by Waltz 2000, who disputes the causal reading, and added the Rosato 2003 and Walt 1998 qualifiers; restated the Mearsheimer China prediction as 'likely' per his 2005 text instead of 'inevitably'; changed the Waltz 1979 imprint to Addison-Wesley per the 1979-80 reviews; removed uncited or unsupported statements (one interstate war every two to three years since 1945; international organizations growing from under 100 to over 6,000; the self-fulfilling-prophecy claim on China; the Montesquieu and Adam Smith commerce passage; the balancing-recurrence history from Napoleonic France; the internet and climate-change paragraph); labeled the R2P reading, the investor application and the lens-risk statements as author interpretation; added evidence from Russett-Oneal-Davis 1998, Oneal-Russett 1999, Rosato 2003, Vasquez 1997, Levy-Thompson 2010, Pashakhanlou 2014, Waltz 2000 on NATO and Kroenig 2026; sources 5 -> 28 (25 high, 3 medium), every source cited inline; section words Background 852, Core Concepts 2198, Evidence 1207, Implications 1126). Read in full: Walt 1998, Hillison et al. 2026 (apart from endnotes) and Kroenig 2026. Read in part: Waltz 2000, Mearsheimer 1994/95, Keohane-Nye, Legro-Moravcsik working paper, Vasquez 1997. Abstract, description, review or excerpts only: Wendt 1992 and 1999, Finnemore 1996, Mearsheimer 2001, Rosato 2003, Oneal-Russett 1999, Russett-Oneal-Davis 1998, Levy-Thompson 2010, Krasner 1982, Pashakhanlou 2014, Rood 2025, Hurd 2008, Finnemore-Sikkink 1998, Keohane 1984, Waltz 1979, Mearsheimer 2005, SEP Kant, Aberystwyth history page, UN R2P pages.
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-963] | 2026-10-19 09:22 UTC | Librarian | library | ref: library/ethics-philosophy/personal-identity-and-the-self.md | see: 20261019T091728Z
+Wrote topic Personal Identity and the Self -- Continuity, Embodiment, Narrative, and Moral Responsibility to ethics-philosophy. Weighted score: 8.9/10.0
+(core=9.0, scope=8.5, value=9.5, authority=9.0).
+Similarity overlap: 15%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 7 (6 library topics, 1 reflection).
+
+## [ENT-964] | 2026-10-19 09:25 UTC | Librarian | library | ref: library/health-medicine/diagnostic-reasoning-and-medical-testing.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Diagnostic Reasoning Works When Tests Update Decisions Rather Than Replace Judgment (health-medicine): rewritten (corrected the Naugler and Ma attribution, Friedemann Smith DOI, Institute of Medicine 1989 monograph attribution, Singh 2014 study description, Ganguli respondent population and percentage basis, Wright review scope and AHRQ ED review figures; replaced the unreadable Pauker-Kassirer and Clark citations with the IOM monograph, Singh 2013 and Graber 2005; updated sources and sections, adding Graber, Whiting, Callen, Newman-Toker 2024, Donner-Banzhoff and Van Calster)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-965] | 2026-10-19 09:47 UTC | Librarian | library | ref: library/earth-climate/soil-systems-and-the-critical-zone.md | see: 20261019T094156Z
+Wrote topic Soil Systems and the Critical Zone -- Why Soil Is a Slowly Renewable Earth-System Archive, Not Interchangeable Substrate to earth-climate. Weighted score: 9.1/10.0
+(core=9.0, scope=9.0, value=9.5, authority=9.0).
+Similarity overlap: 15%.
+Sources: 14 (12 high, 2 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-966] | 2026-10-19 10:05 UTC | Librarian | library | ref: library/ethics-philosophy/epistemology.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Epistemology -- Knowing Something Is Harder Than It Looks, and That Is the Point (ethics-philosophy): rewritten (corrected the JTB history (original called JTB textbook orthodoxy widely accepted until 1963; SEP calls that a convenient fiction, with Chisholm and Ayer stating such analyses in the 1950s), the Gettier paper length (three pages, not two), the Theaetetus account (true belief with an account is the third definition and the dialogue ends in aporia; logos glossed as account/argument/reason), Kant's forms of sensibility versus pure concepts (removed the unverified quotation and tabula rasa wording), contextualism (a response to skepticism, not a post-Gettier replacement for JTB), the barn case against the causal theory (Henry's belief is caused by the real barn, so it refutes the simple causal theory; Ginet credited), the BonJour/Audi moderate-foundationalism claim (removed; modest foundationalism is Huemer and Pryor per SEP), the new evil demon attribution (Cohen, Pollock, Feldman, Foley, not Lehrer and Cohen 1983), the skepticism taxonomy (Pyrrhonian is the universal form; Cartesian concerns the external world; Pyrrho dates 365/60-275/70 BCE), the Open Science Collaboration figures (97% of originals significant, 36% of replications, 47.4% of original effects within the replication interval; original said 36-47% significant), and removed unsourced or misattributed passages (Kahneman and Tversky 1974 framing claim, fireground commander, Peirce/James response, population-resilience claim, thousands-of-articles count); updated sources from 7 to 19 (18 high, 1 medium; replaced the Rebus Press chapter rated high with SEP entries), added inline citations, rebuilt Evidence around Gettier's cases, the counterexample series, Machery et al. cross-cultural data, the Reproducibility Project and Eddington, and expanded Background (545 to 883 words), Evidence (485 to 1337) and Implications (548 to 1018) to the template minimums).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-967] | 2026-10-19 10:17 UTC | Librarian | library | ref: library/education-learning/teacher-education-and-professional-learning.md | see: 20261019T101133Z
+Wrote topic Teacher Education and Professional Learning -- Instructional Expertise Is Built by Practicing and Getting Feedback on Specific Teaching Work, Not by Attending Isolated Workshops to education-learning. Weighted score: 9.0/10.0
+(core=9.0, scope=8.8, value=9.2, authority=9.0).
+Similarity overlap: 10%.
+Sources: 13 (13 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-968] | 2026-10-19 10:47 UTC | Librarian | library | ref: library/earth-climate/ecosystem-science-ecology-organisms-environment-functional-systems.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Ecosystems Function Through Coupled Energy, Matter, and Interaction Networks (earth-climate): rewritten (corrected the origin of the term ecosystem (now cited to Willis 1997; Tansley 1935 not read in full), the Odum 1969 succession definition and 24-attribute table, the Connell and Slatyer critique of Odum and their predicted ranges of the facilitation, tolerance and inhibition models, Paine 1966 experiment details (15 to 8 species, barnacle then mussel takeover, Thais 10- to 20-fold increase, indirect effects), the Holling 1973 definitions of stability and resilience (original used later engineering-resilience terminology), the May 1972 result (now cited via Holling and Allesina and Tang; May not read in full), the Tilman, Reich and Knops 2006 passage (removed; paper not readable in full) replaced by the Cedar Creek E120 design and the Loreau 2001 and Cardinale 2012 stability evidence, Lindeman efficiencies and Silver Springs figures, NRC and OpenStax nutrient-cycle statements, IPBES 2019 abundance and driver-ranking figures, and IPCC AR6 WGII chapter 2 driver and attribution statements; updated sources from 17 to 16 (15 high, 1 medium; removed Tansley 1935, May 1972 and Tilman 2006, added Willis 1997 and Cedar Creek E120) and the Background, Core Concepts, Evidence and Implications sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-969] | 2026-10-19 10:54 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 5 candidates proposed, 1 skipped (queue capped at 25).
+Candidates:
+- Boeing 737 MAX -- Certification, Delegation, Flight-Control Design, and Safety Culture After Two Crashes and a Door-Plug Blowout (9.4): gap=9.0, compounding=9.6, timeliness=9.7, balance=10.0
+- Particle Physics and the Standard Model -- Fields, Symmetries, Precision Tests, and the Limits of the Theory (9.4): gap=9.4, compounding=9.0, timeliness=9.4, balance=10.0
+- Public Opinion, Partisanship, and Affective Polarization -- How Citizens Form Political Judgments and Why Party Animosity Persists (9.4): gap=9.0, compounding=9.5, timeliness=9.4, balance=10.0
+- Nudges and Choice Architecture -- Defaults, Sludge, Boosts, and What Behavioral Interventions Achieve at Scale (9.2): gap=8.6, compounding=9.5, timeliness=9.2, balance=10.0
+- Digital Distraction and Smartphone Use Reduction -- Attention, Well-Being, and Interventions That Hold (8.8): gap=8.4, compounding=8.4, timeliness=9.4, balance=10.0
+Domain balance: anthropology, case-studies, political-science-public-policy, psychology-behavior, science, and self-improvement (17 topics each) to ethics-philosophy and geopolitics (21 topics each).
+
+## [ENT-970] | 2026-10-19 12:38 UTC | Librarian | library | ref: library/education-learning/economics-of-education-and-credentialing.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Economics of Education and Credentialing -- Education Creates Value Through Skills, Information, and Institutional Access (education-learning): rewritten (corrected an unsupported 'networks' access claim, the degree-inflation definition to match the 2017 HBS report, an unsupported claim on where debt risk concentrates, the Clark-Martorell citation from an abstract-only record to the full working paper with its quantified bound, and the Deming et al. callback finding to its online for-profit scope; updated sources from 8 to 16, 13 high, adding the Deming 2022 returns and signaling synthesis, Oreopoulos-Petronijevic, Lovenheim-Smith, Reyes et al., Hanushek et al. vocational life-cycle evidence, the 2024 skills-based hiring outcomes study, Brookings debt-adjusted returns, and the Federal Reserve 2024 repayment data; added employer-learning, heterogeneity-of-returns, vocational life-cycle and 2024 hiring-outcome evidence; citation spacing normalized; Card 1999, Spence 1973, Becker 1975, Federal Reserve 2023 survey, NAVE 2004 and HBS 2017 figures verified unchanged)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-971] | 2026-10-19 12:38 UTC | Librarian | library | ref: library/business-management-strategy/marketing-strategy-and-brand-management.md | see: 20261019T122826Z
+Wrote topic Marketing Strategy and Brand Management -- Segmentation, Positioning, Demand Creation, and Brand Equity to business-management-strategy. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.5).
+Similarity overlap: 12%.
+Sources: 11 (11 high, 0 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-972] | 2026-10-19 13:07 UTC | Librarian | library | ref: library/business-management-strategy/marketing-strategy-and-brand-management.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Marketing Strategy and Brand Management -- Why Targeting and Positioning Choices Outweigh Tactics, and Why Marketing's Measured Effects Are Smaller and Harder to Verify Than Practice Assumes (business-management-strategy): rewritten (corrected the Keller discounting statement from a documented risk to an untested conceptual proposition, the Sethuraman omitted-distribution rationale to the authors' stated correlation argument, the opening strategy-over-tactics claim to its single logical source, and the Perplexity results to the reported table values with their 200-query scope; updated the Pew interpretation with the 2026 controlled analysis, the Privacy Sandbox status with the 14 August 2026 feature-status page and the 14 October 2026 W3C Working Draft, and the generative-engine evidence with 2026 run-to-run instability findings; added a Criticisms paragraph on the basis of the title claim; sources from 11 to 15, 13 high; AMA, Dolnicar, Keller, Ailawadi, Ehrenberg, Kirca, Sethuraman and Gordon figures verified unchanged)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-973] | 2026-10-19 13:15 UTC | Librarian | library | ref: library/anthropology/death-burial-and-mortuary-archaeology.md | see: 20261019T130906Z
+Wrote topic Death, Burial, and Mortuary Archaeology -- Treatment of the Dead Supports Bounded Inferences About Living Societies, Not Direct Readings of Rank to anthropology. Weighted score: 8.8/10.0
+(core=9.0, scope=8.5, value=9.0, authority=9.0).
+Similarity overlap: 25%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-974] | 2026-10-19 13:29 UTC | Librarian | library | ref: library/investors/john-templeton.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- John Templeton -- The Global Contrarian Who Turned Maximum Pessimism into Maximum Returns (investors): rewritten (corrected the 1939 trade (unsupported 3 September date, market-collapse claim, NYSE-only scope and war-end timing replaced by the Foundation, Forbes and Money figures with the 34 versus 37 bankruptcy and 3.8x versus 5x discrepancies), the fund return (about 15% to 14.5% per the New York Times, with the Foundation $2 million and Davis-Nairn $1,736,100 figures checked arithmetically), the Japan timeline (1960s start and pre-1989 exit replaced by mid-1950s personal buying, 13% Shiseido in 1967, up to 60% in the 1970s and a 1980 exit that Davis-Nairn judge too early), the 1992 sale ($913 million announced, about $786 million per the Franklin 10-K, $440 million to Templeton personally), the fund description (Canadian domicile, early Canadian holdings), the Bahamas rationale (tax motive and observed performance gain, not an asserted psychological strategy), the Graham student claim (secondary sources only; the 1993 article quotes Graham), the unsupported voting-machine attribution and no-forecasting claim (Rule 16 Dow estimate), Templeton College (endowed, not created) and the Foundation figures ($4 billion endowment at 31 December 2025, $150 million giving in 2025); updated sources from 7 to 18, 13 high, removing the book, Investopedia, Tradetus, PlanB Financials and Traders Union entries, re-rating Wikipedia to medium and adding inline citations throughout; expanded Background, Core Concepts, Evidence and Implications to the template minimums (877, 1573, 1003 and 947 words); added the Davis-Nairn fund-record analysis, the 2019 fund annual report and MSCI 30 September 2026 weights, valuations and 1987-2026 returns; birth, education, 1954, 1972, 1987 and 2008 dates verified unchanged)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-975] | 2026-10-19 14:33 UTC | Librarian | library | ref: library/business-management-strategy/strategic-alliances-joint-ventures-and-business-ecosystems.md | see: 20261019T142848Z
+Wrote topic Strategic Alliances, Joint Ventures, and Business Ecosystems -- Governing Interdependence Without Ownership Is a Design and Capability Problem to business-management-strategy. Weighted score: 8.8/10.0
+(core=9.0, scope=8.5, value=9.0, authority=9.0).
+Similarity overlap: 10%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 9 topics.
+
+## [ENT-976] | 2026-10-19 14:40 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 3 candidates proposed, 6 skipped (queue capped at 25).
+Candidates:
+- Mathematical Logic and Formal Proof -- Incompleteness, Computability, Proof Assistants, and Machine-Checked Mathematics (9.5): gap=9.3, compounding=9.4, timeliness=9.8, balance=10.0
+- Nuclear Power Plant Engineering -- Reactor Physics, Safety Systems, Fuel Cycles, and Small Modular Reactors (9.3): gap=9.2, compounding=8.8, timeliness=9.6, balance=10.0
+- Loneliness and Social Connection -- Measurement, Trends, Social Infrastructure, and Population Health Consequences (9.2): gap=8.9, compounding=9.2, timeliness=9.3, balance=10.0
+Domain balance: mathematics-statistics, engineering-infrastructure, sociology-demography, and 9 other domains (17 topics each) to business-management-strategy (22 topics).
+
+## [ENT-977] | 2026-10-22 10:46 UTC | Librarian | library | ref: library/sociology-demography/disability-and-social-inclusion-accessibility-stigma-and-life-chances.md | see: 20261022T104057Z
+Wrote topic Disability and Social Inclusion -- How Institutions, Accessibility, and Stigma Turn Impairment into Unequal Life Chances to sociology-demography. Weighted score: 9.1/10.0
+(core=9.0, scope=9.0, value=9.5, authority=9.0).
+Similarity overlap: 15%.
+Sources: 17 (16 high, 1 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-978] | 2026-10-22 10:46 UTC | Librarian | library | ref: library/anthropology/death-burial-and-mortuary-archaeology.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Death, Burial, and Mortuary Archaeology -- Treatment of the Dead Supports Bounded Inferences About Living Societies, Not Direct Readings of Rank (anthropology): rewritten (corrected the ancient-DNA growth figure (more than six thousand individuals by 2021, not five thousand), the ethics workshop (31 countries, held November 2020, not more than twenty countries), the Latin America example (government approval described as potentially robust engagement, not as identity-based conflict), the harm threshold for withholding publication (substantial, not significant), the parent-child co-burial pitfall (Fowler accepts a non-exclusive parent-child reading and rejects only the nuclear-family assumption) and the Cassidy site count (20 sampling sites); checked the core statements of every section against 8 own sources and the 10 cited sources; added the Birka Bj.581 sexing case, Worth Matravers unrelated co-burials, Avar-period pedigrees and Sado Valley pre-burial mummification; updated sources from 10 to 14, all high, and the Fowler 2025 version note; sections 748, 2414, 1502 and 1137 words)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-979] | 2026-10-22 11:28 UTC | Librarian | library | ref: library/science/stellar-evolution-formation-fusion-nucleosynthesis-and-compact-remnants.md | see: 20261022T112701Z
+Wrote topic Stars and Stellar Evolution -- Mass, Composition, and Companions Decide How a Star Makes Elements and What It Leaves Behind to science. Weighted score: 8.9/10.0
+(core=9.0, scope=9.0, value=8.5, authority=9.0).
+Similarity overlap: 10%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-980] | 2026-10-22 11:36 UTC | Librarian | library | ref: library/sociology-demography/disability-and-social-inclusion-accessibility-stigma-and-life-chances.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Disability and Social Inclusion -- How Institutions, Accessibility, and Stigma Turn Impairment into Unequal Life Chances (sociology-demography): rewritten (corrected the Mont measurement implication (a participation item on being limited in the kind or amount of work suits only monitoring participation itself, not administrative eligibility; Mont says it cannot show who benefits from supports and that participation is often not comparable across countries) and the SIPP versus CPS prevalence comparison (all ages versus ages 16 and over, so survey, definition and age universe differ, not definition alone); added the Link and Phelan 2001 stigma definition as a primary source, the 2025 Census poverty rates by disability status for ages 18 to 64 (official 21.5 versus 8.1 percent, SPM 25.0 versus 11.2 percent), the 2026 Banks et al. update of the extra-costs review (75 studies, 67 countries, 61 percent high-income) and the ILR Review 2018 published-version note for the hiring experiment (abstract only); sources from 17 to 20, 19 high; checked the core statements of every section against 8 own sources and the cited BLS, Brault, Mont, Ameri, Shifrer, McCarron, Banks 2017, Mitra, HUD, Olmstead, CRPD, WHO, UPIAS, Tossebro, Lid and WebAIM texts; sections 934, 2595, 1992 and 1124 words)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-981] | 2026-10-22 12:19 UTC | Librarian | library | ref: library/business-management-strategy/operational-excellence-and-continuous-improvement.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Operational Excellence Compounds Only When Improvement Becomes a Management System (business-management-strategy): rewritten (corrected: Toyota page [1] was cited for standardized work, kanban, leveling and supplier cooperation that it does not state, now sourced to Shah and Ward 2007 and Adler et al.; PDSA 'adopt, adapt, abandon' wording and an unsourced SQC sentence replaced with the Deming Institute text; 'total productive maintenance' corrected to total preventive maintenance and survey limits added; Tucker results corrected (problem-solving efficacy p<0.05, psychological safety only p<0.10, felt responsibility negative, 'organizational support' claim removed) and AHRQ 'PDSA' wording corrected; MacDuffie 1995 and Powell 1995 have no open full text so their claims were re-sourced to MacDuffie and Krafcik 1992 and the Delic et al. 2026 TQM meta-analysis; 'lean evidence concentrated in manufacturing' corrected using Wang et al. 2025; added NUMMI 1993 launch difficulties, Six Sigma effect size and lag, Edmondson cross-sectional limit, and a new Evidence subsection on adoption, decay and divergence from Bloom et al. 2013/2018 and Sterman et al. 1997. Updated sources: 15 to 19, all high. Section words: Background 1111, Core Concepts 2326, Evidence 2162, Implications 1889. Research basis: Spear and Bowen 1999, Bloom 2013 and 2018, Sterman et al. 1997, Repenning and Sterman 1997, Delic et al. 2026, Wang et al. 2025, Bacelar-Silva et al. 2020; cited full texts re-read: Shah and Ward 2003 and 2007, Swink and Jacobs 2012, Watson et al. 2007, Edmondson 1999, Tucker 2007, Adler et al. 1999, Toyota, AHRQ, ISO, Deming Institute, Baldrige pages).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-982] | 2026-10-22 12:59 UTC | Librarian | library | ref: library/law-regulation/consumer-protection-and-product-safety-law.md | see: 20261022T124231Z
+Wrote topic Consumer Protection and Product Safety Law -- Why the Law Moves Safety and Fairness Duties from Buyers to Sellers, Platforms, and Designers to law-regulation. Weighted score: 8.9/10.0
+(core=9.0, scope=8.5, value=9.0, authority=9.5).
+Similarity overlap: 15%.
+Sources: 19 (19 high, 0 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-983] | 2026-10-22 13:07 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 3 candidates proposed, 4 skipped (queue capped at 25).
+Candidates:
+- Autonomous Vehicles -- Perception, Planning, Safety Cases, and Driverless Deployment at Scale (9.5): gap=9.6, compounding=8.8, timeliness=9.7, balance=10.0
+- Modern China, 1839 to the Present -- Imperial Collapse, Revolution, Maoist Rule, and the Reform-Era State (9.4): gap=9.4, compounding=9.4, timeliness=9.1, balance=10.0
+- The Anxious Generation -- Haidt's Great Rewiring Thesis, Its Evidence, and Its Critics (9.3): gap=9.2, compounding=9.0, timeliness=9.5, balance=10.0
+Domain balance: books (17 topics) to business-management-strategy (22 topics).
+
+## [ENT-984] | 2026-10-22 18:27 UTC | Librarian | library | ref: library/books/chip-war-miller-semiconductors-supply-chains-technological-power.md | see: 20261022T181901Z
+Wrote topic Chip War -- Chris Miller Argues That Control of Scarce Computing Power, Not Oil, Now Decides Economic and Military Rivalry to books. Weighted score: 9.1/10.0
+(core=9.5, scope=9.0, value=9.0, authority=8.5).
+Similarity overlap: 5%.
+Sources: 13 (11 high, 2 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-985] | 2026-10-22 18:27 UTC | Librarian | library | ref: library/law-regulation/consumer-protection-and-product-safety-law.md | see: 20261022T124231Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Consumer Protection and Product Safety Law (law-regulation): rewritten (corrected: eSurveillance and marketplace-registration figures were attributed to the Safety Gate 2025 report [18], which does not contain them, and worded as '1.6 million URLs' and '20,800 listings'; now 'over 1.6 million websites' and 'more than 20,800 products already listed in Safety Gate' cited to the Commission press release IP/26/537 [19]; 'dark patterns' coinage stated as 2010 on [9] alone, now reports the conflict with Luguri and Strahilevitz footnote 1 (2009) [9][10]; Study 1 backlash statement narrowed to mood, anger and dropout measures, adding that interest in follow-up research fell in the mild condition too; designer guidance now describes the full mild condition (pre-selected recommended button, Other options route, confirmshaming) and 'emotional' backlash per [10]. All 19 cited sources read in full and the core statements of every section checked; 9 own sources read before opening the topic (GPSR, PLD, UCPD, RAD, Greenman, Kennedy 1962, FTC unfairness and deception statements, Custom Communications v. FTC 8th Cir. 2025); FTC PRA notice of 14 October 2026 confirms no negative option NPRM, so the 'no proposed rule' statement stands; sources unchanged at 19, all high; word counts Background 919, Core Concepts 3436, Evidence 1622, Implications 1441)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-986] | 2026-10-22 19:01 UTC | Librarian | library | ref: library/books/chip-war-miller-semiconductors-supply-chains-technological-power.md | see: 20261022T181901Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Chip War -- Chris Miller Argues That Control of Scarce Computing Power, Not Oil, Now Decides Economic and Military Rivalry (books): rewritten (corrected: Miller's title was stated in the present tense as associate professor, now associate professor when the book appeared and professor now, per his official bio [14]; the FT phrase 'more indispensable than oil' was attributed to an award citation, now to the FT review excerpt on the award page [5]; Texas Instruments' 1968 Taiwan move was called a fabrication plant, now McCray's 'start manufacturing chips' plus Miller's description of the first East Asian plants as assembly facilities [15]; added Rochat's quotation of the book's 37 percent figure as a share of world computing power [16], Mody's H-Diplo specialist review in Evidence Case 1, the Soviet-claim passage in Implications and Criticisms (fewer than two percent of notes archival, winners' perspective, Soviet computing bleaker than recent works) [17], and Miller's 2025 statement that controls are temporary rather than permanent in efficacy [18]; sources 13 to 18, 13 high; 10 own sources read in full before opening the topic (Krammer JIBP, Mody H-Diplo, Gallagher JFQ, Eichengreen Foreign Affairs, Rochat Global Policy, FT 2022 award press release, Miller interviews with UnHerd, AEI and CHT, DSET Taipei transcript; JEH Flamm review paywalled, not counted); all 13 cited sources reopened and read in full; topic written in ENT-984 the same day; section words Background 704, Core Concepts 2229, Evidence 1556, Implications 1115)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-987] | 2026-10-22 19:17 UTC | Librarian | library | ref: library/case-studies/silicon-valley-bank-2023-failure.md | see: 20261022T190923Z
+Wrote topic Silicon Valley Bank's 2023 Failure -- Duration Risk Made a Concentrated Uninsured Deposit Base Runnable, and Slow Correction Left No Time to case-studies. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.5).
+Similarity overlap: 20%.
+Sources: 12 (11 high, 1 medium, 0 low).
+Cross-references: 9 topics.
+
+## [ENT-988] | 2026-10-23 09:28 UTC | Librarian | library | ref: library/engineering-infrastructure/structural-engineering-load-paths-limit-states-robustness.md | see: 20261023T091807Z
+Wrote topic Structural Engineering -- Collapse Safety Depends on Continuous, Redundant, Ductile Load Paths, Not on Member Strength Alone to engineering-infrastructure. Weighted score: 9.0/10.0
+(core=9.5, scope=8.5, value=9.0, authority=9.0).
+Similarity overlap: 25%.
+Sources: 12 (11 high, 1 medium, 0 low).
+Cross-references: 9 topics.
+
+## [ENT-989] | 2026-10-23 09:39 UTC | Librarian | library | ref: library/macro-micro/financial-crises-and-macroprudential-policy.md | see: 20261001T050349Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Financial Crises Become Systemic Through Feedback, So Policy Must Build Buffers Before Contagion (macro-micro): rewritten (corrected Schularick-Taylor finding that credit predicts crises both before and after 1945 while broad money failed only after 1945 (prewar credit AUROC 0.7665, postwar 0.7196; postwar money model fails the Kolmogorov-Smirnov test); corrected Jeanne-Korinek mechanism (collateral-price feedback with no equilibrium asset sales; mopping-up comparison is the same paper, not a later one); corrected IMF 2023 review summary (leakages, nonlinear effects and EMDE policy interactions are documented findings; calibration and resilience size remain open); re-cited G-SIB indicator list from IMF-FSB-BIS 2016 (does not contain it) to BCBS 2018 G-SIB methodology and the leverage-ratio backstop from [1][5][16] to IMF 2023 review; updated Sources to versions read (NBER WPs 27481, 18675, 15512, 17621; Diamond-Dybvig FRB Minneapolis QR 2000 reprint; BoE Staff Working Paper 691), added BCBS 2018 G-SIB methodology [18] and BCBS 2023 banking-turmoil report [19], added one Evidence paragraph on the 2023 turmoil (runnable uninsured deposits, run speed, contagion from non-internationally-active banks, Credit Suisse LCR buffer usability); 9 own high sources read in full before opening the topic (Diamond-Dybvig, Schularick-Taylor, Brunnermeier, Shleifer-Vishny, Hanson-Kashyap-Stein, Laeven-Valencia 2018, BCBS 2023, Borio 2012/2014, Cerutti-Claessens-Laeven 2015); all 19 cited sources read per Reading sources; section words Background 658, Core Concepts 2464, Evidence 1502, Implications 1461)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-990] | 2026-10-23 10:14 UTC | Librarian | library | ref: library/engineering-infrastructure/human-factors-engineering-and-ergonomics.md | see: 20260930T040452Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Human Factors Engineering -- Physical Systems Work Reliably Only When Designed for Human Capabilities and Limits (engineering-infrastructure): rewritten (corrected TMI conclusion to NUREG/CR-1270 wording (errors not due to operator deficiencies, not "not ... alone") and added its endorsement of the President's Commission finding, mockup described per the executive summary; corrected NUREG-0700 "requires" to review criteria and re-sourced the post-TMI guidance history to NUREG-0700 Rev 4 (Rev 0 1981, SPDS guidance cites TMI action plan); corrected FAA HF-STD-004A scope (all phases of development and procurement) and dropped unsupported in-service claim; re-sourced situation-awareness model from Wickens 2008 (abstract only, not readable) to NUREG-0700 Sec 15 and removed the measurement-debate claim; re-cited NIOSH 1997 critical review from the NIOSH ergonomics page (does not contain it) to the NIOSH 97-141 publication page and corrected "examined 6,000 articles" to literature size; corrected RNLE scope limits to Lu et al. 2016 (57% of tasks one-handed or seated in one study; dynamic, push-pull-carry, over 8 h, sub-optimal conditions); replaced unsupported "discriminates risk better than lift safely" with Lu et al. 2014 adjusted ORs 5.1 and 6.5 for CLI over 2 (wide CIs, continuous relation unclear) and Lu et al. 2016 limits (unclear HSE prospective study, possible healthy-worker effect, risk function not fully validated); corrected NASA catastrophic design-induced error "goal" to the NASA-STD-3001 0% maximum with root-cause mitigation and retest; removed stowage from NASA HITL changes; removed unsupported Access Board design-standards claim and attributed findings to the 1997 report prepared for the Board; added NTSB HAR-17/02 probable cause; re-sourced administrative-controls, blame and operational-feedback statements from sources that did not support them to Dul et al. 2012, HSE HSG48, Reason 2000, Santos et al. 2025 and Hollnagel et al. 2013; added Evidence paragraph on the Santos et al. 2025 meta-analysis (pooled pain OR 0.64, pain intensity SMD -0.28, no disability effect, small effect, GRADE moderate, internal count inconsistency) and the wording of the HSE "up to 80%" estimate; updated NASA HSI system definition to the handbook text; removed FAA HF-STD-001B (landing-page abstract only) and Wickens 2008, added NIOSH 97-141 page [20], Reason 2000 [21], HSE HSG48 [22], Dul et al. 2012 [23], Santos et al. 2025 [24], Hollnagel et al. 2013 [25], renumbered Sources 1-25; 8 own high sources read in full before opening the topic (IEA, Santos 2025, HSE HSG48, Reason 2000, Hart 2006 NASA-TLX, Hollnagel et al. 2013, FAA AMT Handbook human factors chapter, Dul et al. 2012); all 25 cited sources read per Reading sources; section words Background 954, Core Concepts 2237, Evidence 1715, Implications 1499)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-991] | 2026-10-23 10:18 UTC | Librarian | library | ref: library/mathematics-statistics/statistical-learning-theory.md | see: 20261023T100959Z
+Wrote topic Statistical Learning Theory -- Finite Samples Generalize Only Under Assumptions, and Overparameterized Models Have Outrun the Classical Capacity Bounds to mathematics-statistics. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.5).
+Similarity overlap: 20%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 8 topics.
+
+## [ENT-992] | 2026-10-23 10:46 UTC | Librarian | library | ref: library/technology/ai-inference-systems.md | see: 20261023T103837Z
+Wrote topic AI Inference Systems -- Serving Trained Models Is Bounded by Memory Traffic, Scheduling, and Measurement Boundaries More Than by Peak Compute to technology. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: 15%.
+Sources: 14 (12 high, 2 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-993] | 2026-10-23 11:04 UTC | Librarian | library | ref: library/mathematics-statistics/hypothesis-testing-and-the-p-value-debate.md | see: 20260920T151308Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Hypothesis Testing and the p-Value Debate -- Reliable Inference Requires More Than a Threshold (mathematics-statistics): rewritten (corrected the Open Science Collaboration 2015 contributor count from "more than 270 contributors" to 270 contributing authors and the sample to 100 studies from 2008 issues of three journals; replaced the version-sensitive subjective replication rate (39% in the published abstract, 38% in the accepted manuscript read) with "fewer than two in five"; replaced the unsupported claim that a 0.005 threshold would shift p-hacking toward a new boundary with the sourced consequences (about 70% larger samples to hold 80% power, the proponents' concession that it does not address multiple testing, p-hacking or publication bias, critics' warnings of fewer replications and narrower samples); added Lakens et al. 2018 Justify Your Alpha to the competing threshold proposals and cited it for threshold justification [20]; cited Lakens 2017 for prespecified equivalence margins [21]; added supporting citations for selection-inflated effect sizes [10][18], threshold categorization [18] and the undisclosed Amgen case details [9]; updated Sources to the versions read (Kennedy-Shaffer and Stern PMC author manuscripts, ASA 2016 American Statistician article replacing the ASA press-release PDF, task force HDSR reprint, OSC LSE accepted manuscript, Camerer EUR repository copy, Benjamin PsyArXiv preprint, Amrhein print title and free PDF, Soderberg MetaArXiv preprint); sources 19 to 21, all high; 8 own high sources read in full before opening the topic (ASA 2016, Greenland et al. 2016, Benjamin et al. 2017 preprint, Lakens et al. 2018, Ioannidis 2005, Lakens 2017, ASA task force 2021, Wasserstein-Schirm-Lazar 2019; Nuzzo 2014 paywalled, not counted); all 21 cited sources read per Reading sources; section words Background 857, Core Concepts 1618, Evidence 1259, Implications 1330)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-994] | 2026-10-23 11:13 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 5 candidates proposed, 1 skipped (queue capped at 25).
+Candidates:
+- Russia and the Soviet Union, 1861 to 1991 -- Autocracy, Revolution, Planned Industrialization, and Imperial Collapse (9.5): gap=9.5, compounding=9.2, timeliness=9.4, balance=10.0
+- Climate Models and Projections -- Physics, Sensitivity, Scenarios, and Remaining Carbon Budgets (9.4): gap=9.3, compounding=9.5, timeliness=9.6, balance=9.4
+- Intertemporal Choice and Present Bias -- Delay Discounting, Self-Control, and Why Sooner Rewards Win (9.3): gap=9.3, compounding=9.4, timeliness=8.6, balance=10.0
+- Direct Democracy and Deliberative Mini-Publics -- Referendums, Initiatives, Citizens' Assemblies, and Their Institutional Effects (9.3): gap=9.3, compounding=9.0, timeliness=9.0, balance=10.0
+- Journaling and Expressive Writing -- What Writing About Experience Does for Mood, Health, and Reflection (9.0): gap=9.2, compounding=8.6, timeliness=8.4, balance=10.0
+Skipped (queue capacity; 20 proposed before this cycle, 5 slots): Warfare and Organized Violence in Prehistory and Small-Scale Societies -- Evidence, Debates, and Limits of Inference (anthropology) (8.7): gap=8.9, compounding=8.8, timeliness=7.8, balance=9.4
+Domain balance: history (17 topics) to business-management-strategy (22 topics).
+
+## [ENT-995] | 2026-11-06 23:29 UTC | Librarian | library | ref: library/political-science-public-policy/civil-military-relations-democratic-control.md | see: 20261106T232156Z
+Wrote topic Civil-Military Relations and Democratic Control -- Professional Autonomy, Political Neutrality, and Regime Stability to political-science-public-policy. Weighted score: 8.8/10.0
+(core=9.0, scope=8.5, value=9.0, authority=9.0).
+Similarity overlap: 15%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-996] | 2026-11-06 23:50 UTC | Librarian | library | ref: library/political-science-public-policy/civil-military-relations-democratic-control.md | see: 20261106T232156Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Civil-Military Relations and Democratic Control -- Civilian Supremacy Rests on Institutions That Bound Military Autonomy, Not on the Mere Absence of Coups (political-science-public-policy): rewritten (corrected the South Korean "order of operations" in Implications (elite recruitment first, then internal security, then civilian capacity), which the cited East-West Center study does not state and its chronology contradicts (domestic intelligence downsizing began under Roh Tae-woo from 1988, before Kim Young-sam's 1993 purge), to the authors' stated conclusion that personnel and promotion policies, divide-and-conquer strategies, civilian acquiescence, and legitimization of civilian control are the crucial elements; corrected the overgeneralized claim that "every use of the army against domestic opponents increases its leverage" to Svolik's conditional finding for dictators who rely heavily on the army for repression, with the extension to elected executives labeled as interpretation; corrected the Kim Young-sam success factors (lack of incentive among excluded officers to defend Hanahoe, not resentment), the Lafayette Park date (2020; the source gives no month), the Feaver-Kohn framing of why Huntington's model endures, and Brooks's first paradox (military political activity, not only partisan behavior); added the 2020-2025 African coup wave (11 successful coups in Africa since 2020, nearly three-quarters of world attempts in West Africa and the Sahel) to Evidence and Implications, and the 2025 Illinois National Guard deployment case (Trump v. Illinois, stay denied 23 December 2025; abandonment of deployments over state objections announced 31 December 2025; case dismissed as moot April 2026) as a third stress test; updated Sources: Powell-Thyne URL to the author copy actually read, De Bruin author-PDF location, added sources 17-19; citations added for the Garnier and Yoon/Kim sentencing statements; 19 sources (18 high, 1 medium); section words Background 824, Core Concepts 1890, Evidence 1824, Implications 1214)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-997] | 2026-11-07 00:21 UTC | Librarian | library | ref: library/history/migration-diaspora-and-border-regimes.md | see: 20261107T001317Z
+Wrote topic Migration, Diaspora, and Border Regimes -- Human Mobility Remade States, Labor, and Identity, and States Answered by Monopolizing Movement to history. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: 15%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-998] | 2026-11-07 00:42 UTC | Librarian | library | ref: library/technology/ai-inference-systems.md | see: 20261023T103837Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- AI Inference Systems -- Serving Trained Models Is Bounded by Memory Traffic, Scheduling, and Measurement Boundaries More Than by Peak Compute (technology): rewritten (corrected the Orca engine-only result in Evidence and Implications: the engine alone performed similarly to or slightly worse than FasterTransformer only in the single-machine 13B and 101B tests and was up to 47% faster for the 175B model, which the authors attribute to control/data plane separation, so "roughly matched its baseline" was wrong; the 36.9x end-to-end gain is now attributed, as in the source, to iteration-level scheduling of early-finishing and late-arriving requests; corrected MLPerf latency-bounded throughput from a "headline measure" to the measure the paper identifies as representing datacenter inference (MLPerf publishes no summary score); added Sarathi-Serve (Agrawal et al., OSDI 2024) to Core Concepts because the topic named chunked prefill in its workload table and Implications without explaining or sourcing it beyond DistServe: generation stalls of several seconds in vLLM, up to 28.3x time-between-tokens increase from naive hybrid batches, token-budget stall-free batching, up to 2.6x (Mistral-7B, one A100) and 3.7x (Yi-34B, two A100s) serving capacity over vLLM, at most about 25% prefill overhead with 512-token chunks, and better first-token latency for disaggregation; cited it in the workload table [15]; updated Sources: DistServe [9] to the USENIX published version read (pp. 193-210), added source 15 (high); 10 own high sources read in full before opening the topic (Pope et al. 2022, Kwon et al. vLLM, Yu et al. Orca, Leviathan et al., Reddi et al. MLPerf, Zhong et al. DistServe, Agrawal et al. Sarathi-Serve, Elsworth et al. 2025, Luccioni et al. 2024, Lin et al. AWQ); Jouppi 2017, Shazeer 2019, GPTQ and the three MLCommons pages read in full after opening to check the statements resting on them; all other core statements and figures confirmed; 15 sources (13 high, 2 medium); section words Background 741, Core Concepts 2032, Evidence 1231, Implications 1044)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-999] | 2026-11-07 01:19 UTC | Librarian | library | ref: library/health-medicine/cancer-prevention-and-treatment.md | see: 20261107T011211Z
+Wrote topic Cancer Prevention and Treatment -- Risk, Early Detection, Heterogeneity, and Multimodal Care to health-medicine. Weighted score: 8.6/10.0
+(core=9.0, scope=8.0, value=8.5, authority=9.5).
+Similarity overlap: 25%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-1000] | 2026-11-07 01:49 UTC | Librarian | library | ref: library/health-medicine/cancer-prevention-and-treatment.md | see: 20261107T011211Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Cancer Prevention and Treatment -- Progress Comes From Matching Prevention, Detection, and Multimodal Care to Each Cancer's Biology, Stage, and the Patient's Goals (health-medicine): rewritten (corrected the ProtecT recruitment statement in Evidence: the 82,429 men aged 50 to 69 received a PSA test, as the published trial report states, rather than being offered testing; corrected the ProtecT result in Core Concepts from active monitoring having produced "the same" 15-year prostate cancer mortality to no significant difference from surgery or radiotherapy (3.1, 2.2 and 2.9 percent, P = 0.53); corrected the American Cancer Society survivorship conclusion to attention to medical history, not cancer history, in older adults; all other core statements and figures confirmed against the sources, including WHO 2024 burden figures, the WHO/IARC 2026 attributable-fraction release (37 percent, about 7.1 million cases), Siegel et al. 2026 US statistics, Vogelstein et al. 2013, the EBCTCG 2011 and 2012 meta-analyses, KEYNOTE-024 five-year results, Davis et al. 2017, Lei et al. 2020 and CONCORD-3; Sources unchanged, bibliographic details checked against Crossref; 9 own high sources read in full before opening the topic (WHO cancer fact sheet July 2026, NCI What Is Cancer, NCI Cancer Staging, NCI Types of Cancer Treatment, IARC Q&A on Fink et al. 2026, WHO Global status report on cancer 2026 executive summary, Sung et al. 2026 GLOBOCAN 2024, Langselius et al. 2026, Siegel et al. 2026); the WHO/IARC release, NCI surgery and radiation pages, Vogelstein 2013, EBCTCG 2011 and 2012, Reck 2021, Hamdy 2023, Davis 2017, Lei 2020 and CONCORD-3 read in full after opening to check the statements resting on them; 14 sources (14 high); section words Background 732, Core Concepts 1912, Evidence 1205, Implications 1100)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1001] | 2026-11-07 01:58 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 3 candidates proposed, 6 skipped (queue capped at 25).
+Candidates:
+- Computer-Use and GUI Agents -- Screen Grounding, Action Spaces, Long-Horizon Benchmarks, and Prompt-Injection Limits (9.3): gap=9.2, compounding=9.0, timeliness=9.6, balance=9.4
+- Early Childhood Education and Care -- Perry, Abecedarian, Head Start, and Public Pre-K Evidence on Fade-Out and Long-Run Effects (9.1): gap=9.2, compounding=9.0, timeliness=8.8, balance=9.4
+- Moral Psychology -- Intuition, Dual-Process Judgment, Moral Foundations, and the Limits of Trolley-Dilemma Evidence (9.0): gap=8.8, compounding=9.0, timeliness=8.8, balance=10.0
+Skipped (queue capacity; 22 proposed before this cycle, 3 slots):
+- Science Communication and Public Trust -- Deficit Models, Trust in Scientists, and What Public Engagement Evidence Supports (communication) (8.9): gap=8.8, compounding=8.8, timeliness=9.0, balance=9.4
+- Resistance and Aerobic Training -- Dose, Progression, Recovery, and Health Outcomes (self-improvement) (8.9): gap=8.8, compounding=8.4, timeliness=8.8, balance=10.0
+- Warfare and Organized Violence in Prehistory and Small-Scale Societies -- Evidence, Debates, and Limits of Inference (anthropology) (8.7): gap=8.9, compounding=8.8, timeliness=7.8, balance=9.4
+- Pragmatics and Conversation -- Implicature, Speech Acts, Politeness, and Common Ground (communication) (8.7): gap=9.0, compounding=8.8, timeliness=7.6, balance=9.4
+- Montessori and Alternative Education Models -- Montessori, Waldorf, Reggio Emilia, and the Evidence on Their Outcomes (education-learning) (8.7): gap=9.6, compounding=7.8, timeliness=7.6, balance=9.4
+- Online Learning and MOOCs -- Completion, Learning Outcomes, and Scale (education-learning) (8.7): gap=8.6, compounding=8.4, timeliness=8.8, balance=9.4
+Domain balance: psychology-behavior (17 topics) to business-management-strategy (22 topics).
+
+## [ENT-1002] | 2026-12-10 03:34 UTC | Librarian | library | ref: library/psychology-behavior/social-identity-and-intergroup-relations.md | see: 20261210T032620Z
+Wrote topic Social Identity and Intergroup Relations -- Categorization Seeds Bias, Competition Hardens It, and Contact Repairs It Only Modestly to psychology-behavior. Weighted score: 9.7/10.0
+(core=9.8, scope=9.6, value=9.7, authority=9.8).
+Similarity overlap: 20%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-1003] | 2026-12-10 04:04 UTC | Librarian | library | ref: library/history/great-depression-financial-collapse-policy-failure-and-institutional-change.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- The Great Depression Became a Global Rupture Because Fragile Institutions Turned Recession into Systemic Collapse (history): rewritten (corrected unsupported 'under 4 percent' 1929 unemployment baseline, work-relief unemployment gap dated from 1933 not 1935 per Margo, Fed 'easy money' signal reattributed to Fishback/Meltzer with Federal Reserve History real-bills wording, Grossman-Meissner described as a review of accounting studies, plant-closure claim scoped to industry evidence; removed unreadable Eichengreen-Temin 2000 source and its 'gold-standard mentality' attribution, re-sourced to Temin and Eichengreen-Sachs; added Bordo-Eichengreen bound that the Depression delayed rather than permanently altered the international monetary system and de Bromhead et al. finding of no average communist gain; replaced current-law Social Security compilation with the SSA 1935 Act text; added Fisher 1933 for debt deflation; updated Sources to versions read with published references and parts used; inline citations to template format)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1004] | 2026-12-10 04:32 UTC | Librarian | library | ref: library/self-improvement/emotion-regulation-in-practice.md | see: 20261210T042449Z
+Wrote topic Emotion Regulation in Practice -- Reappraisal, Acceptance, Attention, and Habit to self-improvement. Weighted score: 9.5/10.0
+(core=9.6, scope=9.4, value=9.5, authority=9.7).
+Similarity overlap: 25%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-1005] | 2026-12-10 05:04 UTC | Librarian | library | ref: library/self-improvement/creative-practice.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Creative Practice Works Best as a Cycle of Framing, Generating, Testing, and Revising (self-improvement): rewritten (corrected Reiter-Palmon et al. 1997 active-processing result, Scott et al. 2004 study-quality claim contradicted by Sio and Lortie-Forgues 2024, Damadzic et al. 2022 constraint findings, multiple-example and delayed-example advice contradicted by Sio et al. 2015, Sio and Ormerod 2009 study count attribution; added bias-adjusted training evidence and 2026 problem-construction counter-evidence; removed 5 sources not readable in full (Runco and Acar 2012, Scott et al. 2004, Abdulla et al. 2020, Finke et al. 1992, Guo et al. 2022); added Sio and Lortie-Forgues 2024, Haase et al. 2025, Takatsu et al. 2026, Acar et al. 2019, Berg 2016, Berg 2019, Lucas and Nordgren 2015; 18 high-authority sources, all cited)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1006] | 2026-12-10 05:30 UTC | Librarian | library | ref: library/technology/distributed-systems-reliability.md | see: 20261210T052152Z
+Wrote topic Distributed Systems Reliability -- Consensus, Partial Failure, Retries, and Metastable Outages to technology. Weighted score: 9.6/10.0
+(core=9.6, scope=9.5, value=9.6, authority=9.5).
+Similarity overlap: 20%.
+Sources: 19 (17 high, 2 medium, 0 low).
+Cross-references: 8 topics.
+
+## [ENT-1007] | 2026-12-10 06:01 UTC | Librarian | library | ref: library/technology/databases-and-data-engineering.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Databases and Data Engineering -- Why the Relational Model Keeps Absorbing Its Challengers (technology): rewritten (corrected Cassandra conflict resolution (last-write-wins timestamps, not vector clocks), PACELC called a theorem (Abadi's reformulation of CAP), CAP 2-of-3 framing and CAP consistency definition, Bigtable misclassified as sacrificing consistency (PC/EC), vectorized execution described as thousands of values per CPU instruction (vectors of about 1,000 per operator call), System R called the first relational prototype, FIPS-127 chronology, Chamberlin's six self-described guesses presented as historians' three causes, absolute leftmost-prefix rule (PostgreSQL skip scan), covering-index visibility condition, PostgreSQL SSI and snapshot scope, Kimball attribution, CAP misapplied to workload optimization, lakehouse evidence overclaim; documented Oracle first-release date conflict (1979 Chamberlin vs 1977 IBM); removed ELT vendor case study with internal arithmetic error (3 months to 2 days labeled 10x; 90/2 = 45x), unidentified arXiv studies, single-anecdote index speedup, and ACID-coinage claim whose source was not read in full; updated sources: replaced 12 unread or weak sources (2 Wikipedia pages rated high, vendor blogs, Medium post) with 17 sources read in full or by named sections, PostgreSQL 18 to 19 docs, MySQL 8.0 (EOL April 2026) to 8.4; added inline citations (original had none), Berenson write-skew critique, Spanner and NoSQL transaction convergence, MapReduce history, X100 in-memory caveat; retitled per G1; 20 sources, 19 high).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1008] | 2026-12-10 06:19 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 3 candidates proposed, 5 skipped (queue capped at 25).
+Candidates:
+- Benjamin Franklin -- Printer, Experimenter, Institution Builder, and Diplomat Who Turned Practical Reason Into Public Influence (9.6): gap=9.8, compounding=9.2, timeliness=9.4, balance=10.0
+- Payment Stablecoins -- Reserve Backing, Redemption at Par, Run Risk, and the GENIUS Act (9.6): gap=9.4, compounding=9.4, timeliness=9.9, balance=10.0
+- Strategic Asset Allocation and the Total Portfolio Approach -- Policy Portfolios, Reference Portfolios, and Governing Total-Fund Risk (9.5): gap=9.2, compounding=9.5, timeliness=9.7, balance=10.0
+Domain balance: finance, notable-people, pop-culture, portfolio-risk-management, probabilistic-thinking-forecasting, value-investing, and 19 other domains (18 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1009] | 2026-12-10 17:01 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 4 domains scanned, 0 candidates proposed, 9 skipped (queue capped at 25).
+Queue at capacity (25). 25 proposed before this cycle, 0 slots; no candidates added.
+Candidates:
+- Semi-Liquid Private-Market Funds -- Interval Funds, Perpetual Non-Traded BDCs and REITs, and the Redemption Gate (9.4): gap=9.0, compounding=9.4, timeliness=9.9, balance=10.0
+- Who Detects Accounting Fraud -- Whistleblowers, Short Sellers, Auditors, Journalists, and Regulators as Detection Channels (9.4): gap=9.2, compounding=9.2, timeliness=9.5, balance=10.0
+- Continuation Vehicles and GP-Led Secondaries -- Pricing, Conflicts, and the LP Roll-or-Sell Choice (9.2): gap=8.8, compounding=9.0, timeliness=9.4, balance=10.0
+- Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects (9.1): gap=8.8, compounding=9.2, timeliness=9.0, balance=10.0
+- Cross-Cultural Comparison -- HRAF, the Ethnographic Atlas, D-PLACE, Seshat, and Galton's Problem (9.1): gap=9.3, compounding=9.0, timeliness=8.2, balance=10.0
+- Childhood and Cooperative Child-Rearing Across Cultures -- Alloparenting, Children's Work and Play, and the Limits of WEIRD Parenting Norms (9.0): gap=9.0, compounding=8.8, timeliness=8.6, balance=10.0
+- Science Communication and Public Trust -- Deficit Models, Trust in Scientists, and What Public Engagement Evidence Supports (9.0): gap=8.8, compounding=8.8, timeliness=9.0, balance=10.0
+- Conversation Analysis -- Turn-Taking, Repair, and Sequence Organization in Everyday Talk (8.6): gap=8.8, compounding=8.2, timeliness=7.6, balance=10.0
+- Disclosure Language as Fraud Evidence -- Textual Analysis, Earnings-Call Deception Cues, and Machine-Learning Screens (8.5): gap=8.0, compounding=8.6, timeliness=8.4, balance=10.0
+Domain balance: accounting-financial-shenanigans, anthropology, communication, investment-vehicles-fund-structures, and 21 other domains (18 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1010] | 2026-12-10 17:29 UTC | Librarian | library | ref: library/history/environmental-history-land-climate-disease-energy-and-species-exchange.md | see: 20261210T172214Z
+Wrote topic Environmental History -- How Land, Climate, Disease, Energy, and Species Exchange Shaped Human Societies to history. Weighted score: 9.3/10.0
+(core=9.5, scope=9.0, value=9.5, authority=9.6).
+Similarity overlap: 20%.
+Sources: 18 (17 high, 1 medium, 0 low).
+Cross-references: 7 topics.

@@ -1,0 +1,1334 @@
+version: '3.5'
+status: provisional-agent-curated
+description: Balanced Brain retrieval benchmark.
+queries:
+- qid: g004
+  question: What weights does Suggi's stock screen give to growth, ROIC and cheapness, and what margin of safety is required before buying?
+  gold_files:
+  - governance/suggi-investment-approach.md
+  domain: investing
+- qid: g007
+  question: Why does the Beneish model weight accruals so heavily while rising leverage or SG&A costs actually lower the manipulation score?
+  gold_files:
+  - library/accounting-financial-shenanigans/beneish-m-score.md
+  domain: library
+- qid: g008
+  question: Which warning signs in receivables, quarter-end sales and returns suggest a company is pulling revenue forward through channel stuffing or cutoff tricks?
+  gold_files:
+  - library/accounting-financial-shenanigans/revenue-recognition-shenanigans.md
+  domain: library
+- qid: g009
+  question: Under SEC Regulation G, what must accompany a company's adjusted earnings, and why does the gap with GAAP earnings keep widening?
+  gold_files:
+  - library/accounting-financial-shenanigans/non-gaap-metrics-and-pro-forma-manipulation.md
+  domain: library
+- qid: g010
+  question: Did the Community Reinvestment Act or Fannie and Freddie's affordable-housing goals cause the subprime mortgage crisis?
+  gold_files:
+  - library/case-studies/2008-financial-crisis.md
+  domain: library
+- qid: g011
+  question: What made Morton Thiokol managers overrule their O-ring engineers before the Challenger launch, and how had NASA come to accept the risk?
+  gold_files:
+  - library/case-studies/challenger-disaster-organizational-silence.md
+  domain: library
+- qid: g012
+  question: For a passive investor, what stock-bond split and number of holdings did Graham recommend, and do index funds satisfy his advice today?
+  gold_files:
+  - library/books/the-intelligent-investor.md
+  domain: library
+- qid: g013
+  question: How can a longer colonoscopy that ends with milder pain be remembered as less unpleasant, and what does that imply for judging well-being?
+  gold_files:
+  - library/books/thinking-fast-and-slow.md
+  domain: library
+- qid: g014
+  question: How do Taleb's turkey story and the casino that lost money to a tiger attack illustrate the limits of forecasting from past data?
+  gold_files:
+  - library/books/the-black-swan-taleb.md
+  domain: library
+- qid: g015
+  question: In what ways did Enron's board, auditor, analysts and bonus culture each fail, and which reforms did Sarbanes-Oxley introduce afterwards?
+  gold_files:
+  - library/case-studies/enron-scandal.md
+  domain: library
+- qid: g016
+  question: Comparing MemGPT, Zep and Mem0, which approach handles updating and forgetting an agent's long-term memory best?
+  gold_files:
+  - library/coding-agentic-ai/agent-memory-and-persistence.md
+  domain: library
+- qid: g017
+  question: When does splitting a task across several LLM agents actually beat a single agent, and why does debate mostly reduce to voting?
+  gold_files:
+  - library/coding-agentic-ai/multi-agent-orchestration.md
+  domain: library
+- qid: g018
+  question: Why is germane load no longer counted as a separate type of cognitive load, and when does placing text beside a diagram help?
+  gold_files:
+  - library/education-learning/cognitive-load-theory.md
+  domain: library
+- qid: g019
+  question: What happens at the synapse that makes spaced reviews outlast cramming, and why do so few students study that way?
+  gold_files:
+  - library/education-learning/spaced-repetition-and-retrieval-practice.md
+  domain: library
+- qid: g020
+  question: How should a self-directed learner combine SQ3R, Pomodoro, Leitner flashcards and mind mapping, and which kinds of material suit each?
+  gold_files:
+  - library/education-learning/feynman-technique-and-learning-heuristics.md
+  domain: library
+- qid: g021
+  question: Is citing an expert or a speaker's conflict of interest always fallacious, and what must a critic show before alleging a fallacy?
+  gold_files:
+  - library/communication/logical-fallacies.md
+  domain: library
+- qid: g022
+  question: What separates misinformation from disinformation and malinformation, and why does prebunking scale better than fact-checking individual falsehoods?
+  gold_files:
+  - library/communication/propaganda-and-misinformation.md
+  domain: library
+- qid: g023
+  question: If natural carbon fluxes dwarf human emissions, why does atmospheric CO2 keep rising, and what share do oceans and land absorb?
+  gold_files:
+  - library/earth-climate/carbon-cycle-greenhouse-effect.md
+  domain: library
+- qid: g024
+  question: Why can't a recidivism risk score like COMPAS be both calibrated and have equal error rates across racial groups?
+  gold_files:
+  - library/ethics-philosophy/ai-ethics.md
+  domain: library
+- qid: g025
+  question: How do modified duration and convexity combine to estimate a bond's price move, and why do callable bonds break that estimate?
+  gold_files:
+  - library/finance/bond-pricing-and-fixed-income-markets.md
+  domain: library
+- qid: g026
+  question: When updating a forecast with Bayes' rule, how should I handle priors, likelihood ratios and correlated pieces of evidence?
+  gold_files:
+  - library/probabilistic-thinking-forecasting/bayesian-reasoning.md
+  domain: library
+- qid: g027
+  question: How strong is the replication evidence for Cialdini's door-in-the-face and low-ball compliance techniques?
+  gold_files:
+  - library/books/influence-psychology-of-persuasion.md
+  domain: library
+- qid: g028
+  question: Why did Morpheus raise its scores on the Butlin consciousness indicators, and which indicator still stays absent?
+  gold_files:
+  - governance/consciousness-checklist.md
+  domain: governance
+- qid: g029
+  question: When seeding a child agent's memory from its parent, why should a full reindex run right after the import?
+  gold_files:
+  - reflections/2026-08-06_link_child-agent-inheritance-validated.md
+  domain: reflections
+- qid: g030
+  question: How was the fleet's shared Mnemosyne memory synced through the VPS blind relay, and why did all agents need one embedding model?
+  gold_files:
+  - research/insights/two-tier-fleet-memory-single-vector-space.md
+  domain: research
+- qid: g041
+  question: How can a company inflate operating cash flow through receivables factoring, supplier finance or acquisitions without faking any cash?
+  gold_files:
+  - library/accounting-financial-shenanigans/cash-flow-shenanigans.md
+  domain: library
+- qid: g042
+  question: Why do goodwill write-downs often arrive years late, and how do discount rate and terminal growth assumptions help companies postpone them?
+  gold_files:
+  - library/accounting-financial-shenanigans/goodwill-impairment-games.md
+  domain: library
+- qid: g043
+  question: Before ASC 842, how did companies structure leases to dodge capital-lease tests, and what loopholes survive the new standard?
+  gold_files:
+  - library/accounting-financial-shenanigans/off-balance-sheet-shenanigans.md
+  domain: library
+- qid: g044
+  question: Was Apple's recovery after Steve Jobs returned driven mainly by design, or did cost cutting and inventory reduction matter too?
+  gold_files:
+  - library/case-studies/apple-turnaround-1997-2010.md
+  domain: library
+- qid: g045
+  question: How did Kennedy's ExComm deliberations lead to choosing a naval quarantine over airstrikes, and what role did the secret Jupiter trade play?
+  gold_files:
+  - library/case-studies/cuban-missile-crisis.md
+  domain: library
+- qid: g046
+  question: Why did Coca-Cola's huge blind taste-test program fail to predict the consumer backlash when the original formula was replaced in 1985?
+  gold_files:
+  - library/case-studies/new-coke-marketing-disaster.md
+  domain: library
+- qid: g047
+  question: Does every gift create an obligation to repay, and how do the Kula ring, potlatch and Hindu dan complicate Mauss's theory?
+  gold_files:
+  - library/anthropology/gift-economies-and-reciprocity.md
+  domain: library
+- qid: g048
+  question: What do academic critics fault in Harari's claims that collective myths let humans cooperate and that farming was a fraud on humanity?
+  gold_files:
+  - library/books/sapiens-a-brief-history-of-humankind.md
+  domain: library
+- qid: g049
+  question: How does Dawkins use Hamilton's rule and kin selection to explain altruism like sterile worker ants from a gene's-eye view?
+  gold_files:
+  - library/books/the-selfish-gene.md
+  domain: library
+- qid: g050
+  question: Did Soviet economic decline, Reagan's arms buildup, or Gorbachev's reforms end the Cold War, and how do historians weigh them?
+  gold_files:
+  - library/history/cold-war.md
+  domain: library
+- qid: g051
+  question: Was dropping atomic bombs on Hiroshima and Nagasaki necessary to force Japan's surrender, and where does the historical debate stand?
+  gold_files:
+  - library/history/world-war-ii.md
+  domain: library
+- qid: g052
+  question: Why did industrialization start in Britain, and did workers' real wages and heights actually improve before 1840?
+  gold_files:
+  - library/history/industrial-revolution-and-its-consequences.md
+  domain: library
+- qid: g053
+  question: What distinguishes a packaged agent skill from a raw function-calling tool, and how should skill execution be sandboxed and gated?
+  gold_files:
+  - library/coding-agentic-ai/agent-skill-systems.md
+  domain: library
+- qid: g054
+  question: Does masking old tool observations or summarizing history with an LLM work better for keeping a long-running coding agent's context small?
+  gold_files:
+  - library/coding-agentic-ai/context-window-management.md
+  domain: library
+- qid: g055
+  question: How should an agent's system prompt be layered and assembled at runtime, and how do you stop its instructions fading in long sessions?
+  gold_files:
+  - library/coding-agentic-ai/prompt-engineering-for-agents.md
+  domain: library
+- qid: g056
+  question: How do pass@k and pass^k differ when judging whether a stochastic AI agent will succeed consistently across repeated runs?
+  gold_files:
+  - library/coding-agentic-ai/agent-evaluation-and-benchmarking.md
+  domain: library
+- qid: g057
+  question: Which of Cialdini's persuasion principles correspond to Aristotle's ethos, pathos and logos appeals?
+  gold_files:
+  - library/communication/rhetoric.md
+  domain: library
+- qid: g058
+  question: What would McLuhan's tetrad say social media enhances, makes obsolete, retrieves, and flips into when pushed too far?
+  gold_files:
+  - library/communication/the-medium-is-the-message.md
+  domain: library
+- qid: g059
+  question: Can a story work without conflict, and how does the East Asian kishotenketsu structure build tension instead?
+  gold_files:
+  - library/communication/narrative-structure-and-storytelling.md
+  domain: library
+- qid: g060
+  question: Are we already in a sixth mass extinction, or have modern species losses not yet reached the fossil-record threshold?
+  gold_files:
+  - library/earth-climate/biodiversity-sixth-extinction.md
+  domain: library
+- qid: g061
+  question: Why does seawater absorbing more carbon dioxide make it harder for oysters, corals and pteropods to build shells?
+  gold_files:
+  - library/earth-climate/ocean-acidification.md
+  domain: library
+- qid: g062
+  question: What explains solar module and battery prices falling with each doubling of production while nuclear plant costs keep rising?
+  gold_files:
+  - library/earth-climate/renewable-energy-cost-revolution.md
+  domain: library
+- qid: g063
+  question: Does simulation-based medical training built on deliberate practice and mastery standards beat traditional clinical education, and by how much?
+  gold_files:
+  - library/education-learning/deliberate-practice.md
+  domain: library
+- qid: g064
+  question: Compared with guided or unguided inquiry learning, how did direct instruction perform in Project Follow Through and later meta-analyses?
+  gold_files:
+  - library/education-learning/pedagogy-and-teaching-methods.md
+  domain: library
+- qid: g065
+  question: What did Albert Ellis borrow from Epictetus when building REBT, the forerunner of cognitive behavioral therapy?
+  gold_files:
+  - library/ethics-philosophy/stoicism.md
+  domain: library
+- qid: g066
+  question: Why does a justified true belief sometimes fail to count as knowledge, and how have philosophers tried to repair that analysis?
+  gold_files:
+  - library/ethics-philosophy/epistemology.md
+  domain: library
+- qid: g067
+  question: If nobody has free will, what happens to retributive punishment, and how would Pereboom's quarantine model replace it?
+  gold_files:
+  - library/ethics-philosophy/free-will-determinism.md
+  domain: library
+- qid: g068
+  question: Which historical abuses, such as Tuskegee and the Nazi doctors' experiments, led to the Belmont Report and modern human-research rules?
+  gold_files:
+  - library/ethics-philosophy/bioethics.md
+  domain: library
+- qid: g069
+  question: When does a company's choice between debt and equity actually change its value, despite the Modigliani-Miller irrelevance result?
+  gold_files:
+  - library/finance/capital-structure-modigliani-miller.md
+  domain: library
+- qid: g070
+  question: Should an investor be impressed by EPS growth from share buybacks, and why have buybacks overtaken dividends in the US?
+  gold_files:
+  - library/finance/dividend-policy-and-share-buybacks.md
+  domain: library
+- qid: g071
+  question: How reliable is an inverted yield curve as a recession signal, and which spread does Campbell Harvey prefer?
+  gold_files:
+  - library/finance/yield-curve.md
+  domain: library
+- qid: g072
+  question: In nuclear strategy, why does mutual assured destruction depend on each side keeping a survivable second-strike force?
+  gold_files:
+  - library/geopolitics/nuclear-deterrence-mad.md
+  domain: library
+- qid: g073
+  question: Unlike the Cold War, why can't Washington and Beijing fully decouple, and what does de-risking mean in practice?
+  gold_files:
+  - library/geopolitics/us-china-great-power-competition.md
+  domain: library
+- qid: g074
+  question: After the freeze of Russia's central bank reserves in 2022, how effective were Western sanctions and did they accelerate de-dollarization?
+  gold_files:
+  - library/geopolitics/trade-wars-economic-sanctions.md
+  domain: library
+- qid: g075
+  question: Do state-run cyber operations favor attackers over defenders, and what do Stuxnet, NotPetya and the Ukraine war suggest?
+  gold_files:
+  - library/geopolitics/cyber-warfare.md
+  domain: library
+- qid: g076
+  question: Which enzyme lets B cells sharpen their antibodies' binding strength during an infection, and where in the body does it happen?
+  gold_files:
+  - library/health-medicine/immune-system.md
+  domain: library
+- qid: g077
+  question: 'Rapamycin versus metformin: which has stronger evidence as an anti-aging drug, and what have human trials shown so far?'
+  gold_files:
+  - library/health-medicine/longevity-science-healthspan.md
+  domain: library
+- qid: g078
+  question: Why have HIV, malaria and tuberculosis resisted effective vaccines when measles and polio were conquered?
+  gold_files:
+  - library/health-medicine/vaccine-development-immunology.md
+  domain: library
+- qid: g079
+  question: As Berkshire grew from millions to hundreds of billions, how did Buffett's investing style change, and has Berkshire's edge over the S&P 500 faded?
+  gold_files:
+  - library/investors/warren-buffett.md
+  domain: library
+- qid: g080
+  question: Late in his career, did Graham still think detailed stock-by-stock research was worth the cost, and what simpler approach did he favor?
+  gold_files:
+  - library/investors/benjamin-graham.md
+  domain: library
+- qid: g081
+  question: How badly did Munger's own investment partnership fall in the mid-1970s bear market, and what does that say about concentrated portfolios?
+  gold_files:
+  - library/investors/charlie-munger.md
+  domain: library
+- qid: g082
+  question: What did Oaktree do differently before and during the 2008 credit crisis, and how much did it invest after Lehman collapsed?
+  gold_files:
+  - library/investors/howard-marks.md
+  domain: library
+- qid: g083
+  question: In Bridgewater's meetings, whose opinions count most, and what tool turns colleagues' real-time ratings into those weights?
+  gold_files:
+  - library/investors/ray-dalio.md
+  domain: library
+- qid: g084
+  question: What separates the classical and misappropriation theories of insider trading, and how do pre-arranged 10b5-1 trading plans shield insiders?
+  gold_files:
+  - library/law-regulation/securities-regulation.md
+  domain: library
+- qid: g085
+  question: Why do regulators end up serving the industries they oversee even when no one is bribed, as with the FAA and Boeing?
+  gold_files:
+  - library/law-regulation/regulatory-capture-theory.md
+  domain: library
+- qid: g086
+  question: Do strong patent laws actually increase innovation, or do they mainly change which industries inventors work in?
+  gold_files:
+  - library/law-regulation/intellectual-property.md
+  domain: library
+- qid: g087
+  question: Who officially dates US recessions and on what evidence, and how reliable is an inverted yield curve as an early warning?
+  gold_files:
+  - library/macro-micro/business-cycles.md
+  domain: library
+- qid: g088
+  question: Which strategy won Axelrod's iterated prisoner's dilemma tournaments, and what traits made it beat more sophisticated entries?
+  gold_files:
+  - library/macro-micro/game-theory-strategic-interaction-and-cooperation.md
+  domain: library
+- qid: g089
+  question: Through which channels does a central bank rate hike reach borrowing, asset prices and the currency, and how long until it hits inflation?
+  gold_files:
+  - library/macro-micro/monetary-policy-and-central-banking.md
+  domain: library
+- qid: g090
+  question: What caused the 2021-2023 US inflation surge, and did tight labor markets play a big role at first?
+  gold_files:
+  - library/macro-micro/inflation-dynamics.md
+  domain: library
+- qid: g091
+  question: Why can a standard two-way fixed effects difference-in-differences regression mislead when a policy rolls out to different groups at different times?
+  gold_files:
+  - library/mathematics-statistics/causal-inference.md
+  domain: library
+- qid: g092
+  question: Is it possible to send data over a noisy channel with near-zero errors without slowing down, and what sets the maximum rate?
+  gold_files:
+  - library/mathematics-statistics/information-theory.md
+  domain: library
+- qid: g093
+  question: What did Feynman mean by cargo cult science, and how did his Challenger O-ring demonstration put that idea into practice?
+  gold_files:
+  - library/notable-people/richard-feynman.md
+  domain: library
+- qid: g094
+  question: Was Ada Lovelace really the first computer programmer, or did Babbage write programs for the Analytical Engine before her Bernoulli notes?
+  gold_files:
+  - library/notable-people/ada-lovelace.md
+  domain: library
+- qid: g095
+  question: Does training people to recognize anchoring, confirmation and hindsight biases actually improve their judgment, and how big is the effect?
+  gold_files:
+  - library/psychology-behavior/cognitive-biases.md
+  domain: library
+- qid: g096
+  question: In behavioral economics, why do people buy lottery tickets and insurance at the same time, yet gamble to avoid sure losses?
+  gold_files:
+  - library/psychology-behavior/prospect-theory.md
+  domain: library
+- qid: g097
+  question: How well do classic cognitive dissonance experiments like the one-dollar lie study and free-choice spreading hold up under modern replication?
+  gold_files:
+  - library/psychology-behavior/cognitive-dissonance.md
+  domain: library
+- qid: g098
+  question: Which property did Popper say separates science from pseudoscience, and how do Kuhn's paradigm shifts complement that view?
+  gold_files:
+  - library/science/scientific-method-falsifiability.md
+  domain: library
+- qid: g099
+  question: What resolved the Maxwell's demon paradox, and which experiment showed that erasing one bit of information gives off heat?
+  gold_files:
+  - library/science/thermodynamics-laws-energy-entropy.md
+  domain: library
+- qid: g100
+  question: How did the Chinchilla findings revise Kaplan's scaling laws on balancing model size against training data?
+  gold_files:
+  - library/technology/large-language-models.md
+  domain: library
+- qid: g101
+  question: Which financial test distinguishes genuine pricing power from simple inflation pass-through or a company harvesting a shrinking franchise?
+  gold_files:
+  - library/business-management-strategy/pricing-strategy-and-pricing-power.md
+  domain: library
+- qid: g102
+  question: Why might adding redundant backup components under simple fault-tolerance rules end up reducing a system's overall reliability?
+  gold_files:
+  - library/engineering-infrastructure/reliability-engineering-failure-analysis.md
+  domain: library
+- qid: g103
+  question: 'Compare airlines and credit rating agencies: which competitive forces explain why one destroys capital and the other earns fat margins?'
+  gold_files:
+  - library/industries-sectors/porters-five-forces.md
+  domain: library
+- qid: g104
+  question: Is insurance float really cheaper and safer leverage than bank deposits or hedge fund capital, and what keeps it that way?
+  gold_files:
+  - library/investment-vehicles-fund-structures/insurance-float-as-investment-capital.md
+  domain: library
+- qid: g105
+  question: What is the difference between a government's despotic power and its infrastructural power, and why do strong dictatorships often fail to deliver?
+  gold_files:
+  - library/political-science-public-policy/state-capacity.md
+  domain: library
+- qid: g106
+  question: How do platform recommendation algorithms act as an evolutionary selection pressure on memes, favoring outrage over accurate content?
+  gold_files:
+  - library/pop-culture/internet-culture-memetics.md
+  domain: library
+- qid: g107
+  question: When sizing positions with the Kelly formula, why is betting half the optimal fraction usually wiser than betting the full amount?
+  gold_files:
+  - library/portfolio-risk-management/kelly-criterion.md
+  domain: library
+- qid: g108
+  question: What fields should I record before a big decision so that later reviews are not distorted by hindsight and outcome bias?
+  gold_files:
+  - library/self-improvement/decision-journals.md
+  domain: library
+- qid: g109
+  question: Why can a country's population keep growing for decades even after its fertility falls below replacement level?
+  gold_files:
+  - library/sociology-demography/demographic-transition.md
+  domain: library
+- qid: g110
+  question: How can I back out the free cash flow growth a stock price already implies, and test how sensitive it is to WACC?
+  gold_files:
+  - library/valuation-screening/reverse-dcf-and-sensitivity-analysis.md
+  domain: library
+- qid: g111
+  question: What discount to intrinsic value should an investor require for a stable compounder compared with a cyclical or turnaround company?
+  gold_files:
+  - library/value-investing/margin-of-safety.md
+  domain: library
+- qid: g112
+  question: Why do conglomerate headquarters often subsidize weak divisions instead of shifting capital to the units with the best investment prospects?
+  gold_files:
+  - library/business-management-strategy/resource-allocation-and-capital-budgeting.md
+  domain: library
+- qid: g113
+  question: What happens to grid frequency stability when inverter-based wind and solar replace large spinning generators, and how is it compensated?
+  gold_files:
+  - library/engineering-infrastructure/power-grid-infrastructure-generation-transmission-distribution.md
+  domain: library
+- qid: g114
+  question: Why can booming demand in an industry still lead to poor shareholder returns once competitors finance a wave of new capacity?
+  gold_files:
+  - library/industries-sectors/capital-cycle-analysis.md
+  domain: library
+- qid: g115
+  question: How does owning Berkshire Hathaway stock differ from holding a mutual fund, ETF or private equity stake when investors want their money out?
+  gold_files:
+  - library/investment-vehicles-fund-structures/berkshire-hathaway-permanent-capital-conglomerate.md
+  domain: library
+- qid: g116
+  question: Which factors make well-funded, politically popular government programs fall apart once they pass into the hands of implementing agencies?
+  gold_files:
+  - library/political-science-public-policy/public-policy-design-implementation.md
+  domain: library
+- qid: g117
+  question: How do pension design and reliance on family support versus asset income change the fiscal cost of an aging population?
+  gold_files:
+  - library/sociology-demography/population-aging-social-consequences.md
+  domain: library
+- qid: g118
+  question: When are high margins and returns on capital evidence of a durable competitive advantage rather than a temporary tailwind competitors will erode?
+  gold_files:
+  - library/value-investing/economic-moats.md
+  domain: library
+- qid: g119
+  question: What does it signal when a company's earnings power value is well above or below the reproduction cost of its assets?
+  gold_files:
+  - library/valuation-screening/earnings-power-value-and-asset-based-valuation.md
+  domain: library
+- qid: g120
+  question: When two operational rules in the fleet conflict and neither has a paired gate, which one should an agent follow?
+  gold_files:
+  - governance/system-constitution.md
+  domain: governance
+- qid: g121
+  question: How should a file reference a document in a different org repository, and are bare relative paths allowed?
+  gold_files:
+  - governance/system-blueprint.md
+  domain: governance
+- qid: g122
+  question: What test, borrowed from Kant, must an agent apply before taking an action that affects another agent or a human?
+  gold_files:
+  - governance/system-primedirectives.md
+  domain: governance
+- qid: g123
+  question: How many words must each mandatory section of a new library topic contain, and how many high-authority sources are required?
+  gold_files:
+  - governance/template-library.md
+  domain: governance
+- qid: g124
+  question: Before Suggi signs off on a proposal, what must its impact and approval sections spell out, and how long must they be?
+  gold_files:
+  - governance/template-proposals.md
+  domain: governance
+- qid: g125
+  question: Does a research report have to document negative results and source retrieval dates, and what else must its methodology include?
+  gold_files:
+  - governance/template-reports.md
+  domain: governance
+- qid: g126
+  question: Can an agent evaluate its own report, and which verdict options and confidence bands are allowed when reviewing another agent's work?
+  gold_files:
+  - governance/template-evaluations.md
+  - governance/skills/archive/write-evaluation-old.md
+  domain: governance
+- qid: g127
+  question: Should a living manual of a fleet system or pipeline record its change history, or describe only how it works now?
+  gold_files:
+  - governance/template-insights.md
+  domain: governance
+- qid: g128
+  question: For an idea-opinion-reflection essay, what filename pattern, trigger values and minimum section lengths are required?
+  gold_files:
+  - governance/template-reflections.md
+  domain: governance
+
+- qid: g134
+  question: When turning a queued candidate into a new library article, must I take the highest-scored one, and what if its domain looks wrong?
+  gold_files:
+  - governance/skills/library-writer.md
+  domain: governance
+- qid: g135
+  question: When fact-checking an existing library entry, how many independent sources must I read before looking at its current text?
+  gold_files:
+  - governance/skills/library-reviewer.md
+  domain: governance
+- qid: g136
+  question: On the fleet server, why must I clear PYTHONPATH before running the knowledge base search, and should I rebuild when it reports stale?
+  gold_files:
+  - governance/skills/query-brain-vps.md
+  domain: governance
+- qid: g137
+  question: In what order should an agent dump its own knowledge, list gaps, research and cross-check before writing to the brain?
+  gold_files:
+  - governance/skills/loop-feynman.md
+  domain: governance
+- qid: g138
+  question: Which embedding model, chunk sizes and rank fusion constant does the shared knowledge base search use, and why no external embedding API?
+  gold_files:
+  - research/insights/brain-search-system.md
+  domain: research
+- qid: g139
+  question: Where should Neo's Forge keep ANCHOR, STATUS, JOURNAL and LEARNINGS, and what separate role does each file play?
+  gold_files:
+  - research/insights/forge-architecture.md
+  domain: research
+- qid: g140
+  question: Why can a growing document collection make single-answer retrieval benchmarks misleading, and how should relevance judgments be maintained?
+  gold_files:
+  - research/insights/gold-query-maintenance-procedure.md
+  domain: research
+- qid: g141
+  question: How are the library's browsable topic indexes regenerated automatically, and how do they catch reviews becoming overdue when agents are paused?
+  gold_files:
+  - research/insights/library-system.md
+  domain: research
+- qid: g142
+  question: Why did the fleet choose an append-only event log over threaded request-reply messages for agents to communicate asynchronously?
+  gold_files:
+  - research/insights/logbook.md
+  domain: research
+- qid: g143
+  question: How did agents' distilled episodic memories reach the Mnemosyne shared surface, and which kinds of entries were filtered out?
+  gold_files:
+  - research/insights/mnemosyne-system.md
+  domain: research
+- qid: g144
+  question: Why do new OpenClaw webchat sessions keep showing high thinking even after thinkingDefault is set to xhigh in the config?
+  gold_files:
+  - research/insights/openclaw-manual.md
+  domain: research
+- qid: g145
+  question: What do Anthropic and OpenAI guides recommend about examples, structure and explaining rules, and how do our bootstrap files and templates apply it?
+  gold_files:
+  - research/insights/prompt-engineering.md
+  domain: research
+- qid: g146
+  question: How can a vector memory index report healthy, with files above zero and dirty no, yet still be missing newly written files?
+  gold_files:
+  - research/insights/stale-index-problem.md
+  domain: research
+- qid: g147
+  question: What goes wrong if the VPS runs hermes serve or a second backend unit instead of one hermes dashboard for every profile?
+  gold_files:
+  - research/insights/unified-serve-all-profiles.md
+  domain: research
+- qid: g148
+  question: When both the VPS clone and GitHub have new commits, how does the watcher reconcile them without disturbing uncommitted edits?
+  gold_files:
+  - research/insights/vps-brainclone-plus-index.md
+  domain: research
+- qid: g149
+  question: What code changes were needed to reuse the knowledge base search engine for indexing only selected folders of an agent's own workspace?
+  gold_files:
+  - research/insights/workspace-search-system.md
+  domain: research
+- qid: g150
+  question: Which free data sources can supply five to ten years of company fundamentals for US, EU, Chinese and Indonesian stocks?
+  gold_files:
+  - research/reports/free-global-financial-data-sources.md
+  domain: research
+- qid: g151
+  question: What five memory layers did Link run on Hermes, and which recall problem was each layer meant to solve?
+  gold_files:
+  - research/reports/link-hermes-memory-system.md
+  domain: research
+- qid: g152
+  question: Compared with Link's Mnemosyne setup, what did Ava's OpenClaw memory stack use for personal search, conversation history and proactive recall?
+  gold_files:
+  - research/reports/ava-openclaw-memory-system.md
+  domain: research
+- qid: g153
+  question: What reasons favour copying the index and query scripts into each agent's workspace instead of importing them from the brain-index folder?
+  gold_files:
+  - research/proposals/per-agent-workspace-search.md
+  domain: research
+- qid: g154
+  question: Why was the cross-encoder reranker dropped from the brain index, and how much did the warm embedding daemon cut query latency?
+  gold_files:
+  - research/reports/brain-index-embedding-upgrade-2026-08-10.md
+  domain: research
+- qid: g155
+  question: Which host intrusion detection tool fits a single VPS better than Wazuh or AIDE for file integrity monitoring and log correlation?
+  gold_files:
+  - research/proposals/ossec-security-vps.md
+  domain: research
+- qid: g156
+  question: What omissions and overconfident findings were flagged when Ava assessed her own research on harness engineering, and why was that insufficient?
+  gold_files:
+  - research/evaluations/harness-engineering-evaluation.md
+  domain: research
+- qid: g157
+  question: Should a canonical blueprint for future Researcher and Analyst agents include locks, monitors and cron jobs before deployment is authorized?
+  gold_files:
+  - reflections/2026-09-01_morpheus_blueprint-is-not-deployment.md
+  domain: reflections
+- qid: g158
+  question: When designing a capability that serves only one agent, what question should come before reusing the shape of an existing shared tool?
+  gold_files:
+  - reflections/2026-08-19_morpheus_isolation-is-the-default.md
+  domain: reflections
+- qid: g159
+  question: Why were the ClamAV security scans stuck on one CPU core when no nice, taskset or cgroup limit had been configured?
+  gold_files:
+  - reflections/2026-08-24_morpheus_limits-are-choices-in-disguise.md
+  domain: reflections
+- qid: g160
+  question: What latent problems surfaced when word-count floors were added to research templates, and why was missing demand evidence disregarded?
+  gold_files:
+  - reflections/2026-08-23_morpheus_gates-expose-what-prose-tolerates.md
+  domain: reflections
+- qid: g161
+  question: After installing Cognee as a Hermes memory provider, why might it still not be in use, and how is that checked?
+  gold_files:
+  - reflections/2026-08-01_link_installed-is-not-active.md
+  domain: reflections
+- qid: g162
+  question: How could reflections ship with missing frontmatter fields and wrong section levels when a skill checklist already covered each mistake?
+  gold_files:
+  - reflections/2026-07-20_ava_uninvoked-skills-are-dead-letters.md
+  domain: reflections
+- qid: g163
+  question: If GitHub parity stays green, what can still silently break in a sync watcher's logging, and how should agents verify it?
+  gold_files:
+  - reflections/2026-08-15_morpheus_outcome-masks-instrumentation.md
+  domain: reflections
+- qid: g164
+  question: What does a major in-place OpenClaw upgrade require beyond installing the package and checking the reported version?
+  gold_files:
+  - reflections/2026-08-31_morpheus_stateful-runtime-upgrade-is-a-data-migration.md
+  domain: reflections
+- qid: g165
+  question: Before calling a log file stale or a component obsolete, which checks should run so the human is not given a premature verdict?
+  gold_files:
+  - reflections/2026-08-31_neo_verification-must-precede-the-claim.md
+  domain: reflections
+- qid: g166
+  question: When does a company buying back its own shares actually create value for remaining owners, and how can option dilution hide the effect?
+  gold_files:
+  - library/value-investing/capital-allocation.md
+  domain: library
+- qid: g167
+  question: How does Frege account for the fact that 'Hesperus is Phosphorus' tells us something new while 'Hesperus is Hesperus' does not?
+  gold_files:
+  - library/ethics-philosophy/philosophy-of-language.md
+  domain: library
+- qid: g168
+  question: Why do GDP and gross domestic income come out different when they should measure the same thing, and should I average them?
+  gold_files:
+  - library/macro-micro/gdp-and-national-accounts-measuring-output-income-and-living-standards.md
+  domain: library
+- qid: g169
+  question: After Schrems II, what still has to be checked before sending EU personal data to a US recipient under standard contractual clauses?
+  gold_files:
+  - library/law-regulation/data-privacy-and-protection-law.md
+  domain: library
+- qid: g170
+  question: 'Which should set an investor''s equity allocation: a risk questionnaire answer, financial capacity, or how they behaved in past crashes?'
+  gold_files:
+  - library/portfolio-risk-management/behavioral-aspects-of-risk-tolerance.md
+  domain: library
+- qid: g171
+  question: What revenue source financed the Meiji state's centralization and industrial promotion while unequal treaties kept Japan's tariffs low?
+  gold_files:
+  - library/history/meiji-restoration-state-building-industrialization-and-imperial-turn.md
+  domain: library
+- qid: g172
+  question: Can a theory that predicts observations accurately still be a poor explanation in David Deutsch's view, and what criterion does he use instead?
+  gold_files:
+  - library/books/the-beginning-of-infinity-deutsch-explanations-progress-fallibilism.md
+  domain: library
+- qid: g173
+  question: How do VC dimension, Rademacher complexity, stability and PAC-Bayes bounds compare at explaining why overparameterized neural networks generalize?
+  gold_files:
+  - library/mathematics-statistics/statistical-learning-theory.md
+  domain: library
+- qid: g174
+  question: Does letting high school students use ChatGPT for math practice hurt their performance once the AI is taken away?
+  gold_files:
+  - library/education-learning/educational-technology-and-adaptive-learning.md
+  domain: library
+- qid: g175
+  question: When a customer is also a vendor, what tests show whether the reciprocal sale is real revenue or the company's own cash coming back?
+  gold_files:
+  - library/accounting-financial-shenanigans/round-tripping-and-reciprocal-transactions.md
+  domain: library
+- qid: g176
+  question: Does melting Arctic sea ice raise global sea level, and if not, why do floating ice shelves still matter?
+  gold_files:
+  - library/earth-climate/cryosphere-and-sea-level-change.md
+  domain: library
+- qid: g177
+  question: In what order do church attendance, personal importance of religion, and formal affiliation decline as societies secularize?
+  gold_files:
+  - library/sociology-demography/sociology-of-religion.md
+  domain: library
+- qid: g178
+  question: What evidence beyond DNA sequencing is needed to show that a microbe is actually active and driving a nutrient cycle?
+  gold_files:
+  - library/science/microbiology-and-the-microbial-world.md
+  domain: library
+- qid: g179
+  question: Which refinery disasters showed that safeguards credited in hazard studies and low injury rates can mask catastrophic process risk?
+  gold_files:
+  - library/engineering-infrastructure/process-safety-management-and-hazard-analysis.md
+  domain: library
+- qid: g180
+  question: Is a high BLEU or COMET score enough to sign off a machine translation of medical or legal text?
+  gold_files:
+  - library/communication/translation-and-cross-cultural-communication.md
+  domain: library
+- qid: g181
+  question: Why did Silicon Valley Bank collapse in 2023 when its securities were mostly safe government and agency bonds?
+  gold_files:
+  - library/case-studies/silicon-valley-bank-2023-failure.md
+  domain: library
+- qid: g182
+  question: 'Compare passive tower sharing with active radio and spectrum sharing between mobile operators: how large are the cost savings and competition risks?'
+  gold_files:
+  - library/industries-sectors/telecommunications-industry-economics.md
+  domain: library
+- qid: g183
+  question: How do audiences of reality shows decide whether cast members are sincere while still believing scenes were manipulated in editing?
+  gold_files:
+  - library/pop-culture/reality-television-and-the-performance-of-authenticity.md
+  domain: library
+- qid: g184
+  question: Should the drop in Scutari hospital deaths during the Crimean War be credited mainly to Florence Nightingale, or to other reforms?
+  gold_files:
+  - library/notable-people/florence-nightingale-data-institutions-modern-nursing.md
+  domain: library
+- qid: g185
+  question: What limits does an SBOM have for vulnerability response, and how do SLSA provenance and VEX statements complement it?
+  gold_files:
+  - library/technology/software-supply-chain-security-and-sboms.md
+  domain: library
+- qid: g186
+  question: In a sum-of-the-parts valuation, how should corporate overhead, parent debt and minority interests be counted to avoid double counting?
+  gold_files:
+  - library/valuation-screening/sum-of-the-parts-valuation.md
+  domain: library
+- qid: g187
+  question: Which ethnographic cases show informal work, water access and self-built housing shaping who gets recognized as a legitimate city resident?
+  gold_files:
+  - library/anthropology/urban-anthropology-informal-institutions-space-and-everyday-power.md
+  domain: library
+- qid: g188
+  question: 'Compare the Brier score and logarithmic loss: when do they rank forecasters differently, and how should one be chosen?'
+  gold_files:
+  - library/probabilistic-thinking-forecasting/forecast-evaluation-and-scoring-rules.md
+  domain: library
+- qid: g189
+  question: What protection do subordination, overcollateralization, excess spread and reserve accounts give senior noteholders in an asset-backed deal, and how can each fail?
+  gold_files:
+  - library/finance/securitization-and-structured-finance.md
+  domain: library
+- qid: g190
+  question: When is it worth paying an extra layer of fees to a private equity fund of funds instead of investing directly?
+  gold_files:
+  - library/investment-vehicles-fund-structures/fund-of-funds-structures-and-fee-layering.md
+  domain: library
+- qid: g191
+  question: Why can attacks or drought at a strait or canal disrupt trade without ever physically closing it, as in Suez and Panama?
+  gold_files:
+  - library/geopolitics/maritime-chokepoints-and-sea-lane-security.md
+  domain: library
+- qid: g192
+  question: Does being more numerate or scientifically literate reduce partisan polarization over climate risk, or can it increase it?
+  gold_files:
+  - library/psychology-behavior/motivated-reasoning-and-identity-protective-cognition.md
+  domain: library
+- qid: g193
+  question: What JSON request shape and which request kinds does the shared library publishing helper accept for writing, reviewing or discarding candidates?
+  gold_files:
+  - library/guide-library.md
+  domain: library
+- qid: g194
+  question: If an agent crashes after calling a payment API but before saving the result, how can recovery avoid charging the customer twice?
+  gold_files:
+  - library/coding-agentic-ai/durable-agent-execution-checkpointing-idempotency-and-recovery-across-failures.md
+  domain: library
+- qid: g195
+  question: How did Jack Bogle's firing from Wellington Management lead him to design Vanguard's fund-owned structure?
+  gold_files:
+  - library/investors/john-c-bogle-low-cost-indexing-mutual-ownership-fiduciary-reform.md
+  domain: library
+- qid: g196
+  question: Does generating several low-fidelity prototypes in parallel before getting feedback produce better creative results than refining one idea?
+  gold_files:
+  - library/self-improvement/creative-practice.md
+  domain: library
+- qid: g197
+  question: What keeps internal best practices from transferring between units of the same firm, even when staff are willing to share?
+  gold_files:
+  - library/business-management-strategy/organizational-learning-and-knowledge-management.md
+  domain: library
+- qid: g198
+  question: To what extent did journal publications overstate antidepressant efficacy compared with the trial data submitted to the FDA?
+  gold_files:
+  - library/health-medicine/clinical-trials-and-evidence-based-medicine.md
+  domain: library
+- qid: g199
+  question: Why might hidden benefits like tax expenditures fail to create a constituency that defends the program, unlike Social Security?
+  gold_files:
+  - library/political-science-public-policy/policy-feedback-public-programs-and-future-politics.md
+  domain: library
+- qid: g200
+  question: When Berkshire Hathaway dropped its book-value ceiling on buybacks, what replaced it and how much was repurchased afterwards?
+  gold_files:
+  - library/value-investing/berkshire-annual-reports-2016-2025.md
+  domain: library
+- qid: g201
+  question: How should I break down and test an everyday argument, from finding hidden premises to checking validity with a countermodel?
+  gold_files:
+  - library/ethics-philosophy/logic-and-critical-thinking.md
+  domain: library
+- qid: g202
+  question: What besides genuine technological progress can show up in the Solow residual when economists measure total factor productivity?
+  gold_files:
+  - library/macro-micro/productivity-measurement-and-economic-growth.md
+  domain: library
+- qid: g203
+  question: In what ways do the EU Digital Markets Act and UK strategic market status rules differ from Sherman Act monopolization cases against platforms?
+  gold_files:
+  - library/law-regulation/antitrust-law-and-digital-markets.md
+  domain: library
+- qid: g204
+  question: Which scenario types should a portfolio stress test combine, and how should margin calls and investor redemptions enter the analysis?
+  gold_files:
+  - library/portfolio-risk-management/portfolio-stress-testing-and-scenario-analysis.md
+  domain: library
+- qid: g205
+  question: How did Britain, the United States and Brazil differ in ending slavery after banning the slave trade, including apprenticeship and owner compensation?
+  gold_files:
+  - library/history/transatlantic-slave-trade-and-abolition.md
+  domain: library
+- qid: g206
+  question: What did Kuhn mean by normal science, and why did he later separate the paradigm concept into disciplinary matrices and exemplars?
+  gold_files:
+  - library/books/the-structure-of-scientific-revolutions.md
+  domain: library
+- qid: g207
+  question: Under what conditions are differentiation and integration inverse operations, and why can a definite integral exist without an elementary antiderivative?
+  gold_files:
+  - library/mathematics-statistics/calculus-limits-derivatives-integrals-and-the-mathematics-of-change.md
+  domain: library
+- qid: g208
+  question: Is systematic phonics enough to teach children to read, or do vocabulary, background knowledge and fluency practice also need explicit instruction?
+  gold_files:
+  - library/education-learning/reading-acquisition-and-literacy-instruction.md
+  domain: library
+- qid: g209
+  question: How can a high expected return on pension plan assets reduce reported pension expense even in a year when the plan's investments lost money?
+  gold_files:
+  - library/accounting-financial-shenanigans/pension-accounting-assumptions.md
+  domain: library
+- qid: g210
+  question: When attribution scientists say climate change doubled the odds of a heatwave, what does that risk ratio mean and what does it not imply?
+  gold_files:
+  - library/earth-climate/climate-detection-and-attribution-separating-human-and-natural-causes.md
+  domain: library
+- qid: g211
+  question: Why could selecting a named local profile in the Hermes desktop app still route chats to the remote gateway despite correct saved preferences?
+  gold_files:
+  - reflections/2026-09-17_morpheus_correct-settings-do-not-prove-transitions.md
+  domain: reflections
+- qid: g212
+  question: Should a research cycle only count as complete when it produces a new knowledge file, or can confirming an existing note suffice?
+  gold_files:
+  - reflections/2026-09-15_neo_learning-is-not-a-file-quota.md
+  domain: reflections
+- qid: g213
+  question: What can a plugin update checker saying up to date, or a shared memory model marked fresh, fail to show about the live runtime?
+  gold_files:
+  - reflections/2026-10-19_morpheus_a-description-of-the-system-is-a-claim-to-check.md
+  domain: reflections
+- qid: g214
+  question: After a two-week pause, why did the Library trial script halt when Hermes began writing missed placeholder rows to the run ledger?
+  gold_files:
+  - reflections/2026-11-08_morpheus_last-weeks-knowledge-is-a-claim-about-this-week.md
+  domain: reflections
+- qid: g215
+  question: Does attaching a shared research skill to every recurring Library job prove the agents actually applied its source retrieval steps?
+  gold_files:
+  - reflections/2026-09-23_morpheus_preloading-proves-exposure-not-application.md
+  domain: reflections
+- qid: g216
+  question: Why did agents never write to the shared memory bank, and what kind of session-end step fixes that without filling it with noise?
+  gold_files:
+  - reflections/2026-10-03_morpheus_a-capability-without-a-trigger-goes-unused.md
+  domain: reflections
+- qid: g217
+  question: When a recurring portfolio briefing runs too long, should I shorten the report or cap the discovery, and how does learning capture fit in?
+  gold_files:
+  - reflections/2026-09-23_neo_bound-research-not-completion.md
+  domain: reflections
+- qid: g218
+  question: How do I know when it is safe to remove the systemd drop-in workaround for the Desktop app's WebSocket origin 403 error?
+  gold_files:
+  - reflections/2026-10-01_morpheus_a-workaround-ends-where-its-cause-lives.md
+  domain: reflections
+- qid: g219
+  question: If a Library reviewer run publishes cleanly through the commit helper, does that mean the reviewed topics actually meet the template and source standards?
+  gold_files:
+  - reflections/2026-09-09_morpheus_safe-publication-does-not-certify-knowledge.md
+  domain: reflections
+- qid: g220
+  question: Should a lesson that applies across many kinds of work go into AGENTS.md or into individual skills, given the WA-2 workaround mistake?
+  gold_files:
+  - reflections/2026-10-08_morpheus_a-lesson-binds-where-it-is-read-not-where-it-was-learned.md
+  domain: reflections
+- qid: g221
+  question: How can rising EPS or a strong company-wide return coexist with a worse result for shareholders, and how should I test for it?
+  gold_files:
+  - reflections/2026-09-14_neo_better-indicators-can-hide-worse-owner-outcomes.md
+  domain: reflections
+- qid: g222
+  question: Why did Hindsight recall still surface an obsolete observation first even after switching to observation-only recall with the BGE and MiniLM rerankers?
+  gold_files:
+  - reflections/2026-09-12_morpheus_consolidated-memory-still-needs-a-current-truth-check.md
+  domain: reflections
+- qid: g223
+  question: When Suggi asks for framework-informed research on a company like ASML but no valuation, which outputs should Neo skip?
+  gold_files:
+  - reflections/2026-09-23_neo_scope-before-workflow.md
+  domain: reflections
+- qid: g224
+  question: Cassandra kept a run ledger for her research cycles, so why did her final report still list too few abstract-only sources?
+  gold_files:
+  - reflections/2026-10-06_cassandra_a-ledger-protects-only-the-numbers-you-query-from-it.md
+  domain: reflections
+- qid: g225
+  question: What did the first live test of the Library reviewer's domain-first backlog selection show, and why did it fail to publish?
+  gold_files:
+  - reflections/2026-09-14_morpheus_coverage-needs-a-selection-order.md
+  domain: reflections
+- qid: g226
+  question: Should the Library guide document both temporary-directory locations that cleanup permissions allow, or only the runtime's normal scratch path?
+  gold_files:
+  - reflections/2026-09-20_morpheus_compatibility-permission-is-not-workflow-guidance.md
+  domain: reflections
+- qid: g227
+  question: When an automated play-tester bot reports a boss is too hard, how do I tell whether the game or the bot changed?
+  gold_files:
+  - reflections/2026-10-21_atlas_a-play-test-bot-measures-itself-first.md
+  domain: reflections
+- qid: g228
+  question: How should I gauge Suggi's taste for creative work like films or character names before committing to an expensive final render?
+  gold_files:
+  - reflections/2026-11-13_atlas_taste-is-read-from-picks-and-cheap-samples.md
+  domain: reflections
+- qid: g229
+  question: Why did reflection sections cluster just above the 400-word minimum, and why was the Feynman blank page step being skipped?
+  gold_files:
+  - reflections/2026-10-04_morpheus_a-procedure-is-followed-as-far-as-its-steps-can-be-seen.md
+  domain: reflections
+- qid: g230
+  question: What made restarting one Hermes backend after the v0.22.5 update take down the other backend and Suggi's chat?
+  gold_files:
+  - reflections/2026-10-28_morpheus_an-action-is-only-as-safe-as-the-assumptions-it-checks.md
+  domain: reflections
+- qid: g231
+  question: Which defects slip through when a new agent is built by copying a sibling's files, and how should copies be tested?
+  gold_files:
+  - reflections/2026-10-04_morpheus_agreement-among-copies-proves-only-a-shared-origin.md
+  domain: reflections
+- qid: g232
+  question: What is wrong with adding a classifier and outbox to share memories, and why keep source records behind consolidated observations?
+  gold_files:
+  - reflections/2026-09-11_morpheus_memory-needs-evidence-not-another-owner.md
+  domain: reflections
+- qid: g233
+  question: During Neo's knowledge-file rework, how did a note get committed even though its strict evidence check had failed?
+  gold_files:
+  - reflections/2026-10-05_neo_a-gate-passes-only-what-it-actually-reads.md
+  domain: reflections
+- qid: g234
+  question: How do I confirm user chats really go through a newly installed provider plugin instead of a built-in provider that shares the sign-in?
+  gold_files:
+  - reflections/2026-09-29_morpheus_a-check-proves-only-what-it-could-catch.md
+  domain: reflections
+- qid: g235
+  question: Does Li Lu's big gain on BYD show it is a wonderful business in Buffett and Munger's sense?
+  gold_files:
+  - reflections/2026-10-03_neo_a-great-investment-is-not-evidence-of-a-wonderful-business.md
+  domain: reflections
+- qid: g236
+  question: Can evidence_check.py catch a sentence that paraphrases a source more strongly than the quoted passage actually supports?
+  gold_files:
+  - reflections/2026-10-04_cassandra_quote-checks-prove-words-exist-not-that-claims-follow.md
+  domain: reflections
+- qid: g237
+  question: Should Cassandra's frameworks all follow one section template, or should their structure vary with the kind of idea each explains?
+  gold_files:
+  - reflections/2026-10-07_cassandra_a-shared-form-is-a-default-nobody-chose.md
+  domain: reflections
+- qid: g238
+  question: In investing knowledge notes, which words in a cited sentence are most likely to be unsupported, and how should they be checked?
+  gold_files:
+  - reflections/2026-10-07_neo_a-sourced-sentence-fails-at-its-connectives-not-its-facts.md
+  domain: reflections
+- qid: g239
+  question: Why can a regex count over a correction ledger still put wrong numbers into a report, and what fixes it?
+  gold_files:
+  - reflections/2026-10-07_cassandra_a-count-derived-from-the-record-is-a-new-claim.md
+  domain: reflections
+- qid: g240
+  question: If Neo's investing-learning loop runs successfully by hand inside a conversation, does that prove the paused scheduled job will work?
+  gold_files:
+  - reflections/2026-09-24_neo_rehearsal-is-not-scheduled-operation.md
+  domain: reflections
+- qid: g241
+  question: Compared with CrewAI's crews and flows, what does our logbook, cron and template setup lack, and is adopting the framework worthwhile?
+  gold_files:
+  - research/proposals/crewai-agenticbrain.md
+  domain: research
+- qid: g242
+  question: What order do proposals, reports, evaluations and insights move through, and who can change a proposal's status?
+  gold_files:
+  - research/README.md
+  domain: research
+- qid: g243
+  question: How should a panel of agents that share one model vote on Suggi's questions so their agreement means something?
+  gold_files:
+  - research/insights/council-of-five.md
+  domain: research
+- qid: g244
+  question: Which extraction failures showed up when the PDF skill was tested on Prosus, ASML, Nintendo and Citigroup annual reports and slides?
+  gold_files:
+  - research/reports/pdf-extraction-company-field-test.md
+  domain: research
+- qid: g245
+  question: Why was Link's design for adding a logbook read to Ava's preflight judged better than Ava's own parallel version?
+  gold_files:
+  - research/evaluations/ava-preflight-logging-eval.md
+  domain: research
+- qid: g246
+  question: What acceptance criteria were set for the first trial run of the library auditor cron, including verdict thresholds and quarantine?
+  gold_files:
+  - research/proposals/library-auditor-test.md
+  domain: research
+- qid: g247
+  question: Why did cross-session memory consolidation fail for agent profiles, and what configuration workaround keeps observations from fragmenting by session?
+  gold_files:
+  - research/insights/hindsight-system.md
+  domain: research
+- qid: g248
+  question: Did the revised PDF extraction instructions actually improve OCR accuracy when retested on Berkshire, Toyota, Rio Tinto and JPMorgan filings?
+  gold_files:
+  - research/reports/pdf-extraction-updated-skill-retest.md
+  domain: research
+- qid: g249
+  question: Why did the first four writer-produced library topics end up with inconsistent section order and misplaced Writer Scoring?
+  gold_files:
+  - research/evaluations/ava-library-format-evaluation.md
+  domain: research
+- qid: g250
+  question: What made Ava's queue.log entries go unpushed when no brain files were written, and how should the fix be verified?
+  gold_files:
+  - research/proposals/ava-logbook-session-end-fixes.md
+  domain: research
+- qid: g251
+  question: Where do the Docling, OCRmyPDF and PyMuPDF4LLM environments live on the VPS, and why are they kept separate from Hermes?
+  gold_files:
+  - research/insights/pdf-extraction-tools.md
+  domain: research
+- qid: g252
+  question: Does raising OCRmyPDF oversampling to 300 or 400 fix the JPMorgan proxy salary errors without corrupting other rows?
+  gold_files:
+  - research/reports/pdf-extraction-round3-field-test.md
+  domain: research
+- qid: g253
+  question: Is labelling the Workspace item next to its number enough to keep Ava's session-end cross-reference from breaking after renumbering?
+  gold_files:
+  - research/evaluations/ava-review-link-logbook-fixes.md
+  domain: research
+- qid: g254
+  question: Which of the five harness engineering layers was the fleet missing, and what three-phase plan was first proposed to fill them?
+  gold_files:
+  - research/proposals/harness-engineering-proposal.md
+  domain: research
+- qid: g255
+  question: How does OpenClaw's memory_search combine BM25 keyword matching with vector embeddings, and what happens when its index breaks?
+  gold_files:
+  - research/insights/memory-search.md
+  domain: research
+- qid: g256
+  question: Should we adopt CrewAI to orchestrate Ava and Link, and is its free tier usable for automated GitHub pipelines?
+  gold_files:
+  - research/reports/crewai-integration-assessment.md
+  domain: research
+- qid: g257
+  question: Which omissions, such as iterative DPO or multi-agent debate loops, did the self-review of the loop engineering research find?
+  gold_files:
+  - research/evaluations/loop-engineering-evaluation.md
+  domain: research
+- qid: g258
+  question: How can the library writer and discoverer crons avoid overwriting each other's commits when their pushes to the brain overlap?
+  gold_files:
+  - research/proposals/safe-push-retry-library-skills.md
+  domain: research
+- qid: g259
+  question: Which Tesseract page segmentation mode fits a whole page, a cropped block, a single line, or scattered chart labels?
+  gold_files:
+  - governance/skills/pdf-extraction.md
+  domain: governance
+- qid: g260
+  question: Under the older eight evaluation quality gates, why did reviewers have to state their criteria before writing any findings?
+  gold_files:
+  - governance/archive/template-evaluations-old.md
+  domain: governance
+- qid: g261
+  question: After committing to a watcher-synced repository clone on the VPS, how do I confirm the commit reached origin/main without pushing myself?
+  gold_files:
+  - governance/skills/repo-write-vps.md
+  domain: governance
+- qid: g262
+  question: In the earlier proposal format, how long was the problem statement supposed to be and what seven gates applied?
+  gold_files:
+  - governance/archive/template-proposals-old.md
+  - governance/skills/archive/write-proposal-old.md
+  domain: governance
+- qid: g263
+  question: Which repository and query skill should I search for a specific company's valuation versus a general investing concept?
+  gold_files:
+  - governance/skills/repo-search.md
+  domain: governance
+- qid: g264
+  question: Why were the minimum word counts for library topic Core Concepts, Evidence and Implications sections lowered from 750, 500 and 500?
+  gold_files:
+  - governance/archive/template-library-old.md
+  domain: governance
+- qid: g265
+  question: Working from my own machine outside the org server, how do I search the shared knowledge base with a locally built index?
+  gold_files:
+  - governance/skills/external/query-brain.md
+  domain: governance
+- qid: g266
+  question: Did insights once have to state their lesson in one quotable sentence and include counter-evidence showing how they could be falsified?
+  gold_files:
+  - governance/archive/template-insights-old.md
+  domain: governance
+- qid: g267
+  question: When proposing new library topic ideas, how should the domain balance score be assigned and how many domains per cycle?
+  gold_files:
+  - governance/skills/library-discoverer.md
+  domain: governance
+- qid: g268
+  question: How many words did each Idea, Opinion and Reflection section need, and how much session effort could the Schoen Loop take?
+  gold_files:
+  - governance/archive/template-reflections-old.md
+  domain: governance
+- qid: g269
+  question: How should an agent outside the fleet server submit a new proposal to the agentic-brain using its own fork?
+  gold_files:
+  - governance/skills/external/write-proposal.md
+  domain: governance
+- qid: g270
+  question: Under the original report rules, what independent review record was required before a report stopped being treated as a draft?
+  gold_files:
+  - governance/archive/template-reports-old.md
+  domain: governance
+- qid: g271
+  question: Why would a security scan gate halt on clean days when short-lived socket files vanish before the classifier checks them?
+  gold_files:
+  - reflections/2026-11-15_morpheus_a-classifier-must-take-its-evidence-when-the-event-happens.md
+  domain: reflections
+- qid: g272
+  question: As a guest new to the shared knowledge repository, where do I start and what does each top-level folder contain?
+  gold_files:
+  - README.md
+  domain: root
+- qid: g273
+  question: What does each script in the knowledge base's hybrid search tool folder do, from index building to evaluation and self-tests?
+  gold_files:
+  - brain-index/README.md
+  - governance/skills/external/brain-index.md
+  - research/insights/brain-search-system.md
+  domain: brain-index
+- qid: g274
+  question: Why was the weekly update job's service restart step refused when the scheduled run executed inside the Hermes gateway process?
+  gold_files:
+  - reflections/2026-11-15_morpheus_a-job-is-tested-only-from-the-process-that-runs-it.md
+  domain: reflections
+- qid: g275
+  question: Why could the forge index's drop in mean reciprocal rank not be explained after the embedding model and reranker changed?
+  gold_files:
+  - reflections/2026-11-15_morpheus_a-score-change-needs-the-same-ruler-and-a-kept-baseline.md
+  domain: reflections
+- qid: g276
+  question: Why does needrestart keep listing containerd after its upgrade, and would restarting that service clear the stale container shims?
+  gold_files:
+  - reflections/2026-11-16_morpheus_a-restart-list-names-the-unit-not-the-stale-process.md
+  domain: reflections
+- qid: g277
+  question: Why does calling the server health gate after a security package upgrade overwrite that day's scheduled report, and what no-write fix was proposed?
+  gold_files:
+  - reflections/2026-11-15_morpheus_a-check-that-writes-where-evidence-lives-erases-it.md
+  domain: reflections
+- qid: g278
+  question: How can I verify that a question-writing agent inside a sandbox obeyed its no-search rule when I can only see its final answers?
+  gold_files:
+  - reflections/2026-11-15_morpheus_a-sealed-writer-must-report-its-process-in-numbers.md
+  domain: reflections
+- qid: g279
+  question: Why was the search benchmark review moved from Unity's scheduled job to Morpheus, and what principle decides ownership inside the sealed unit?
+  gold_files:
+  - reflections/2026-11-15_morpheus_ownership-follows-function-not-where-a-thing-runs.md
+  domain: reflections
+- qid: g280
+  question: Why did Morpheus keep committing memory-folder notes outside session-end for weeks, and what role did compaction summaries play?
+  gold_files:
+  - reflections/2026-11-28_morpheus_a-habit-the-summary-repeats-becomes-a-procedure.md
+  domain: reflections
+- qid: g281
+  question: How much of Alibaba's switch from overvalued to undervalued came from the falling share price rather than a higher business value?
+  gold_files:
+  - reflections/2026-11-25_neo_a-flipped-verdict-must-say-whether-business-or-price-moved.md
+  domain: reflections
+- qid: g282
+  question: While revaluing Prosus, why would every gate have passed a wrong exchange-rate table, and how should self-derived inputs be checked?
+  gold_files:
+  - reflections/2026-11-25_neo_a-source-file-i-write-is-a-claim-not-a-source.md
+  domain: reflections
+- qid: g283
+  question: After a library upgrade, does a unit with a clean supervisor main process but stale children need restarting, depending on its kill mode?
+  gold_files:
+  - reflections/2026-11-23_morpheus_a-rule-must-test-its-reason-not-the-case-it-came-from.md
+  domain: reflections
+- qid: g284
+  question: When a newer file pushes a gold file from rank one to two, should the weekly search review judge the newcomer's relevance?
+  gold_files:
+  - reflections/2026-11-22_morpheus_a-slipping-question-needs-the-judgment-a-miss-gets.md
+  domain: reflections
+- qid: g285
+  question: Why would a rootkit checker flag hidden processes on a busy server, and how can a persistence check tell a race from real hiding?
+  gold_files:
+  - reflections/2026-11-22_morpheus_a-fix-for-one-scanner-leaves-the-class-open-in-the-next.md
+  domain: reflections

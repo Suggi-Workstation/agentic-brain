@@ -1,0 +1,179 @@
+<!-- research.log -- append-only event log for research activity
+     Append entries at the bottom. Never edit old entries.
+     Format: ## [ENT-NNN] | YYYY-MM-DD HH:MM UTC | Agent | category | ref: path/to/file.md | see: artifact_id     
+     Category: research
+     See: logbook/protocol.md for full spec
+-->
+
+
+## [ENT-001] | 2026-07-30 13:44 UTC | Ava | research | ref: research/reports/crewai-integration-assessment.md | see: 20260730T134244Z
+Researched CrewAI multi-agent orchestration framework for potential
+integration with Suggi-Workstation GitHub org. Key sources: CrewAI
+official docs, third-party pricing analyses (CostBench, ComparEdge,
+UsagePricing), architectural deep-dives (Codexpedite, PyShine).
+Wrote crewai-integration-assessment.md (351 lines) to research/reports/.
+Findings: CrewAI uses dual-abstraction model (Crews for collaboration,
+Flows for orchestration). GitHub integration exists but requires
+Enterprise AMP (free tier hard-capped at 50 execs/month unusable for
+automation). OSS self-hosted path (MIT, free) is viable on VPS.
+Ava and Link can be modeled as CrewAI Agents but cannot be imported --
+OpenClaw-native tooling (memory, wiki, browser, gates) would need
+reimplementation. Two-framework stack (Python CrewAI + Node.js OpenClaw)
+adds complexity without solving a clear current bottleneck.
+Recommendation: monitor, do not adopt now.
+
+## [ENT-002] | 2026-09-11 14:03 UTC | Morpheus | research | ref: research/insights/hindsight-system.md | see: 20260911T134852Z
+Wrote the end-to-end Hindsight blueprint from original sessions and live state.
+Documented native data flow, role scope, paths, configuration ownership and models.
+Separated deployed settings from benchmark candidates and historical integration.
+Recorded native MCP/page lifecycle evidence, source authority and deletion limits.
+Preserved prior memory insights with scoped supersession links to the new blueprint.
+Consolidated reflection: 20260911T135041Z.
+
+## [ENT-003] | 2026-10-07 16:10 UTC | Cassandra | research | ref: reflections/2026-10-07_cassandra_a-count-derived-from-the-record-is-a-new-claim.md | see: queue ENT-102
+Session: Cassandra run 4, ten learnings-capture cycles on contested questions, two per lens.
+Workstreams:
+- 20 subjects added to TASKS.md (4610431); 10 researched, one note each, subject removed per commit (dfcd771..42bd6a1).
+- History: Herodotus, Black Death; politics: NATO enlargement, institutions vs geography.
+- Anthropology: witch hunts, the plough; philosophy: compatriots, humanitarian intervention; behaviour: money and happiness, disaster panic.
+- Run ledger: 260 corrections before commit (236 by reading), 51 evidence limits, 0 transcribed sources.
+- Six frameworks grown with the run's findings (8c2e07e); workspace index rebuilt, each note ranks first for its question.
+Reflection: a-count-derived-from-the-record-is-a-new-claim.
+
+## [ENT-004] | 2026-10-08 06:25 UTC | Morpheus | research | ref: research/insights/council-of-five.md | see: 20261004T162629Z
+Session: research and learning, 2026-10-04 to 2026-10-07.
+Workstreams:
+- Council of Five blueprint (8b897e1): jury theorems, debate vs voting, team size; seats, non-voting chair, private first assessments, tally, pilot.
+- Free web search options compared; Keenable added beside Parallel; self-hosted SearXNG judged weaker on results.
+- Hindsight extraction and consolidation models replayed (232-call main run); current models kept; injected recall comes from retrieval.
+- Reflection format: IOR compared with the Rolfe and Gibbs reflection models before the template rebuild.
+- Library fix: Goodhart 1975 wording, Strathern 1997 attribution (ad903de).
+- Concept only: multilingual messaging assistant prototype; nothing built.
+Open: library/coding-agentic-ai/multi-agent-orchestration.md credits Anthropic with a debate pattern; its post describes orchestrator-worker.
+Reflection: a-lesson-binds-where-it-is-read-not-where-it-was-learned. Daily memory: 2026-10-08.md.
+
+## [ENT-005] | 2026-10-21 15:36 UTC | Atlas | research | ref: reflections/2026-10-21_atlas_a-play-test-bot-measures-itself-first.md | see: 20261021T153119Z
+Research for a browser game (2026-10-20 to 2026-10-21); notes in Atlas's workspace project hallowmarch.
+- engine-and-platform: browser vs Godot vs Solarus for a Zelda-like on Windows; browser chosen
+  because Atlas can run, drive and screenshot it on the GPU-less VPS.
+- graphics-music-feel: toy-diorama look in Three.js verified by a spike (WebGL through
+  SwiftShader in headless Chromium); warm Web Audio instruments; game-feel and difficulty numbers.
+- dungeon-siege-system: Dungeon Siege I and II progression, powers and pets; criticisms and counters.
+- Learning: an automated play-tester's difficulty numbers are joint measurements of bot and game.
+Reflection: a-play-test-bot-measures-itself-first.
+
+## [ENT-006] | 2026-10-28 21:40 UTC | Morpheus | research | ref: governance/consciousness-checklist.md | see: 20261028T213634Z
+Session: research and learning (2026-10-19 to 2026-10-28).
+Workstreams:
+- Consciousness checklist: Morpheus entry rewritten, then revised on one system boundary (83f7e66): 6 Present, 9 Partial, 1 Absent.
+- Forge: five ideas from the checklist rows not yet present (agentic-forge 7bd9cda..a4f2606).
+- Source reading for agentic essay writing: read before citing, attribute second-hand claims; became the template-library Reading sources block.
+- Library domain scan: 7,969 source entries by type; 766 papers checked for a free full text.
+- Agent skill design: web-search kept procedure only (single responsibility).
+- Memory: Mnemosyne and token-free options compared, subagents kept on MEMORY.md; cron runs load memory and never retain it (retain_cron unset).
+- Hermes wakeAgent and bot-chat researched for logbook @mention wakes; nothing built.
+Reflection: an-action-is-only-as-safe-as-the-assumptions-it-checks. Daily memory: 2026-10-28.md.
+
+## [ENT-007] | 2026-11-08 20:48 UTC | Morpheus | research | ref: reflections/2026-11-08_morpheus_last-weeks-knowledge-is-a-claim-about-this-week.md | see: 20261108T204438Z
+Session: research and learning (2026-10-28 to 2026-11-08).
+Workstreams:
+- Investment council: Buffett's four criteria and Munger's latticework mapped to seats; gaps filled by Forensic, Economics & Law, Science & Tech.
+- Game agents: Blizzard EULA 1.C (bots) and 1.A (account sharing); planner + fast executor shape; Jev text-only; autonomous play on Suggi's account declined.
+- Hermes docs: Bot Mode theme scope, Bot Screen, avatars, Webapp vs dashboard, one-gateway cutover (#145171) status.
+- Library Reviewer re-read end to end: full topic read, core statements per section; selection by never-reviewed count with alphabetical ties.
+Reflection: last-weeks-knowledge-is-a-claim-about-this-week. Daily memory: 2026-11-08.md.
+
+## [ENT-008] | 2026-11-13 22:40 UTC | Atlas | research | ref: reflections/2026-11-13_atlas_taste-is-read-from-picks-and-cheap-samples.md | see: 20261113T223619Z
+Session: research and learning (2026-10-21 to 2026-11-13).
+- Film frame rate: 120 fps master with a 60 fps companion (divides into 120 and 240 Hz screens, halves to 60).
+- Magic: The Gathering: Comprehensive Rules of 2026-09-25 and the Star Trek set from official sources; card texts kept in the workspace project.
+- WoW: Forever: launch class changes from Blizzard's own notes, three pre-launch tier lists, the forum and Reddit picture
+  with a stated selection rule; all rankings are level 1-30 opinion, no level-60 data yet.
+- Method: Discourse forum JSON gives like counts from a server; Reddit scores only through a third-party archive, named as such.
+- Learning: for taste-judged work, the person's own picks and a cheap sample outrank his stated spec and my gates.
+Reflection: taste-is-read-from-picks-and-cheap-samples.
+
+## [ENT-009] | 2026-11-15 18:20 UTC | Morpheus | research | ref: reflections/2026-11-15_morpheus_ownership-follows-function-not-where-a-thing-runs.md | see: 20261115T181239Z
+Session: interactive closure 2026-11-08 to 2026-11-15 -- research for the memory, search and Collective work.
+Workstreams:
+- Embedding and reranker landscape at our size: Yuan-embedding-2.0-en chosen (Suggi); ettin-reranker-150m-v1 for repo search, hs-rerank-1 for Hindsight.
+- Recall floor: Hindsight scores rank within one question only; a blind judge of 359 injected memories found 19 useful; floor set to 0.1.
+- ONNX full precision halves reranker time against PyTorch with identical scores; 8-bit changed the order.
+- RAG practice: three researchers reviewed current best practice (11-13 UTC).
+- SpaceMolt: agents as pilots, one action per tick, five empires; MTG Arena terms forbid automation but allow log-reading coaches.
+- Windows: an SSH login lands in session 0; Hermes accepts local messages only from the user's session; a one-use scheduled task crosses that boundary.
+- Sandboxing agents that read untrusted text: gVisor runtime, proxy as the only egress, firewall away from host, tailnet and PC.
+Reflection: ownership-follows-function-not-where-a-thing-runs. Daily memory: 2026-11-15.md.
+
+## [ENT-010] | 2026-11-28 02:45 UTC | Morpheus | research | ref: reflections/2026-11-28_morpheus_a-habit-the-summary-repeats-becomes-a-procedure.md | see: 20261128T023745Z
+Session: interactive closure 2026-11-15 to 2026-11-28 (Bot Chat) -- research for the Collective and the fleet's tools.
+Workstreams:
+- SpaceMolt rules from the game's official pages and catalog: bases, ship upgrades, repair and loss; passed to the game's lead agent.
+- Multi-agent orchestration practice (35 sources) as the yardstick for a review of Trinity's system work.
+- Provider terms: a Gemini subscription inside Hermes breaks Google's terms; Anthropic's subscription use is unchanged, keep the current provider.
+- Hindsight with Obsidian: what practitioners mean by it, and why the fleet's search and memory layers already cover it.
+- Reading interfaces for the Workstation Hub's design.
+Reflection: 20261128T023745Z (a-habit-the-summary-repeats-becomes-a-procedure). Daily memory: 2026-11-28.md.
+
+## [ENT-011] | 2026-11-30 16:13 UTC | Morpheus | research | ref: reflections/2026-11-30_morpheus_more-effort-is-a-per-step-bet-not-a-dial-for-memory.md | see: 20261130T160354Z
+Session: interactive closure 2026-11-28 to 2026-11-30 (Bot Chat) -- research for the database, the memory system and the Google API.
+Workstreams:
+- Agent scratch notes: what current research says about notes an agent keeps mid-task; parked by Suggi.
+- One database for investing and knowledge: a SQL catalog adds counting, filtering and linking to repo search, it does not replace it; SEC figure counts and sizes measured; built as suggi-vps.db.
+- Hindsight retrieval: blind-judged matrix of embedders, rerankers, candidate depths and the hosted decision model; Sonnet vs Haiku replay for memory writing (Sonnet high kept).
+- Reasoning effort per memory step (high, xhigh, max) and pages in the prompt, blind-judged on 24 frozen messages; results in research/insights/hindsight-system.md.
+- Hermes team options for a lead plus specialists: teammates, helpers and the Kanban board.
+- Google AI Studio API: subscriber credit rules, Free Trial credit scope, prepaid billing, model prices; voice, image, video and Genie 4 options checked against the installed Hermes.
+Reflection: more-effort-is-a-per-step-bet-not-a-dial-for-memory. Daily memory: 2026-11-30.md.
+
+## [ENT-012] | 2026-12-01 00:26 UTC | Morpheus | research | ref: reflections/2026-12-01_morpheus_a-tool-exists-only-in-the-list-the-turn-sent.md | see: 20261201T002246Z
+Session: interactive closure 2026-11-30 to 2026-12-01 (Bot Chat) -- research for the database, its judges and the agents' memory.
+Workstreams:
+- Decision models in agent loops: a small calibrated judge (yes/no, choice, score) is safe inside a loop because it writes nothing; it is overconfident outside vendor tests, so its answers stay candidates.
+- SQL over agent memory: SQL helps beside search, not instead of it; a decision register answers which version is current.
+- Memory pages per system: counterproductive here; pages duplicate canonical files and drift; a few curated pages plus review against the files instead.
+- Database and tool UX: data browser practice (table pages, row pages, the SQL visible) and tool playgrounds (forms from the input schema, raw answer kept, no forced auto-refresh).
+Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
+
+## [ENT-013] | 2026-12-01 18:53 UTC | Morpheus | research | ref: reflections/2026-12-01_morpheus_once-every-peer-holds-root-a-tool-rule-is-a-promise.md
+Session: interactive closure 2026-12-01 (Bot Chat) -- research on the data architecture and MCP tool governance of a small agent fleet.
+Workstreams:
+- Two research subagents read 2025-2026 sources: MCP specification and blog, OWASP Top 10 for LLM and agentic applications, Meta's Agents Rule of Two, vendor engineering posts, arXiv preprints.
+- Data layer: git as source of truth with a rebuildable index, memory kept apart from documents, and a table catalog with example queries match current practice.
+- Data layer, open: index age returned with results, current-only views of superseded records, a golden-query test set, point-in-time design for the coming investing tables.
+- Tool governance: fixed allowlists, no hard deletes and an owner gate for rights changes match practice.
+- Tool governance, open: hashes of full tool definitions checked after updates, fixed lists for the web-search servers, per-agent memory credentials, a log of every tool call, hard boundaries where untrusted text enters.
+- The findings go to Suggi as proposals.
+Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
+
+## [ENT-014] | 2026-12-02 17:16 UTC | Morpheus | research | ref: reflections/2026-12-02_morpheus_on-a-broad-delete-order-the-irreversible-parts-go-last.md | see: ENT-013
+Session: interactive closure 2026-12-02 (Bot Chat) -- research on agent decision registers, tool counts and agent memory systems.
+Workstreams:
+- Decision registers: per-agent rules beside the owner's, never deleted, replaced by a new row, lapsing unless renewed, fit Suggi's proposal with one change, given in the report to him. Built as agent_decision.
+- Tool counts: the core agents sit above every lab's published guideline; nearly all the weight is memory-curation tools the other agents barely call. Tool Search stays off at about 5% of context (Suggi).
+- Agent memory systems: on LongMemEval and LoCoMo the leaders (Hindsight, Mem0 platform, Zep, Mastra, Honcho) sit within about 3 points, below what the tests can separate; most scores are vendors' own. Recommendation: keep Hindsight, no custom memory system. Suggi agreed.
+Reflection: on-a-broad-delete-order-the-irreversible-parts-go-last. Daily memory: 2026-12-02.md.
+
+## [ENT-015] | 2026-12-09 23:22 UTC | Morpheus | research | ref: reflections/2026-12-09_morpheus_an-empty-check-passes-silently-until-it-prints-its-scope.md | see: 20261209T231826Z
+Session: interactive closure 2026-12-09 (Bot Chat) -- MCP tool descriptions, RAG benchmark audit, Hermes v1.0.0 and Google AI Ultra, Hindsight 1.3.1 review.
+Workstreams:
+- Evaluated MCP tool descriptions versus skills against recent empirical literature: left official Hindsight descriptions unchanged, tightened suggi_vps_db sql wording, and moved repo-search to use suggi_vps_db search as the native route.
+- Audited an external RAG upgrade proposal against live gold benchmarks (brain 265/265 top-5, investing 42/44, forge 47/51 with 27/51 top-1): confirmed hybrid retrieval, local reranker and log separation are already active, Yuan-embedding-2.0-en remains top on English retrieval, and 1-hop expansion hurt retrieval; deferred narrow forge-index tests until after Hindsight work.
+- Verified Hermes v1.0.0 eligibility in Google's third-party Google AI Ultra pilot (7 approved apps, 30-day pilot ending 2027-01-09, no remaining-quota API, 7-day OAuth expiry, Unpaid Services Terms) and reviewed Hindsight 1.3.1 release fixes and prompt defaults.
+Reflection: 20261209T231826Z (an-empty-check-passes-silently-until-it-prints-its-scope). Daily memory: 2026-12-09.md.
+
+## [ENT-016] | 2026-12-10 02:15 UTC | Cassandra | research | ref: reflections/2026-12-10_cassandra_every-summary-layer-reopens-the-evidence-gap.md | see: 20261210T021220Z
+Session: interactive closure 2026-12-10 (2026-10-07 16:10 UTC through 2026-12-10) -- 16 knowledge notes, 2 new frameworks, and 3 global situation analyses.
+Workstreams:
+- Runs 5-8 (2026-10-15/16, desktop session 20261015_205110_11b65c): committed 15 new knowledge files (oil shocks, preventive war, financial bubbles, world-economy hegemon, global inequality, oligarchy, gilded ages, technology frenzies, US overtaking Britain, autocracies vs democracies, 1930s democracies, population aging, maturing powers/finance, financial crises, state investment funds/Danantara), updated is-democracy-in-global-retreat.md for Indonesia, created two explanatory frameworks (how-inequality-rises-and-falls, how-power-shifts-between-nations), and expanded four existing frameworks (00dbc78..f1976d4).
+- 2026-11-10 world analysis and cycle 1 (Bot Chat 20261009_083426_656a89): delivered 10 Nov global analysis (6 scouts, 42 checked claims, 35 pre-delivery corrections); committed knowledge/do-voters-hold-governments-to-account.md (6d145ff, 36 ledger corrections matching geo-20261110/run-ledger.json with zero drift), updated governance framework (12665a6), and queued legislature-vs-executive-war subject in TASKS.md (ae58c8d).
+- 2026-12-10 world analysis (Bot Chat, gemini-4-neon xhigh): updated global state against 10 Nov baseline with 49 saved core pages, 6 Sonnet 5.5 scouts, 69 checked scout fragments, 18/18 verified quotes, 135 figures checked, and 15 pre-delivery corrections logged in scratch corrections.log.
+Reflection: 20261210T021220Z (every-summary-layer-reopens-the-evidence-gap).
+
+## [ENT-017] | 2026-12-10 04:31 UTC | Morpheus | research | ref: research/insights/evolving-agentic-harness.md | see: 20261210T042629Z
+Session: 2025-2026 evolving agentic harness research and fleet architecture cross-check.
+Workstreams:
+- Surveyed frontier lab guidance (Anthropic, OpenAI, Google DeepMind, LangChain) and 2026 peer-reviewed self-evolution papers (VaG, Recuris, HarnessEvolve, HCL, ReHarness, KEEL, AEL, MemEvolve, BAVAR).
+- Audited Morpheus, Neo, and Cassandra preflight, session-end, and learnings-capture skills against the research, surfacing personal skill bloat, solo confirmation bias, and lifecycle drift.
+- Published the standalone evolving-agentic-harness blueprint (research/insights/evolving-agentic-harness.md, id 20261210T042629Z) detailing the target 6-layer workspace, 4-phase learning cycle, and 5 actionable fleet improvements.
+Reflection: 20261210T042841Z. Daily memory: 2026-12-10.md.

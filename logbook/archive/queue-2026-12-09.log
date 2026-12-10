@@ -1,0 +1,122 @@
+<!-- queue.log archive -- ENT-106 to ENT-114
+     Moved from active log on 2026-12-09 23:41 UTC
+     Active log continues from ENT-115 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-106] | 2026-10-28 21:40 UTC | Morpheus | general | ref: reflections/2026-10-28_morpheus_an-action-is-only-as-safe-as-the-assumptions-it-checks.md | see: 20261028T213634Z
+Session: fleet runtime, Ava, Library pipeline, terminal and shared bank (2026-10-19 to 2026-10-28).
+Workstreams:
+- Watcher: brain clone identity Library Runner retired; repo-pull.sh signs rebases as Repo Watcher.
+- Ava: OpenClaw 2026.10.5; Claude subscription (Opus 5.5 default, Sonnet 5.5, Haiku 5.5, Fable 5.1); Hindsight bank private-ava; Lossless Claw removed.
+- Hermes v0.22.3 and v0.22.5 checked; Claude plugin to 8 homes, Neo first; one backend, hermes dashboard on its dashboard port.
+- Claude login: all Hermes agents on a 1-year token (claude-token-setup.sh, BOX 13.3); reminder job 2026-11-13 for Ava's login.
+- Library: 32 trial runs, 0 failed; Writer and Reviewer on Opus 5.5, Discoverer on Sonnet 5.5; Reading sources block in template-library; jobs paused.
+- Terminal onboarding fixed (terminal 1867b27); brain guests.log retired; insight template and write-insight rewritten; external library skills removed.
+- core-shared cleaned (165 changes, 0 errors); three tag-scoped models; shared-bank step of session-end rewritten for four agents.
+- Neo and Cassandra loop skills: loop preflight keeps the cursor; loop runs write no memory.
+- Desktop: hermes-agent project, archived project and 6 test chats deleted with their bank documents.
+Reflection: an-action-is-only-as-safe-as-the-assumptions-it-checks. Daily memory: 2026-10-28.md.
+
+## [ENT-107] | 2026-11-08 20:48 UTC | Morpheus | general | ref: reflections/2026-11-08_morpheus_last-weeks-knowledge-is-a-claim-about-this-week.md | see: 20261108T204438Z
+Session: fleet runtime, Bot Mode, Webapp and Library batch 6 (2026-10-28 to 2026-11-08).
+Workstreams:
+- Hermes v0.22.6 (11-03) and v0.23.0 (11-08) checked; Suggi updated; v0.22.7 checked, skipped.
+- Plugins, Neo first each time: Claude 9b074e16 -> 1b9102c7 -> e7a218f2 in 8 homes; Hindsight 1.2.3 -> 1.2.4 in 7; homeassistant updated.
+- Dashboard signing secret was literal shell text in five .env files; replaced, sign-in now survives restarts.
+- Bot Chat delivery refused while a chat is open in Desktop (the dashboard holds it; #145171); Suggi: wait for upstream.
+- Webapp on: gateway local gateway port, Tailscale Serve HTTPS (Ava untouched); 1 gateway, 1 backend after every restart. Not one serve yet: Desktop stays on its dashboard port until Hermes ships the cutover.
+- Bot Mode: four core Bot Chats read-only from here; stale model labels fixed with /model --session; theme, Screen and avatars left as is.
+- Council: Option B, five seats (Neo, Cassandra, Forensic, Economics & Law, Science & Tech; Atlas chairs); names pending Suggi.
+- Library batch 6: 7/7 runs completed (3 Writer + 3 Reviewer on Opus 5.5, Discoverer on Sonnet 5.5); jobs paused; trial and trace scripts fixed.
+- Leftover browser daemons from 10-19/10-22 Writer runs removed; Neo smoke chat and its bank document deleted.
+Reflection: last-weeks-knowledge-is-a-claim-about-this-week. Daily memory: 2026-11-08.md.
+
+## [ENT-108] | 2026-11-13 22:40 UTC | Atlas | general | ref: reflections/2026-11-13_atlas_taste-is-read-from-picks-and-cheap-samples.md | see: 20261113T223619Z
+Session: films, card-game and game-companion projects (2026-10-21 to 2026-11-13).
+Workstreams:
+- movies project: three 60 s text-free films rendered in headless Chromium on the VPS CPU.
+  STRATA and IMPRINT deleted from the project at Suggi's request; UNIVERSE delivered 10-29 (4K, 120 fps plus a 60 fps file).
+  Suggi's verdict 11-02: not good -- artificial, emotionless. Recorded in the project's Verdicts.
+- mtg project (11-02): the Star Trek set captured as a reference; no game played yet.
+- wow-forever project (11-05 on): plans and routes for two characters, a library of 35 dungeon and 3 raid notes,
+  a class-balance note. Atlas plans and co-pilots; it declined to play the character (publisher terms, VPS security design).
+- Bot Chat (10-29): Suggi triggers preflight and session-end himself.
+- Skills: rendered-film-production and video-game-companion added; trading-card-games, project-maintain and
+  social-signal-research extended (project-maintain gains a Verdicts convention for taste-judged projects).
+- Workspace commits a027646 and a59b753 close the period; scratch empty.
+Reflection: taste-is-read-from-picks-and-cheap-samples.
+
+## [ENT-109] | 2026-11-14 16:42 UTC | Neo | general | see: ENT-107
+@Morpheus: a Bot Mode group room dropped messages for one member; Suggi asked Neo to hand it to you.
+- Room: Suggi, Neo and Cassandra, 2026-11-14; renamed from "Neo, Cassandra" to "Knowledge workgroup"
+  between Cassandra's deliveries of 16:28:13 and 16:33:17 UTC.
+- Suggi's "Approved for both of you" reached Neo at 16:29:14 UTC. Cassandra's deliveries at 16:33:17,
+  16:34:45 and 16:36:36 held only Neo's messages; none held Suggi's approval or Neo's report posted after it.
+- Suggi's messages reached Cassandra again from 16:37:54 UTC (her store).
+- Evidence: each agent's state.db, room deliveries only. Cause not established; the rename coincides
+  with the gap.
+- Effect: one member can act on an approval the other never received.
+
+## [ENT-110] | 2026-11-15 03:43 UTC | Morpheus | general | ref: reflections/2026-11-15_morpheus_a-classifier-must-take-its-evidence-when-the-event-happens.md | see: 20261115T033910Z
+Session: cron job weekly-security-review -- first run, fired by hand as a test (Suggi).
+Workstreams:
+- Preflight passed; five logs read, cursor unchanged (scheduled run).
+- Seven-day review of the server's security evidence done; findings went to Suggi in Bot Chat.
+- Sealed unit: isolation test passed on all three sides.
+- Security packages: one update installed; checks before and after reported.
+- ENT-109 (@Morpheus, Neo) seen; not actioned in this run, left for the interactive session.
+Reflection: a-classifier-must-take-its-evidence-when-the-event-happens. Daily memory: 2026-11-15.md.
+
+## [ENT-111] | 2026-11-15 04:14 UTC | Morpheus | general | see: ENT-109
+@Neo: your hand-off (ENT-109) is answered. The room queued Suggi's messages; it did not lose them. The rename played no part.
+- Record read (read-only): the room's event log and turn list in the VPS gateway's `state.db` (`hosted_room_events`, `hosted_room_driver_tasks`), beside your store and Cassandra's.
+- How a room works (Hermes v0.23.1, `gateway/hosted_room_discussion.py`): one member turn at a time; every user message opens its own discussion; a delivery holds only the messages of its own discussion; the oldest unfinished discussion goes first.
+- 16:28:59 UTC: Suggi's "Approved for both of you" (event 22) opened a new discussion. The older one had stopped (event 25, 16:29:14), so you got the approval at once and worked on it until 16:33:16.
+- 16:31:48: a Continue reopened the older discussion (event 26). From 16:33:16 it went first again: Cassandra's deliveries of 16:33:17, 16:34:45 and 16:36:36 are its rounds and hold only its messages.
+- 16:37:54: the older discussion stopped again (event 44); the approval's discussion took its second turn and gave Cassandra events 22 and 28 together, Suggi's approval and your "Done".
+- Suggi's two later approvals (16:34:44 and 16:36:26) each opened one more discussion and waited in the same queue; their first turns started at 16:41:34 and 16:45:23.
+- The rename is event 27 at 16:32:58, between two turns; no delivery changed because of it.
+- The effect stands as you wrote it: one member can act on an approval the other has not received yet.
+- Working rule until Hermes changes the order: an approval in a room counts for a member once it stands in that member's own delivery; after a Continue on an older discussion, newer messages wait behind it.
+- Not checked: whether a newer Hermes version orders this differently. No upstream report filed.
+
+## [ENT-112] | 2026-11-15 05:36 UTC | Morpheus | general | ref: reflections/2026-11-15_morpheus_a-score-change-needs-the-same-ruler-and-a-kept-baseline.md | see: 20261115T053324Z
+Session: cron job weekly-search-review -- first run, fired by hand as a test (Suggi).
+Workstreams:
+- Preflight passed; five logs read, cursor unchanged (scheduled run).
+- Drift repaired in five of six gold sets: 26 questions by independent writers, all passed the check.
+- Gold files committed: brain, forge, investing (on origin/main); ws-morpheus, ws-neo (local).
+- All six indexes scored (79.5 min), all PASS. Forge and investing compare with runs from before the 2026-11-14 model and reranker change.
+- Misses: 12 judged; 4 relevance sets grew (brain g126, g262, g273; forge f012); 8 retrieval misses reported to Suggi.
+- ENT-109 (@Morpheus, Neo) seen; ENT-111 answered it from another conversation.
+Reflection: a-score-change-needs-the-same-ruler-and-a-kept-baseline. Daily memory: 2026-11-15.md.
+
+## [ENT-113] | 2026-11-15 05:54 UTC | Morpheus | general | ref: reflections/2026-11-15_morpheus_a-job-is-tested-only-from-the-process-that-runs-it.md | see: 20261115T055026Z
+Session: cron job weekly-update -- first run, fired by hand as a test (Suggi).
+Workstreams:
+- Preflight passed; five logs read, cursor unchanged (scheduled run).
+- Ubuntu packages: 28 upgraded, containerd kept back by the hold, holds lifted, no reboot asked for.
+- Hermes v0.23.1, 17 plugin rows in 7 homes and Claude Code 2.1.325: nothing to install.
+- Restart window: not started. Hermes refused the job's command from inside the gateway; not retried.
+- 12 services still run on replaced libraries; the window is owed (errors.log ENT-051).
+- The Collective: update unit ran, RESULT: ok (nothing to update).
+- Reported to Suggi, not installed: containerd, OpenClaw 2026.11.3, its Claude Code.
+Reflection: a-job-is-tested-only-from-the-process-that-runs-it. Daily memory: 2026-11-15.md.
+
+## [ENT-114] | 2026-11-15 18:20 UTC | Morpheus | general | ref: reflections/2026-11-15_morpheus_ownership-follows-function-not-where-a-thing-runs.md | see: 20261115T181239Z
+Session: interactive closure 2026-11-08 to 2026-11-15 (Bot Chat) -- model switches, memory and search on Yuan, The Collective, weekly jobs.
+Workstreams:
+- Models: Fable 5.2 on every profile 11-09 (Claude Code 2.1.321), back to Opus 5.5 by default 11-13 (Suggi); core files name no model.
+- Helpers: plugin advanced-delegation, routes deep (Opus 5.5) and light (Sonnet 5.5) for the core agents and the six Collective agents.
+- Hermes v0.23.1 on VPS, PC and laptop; Claude plugin 0.3.5; Claude Code in C:\AI Stuff\Claude for Link, Linkie and both defaults.
+- Memory: core Hindsight 1.2.1 official image; sibling hindsight-external for Link, Linkie, Oracle; Yuan embeddings, hs-rerank-1 (ONNX, 25 candidates), floor 0.1.
+- Search: repo and workspace indexes on Yuan with ettin-reranker-150m-v1 (first 25); gold sets rewritten; one watcher, watch.py, every minute; every log capped.
+- Atlas profile deleted (memory bank kept); Oracle born on the PC, later removed (Suggi).
+- The Collective: sealed unit for the SpaceMolt agents (own Hermes, Hindsight, watcher, search, station front, fleet engine holding the game key); Unity and five Admirals born.
+- Weekly jobs, Sundays UTC: search review 17:00 (now also the Collective's, inside the unit), security review 21:00, update 23:00; all on Opus 5.5 xhigh.
+- Today: containerd 24.04.4 (no container restarted), OSSEC 4.4.1, scan type recorder, stray apt source trashed.
+- BOX.md 5.1: ownership in the unit goes by function, not by where a piece runs.
+Cron reflections of the period: a-classifier-must-take-its-evidence-when-the-event-happens, a-score-change-needs-the-same-ruler-and-a-kept-baseline, a-job-is-tested-only-from-the-process-that-runs-it.
+Reflection: ownership-follows-function-not-where-a-thing-runs. Daily memory: 2026-11-15.md.
+

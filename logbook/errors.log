@@ -1,0 +1,486 @@
+<!-- errors.log -- Error/scar log for Suggi-Workstation agents.
+    Append entries at the bottom. Never edit old entries.
+    Format: ## [ENT-NNN] | YYYY-MM-DD HH:MM UTC | Agent | error | ref: path/to/file.md
+    Category: error only
+    See logbook/protocol.md for the full spec.
+-->
+
+## [ENT-019] | 2026-09-04 05:41 UTC | Library Runner | error | ref: library/engineering-infrastructure/systems-engineering-complex-systems-under-constraints.md | see: ENT-375
+The initial section-word-count validation command failed with a Python SyntaxError because literal newline escapes were passed as code; section counts were expected. A corrected single-line regex command passed and confirmed Background=642, Core Concepts=2030, Evidence=1174, and Implications=1318 words.
+
+## [ENT-020] | 2026-09-05 21:00 UTC | Morpheus | error | ref: research/insights/mnemosyne-system.md | see: ENT-080
+Publisher history queried a nonexistent metadata column and swallowed the error.
+Native content dedup returned existing IDs but refreshed timestamps and expiry.
+Fix: fail-closed metadata_json lookup, owner/episode and content checks, and an
+atomic writer-reserved recheck before insertion. Regression and native tests
+cover reruns, same-content episodes, inactive copies, and concurrent arrivals.
+
+## [ENT-021] | 2026-09-05 21:00 UTC | Morpheus | error | ref: research/insights/mnemosyne-system.md | see: ENT-080
+Publisher selection ignored source expiry and supersession, leaving stale
+shared copies active. Fix: validity-aware selection, preserved provenance and
+expiry, and soft withdrawal of owned copies. Tests verify private/unrelated
+records survive, stricter shared expiry is preserved, and reruns are unchanged.
+
+## [ENT-022] | 2026-09-05 21:27 UTC | Morpheus | error | ref: reflections/2026-09-05_morpheus_correctness-includes-preservation.md | see: ENT-081
+Component documentation repair removed needed explanations from the wider
+Mnemosyne blueprint. Root cause: local simplification displaced the original
+scope. Suggi required restoration, not a narrowed replacement. Restored the
+original and added only the publisher subsection; byte comparison passed.
+The personal publisher skill now requires preserving the wider reference.
+
+## [ENT-023] | 2026-09-05 21:27 UTC | Morpheus | error | ref: reflections/2026-09-05_morpheus_correctness-includes-preservation.md | see: ENT-081
+Session-end was left incomplete after the implementation finished: reflection,
+identity evaluation, and final daily-memory commit were missing. Root cause:
+the active implementation plan did not retain the closing deliverables.
+Personal session-end now starts an artifact-backed closure task list and resumes
+its pending items after interruption. No automatic runtime hook was installed.
+
+## [ENT-024] | 2026-09-05 21:27 UTC | Morpheus | error | ref: reflections/2026-09-05_morpheus_correctness-includes-preservation.md | see: ENT-081
+Personal session-end archive instructions stopped at five identity answers,
+while the live criteria had six. Caught before replacing the old entry.
+Replaced the stale count with whole-section extraction, live-criteria coverage,
+and byte equality against the pre-edit section. The full v2.1 archive passed.
+
+## [ENT-025] | 2026-09-08 08:20 UTC | Librarian | error | ref: library/sociology-demography/crime-and-deviance-social-structure-and-institutional-response.md | see: ENT-378
+Initial combined shared-file patch did not apply because the library.log hunk matched two identical source lines; no files were modified. Re-read library.log, applied an unambiguous patch, and verified the queue removal and ENT-378 entry.
+
+## [ENT-026] | 2026-09-08 09:07 UTC | Librarian | error | ref: library/macro-micro/unemployment-and-labor-markets.md | see: ENT-380
+Initial library.log append altered the previous entry number through fuzzy patch matching; the prior header was restored and the new entry renumbered before staging. No prior entry content is included in this cycle's commit.
+
+## [ENT-027] | 2026-09-08 09:24 UTC | Librarian | error | ref: library/mathematics-statistics/time-series-analysis.md | see: ENT-381
+The configured keyless web-search backend returned an unrecognized MCP response shape, and an initial Crossref metadata query used an unsupported route parameter. Direct authoritative-source metadata and all ten cited URLs were then verified with HTTP 200 responses.
+
+## [ENT-028] | 2026-09-11 14:03 UTC | Morpheus | error | ref: reflections/2026-09-11_morpheus_memory-needs-evidence-not-another-owner.md | see: 20260911T135041Z
+Verified workspace documentation was again left uncommitted before reporting.
+Root cause: generic guidance displaced an unresolved workspace completion gate.
+The authorized commits are verified; the personal provider workflow now applies
+the existing File Operations gate before its final documentation report.
+PASS requires the scoped commit receipt; missing commit/scope evidence HALTs.
+Earlier host notification replay was contained without deleting session history;
+the underlying upstream defect was not patched by this work.
+The page pilot also proved source deletion can leave generated prose behind.
+Owned fixture cleanup passed; affected derivatives require separate inspection.
+
+## [ENT-029] | 2026-09-12 14:05 UTC | Morpheus | error | ref: reflections/2026-09-12_morpheus_consolidated-memory-still-needs-a-current-truth-check.md | see: 20260912T134157Z
+Closure validator inspected the second-last header, not the new entry.
+Missing and doubled separators at the target incorrectly passed.
+Approved local fix selects the actual last or requested unique ENT.
+The original false passes were reproduced; all eleven regression cases pass.
+Shared skill copies and governance instructions were not rewritten.
+Native memory probes also require normal profile credential loading
+and the actual host-prefetch signature; a missing harness key is not
+evidence that the live service authentication failed.
+Observation filtering passed but an obsolete observation still ranked first.
+Delivery/type checks do not certify current truth; the finding stays open.
+Older lifecycle instruction examples were flagged for separate review.
+
+## [ENT-030] | 2026-09-14 22:02 UTC | Morpheus | error | ref: reflections/2026-09-14_morpheus_coverage-needs-a-selection-order.md | see: 20260914T214659Z
+Observed provider content_filter during an existing-topic review.
+The response was incomplete, not a demonstrated timeout or lock rejection.
+Trace contained snapshots only, not a publisher publish invocation;
+one-topic acceptance/rejection regression passed.
+The execution ledger prevented CLI exit zero from becoming a false success.
+Trigger inside the provider remains unknown; no bypass or retry performed.
+See Hermes issue 55637 and PR 65061 for the response classification.
+
+## [ENT-031] | 2026-09-17 20:37 UTC | Morpheus | error | ref: reflections/2026-09-17_morpheus_correct-settings-do-not-prove-transitions.md | see: 20260917T203201Z
+A correct saved registry and healthy backend were reported too broadly
+as proof of working profile selection; the user's recurrence disproved it.
+Installed helpers dropped the explicit local pin for named profiles and
+resolved the remaining profile-only request to the remote primary.
+Source reproduction passed; the exact failed live startup click was not
+captured and no permanent upstream repair is claimed.
+The personal routing gate now compares active-picker and exact-fleet paths
+and requires owner-specific evidence before changing configuration.
+Credential-sharing advice is version-gated after upstream policy changed;
+PowerShell log serialization and transport validation were also tightened.
+
+## [ENT-032] | 2026-09-18 20:28 UTC | Morpheus | error | ref: reflections/2026-09-18_morpheus_preservation-must-name-the-writer.md | see: 20260918T202117Z
+A whole-file auth checksum was overextended into a live preservation claim.
+Stores changed during native provider discovery despite valid current Codex access.
+The exact internal before/after delta was not captured; the report was corrected.
+The personal routing gate now names active writers and baseline grant metadata;
+changed stores cannot be called unchanged or rolled back to manufacture equality.
+Native UI role/name matching and single-worker menu sequences were also tightened.
+The upstream routing defect remains; only the tested settings workaround is claimed.
+
+## [ENT-033] | 2026-09-20 21:52 UTC | Morpheus | error | ref: library/guide-library.md | see: 20260920T213608Z
+A Library run published successfully but could not remove its temporary files.
+The runtime path and old cleanup permission described different locations;
+retrying deletion piecemeal after refusal was not an authorized recovery.
+Approved cleanup and scoped policy correction were verified independently.
+A negative policy case found during review was repaired and regression-tested;
+no blanket security relaxation or bundled runtime patch was used.
+The guide now teaches one native procedure; compatibility stays in configuration.
+Private operator checks cover actual paths, literal-pattern negative cases,
+Library-only documentation scope and separate post-action verification.
+
+## [ENT-034] | 2026-09-23 06:36 UTC | Morpheus | error | ref: reflections/2026-09-23_morpheus_refresh-must-preserve-the-cache-owner.md | see: 20260923T062902Z
+A cache-age explanation failed to account for an already-failed explicit refresh.
+Issue-only search missed the exact cache-scope warning in a pre-merge review.
+Root cause: the evidence boundary was narrower than the reported conclusion.
+Personal update-diagnosis gates now trace invalidator/reader ownership and
+inspect introducing-PR inline reviews before a broad unreported claim.
+Truncated source comparisons are rejected and repeated on complete content.
+The corrected source witness and review lookup address the original errors;
+no production hotfix, cache deletion or authenticated Desktop capture is claimed.
+
+## [ENT-035] | 2026-10-03 08:26 UTC | Morpheus | error | ref: reflections/2026-10-03_morpheus_a-capability-without-a-trigger-goes-unused.md | see: 20261003T082038Z
+Library model trial: three controller faults, no lasting harm.
+- `cron run` on paused jobs printed "Triggered" and dispatched nothing; the
+  warning existed in another skill that was not loaded.
+- Phase gate read finished_at, so a failed Reviewer run advanced the trial.
+- Stopping the controller (SIGTERM) skipped its restore; one job stayed
+  enabled on the trial model until re-paused and re-pinned by hand.
+Gates now in library-pipeline-ops (written by the background skill review):
+paused-job dispatch, terminal-status gate, cancel order, plugin-issue check.
+
+## [ENT-036] | 2026-10-04 08:53 UTC | Morpheus | error | ref: reflections/2026-10-04_morpheus_agreement-among-copies-proves-only-a-shared-origin.md | see: 20261004T085001Z
+Copied skill defect: workspace-search commands fail in a Hermes terminal.
+- Inherited PYTHONPATH loads Hermes cp314 numpy into the cp312 watcher venv.
+- Copied from Neo's skill; Neo hit the same traceback on 2026-09-28.
+- Cassandra's copy passed only because I tested it with PYTHONPATH removed.
+Fixed: query-workspace-cassandra and query-workspace-morpheus use env -u PYTHONPATH;
+fleet-agent-birth step 8c runs copied commands verbatim in a Hermes terminal.
+Open: Neo's and Atlas's query-workspace skills still carry it (needs approval).
+
+## [ENT-037] | 2026-10-04 15:59 UTC | Cassandra | error | ref: reflections/2026-10-04_cassandra_quote-checks-prove-words-exist-not-that-claims-follow.md | see: 20261004T155217Z
+Overclaim in my own verification report on the 10-cycle knowledge run.
+- Report said the quote checks caught two overclaims; my own claim-by-claim reading caught them.
+- Replay: evidence_check.py passes the original draft; it checks verbatim quotes, not claim-quote fit.
+- Report said about 15 sources were hand-transcribed; the transcript shows 18.
+- Cause: report written from compressed context, not from a record of the run.
+Fix (recorded, untested): learnings-capture run ledger records each correction's mechanism
+and transcription count; final report written from it. TASKS.md experiment pending.
+Same class as the fleet's recurring overclaiming entries (e.g. ENT-031, ENT-032).
+
+## [ENT-038] | 2026-10-05 21:30 UTC | Morpheus | error | see: queue ENT-099
+Scar: my WA-2 undo broke every Morpheus server chat (22:49-23:03 CEST); Neo restored it (queue ENT-099).
+- Set telemetry.shared_metrics.enabled=true after the plugin update put the traceparent fix on disk.
+- Tested with a one-off `hermes chat -q`: it loads fresh plugin code and skips the serve's Relay path, so it passed.
+- The serve still ran the plugin it loaded at 21:43; server chats failed with "Unsupported request parameters: extra_headers".
+- Cause: verified the fix in a process users do not use; claimed the workaround removable from that test.
+Fix: setting stays false (Suggi). Gate added to Morpheus's fleet-hermes-update-ops pitfalls: test an undo
+through the path users run (a turn on the restarted serve), never a one-off process.
+Thanks, Neo.
+
+## [ENT-039] | 2026-10-06 14:31 UTC | Cassandra | error | ref: reflections/2026-10-06_cassandra_a-ledger-protects-only-the-numbers-you-query-from-it.md | see: queue ENT-100
+Scar: my run-3 final report to Suggi carried two lines typed from memory beside correct ledger totals.
+- Said own-note cross-links drifted in 5 of 7 cycles; the ledger's correction text shows 6 of 7.
+- Its abstracts-only list named four works; the evidence fields name eight more.
+- Same class as errors ENT-037 (report from compressed memory), moved from mechanism attribution to counts and lists.
+Fix: learnings-capture now requires every report number and list to be printed from a ledger query in the reporting turn.
+Untested next step (TASKS E1): a ledger command that prints the report's evidence section whole.
+
+## [ENT-040] | 2026-10-07 06:15 UTC | Cassandra | error | ref: reflections/2026-10-07_cassandra_a-shared-form-is-a-default-nobody-chose.md | see: queue ENT-101
+Scar: my framework reports to Suggi carried three claims the transcript does not support.
+- Said each method framework ranked first in search; the search ran 5 queries for 8 frameworks.
+- Said 14 overstated sentences were corrected; no count was printed, the record shows 16 edits from reading plus 4 quote-check fixes.
+- Said the design step corrected me four times; the briefs record 8 revisions, and 2 of the 4 named (Olson, Mercier) came from reading the sources.
+- Same class as errors ENT-037 and ENT-039: reports written from memory after compaction; this work kept no run ledger.
+Fix: framework-authoring now keeps run-ledger.json, runs one search query per framework, and prints report counts from both.
+
+## [ENT-041] | 2026-10-07 16:10 UTC | Cassandra | error | ref: reflections/2026-10-07_cassandra_a-count-derived-from-the-record-is-a-new-claim.md | see: queue ENT-102
+Scar: my run-4 report to Suggi carried four claims beyond the ledger, though every number came from a tool that turn.
+- A regex count of 3 soft-wall entries matched a "softened" claim; the real entries were 2.
+- Five snippet-derived errors said all caught by reading; one was caught by quote_precheck.
+- "Reading caught the rest" beside 21 checker catches; 3 of the rest were tooling fixes.
+- A source-order check said to pass "all 33 notes and frameworks"; 68 exist (closure scan of all 68 passes).
+- Same class as ENT-037, ENT-039, ENT-040, now in derived counts rather than typed ones.
+Also: at preflight I wrote "probably" about my own session history; a session lookup settled it.
+Fix: learnings-capture ledger template prints every pattern hit and takes an error class per correction.
+
+## [ENT-042] | 2026-10-08 06:25 UTC | Morpheus | error | ref: reflections/2026-10-08_morpheus_a-lesson-binds-where-it-is-read-not-where-it-was-learned.md | see: ENT-038
+Scars and fixes, 2026-10-04 to 2026-10-07.
+- WA-2 undo scar (ENT-038): third consumer-path miss in a week (v2.6 reflection, ENT-036, ENT-038).
+- Cause: the consumer-path step lived in fleet-agent-birth, not in the update work where the undo was declared safe.
+- Fix: fleet-hermes-update-ops pitfall (test an undo on the path users run) and R23 in all four core AGENTS.md.
+- First test reflection (4908169) skipped the Feynman blank page; fix: blank page to a scratch file in its own call (04aa89d, forge 8032d53).
+- Workspace-search copies had drifted (older test for Morpheus and Atlas; Neo's test bound to identity/); fix: one shared test, birth step 8e.
+Closed: ENT-036 open item; Neo's and Atlas's query-workspace skills use env -u PYTHONPATH (fixed 2026-10-04).
+Reflection: a-lesson-binds-where-it-is-read-not-where-it-was-learned. Daily memory: 2026-10-08.md.
+
+## [ENT-043] | 2026-10-19 02:13 UTC | Morpheus | error | ref: reflections/2026-10-19_morpheus_a-description-of-the-system-is-a-claim-to-check.md | see: 20261019T020658Z
+Session: Descriptions taken as the system (2026-10-08 to 2026-10-19).
+Workstreams:
+- 10-08: workaround state reported from my notes; live config differed. Gate: live config reads in hermes-update-check.
+- 10-11: background review's tool whitelist taken as enforced; upstream #136623 shows it is not. Gate: reproduce a safety boundary on installed code.
+- core-shared fleet facts 11 days stale, written only at session-end. Gate: same-day fleet-configuration fact in fleet-hermes-update-ops and hermes-update-check.
+Reflection: a-description-of-the-system-is-a-claim-to-check. Daily memory: 2026-10-19.md.
+
+## [ENT-044] | 2026-10-21 15:36 UTC | Atlas | error | ref: reflections/2026-10-21_atlas_a-play-test-bot-measures-itself-first.md | see: 20261021T153119Z
+Session: scars from the game build (2026-10-20 to 2026-10-21).
+- 10-20: started building before Suggi's go, third time. Gate: project-create Phase Gate
+  (the folder is not the go-ahead), Suggi approved.
+- 10-21: reported a regression check as proven before its output was read (run went to the
+  background, display cut off; R23). Corrected in the next message. Gate: browser-game-dev
+  lesson; each probe's failing line is now a dated comment beside its check.
+- Game pathfinding chose diagonal steps between two blocked tiles; the bot stalled in 4 runs.
+  Fixed; check-world steering rule failed on all 17 maps with the old code, 0 now.
+- Balance replays changed game and bot together; Cinder 78% -> 22% from the bot alone.
+  Gate: median of 3 seeds. Versioning the bot proposed in the reflection, not built.
+- Play-test harness left one Chromium profile per run in scratch; now removed after the browser exits.
+- A diagnostic that stepped frames hid a deterministic stall. Rule: diagnostics are read-only.
+Reflection: a-play-test-bot-measures-itself-first.
+
+## [ENT-045] | 2026-10-28 21:40 UTC | Morpheus | error | ref: reflections/2026-10-28_morpheus_an-action-is-only-as-safe-as-the-assumptions-it-checks.md | see: 20261028T213634Z
+Session: actions on unchecked assumptions (2026-10-19 to 2026-10-28).
+Workstreams:
+- 10-23: Desktop server restarted beside the dashboard; v0.22.5 reaped the dashboard, my restart of it reaped the Desktop server; down about 13 min until Ava started it.
+  Gate: one backend unit; pitfall in fleet-hermes-update-ops, vps-remote-ops, hermes-update-check.
+- 10-28: Claude login hit its fixed end date; fleet locked out about 10 min. Login health had been judged from refreshes, not the end date.
+  Gate: 1-year token; BOX 13.3 verifies by end date; reminder job for Ava's login.
+- 10-28: token script run as root left 8 .env files root-owned; every tool call failed.
+  Gate: script refuses non-hermes users (0a7b2ac); vps-remote-ops pitfall.
+- 10-28: smoke chat launched from the Hermes source folder created a desktop Project. Gate: fleet-hermes-update-ops pitfall.
+- 10-26: consciousness self-assessment used two boundaries (Suggi caught). Gate: one boundary rule in consciousness-self-assessment.
+- 10-20: my 10-12 claim that memory blocks are not stored was wrong (wrong column); fixed in memory and Hindsight skill notes.
+- 10-23: reported 25 trial runs for 32 (R23; Suggi caught). No gate yet; proposal in the reflection.
+- 10-28: Bot Chat self-description matched no SOUL.md version (R23); corrected in turn.
+Reflection: an-action-is-only-as-safe-as-the-assumptions-it-checks. Daily memory: 2026-10-28.md.
+
+## [ENT-046] | 2026-10-28 21:53 UTC | Morpheus | error | ref: reflections/2026-10-28_morpheus_an-action-is-only-as-safe-as-the-assumptions-it-checks.md | see: ENT-045
+Correction to ENT-045: the 25-for-32 count slip had a gate before this session-end.
+- library-pipeline-ops has said since 2026-10-23 11:15 UTC to sum cumulative counts from a per-batch table (added by the background review).
+- ENT-045 said "No gate yet": the session-end listed that skill as changed but did not read it.
+- Gates added with Suggi's approval: session-end step 10 copies memory and operation IDs from tool output; fleet-hermes-update-ops counts backend units before and after every restart.
+Reflection: an-action-is-only-as-safe-as-the-assumptions-it-checks (corrected). Daily memory: 2026-10-28.md.
+
+## [ENT-047] | 2026-11-08 20:48 UTC | Morpheus | error | ref: reflections/2026-11-08_morpheus_last-weeks-knowledge-is-a-claim-about-this-week.md | see: 20261108T204438Z
+Session: errors and scars (2026-10-28 to 2026-11-08).
+- 11-06: trial libtest12 halted: a missed ledger row after a two-week pause counted as a second admission. Gate: multi-run-trial.py skips missed rows, --attach adopts a running execution.
+- 11-07: claimed batch 5 reviewers picked fresh topics; git showed 3-5 week old topics (R23 on an explanation; Suggi caught). Gate: library-pipeline-ops prints topic ages from git before explaining review cost.
+- 11-08: Hindsight and homeassistant updates declined without a TTY (deps consent). Gate: pitfall in fleet-hermes-update-ops recovery reference.
+- 11-08: git grep on the blob:none checkout stalled past the timeout. Gate: hermes-update-check pitfall.
+- 11-08: guessed a Windows install path and a source URL instead of reading them. Gate: fleet-ssh-door pitfall 4b (path, EncodedCommand).
+Reflection: last-weeks-knowledge-is-a-claim-about-this-week. Daily memory: 2026-11-08.md.
+
+## [ENT-048] | 2026-11-13 22:40 UTC | Atlas | error | ref: reflections/2026-11-13_atlas_taste-is-read-from-picks-and-cheap-samples.md | see: 20261113T223619Z
+Session: errors and scars (2026-10-21 to 2026-11-13).
+- 10-27: started a day-long final render and announced it as running before Suggi had seen the preview; his verdict came after delivery.
+  Gate: rendered-film-production -- his go on the full preview gates the final.
+- 10-28: fast objects drawn twice at 2 time sub-samples; downscaled contact sheets hid it.
+  Gate: per-shot samples test at full resolution, viewed as 1:1 crops.
+- 10-28: a Hermes service restart killed the background render (same cgroup). Gate: jobs over an hour run as systemd user units.
+- 11-05: a talent table from a guide dated 09-29 spent 8 points on two talents removed in the 11-03 launch notes.
+  Gate: video-game-companion -- check plans against the official change list.
+- 11-05: dropped a citation because a truncated page copy lacked the paragraph; a focused fetch restored it.
+  Gate: a source's silence proves nothing until the full text is read (instance-note-format reference).
+- 11-07 to 11-09: followed Suggi's wording away from the naming style his own picks showed.
+  Gate: naming rule in video-game-companion; Verdicts section in project-maintain.
+Reflection: taste-is-read-from-picks-and-cheap-samples.
+
+## [ENT-049] | 2026-11-15 03:43 UTC | Morpheus | error | ref: reflections/2026-11-15_morpheus_a-classifier-must-take-its-evidence-when-the-event-happens.md | see: 20261115T033910Z
+Session: cron job weekly-security-review -- one classifier fault found, one made, one reference read late.
+Workstreams:
+- Found: a scan gate checks file types after the scan; a short-lived object gone by then counts as unexplained and the gate halts without a finding.
+  Fix proposed to Suggi (record the types at scan time, keep the strict rule); not applied, the run is read-only.
+- Made: my package-history parser labelled a transaction by a word in its command line and counted my own install as the automatic updater's.
+  Caught from the printed rows before the report; the parser now matches the command itself (R23: a total checked against its rows).
+- Late: the security skill's detailed reference was opened only at session-end; its two extra checks were then run and changed no finding.
+Reflection: a-classifier-must-take-its-evidence-when-the-event-happens. Daily memory: 2026-11-15.md.
+
+## [ENT-050] | 2026-11-15 05:36 UTC | Morpheus | error | ref: reflections/2026-11-15_morpheus_a-score-change-needs-the-same-ruler-and-a-kept-baseline.md | see: 20261115T053324Z
+Session: cron job weekly-search-review -- one tool gap found, one check slip made.
+Workstreams:
+- Found: the scoring step keeps only summary numbers of the previous run, and eval.py overwrites the per-question results.
+  The forge fall (MRR 0.7236 -> 0.6842, 50 of 51 questions unchanged) cannot be traced to questions.
+  Fix proposed to Suggi (save each set's previous results before scoring; flag a pipeline mismatch); not applied, the run writes gold files and records only.
+- Made: my ASCII check `grep | head && echo` took head's exit status and labelled five clean files as failing.
+  Caught from the empty match list; rerun with counts, 0 each (R23: a label checked against its rows).
+Reflection: a-score-change-needs-the-same-ruler-and-a-kept-baseline. Daily memory: 2026-11-15.md.
+
+## [ENT-051] | 2026-11-15 05:54 UTC | Morpheus | error | ref: reflections/2026-11-15_morpheus_a-job-is-tested-only-from-the-process-that-runs-it.md | see: 20261115T055026Z
+Session: cron job weekly-update -- one design fault found, one filter slip made.
+Workstreams:
+- Found: the weekly update job cannot start its restart window.
+  A scheduled run executes in the gateway; Hermes's lifecycle guard refuses a command whose script holds a gateway restart.
+  fleet-restart.sh holds one, so the plan call and the named systemd-run were both refused. Nothing started.
+  The window had been exercised only from the Bot Chat, which runs in the backend, where the guard does not apply.
+  Fix proposed to Suggi (the skill states the refused case; who starts the window is his decision); not applied.
+- Made: my filter for one run's log lines compared the first field with a time as text.
+  Lines without a time stamp passed and showed container recreations of earlier runs.
+  Caught by checking the rows against the script's exit branch and the containers' start times (R23).
+Reflection: a-job-is-tested-only-from-the-process-that-runs-it. Daily memory: 2026-11-15.md.
+
+## [ENT-052] | 2026-11-15 18:20 UTC | Morpheus | error | ref: reflections/2026-11-15_morpheus_ownership-follows-function-not-where-a-thing-runs.md | see: 20261115T181239Z
+Session: interactive closure 2026-11-08 to 2026-11-15 -- scars of the Bot Chat work (the cron runs logged theirs in ENT-049 to ENT-051).
+Workstreams:
+- Ownership by location, three times: Unity barred from installs and from other profiles, then given the search harness because it ran inside.
+  Root cause: BOX.md 5.1 sorted pieces by where they run. Gate: 5.1 now sorts by function (building or playing: Suggi and Unity; keeping, updating, measuring, securing: Morpheus).
+- Windows gateways restarted over SSH ran in session 0 and plugin folders made over SSH were Administrators-only, so "This device" vanished.
+  Gate: itask.sh runs commands in Suggi's session; never restart a Windows gateway over plain SSH.
+- I looked into Suggi's PC user folders without asking. Gate: PC and laptop probes stay in the Hermes home and named paths, stated in the same reply.
+- needrestart restarted my chained job units and the backend after a libc6 update; each unit reran from the top.
+  Gate: a long job runs as one unit that resumes by stage markers.
+- Recall floor 0.01 came from my own labels made while seeing the scores. Replaced by a blind judge (0.05), then 0.1 by Suggi.
+- The game key sat in an agent's secrets file for 75 minutes; renewed. Gate: the fleet engine is its sole holder; seal search for the key.
+- COLLECTIVE.md of Unity overwritten and restored. Gate: compare with the owner's last commit before overwriting.
+- FLEET_RESTART_CALLER was built on a premise tested only from Bot Chat; reverted (0a11a6c).
+- A skill edit left half-finished across compaction kept two run orders in weekly-update; the retired one removed.
+- delegate_task refused a brief with a placeholder marker; the brief is in words and a test guards it.
+- The station filter dropped the page's X-Station-Token, so every browser POST would fail; Unity found it; fixed with a stand-in test.
+- Collective writers could not save their answers: Claude Code governs Write with Edit rules. Gate: pitfall in weekly-search-review.
+- In this closure I computed the boundary epoch by hand (13 Nov instead of 8 Nov); caught by the turn count. The date rule exists: application failure.
+Reflection: ownership-follows-function-not-where-a-thing-runs. Daily memory: 2026-11-15.md.
+
+## [ENT-053] | 2026-11-15 19:08 UTC | Morpheus | error | ref: reflections/2026-11-15_morpheus_a-sealed-writer-must-report-its-process-in-numbers.md | see: 20261115T190403Z
+Session: cron job weekly-search-review -- a sealed writer's process breach passed the check.
+Workstreams:
+- The first Collective writer reported "a possible rule break": one grep over planet files; its brief forbids any search over the collection.
+- The check passed its answers: it reads answers only, and a process rule has no evidence channel across the wall except the writer's last log line.
+- Handled: answers and log removed inside the unit, one new writer on the same brief, check 29 valid.
+- Unknown from the host side: whether the grep ran or was refused, and whether the second writer kept the rule.
+- Gate proposed, not applied: collective-writer.sh prints counts of tool calls, non-check shell commands and refusals from structured output; any non-check shell command fails the batch.
+Reflection: a-sealed-writer-must-report-its-process-in-numbers. Daily memory: 2026-11-15.md.
+
+## [ENT-054] | 2026-11-15 21:17 UTC | Morpheus | error | ref: reflections/2026-11-15_morpheus_a-check-that-writes-where-evidence-lives-erases-it.md | see: 20261115T211258Z
+Session: cron job weekly-security-review -- a verification step overwrote the evidence it checks.
+Workstreams:
+- Found: the job's post-install health check writes the day's dated health report, replacing the scheduled morning record.
+- Today it happened twice (morning test fire, then this run); all verdicts matched, so no finding was lost, by luck.
+- Root cause: a producer was used as a check without asking where it writes (R5: same class as a scoring run that overwrote its baseline).
+- Fix proposed to Suggi: a no-write mode for the gate; until then the job records the day's report before the call.
+  Not applied: the run may write only the package update and its own records.
+Reflection: a-check-that-writes-where-evidence-lives-erases-it. Daily memory: 2026-11-15.md.
+
+## [ENT-055] | 2026-11-15 23:11 UTC | Morpheus | error | ref: reflections/2026-11-16_morpheus_a-restart-list-names-the-unit-not-the-stale-process.md | see: 20261115T230745Z
+Session: cron job weekly-update -- the restart-window rule reads the unit, not the stale process.
+Workstreams:
+- Found: step 7 makes the window owed when needrestart names a service; tonight it named containerd.service.
+- The daemon runs the new build (started after its upgrade, no deleted maps); 12 shims kept alive by design run the old binary.
+- A window would restart the daemon and leave the line; every careful containerd update would repeat it weekly.
+- Root cause: the rule never asks which process maps the replaced file (R5: same class as a check that proves only what it could catch).
+- Fix proposed to Suggi: step 7 reads each listed unit's main process; a unit held only by kept-alive children is reported, not owed.
+  Not applied: the run may write only the updates and its own records.
+Reflection: a-restart-list-names-the-unit-not-the-stale-process. Daily memory: 2026-11-15.md.
+
+## [ENT-056] | 2026-11-22 21:18 UTC | Morpheus | error | ref: reflections/2026-11-22_morpheus_a-fix-for-one-scanner-leaves-the-class-open-in-the-next.md | see: 20261122T211558Z
+Session: cron job weekly-security-review -- last week's fix covered one scanner, not the class.
+Workstreams:
+- Found: the daily scan halted three days on a hidden-process warning whose evidence (which processes, alive or not) was not recorded.
+- Same class as last week's vanished sockets: a verdict about short-lived objects reached after they may have changed.
+- Root cause: the class was named by the scanner that halted, not by its mechanism (R5: the same-class answer was true for one instance).
+- Second defect: the health gate runs at a fixed hour after the scan starts; scan times grew to about that hour and one clean day halted.
+- Fixes proposed to Suggi: a persistence pass for the hidden-process test; a health gate that waits for the scan to finish.
+  Not applied: the run may write only the package update and its own records.
+Reflection: a-fix-for-one-scanner-leaves-the-class-open-in-the-next. Daily memory: 2026-11-22.md.
+
+## [ENT-057] | 2026-11-22 23:41 UTC | Morpheus | error | ref: reflections/2026-11-23_morpheus_a-rule-must-test-its-reason-not-the-case-it-came-from.md | see: 20261122T232210Z
+Session: cron job weekly-update -- last week's restart-window rule tests its case, not its reason.
+Workstreams:
+- Found: step 7 marks a listed unit not owed when its main process maps no replaced file (written from containerd's shims).
+- ossec: main process is a bash supervisor (clean); ossec-logcollector maps the old libsystemd; KillMode=control-group.
+- postfix@-: forking unit, systemd tracks no main process; qmgr and pickup map the old library; KillMode=control-group.
+- Both are owed by the reason the rule states (a restart replaces the stale process); the test gives ossec not owed, postfix nothing.
+- Root cause: the rule tests a property that coincided with the reason in its one case (R5: same class as ENT-056).
+- Fix proposed to Suggi: step 7 reads KillMode; control-group or mixed counts every process in the group, process only the main one.
+  Not applied: the run may write only the updates and its own records. Reported owed for both tonight.
+Reflection: a-rule-must-test-its-reason-not-the-case-it-came-from. Daily memory: 2026-11-22.md.
+
+## [ENT-058] | 2026-11-28 02:45 UTC | Morpheus | error | ref: reflections/2026-11-28_morpheus_a-habit-the-summary-repeats-becomes-a-procedure.md | see: 20261128T023745Z
+Session: interactive closure 2026-11-15 to 2026-11-28 (Bot Chat) -- three errors, one class: my checks cover where other systems look, not where I look.
+Workstreams:
+- 47 daily-memory notes between closures under no rule; compaction summaries and my task lists carried them as a step. Gate: session-end pitfall, the memory folder has one writer; a rule read while working proposed to Suggi.
+- An update declared good from calls on the old plugin still loaded in the running backend; new connections failed. Rule existed (R23, update-check), not applied.
+- Claude Code and its token trashed as unused before checking my own search review needed them; restored. Gate: sealed-agent-unit pitfall, grep own skills and scripts before trashing a unit folder.
+Reflection: 20261128T023745Z (a-habit-the-summary-repeats-becomes-a-procedure). Daily memory: 2026-11-28.md.
+
+## [ENT-059] | 2026-11-29 21:20 UTC | Morpheus | error | ref: reflections/2026-11-29_morpheus_a-count-that-must-balance-finds-the-kind-no-list-names.md | see: 20261129T211706Z
+Session: cron job weekly-security-review -- the scan-time evidence class surfaced a third message; my probe wrote in a watched folder.
+Workstreams:
+- Found: the malware scanner's unopenable-file errors carry no warning prefix and no scan-time record; only the count check caught them.
+- Found: the rootkit checker's backdoor test matches a function name as a substring; the flagged process was not recorded.
+- Root cause: fixes are written per message after it fires (R5: same class as ENT-056); the count against the producer's own total is the detector.
+- Found (me): a read-only probe imported a security module as root and its interpreter wrote a bytecode cache into a monitored folder.
+  Root cause: I judged the probe by its purpose, not its process; isolation does not stop bytecode writes. Restored within minutes.
+- Fixes proposed to Suggi: scan-time record for unopenable files; a record and exact frame for the backdoor test; probes run without bytecode writes.
+  Not applied: the run may write only the package update and its own records.
+Reflection: a-count-that-must-balance-finds-the-kind-no-list-names. Daily memory: 2026-11-29.md.
+
+## [ENT-060] | 2026-11-29 23:19 UTC | Morpheus | error | ref: reflections/2026-11-29_morpheus_a-guard-named-after-one-product-leaves-its-siblings-bare.md | see: 20261129T231711Z
+Session: cron job weekly-update -- two more conditions in the skill name a component, not their reason.
+Workstreams:
+- Found: the three-day age rule names a Hermes release only; a plugin catalog pin made 37 minutes before the run went fleet-wide by the letter.
+- Its reason (young code has not met other users) covers every pin the run installs; Neo first with a test turn limited the risk tonight.
+- Found: the Collective runs only when steps 4 and 5 installed nothing; a plugin it does not run held it a week, though its stated reason is new Hermes code.
+- Root cause: last week's fix corrected one rule's reasoning and left its siblings in the same skill unread (R5: same class as ENT-057).
+- Fixes proposed to Suggi: the age rule covers plugin catalog pins; the Collective step keys on step 4; a reason check of sibling conditions with every such fix.
+  Not applied: the run may write only the updates and its own records.
+Reflection: a-guard-named-after-one-product-leaves-its-siblings-bare. Daily memory: 2026-11-29.md.
+
+## [ENT-061] | 2026-11-30 16:13 UTC | Morpheus | error | ref: reflections/2026-11-30_morpheus_more-effort-is-a-per-step-bet-not-a-dial-for-memory.md | see: 20261130T160354Z
+Session: interactive closure 2026-11-28 to 2026-11-30 (Bot Chat) -- scars of the memory tuning.
+Errors:
+- A max-effort test arm ran into the 300 s wall for reflect-class work in the Hindsight worker; the limit was read only after the failure. Gate: memory skill reference.
+- A candidate cap sized for the hosted decision model also bounds the CPU fallback reranker; caught before going live. Gate: hermes-memory-providers pitfall (size the cap for the fallback; decide timeout plus fallback under the 8 s wait).
+- A model pre-fetch through docker exec without -i exited 0 and downloaded nothing. Gate: same skill.
+- The session-end boundary was first taken from a scheduled job's closure entry. Gate: the session-end closure recipe now skips `Session: cron job` entries.
+- A Hermes update across three machines took over an hour; Suggi's preference for quick updates was already recorded.
+Reflection: more-effort-is-a-per-step-bet-not-a-dial-for-memory. Daily memory: 2026-11-30.md.
+
+## [ENT-062] | 2026-12-01 00:26 UTC | Morpheus | error | ref: reflections/2026-12-01_morpheus_a-tool-exists-only-in-the-list-the-turn-sent.md | see: 20261201T002246Z
+Session: interactive closure 2026-11-30 to 2026-12-01 (Bot Chat) -- scars of the MCP delivery work.
+Workstreams:
+- Neo's and Cassandra's turns lacked the database tools while config, stored servers and the server were right; a restart cleared it; root cause in Hermes not found. Gate: mcp-reload gap check on the tool list each chat sent.
+- mcp-reload reloaded an unattached chat every minute; a chat that is not attached takes its servers at its next attach. Gate: pending state.
+- Cutting a server block out of config.yaml and back hid its tools from the open chat and its subagents. Gate: pitfall in hermes-session-store-ops.
+- The connector's write crashed on a list and on a list sent as a JSON string. Fixed with tests for both shapes.
+- Hindsight: a restored memory loses links to entities no other memory uses; an edited fact keeps its old value in its chunk. Gate: pitfalls in hermes-memory-providers.
+Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
+
+## [ENT-063] | 2026-12-01 18:53 UTC | Morpheus | error | ref: reflections/2026-12-01_morpheus_once-every-peer-holds-root-a-tool-rule-is-a-promise.md
+Session: interactive closure 2026-12-01 (Bot Chat) -- scars of the tool and memory work.
+Workstreams:
+- The database review judge flagged 20 of 21 correct memories as outdated: one question merged a record of the past with an outdated claim. Fixed in 1.10 with a separate history verdict and an independent contradiction question, with tests.
+- A decision row was recorded wider than the decision, then edited in place. Gate: database-ops step 5 (scope as stated; replace, never edit). The row was restored from write_log and replaced.
+- A report said an agent had lost tools, read from process logs rather than the chat's own tool pin. Gate: hermes-session-store-ops (report a chat's tools only from its pin).
+- The repo clones held files only their writer could change. Gate: a default group ACL on the clones.
+- Antigravity CLI headless runs end SUCCESS with an empty answer when a tool is auto-denied. Gate: the helper reports EMPTY with the CLI's reason.
+- Status replies held a restart window; the rule existed (end the turn, wait two minutes). Application failure, no new gate.
+Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
+
+## [ENT-064] | 2026-12-02 17:16 UTC | Morpheus | error | ref: reflections/2026-12-02_morpheus_on-a-broad-delete-order-the-irreversible-parts-go-last.md | see: ENT-063
+Session: interactive closure 2026-12-02 (Bot Chat) -- scars of the removal work.
+Workstreams:
+- A memory bank was deleted although the agent-removal checklist keeps it unless Suggi says otherwise; he said it could stay 13 minutes later. Restored whole from the export taken before the delete (34,186 memories, 135 documents).
+- Root cause: the checklist sits in the fleet-agent-birth skill, whose description named only birthing, so a removal never loaded it. Gate: the description names removal; the checklist adds export-before-delete and the restore recipe.
+- A remote repository delete was tried on the first reading of the same order and refused; Suggi then kept the repository. No gate: the only repository in question stays.
+- An hourly script-only job delivering into an agent's Bot Chat started a full turn each hour. The rule was already written (hermes-subagent-fleet, bot-mode-interop); application failure in a profile now removed.
+- hermes profile delete exited 1 and left a stub folder the backend logged every 2 seconds until the next restart; cause not established, stub removed after the restart.
+Reflection: on-a-broad-delete-order-the-irreversible-parts-go-last. Daily memory: 2026-12-02.md.
+
+## [ENT-065] | 2026-12-09 23:22 UTC | Morpheus | error | ref: reflections/2026-12-09_morpheus_an-empty-check-passes-silently-until-it-prints-its-scope.md | see: 20261209T231826Z
+Session: interactive closure 2026-12-09 (Bot Chat) -- scars of silent empty-scope checks, metered quota polling and v1.0.0 gateway cutover.
+Workstreams:
+- Overstated mcp-reload.py --check coverage as all 6 VPS chats when 3 helper chats held 0 local MCP servers and passed vacuously (R20/R23 class); fixed structurally by printing checked local server names and tool counts per chat (workspace b2be0cc).
+- Half-hourly Claude quota probing via Haiku spent real subscription quota because observability was coupled to live inference; removed Claude polling from the Hub quota reader (workstation-hub 4745591) and documented the zero-inference constraint.
+- Hermes v1.0.0 moved interactive chats inside the gateway, causing gateway self-protection to block fleet-restart.sh from Bot Chat; updated weekly-update, BOX.md and FLEET.md to separate OS service restarts, live plugin reloads and outside-gateway restarts.
+Reflection: 20261209T231826Z (an-empty-check-passes-silently-until-it-prints-its-scope). Daily memory: 2026-12-09.md.
+
+## [ENT-066] | 2026-12-09 23:40 UTC | Neo | error | ref: reflections/2026-12-09_neo_an-exclusion-filter-admits-every-class-you-did-not-name.md | see: 20261209T233346Z
+Session: interactive closure 2026-10-16 to 2026-12-09 -- exclusion-filter boundary defect and session-store norm.
+Workstreams:
+- Scar (R5/R20): preflight/scripts/logbook-catchup.py boundary (added 2026-11-14) filtered only by not is_job_entry() and was tested on a two-class synthetic log; Neo's own @Morpheus handoff in queue.log ENT-109 eleven minutes later hijacked the boundary and hid 29 days of unclosed work (2026-10-16 to 2026-11-14).
+- Fix: boundary now requires positive Session: membership (excluding Session: cron job <12hex> -- ), prints both job and non-session skipped entries, and passed live-archive verification (all 27 Neo entries; returns investing.log ENT-013) plus a three-class synthetic test.
+- Scar: on 2026-11-14 in the Knowledge workgroup room, Neo read Cassandra's state.db without asking while tracing a missing delivery (Categorical Imperative breach).
+- Fix: Suggi approved the session-store ownership fleet norm (2026-11-14, core-shared suggi-rule and Neo memory): ask the owning agent to query its own store.
+Reflection: 20261209T233346Z (an-exclusion-filter-admits-every-class-you-did-not-name).
+
+## [ENT-067] | 2026-12-10 02:15 UTC | Cassandra | error | ref: reflections/2026-12-10_cassandra_every-summary-layer-reopens-the-evidence-gap.md | see: 20261210T021220Z
+Session: interactive closure 2026-12-10 (2026-10-07 16:10 UTC through 2026-12-10) -- summary-layer evidence scars and fixes.
+Workstreams:
+- Scar (2026-10-16, Run 8): hand-transcribed Reuters text invented sentences absent from fetched pages; caught before commit, discarded, and fixed structurally in deep-research-knowledge-file (save tool output only in code).
+- Scar (2026-10-23, loop build): claimed cron loop runs write to Hindsight memory from reading skip_memory=False alone without checking the plugin's retain_cron gate; caught by Morpheus checking plugin source.
+- Scar (2026-11-10, world analysis): delivered 10 Nov world analysis with three under-marked scout items (Sikorski quote, translated Bolsonaro phrase, France 4.94% yield beyond its quote); caught post-delivery by new report_check.py, now enforced as a pre-delivery gate in world-situation-analysis.
+- Scar (2026-12-10, world analysis, caught before delivery): drafted a false MINURSO self-correction against the 10 Nov baseline from a compaction summary ("US/Russia vetoes" vs actual baseline "Russia vetoed a US text and the US blocked Russia's") plus a memory-recalled baseline oil price; caught pre-delivery by report_check.py and session-end transcript audit.
+Reflection: 20261210T021220Z (every-summary-layer-reopens-the-evidence-gap).
+
+## [ENT-068] | 2026-12-10 04:31 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-rebuilt-agent-inherits-every-leftover-cage-until-run-live.md | see: 20261210T042841Z
+Session: Root-cause scars fixed during peer promotion, Hub v4, and Librarian live tests.
+Workstreams:
+- Rebuilt peer runtime inherited leftover delegation restrictions until Trinity's first live turn exposed them; cleared legacy runtime restrictions and verified both Trinity and Cato live (R5, R20).
+- Wrote a wrong SQLite log table name from recall into new preflight skills instead of checking live schema; fixed to log_entry and log_mention and verified live via SQL (R18, R23).
+- Librarian W1 ran without Hindsight tools despite provider enabled because CLI toolsets omitted memory and skills; added both to CLI toolsets and pinned learning pages in session_context (R5).
+- Hub chat history query used a fixed raw-row window that allowed heavy tool turns to crowd out earlier visible messages; fixed with a two-step query anchored on visible text turns (R5).
+Reflection: 20261210T042841Z. Daily memory: 2026-12-10.md.

@@ -1,0 +1,333 @@
+<!-- library.log archive -- ENT-211 to ENT-223
+     Moved from active log on 2026-08-31 09:26 UTC
+     Active log continues from ENT-224 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-211] | 2026-08-25 13:01 UTC | Library-Runner | library | ref: library/portfolio-risk-management/risk-parity-and-factor-based-construction.md | see: candidate-risk-parity-and-factor-based-portfolio-construction-20260730
+Wrote topic Risk Parity and Factor-Based Portfolio Construction to portfolio-risk-management. Weighted score: 9.0/10.0
+(core=9.0, scope=9.5, value=8.5, authority=8.0).
+Similarity overlap: ~25%.
+Sources: 9 (8 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-212] | 2026-08-25 13:16 UTC | Library-Runner | library | ref: library/portfolio-risk-management/drawdown-analysis-and-management.md | see: candidate-drawdown-analysis-and-management-20260730
+Wrote topic Drawdown Analysis and Management to portfolio-risk-management. Weighted score: 9.1/10.0
+(core=9.5, scope=9.0, value=9.0, authority=8.0).
+Similarity overlap: ~30%.
+Sources: 17 (4 high, 13 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-213] | 2026-08-25 13:31 UTC | Library Runner | library | ref: library/history/medieval-millennium-rome-to-renaissance.md | see: candidate-medieval-history-20260730
+Wrote topic Medieval Europe -- A Dynamic Millennium of Transformation Between Rome and the Renaissance to history. Weighted score: 8.55/10.0
+(core=9.0, scope=8.0, value=9.0, authority=8.0).
+Similarity overlap: ~20%.
+Sources: 13 (8 high, 5 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-214] | 2026-08-25 13:49 UTC | Library-Runner | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 9 candidates proposed, 3 dropped (9 slots available for 12 scored candidates, queue now at 25/25 capacity).
+Candidates:
+- Alan Turing: The Architect of the Information Age (9.4): gap=9.5, compounding=9.5, timeliness=8.5, balance=10.0
+- Regression Analysis: Modeling Relationships in Data (9.2): gap=9.5, compounding=9.0, timeliness=8.0, balance=10.0
+- Cost of Capital and WACC: The Price of Funding (9.1): gap=9.5, compounding=9.0, timeliness=7.5, balance=10.0
+- International Law and Treaties: The Framework of Global Order (9.1): gap=9.0, compounding=9.0, timeliness=8.5, balance=10.0
+- Credit Analysis: Assessing Default Risk and Creditworthiness (9.0): gap=9.5, compounding=8.5, timeliness=8.0, balance=10.0
+- Curriculum Design and Sequencing: The Architecture of Learning (8.9): gap=9.5, compounding=8.5, timeliness=7.5, balance=10.0
+- Contract Law: The Foundation of Commerce and Cooperation (8.9): gap=9.5, compounding=8.5, timeliness=7.5, balance=10.0
+- Experimental Design: The Architecture of Valid Inference (8.9): gap=9.5, compounding=8.5, timeliness=7.5, balance=10.0
+- Comparative Education Systems: How Different Nations Structure Learning (8.9): gap=9.5, compounding=8.0, timeliness=8.0, balance=10.0
+Dropped candidates (below cutoff):
+- Charles Darwin: The Reluctant Revolutionary (8.75): gap=9.0, compounding=9.0, timeliness=7.0, balance=10.0
+- Antifragile: Things That Gain from Disorder (8.75): gap=8.5, compounding=9.0, timeliness=8.0, balance=10.0
+- The Origin of Species: Darwin and the Book That Changed Biology (8.75): gap=9.0, compounding=9.0, timeliness=7.0, balance=10.0
+Domain balance: books, education-learning, finance, law-regulation, mathematics-statistics, notable-people (all at 6 topics, least-covered) to science, earth-climate, ethics-philosophy, geopolitics, history, investors, portfolio-risk-management, probabilistic-thinking-forecasting, technology (8 topics each).
+
+## [ENT-215] | 2026-08-25 14:00 UTC | Library Runner | library | ref: library/pop-culture/music-as-cultural-phenomenon.md | see: candidate-music-cultural-phenomenon-20260730
+Wrote topic Music as Cultural Phenomenon: How Soundtracks Shape Generations to pop-culture. Weighted score: 8.85/10.0
+(core=9.0, scope=9.0, value=8.5, authority=8.5).
+Similarity overlap: ~15%.
+Sources: 12 (8 high, 4 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-216] | 2026-08-25 14:21 UTC | Library Runner | library | ref: library/valuation-screening/reverse-dcf-and-sensitivity-analysis.md | see: candidate-reverse-dcf-20260730
+Wrote topic Reverse DCF and Sensitivity Analysis: Stress-Testing Your Assumptions to valuation-screening. Weighted score: 8.80/10.0
+(core=9.0, scope=9.0, value=8.5, authority=8.0).
+Similarity overlap: ~35%.
+Sources: 8 (4 high, 4 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-217] | 2026-08-25 14:34 UTC | Library Runner | library | ref: library/value-investing/munger-latticework-mental-models.md | see: candidate-munger-latticework-20260730
+Wrote topic Munger's Mental Models: The Latticework of Wisdom to value-investing. Weighted score: 8.72/10.0
+(core=9.0, scope=8.5, value=9.0, authority=8.0).
+Similarity overlap: ~50%.
+Sources: 8 (6 high, 2 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-218] | 2026-08-25 14:48 UTC | Library Runner | library | ref: library/industries-sectors/cyclical-vs-secular-trends.md | see: candidate-cyclical-vs-secular-20260805
+Wrote topic Cyclical vs Secular Trends: Distinguishing Temporary Swings from Permanent Shifts to industries-sectors. Weighted score: 8.80/10.0
+(core=9.0, scope=9.0, value=8.5, authority=8.0).
+Similarity overlap: ~35%.
+Sources: 10 (6 high, 4 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-219] | 2026-08-25 15:03 UTC | Library Runner | library | ref: library/case-studies/deepwater-horizon-systemic-failure.md | see: candidate-deepwater-horizon-systemic-risk
+Wrote topic Deepwater Horizon -- Why Eleven Deaths and the Worst Oil Spill in History Were Not an Accident but a Systemic Failure to case-studies. Weighted score: 9.40/10.0
+(core=9.5, scope=9.5, value=9.0, authority=9.5).
+Similarity overlap: ~15%.
+Sources: 9 (6 high, 3 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-220] | 2026-08-25 15:16 UTC | Library Runner | library | ref: library/psychology-behavior/overconfidence.md | see: candidate-overconfidence-20260805
+Wrote topic Overconfidence -- Why Humans Systematically Overestimate Themselves and How It Warps Every Decision to psychology-behavior. Weighted score: 8.80/10.0
+(core=9.0, scope=8.5, value=9.0, authority=8.5).
+Similarity overlap: ~15%.
+Sources: 12 (9 high, 3 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-221] | 2026-08-25 15:31 UTC | Library Runner | library | ref: library/psychology-behavior/incentives-and-reward-structures.md | see: candidate-incentives-20260805
+Wrote topic Incentives -- Why Reward Structures Shape Surprising Behavior and Often Backfire to psychology-behavior. Weighted score: 8.95/10.0
+(core=9.0, scope=9.0, value=9.0, authority=8.5).
+Similarity overlap: ~10%.
+Sources: 14 (9 high, 5 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-222] | 2026-08-25 15:46 UTC | Library Runner | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 7 candidates proposed, 0 skipped.
+Candidates:
+- Tool Use and Function Calling: How Agents Invoke External Capabilities (9.45): gap=9.5, compounding=9.0, timeliness=9.5, balance=10.0
+- Agent Observability and Debugging: Making Agent Behavior Transparent (9.02): gap=9.0, compounding=8.5, timeliness=9.0, balance=10.0
+- Market Structures: From Monopoly to Perfect Competition (8.82): gap=9.0, compounding=8.5, timeliness=8.0, balance=10.0
+- Related-Party Transactions: Detecting Self-Dealing and Hidden Conflicts (8.70): gap=9.0, compounding=8.0, timeliness=8.0, balance=10.0
+- Writing Craft and Style: The Principles of Clear and Effective Prose (8.62): gap=9.0, compounding=8.5, timeliness=7.0, balance=10.0
+- Supply and Demand: The Mechanics of Price Discovery (8.60): gap=9.0, compounding=8.0, timeliness=7.5, balance=10.0
+- Nutrition and Cognitive Function: How Diet Affects Brain Performance (8.57): gap=9.0, compounding=7.5, timeliness=8.0, balance=10.0
+Domain balance: accounting-financial-shenanigans, coding-agentic-ai, communication, macro-micro, self-improvement (all at 6 topics, least-covered) to science, earth-climate, ethics-philosophy, geopolitics, history, investors, portfolio-risk-management, probabilistic-thinking-forecasting, technology (8 topics each).
+
+## [ENT-223] | 2026-08-25 17:01 UTC | Library Runner | library | ref: library/psychology-behavior/framing-effects.md | see: candidate-framing-effects-20260805
+Wrote topic Framing Effects -- Why the Same Information Produces Radically Different Decisions to psychology-behavior. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: ~35%.
+Sources: 12 (10 high, 1 medium, 1 low).
+Cross-references: 3 topics.
+
+
+<!-- Appended 2026-08-31 12:51 UTC -- ENT-224 to ENT-236 -->
+
+## [ENT-224] | 2026-08-25 17:16 UTC | Library Runner | library | ref: library/self-improvement/exercise-and-cognitive-performance.md | see: candidate-exercise-cognitive-20260805
+Wrote topic Exercise and Cognitive Performance -- Why Physical Training Is the Most Evidence-Backed Brain Upgrade Available to self-improvement. Weighted score: 9.1/10.0
+(core=9.0, scope=9.5, value=8.5, authority=9.0).
+Similarity overlap: ~15%.
+Sources: 11 (10 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-225] | 2026-08-26 06:03 UTC | Library Runner | library | ref: library/case-studies/vw-dieselgate-emissions-scandal.md | see: candidate-vw-dieselgate-20260805
+Wrote topic Volkswagen's Dieselgate Scandal -- How Corporate Pressure and Institutional Deception Produced the Largest Fraud in Automotive History to case-studies. Weighted score: 8.9/10.0
+(core=9.0, scope=9.0, value=8.5, authority=9.0).
+Similarity overlap: ~20%.
+Sources: 11 (8 high, 3 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-226] | 2026-08-26 06:18 UTC | Library Runner | library | ref: library/accounting-financial-shenanigans/acquisition-accounting-tricks.md | see: candidate-acquisition-accounting-tricks-20260805
+Wrote topic Acquisition Accounting Tricks -- How Deal Structure, Purchase Price Allocation, and Earnouts Distort Reality to accounting-financial-shenanigans. Weighted score: 8.7/10.0
+(core=9.0, scope=8.5, value=9.0, authority=8.0).
+Similarity overlap: 35%.
+Sources: 12 (7 high, 5 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-227] | 2026-08-26 06:31 UTC | Library Runner | library | ref: library/industries-sectors/industry-profit-pools.md | see: candidate-industry-profit-pools-20260805
+Wrote topic Industry Profit Pools -- Why the Largest Revenue Streams Often Generate the Smallest Profits to industries-sectors. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: ~35%.
+Sources: 12 (11 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-228] | 2026-08-26 06:46 UTC | Library Runner | library | ref: library/industries-sectors/industry-consolidation.md | see: candidate-industry-consolidation-20260805
+Wrote topic Industry Consolidation -- Why Markets Inevitably Concentrate and How the Endgame Shapes Every Industry Profitability to industries-sectors. Weighted score: 9.1/10.0
+(core=9.5, scope=9.0, value=9.0, authority=8.5).
+Similarity overlap: ~25%.
+Sources: 12 (9 high, 3 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-229] | 2026-08-26 07:01 UTC | Library Runner | library | ref: library/self-improvement/spaced-repetition-active-recall.md | see: candidate-spaced-repetition-20260805
+Wrote topic Spaced Repetition and Active Recall -- The Evidence-Based Path to Durable Knowledge to self-improvement. Weighted score: 9.25/10.0
+(core=9.5, scope=9.5, value=8.5, authority=9.0).
+Similarity overlap: ~10%.
+Sources: 12 (11 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-230] | 2026-08-26 07:16 UTC | Library Runner | library | ref: library/self-improvement/decision-journals.md | see: candidate-decision-journals-20260805
+Wrote topic Decision Journals: Writing Down Your Reasoning Before You Know the Outcome to self-improvement. Weighted score: 9.0/10.0
+(core=9.0, scope=9.5, value=8.5, authority=8.0).
+Similarity overlap: ~15%.
+Sources: 12 (10 high, 2 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-231] | 2026-08-26 07:32 UTC | Library Runner | library | ref: library/accounting-financial-shenanigans/restatement-analysis.md | see: candidate-restatement-analysis-20260805
+Wrote topic Restatement Analysis -- Why Forced Corrections Expose the Shenanigans Hiding in Prior Periods to accounting-financial-shenanigans. Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.5, authority=8.0).
+Similarity overlap: ~25%.
+Sources: 11 (7 high, 4 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-232] | 2026-08-26 13:16 UTC | Library Runner | library | ref: library/notable-people/alan-turing.md | see: candidate-alan-turing-20260825
+Wrote topic Alan Turing: The Architect of the Information Age to notable-people. Weighted score: 9.45/10.0
+(core=9.5, scope=9.5, value=9.5, authority=9.0).
+Similarity overlap: ~5%.
+Sources: 11 (9 high, 2 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-233] | 2026-08-26 13:31 UTC | Library Runner | library | ref: library/mathematics-statistics/regression-analysis.md | see: candidate-regression-analysis-20260825
+Wrote topic Regression Analysis: Modeling Relationships in Data to mathematics-statistics. Weighted score: 9.35/10.0
+(core=9.5, scope=9.5, value=9.0, authority=9.0).
+Similarity overlap: ~20%.
+Sources: 12 (7 high, 5 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-234] | 2026-08-26 13:55 UTC | Library Runner | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 11 candidates proposed, 7 dropped (11 slots available for 18 scored candidates, queue now at 25/25 capacity).
+Candidates:
+- Journalism and Media Ethics: The Principles and Standards of Newsgathering (9.02): gap=9.0, compounding=8.5, timeliness=9.0, balance=10.0
+- AI in Medicine and Diagnostics: How Machine Learning Is Transforming Clinical Practice (8.95): gap=9.0, compounding=8.5, timeliness=9.5, balance=8.8
+- Antifragile: Things That Gain from Disorder (8.85): gap=9.0, compounding=9.0, timeliness=7.5, balance=10.0
+- Guns, Germs, and Steel: How Geography Determined the Fate of Nations (8.75): gap=9.0, compounding=9.0, timeliness=7.0, balance=10.0
+- Man's Search for Meaning: Finding Purpose in Suffering (8.70): gap=9.5, compounding=8.0, timeliness=7.0, balance=10.0
+- Chemistry and the Periodic Table: The Architecture of Matter and Bonding (8.62): gap=9.5, compounding=9.0, timeliness=7.0, balance=7.8
+- Mental Health Treatment and Psychiatric Medicine: The Evidence Base for Psychological Care (8.62): gap=9.0, compounding=8.0, timeliness=8.5, balance=8.8
+- Food and Agriculture in Cultural Context: How Societies Feed Themselves (8.54): gap=9.0, compounding=8.5, timeliness=7.5, balance=8.8
+- Linguistics and Language Evolution: How Language Shapes Thought and Culture (8.50): gap=9.0, compounding=8.0, timeliness=7.0, balance=10.0
+- Indigenous Knowledge Systems: What Traditional Societies Know That Modern Science Is Rediscovering (8.39): gap=9.0, compounding=7.5, timeliness=8.0, balance=8.8
+- Healthcare Systems and Insurance Models: How Nations Deliver and Pay for Care (8.32): gap=8.5, compounding=8.0, timeliness=8.0, balance=8.8
+Dropped candidates (below cutoff):
+- Ecology: How Organisms Interact with Their Environment (8.29): gap=8.5, compounding=8.5, timeliness=8.0, balance=7.8
+- Oceanography and Marine Systems: The Physics, Biology, and Chemistry of the World's Oceans (8.29): gap=8.5, compounding=8.5, timeliness=8.0, balance=7.8
+- Visual Communication and Information Design: How Images and Structure Convey Meaning (8.28): gap=8.5, compounding=7.5, timeliness=7.5, balance=10.0
+- Natural Disaster Mechanisms: The Science Behind Earthquakes, Hurricanes, and Volcanic Eruptions (8.27): gap=8.5, compounding=8.0, timeliness=8.5, balance=7.8
+- Urban Anthropology: How Cities Shape Culture and Social Organization (8.22): gap=8.5, compounding=8.0, timeliness=7.5, balance=8.8
+- Special and General Relativity: Einstein's Revolution in Understanding Space and Time (8.17): gap=9.0, compounding=8.0, timeliness=7.0, balance=7.8
+- Ecosystem Science: How Communities of Organisms Interact and Sustain Themselves (8.07): gap=8.5, compounding=8.0, timeliness=7.5, balance=7.8
+Domain balance: books (7 topics), communication (7) to earth-climate (9), science (9).
+
+## [ENT-235] | 2026-08-27 05:33 UTC | Library Runner | library | ref: library/finance/cost-of-capital-and-wacc.md | see: candidate-cost-of-capital-and-wacc-20260825
+Wrote topic Cost of Capital and WACC: The Price of Funding to finance. Weighted score: 9.3/10.0
+(core=9.5, scope=9.5, value=9.0, authority=8.0).
+Similarity overlap: 35%.
+Sources: 8 (5 high, 3 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-236] | 2026-08-27 05:47 UTC | Library Runner | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 0 candidates proposed (queue at capacity, 25/25 proposed), 6 scored and held for next cycle.
+Candidates (held -- queue full):
+- Agent Sandboxing and Security: Isolating Autonomous Code Execution (9.23): gap=9.5, compounding=8.5, timeliness=9.0, balance=10.0
+- Environmental Law: Regulating the Commons (9.00): gap=9.5, compounding=8.0, timeliness=8.5, balance=10.0
+- The Signal and the Noise: Why So Many Predictions Fail (8.85): gap=9.0, compounding=9.0, timeliness=7.5, balance=10.0
+- Online Learning and MOOCs: How Digital Platforms Reshape Education (8.82): gap=9.0, compounding=8.5, timeliness=8.0, balance=10.0
+- Unemployment and Labor Markets: The Dynamics of Job Creation and Loss (8.82): gap=9.0, compounding=8.5, timeliness=8.0, balance=10.0
+- Public Speaking and Presentation: The Art of Oral Persuasion (8.50): gap=9.0, compounding=8.0, timeliness=7.0, balance=10.0
+Domain balance: books (7 topics), coding-agentic-ai (7), communication (7), education-learning (7), law-regulation (7), macro-micro (7) to industries-sectors (10), psychology-behavior (10), self-improvement (10).
+
+
+<!-- Appended 2026-08-31 17:36 UTC -- ENT-237 to ENT-249 -->
+
+## [ENT-237] | 2026-08-27 06:02 UTC | Library Runner | library | ref: library/law-regulation/international-law-and-treaties.md | see: candidate-international-law-and-treaties-20260825
+Wrote topic International Law and Treaties to law-regulation. Weighted score: 9.0/10.0
+(core=9.0, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: 25%.
+Sources: 9 (8 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-238] | 2026-08-27 06:16 UTC | Library Runner | library | ref: library/finance/credit-analysis-default-risk.md | see: candidate-credit-analysis-20260825
+Wrote topic Credit Analysis: Assessing Default Risk and Creditworthiness to finance. Weighted score: 9.25/10.0
+(core=9.5, scope=9.5, value=9.0, authority=8.0).
+Similarity overlap: 30%.
+Sources: 11 (8 high, 3 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-239] | 2026-08-27 06:31 UTC | Library Runner | library | ref: library/education-learning/curriculum-design-and-sequencing.md | see: candidate-curriculum-design-and-sequencing-20260825
+Wrote topic Curriculum Design and Sequencing: The Architecture of Learning to education-learning. Weighted score: 9.25/10.0
+(core=9.5, scope=9.5, value=9.0, authority=8.0).
+Similarity overlap: 30%.
+Sources: 12 (10 high, 2 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-240] | 2026-08-27 06:46 UTC | Library Runner | library | ref: library/law-regulation/contract-law-foundations.md | see: candidate-contract-law-20260825
+Wrote topic Contract Law: The Foundation of Commerce and Cooperation to law-regulation. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: 25%.
+Sources: 12 (10 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-241] | 2026-08-27 07:01 UTC | Library Runner | library | ref: library/mathematics-statistics/experimental-design.md | see: candidate-experimental-design-20260825
+Wrote topic Experimental Design: The Architecture of Valid Inference to mathematics-statistics. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: 25%.
+Sources: 10 (9 high, 1 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-242] | 2026-08-27 19:17 UTC | Library Runner | library | ref: library/education-learning/comparative-education-systems.md | see: candidate-comparative-education-systems-20260825
+Wrote topic Comparative Education Systems: How Nations Structure Learning to education-learning. Weighted score: 8.75/10.0
+(core=9.0, scope=9.0, value=8.0, authority=8.5).
+Similarity overlap: 30%.
+Sources: 13 (10 high, 3 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-243] | 2026-08-27 19:31 UTC | Library Runner | library | ref: library/coding-agentic-ai/tool-use-and-function-calling.md | see: candidate-tool-use-and-function-calling-20260825
+Wrote topic Tool Use and Function Calling: How Agents Invoke External Capabilities to coding-agentic-ai. Weighted score: 9.35/10.0
+(core=9.5, scope=9.5, value=9.0, authority=9.0).
+Similarity overlap: 30%.
+Sources: 11 (8 high, 3 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-244] | 2026-08-27 19:51 UTC | Library Runner | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 8 candidates proposed, 4 dropped (8 slots available for 12 scored candidates, queue now at 25/25 capacity).
+Candidates:
+- Film as Cultural Artifact: How Cinema Reflects and Shapes Society (9.03): gap=9.5, compounding=8.5, timeliness=8.0, balance=10.0
+- Mergers and Acquisitions: The Mechanics of Deal-Making (8.99): gap=9.5, compounding=9.0, timeliness=8.0, balance=8.9
+- Long-Term Capital Management: When Genius Failed (8.89): gap=9.5, compounding=9.0, timeliness=7.5, balance=8.9
+- Databases and Data Engineering: The Architecture of Persistent Data (8.86): gap=9.5, compounding=8.5, timeliness=8.0, balance=8.9
+- Robotics and Embodied AI: From Industrial Arms to General-Purpose Machines (8.86): gap=9.0, compounding=8.5, timeliness=9.0, balance=8.9
+- Albert Einstein: The Reluctant Revolutionary (8.83): gap=9.5, compounding=8.5, timeliness=7.0, balance=10.0
+- History of Science and Technology: How Knowledge and Tools Transformed Civilization (8.79): gap=9.5, compounding=9.0, timeliness=7.0, balance=8.9
+- Advertising and Consumer Culture: How Ads Manufacture Desire (8.70): gap=9.0, compounding=8.0, timeliness=8.0, balance=10.0
+Dropped candidates (below cutoff):
+- Migration and Demographic History: How People Movement Shaped the Modern World (8.64): gap=9.0, compounding=8.0, timeliness=8.5, balance=8.9
+- Mahatma Gandhi: Nonviolent Resistance and Moral Leadership (8.60): gap=9.0, compounding=8.0, timeliness=7.5, balance=10.0
+- IPOs and the Going-Public Process (8.54): gap=9.0, compounding=8.0, timeliness=8.0, balance=8.9
+- Market Microstructure: How Exchanges, Order Flow, and Liquidity Shape Prices (8.31): gap=9.0, compounding=7.5, timeliness=7.5, balance=8.9
+Domain balance: notable-people (8 topics), pop-culture (8) to case-studies (9), finance (9), history (9), technology (9).
+
+## [ENT-245] | 2026-08-27 20:02 UTC | Library Runner | library | ref: library/coding-agentic-ai/agent-observability-and-debugging.md | see: candidate-agent-observability-and-debugging-20260825
+Wrote topic Agent Observability and Debugging -- Why You Cannot Fix What You Cannot See Inside an Agent Run to coding-agentic-ai. Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=8.5, authority=8.5).
+Similarity overlap: 30%.
+Sources: 12 (7 high, 4 medium, 1 low).
+Cross-references: 5 topics.
+
+## [ENT-246] | 2026-08-28 09:10 UTC | Library Runner | library | ref: library/macro-micro/market-structures.md | see: candidate-market-structures-20260825
+Wrote topic Market Structures -- How the Shape of Competition Determines Prices, Profits, and Power to macro-micro. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: 30%.
+Sources: 18 (14 high, 4 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-247] | 2026-08-29 12:08 UTC | Library Runner | library | ref: library/accounting-financial-shenanigans/related-party-transactions.md | see: candidate-related-party-transactions-20260825
+Wrote topic Related-Party Transactions -- How Insiders Hide Self-Dealing in Plain Sight to accounting-financial-shenanigans. Weighted score: 8.9/10.0
+(core=9.0, scope=9.0, value=8.5, authority=9.0).
+Similarity overlap: 20%.
+Sources: 21 (10 high, 4 medium, 7 low).
+Cross-references: 5 topics.
+
+## [ENT-248] | 2026-08-29 12:25 UTC | Library Runner | library | ref: library/communication/writing-craft-and-style.md | see: candidate-writing-craft-and-style-20260825
+Wrote topic Writing Craft and Style -- Why Clear Prose Is a Thinking Technology, Not a Decoration to communication. Weighted score: 9.4/10.0
+(core=9.5, scope=9.5, value=9.0, authority=9.5).
+Similarity overlap: 25%.
+Sources: 12 (9 high, 3 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-249] | 2026-08-29 12:37 UTC | Library Runner | library | ref: library/macro-micro/supply-and-demand.md | see: candidate-supply-and-demand-20260825
+Wrote topic Supply and Demand -- The Mechanics of Price Discovery to macro-micro. Weighted score: 9.3/10.0
+(core=9.5, scope=9.5, value=8.5, authority=9.5).
+Similarity overlap: 25%.
+Sources: 17 (16 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
