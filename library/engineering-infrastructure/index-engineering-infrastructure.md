@@ -1,6 +1,6 @@
 # Engineering Infrastructure -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-engineering-infrastructure.md](anchor-engineering-infrastructure.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-engineering-infrastructure.md](anchor-engineering-infrastructure.md)
 
 - [Buildings and Urban Infrastructure -- Engineered Systems That Shape the Vertical City](buildings-and-urban-infrastructure.md) -- [reviewed: 2026-09-23] -- A building is simultaneously a structure, an environmental-control system, a long-lived asset, and a node in urban infrastructure. Its performance depends on coordinated decisions about loads, materials, mechanical services, energy, information, maintenance, and connections to power, water, transport, waste, and communications networks.
 
@@ -19,6 +19,8 @@
 - [Infrastructure Resilience and Climate Adaptation -- Engineering Systems for a Non-Stationary Climate](infrastructure-resilience-climate-adaptation.md) -- [reviewed: never] -- Infrastructure systems -- power grids, water networks, transport corridors, ports, buildings -- were designed under an assumption of climatic stationarity: that the future would resemble the past. That assumption is now obsolete. Rising seas, intensifying storms, extreme heat, and altered precipitation patterns are imposing loads that exceed historical design parameters, causing accelerated...
 
 - [Manufacturing Systems and Industrial Engineering -- How Lean Production, Quality Methods, and Constraint Analysis Transform the Making of Goods](manufacturing-systems-industrial-engineering.md) -- [reviewed: never] -- Manufacturing systems are the organized arrangements of people, machines, materials, and information that transform raw inputs into finished goods. Industrial engineering is the discipline that designs, measures, and improves those systems to maximize throughput, quality, and resource efficiency simultaneously.
+
+- [Nuclear Power Plant Engineering -- Safety Depends on Removing Decay Heat Through Independent Layers, and Cost Depends on Construction Execution More Than Reactor Hardware](nuclear-power-plant-engineering.md) -- [reviewed: never] -- A nuclear power plant is a steam plant whose heat source is a controlled fission chain reaction, so its engineering task is to keep that reaction controllable, to keep removing heat from the fuel after shutdown, and to hold radioactive material behind successive barriers [1][2][3]. The three major accidents of commercial nuclear power exposed failures of reactivity feedback, core cooling and the independence of safety layers [4][5][6], while U.
 
 - [Power Grid Infrastructure -- The Engineered Architecture Connecting Generation to Demand](power-grid-infrastructure-generation-transmission-distribution.md) -- [reviewed: never] -- The electrical power grid is the largest interconnected engineered machine ever built by humans, a continent-spanning network that must balance supply and demand in real time with no buffer storage of the product itself. Electricity consumed the instant it is generated, the grid demands continuous synchronization of thousands of generators feeding millions of loads through hundreds of thousands of kilometers of transmission and distribution lines.
 
