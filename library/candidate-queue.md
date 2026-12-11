@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Early Childhood Education and Care -- Perry, Abecedarian, Head Start, and Public Pre-K Evidence on Fade-Out and Long-Run Effects
-- **Domain:** education-learning
-- **Proposed by:** Librarian
-- **Date:** 2026-11-07
-- **Discovery score:** 9.1/10.0 (gap=9.2, compounding=9.0, timeliness=8.8, balance=9.4)
-- **Scope:** Explain what early childhood education and care programs deliver and how the evidence on them should be read. Compare the Perry Preschool and Abecedarian demonstrations, Head Start, Oklahoma and Boston public pre-K, and the Tennessee randomized trial, which found negative sixth-grade achievement effects (Durkin and colleagues, 2022), against the Boston lottery study reporting no grade-school test-score effect but higher graduation and college enrollment (Gray-Lobe, Pathak, and Walters, 2023). Cover fade-out, quality, counterfactual care, targeting versus universal access, and cost-benefit claims. Distinguish program evaluation from child-development psychology, school pedagogy, and welfare-state design.
-- **Status:** proposed
-
 ## Candidate: Moral Psychology -- Intuition, Dual-Process Judgment, Moral Foundations, and the Limits of Trolley-Dilemma Evidence
 - **Domain:** psychology-behavior
 - **Proposed by:** Librarian
