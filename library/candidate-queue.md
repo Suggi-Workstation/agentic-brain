@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Semi-Liquid Private-Market Funds -- Interval Funds, Tender-Offer Funds, Non-Traded BDCs and REITs, and the Redemption Gate
-- **Domain:** investment-vehicles-fund-structures
-- **Proposed by:** Librarian
-- **Date:** 2026-12-10
-- **Discovery score:** 9.4/10.0 (gap=9.0, compounding=9.4, timeliness=9.9, balance=10.0)
-- **Scope:** Explain how semi-liquid vehicles sell private credit, real estate, and private equity to individual investors at periodically struck net asset values while limiting exits through interval-fund repurchase offers under SEC Rule 23c-3 or board-discretionary tender programs that commonly cap repurchases at 5 percent a quarter. Analyze appraisal lag, proration, cash buffers, credit lines, and first-mover incentives through Blackstone BREIT's late-2022 limits and the 2026 non-traded BDC wave, when Stanger recorded second-quarter requests of 12.4 percent of NAV. Distinguish these vehicles from listed closed-end funds, generic fund-liquidity tools, and private-credit underwriting.
-- **Status:** proposed
-
 ## Candidate: Who Detects Accounting Fraud -- Whistleblowers, Short Sellers, Auditors, Journalists, and Regulators as Detection Channels
 - **Domain:** accounting-financial-shenanigans
 - **Proposed by:** Librarian
