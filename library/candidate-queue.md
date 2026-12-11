@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Russia and the Soviet Union, 1861 to 1991 -- Autocracy, Revolution, Planned Industrialization, and Imperial Collapse
-- **Domain:** history
-- **Proposed by:** Librarian
-- **Date:** 2026-10-23
-- **Discovery score:** 9.5/10.0 (gap=9.5, compounding=9.2, timeliness=9.4, balance=10.0)
-- **Scope:** Trace the Russian Empire from the 1861 emancipation of the serfs through the 1905 and 1917 revolutions, the civil war, and the New Economic Policy to Stalinist collectivization, industrialization, and terror. Follow postwar Soviet governance, stagnation, perestroika, and the 1991 dissolution, stressing the state's imperial and multiethnic structure and the role of Ukraine. Compare totalitarian, revisionist, and imperial interpretations, and note how contested narratives enter the Russia-Ukraine war. Distinguish internal chronology from Cold War diplomacy, World War II operations, and current geopolitics.
-- **Status:** proposed
-
 ## Candidate: Climate Models and Projections -- Physics, Sensitivity, Scenarios, and Remaining Carbon Budgets
 - **Domain:** earth-climate
 - **Proposed by:** Librarian
