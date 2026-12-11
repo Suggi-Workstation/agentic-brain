@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Computer-Use and GUI Agents -- Screen Grounding, Action Spaces, Long-Horizon Benchmarks, and Prompt-Injection Limits
-- **Domain:** coding-agentic-ai
-- **Proposed by:** Librarian
-- **Date:** 2026-11-07
-- **Discovery score:** 9.3/10.0 (gap=9.2, compounding=9.0, timeliness=9.6, balance=9.4)
-- **Scope:** Explain how computer-use agents operate graphical interfaces: screenshots or accessibility trees as observations, mouse and keyboard actions, grounding instructions in screen elements, and recovery over long task horizons. Compare desktop and browser agents using OSWorld, where humans completed 72.36 percent of 369 tasks against 12.24 percent for the best model in the 2024 paper, and OSWorld 2.0 (June 2026), whose 108 workflows take humans a median of about 1.6 hours. Treat prompt injection through on-screen content as the central safety limit, with approval gates and vendor hardening reports. Distinguish GUI agents from API tool calling, benchmark methodology, and sandboxing.
-- **Status:** proposed
-
 ## Candidate: Early Childhood Education and Care -- Perry, Abecedarian, Head Start, and Public Pre-K Evidence on Fade-Out and Long-Run Effects
 - **Domain:** education-learning
 - **Proposed by:** Librarian
