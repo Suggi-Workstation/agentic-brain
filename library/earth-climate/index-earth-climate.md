@@ -1,6 +1,6 @@
 # Earth Climate -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-earth-climate.md](anchor-earth-climate.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-earth-climate.md](anchor-earth-climate.md)
 
 - [Atmospheric Science and Weather Systems -- How Circulation Organizes Earth's Weather and Climate](atmospheric-science-weather-systems.md) -- [reviewed: 2026-09-21] -- Earth's atmosphere is a rotating, stratified fluid that redistributes energy and moisture while producing weather from local storms to planetary circulation. Its zonal-mean circulation includes thermally direct Hadley cells, an eddy-driven midlatitude circulation, polar cells, and jet streams, but the real atmosphere is less regular than the familiar three-cell diagram ([1] [2] [21]).
 
@@ -10,7 +10,7 @@
 
 - [Climate Attribution Separates Forced Signals from Natural Variability but Does Not Turn Probability into Blame](climate-detection-and-attribution-separating-human-and-natural-causes.md) -- [reviewed: 2026-09-30] -- Climate detection establishes whether an observed change is distinguishable from expected natural variability, while attribution estimates how much specified human and natural drivers contributed to that change or altered the probability or intensity of an event. The methods combine observations, physical mechanisms, statistical inference, and climate-model experiments; they can support...
 
-- [Climate Models Project Future Warming and Carbon Budgets Reliably When Coupled Physics Is Anchored by Observational Constraints Rather Than Raw Ensemble Averages](climate-models-and-projections.md) -- [reviewed: never] -- Climate models translate physical conservation laws, radiative transfer, fluid dynamics, and biogeochemical coupling across atmosphere, ocean, cryosphere, and land into quantitative projections spanning a hierarchy from reduced-complexity emulators to full Earth system models (ESMs) [1][3]. Because sub-grid cloud microphysics, aerosol interactions, and shared model code prevent multi-model...
+- [Climate Models Project Future Warming and Carbon Budgets Reliably When Coupled Physics Is Anchored by Observational Constraints Rather Than Raw Ensemble Averages](climate-models-and-projections.md) -- [reviewed: 2026-12-11] -- Climate models translate physical conservation laws, radiative transfer, fluid dynamics, and biogeochemical coupling across atmosphere, ocean, cryosphere, and land into quantitative projections spanning a hierarchy from reduced-complexity emulators to full Earth system models (ESMs) [1][3]. Because sub-grid cloud microphysics, aerosol interactions, and shared model code prevent multi-model...
 
 - [Cryosphere Change Amplifies Warming and Converts Land Ice Loss into Rising Seas](cryosphere-and-sea-level-change.md) -- [reviewed: 2026-09-29] -- The cryosphere links frozen water to climate, oceans, freshwater, ecosystems, and coasts through energy exchange, reflectivity, water storage, and ice flow. Warming reduces snow, sea ice, glaciers, ice sheets, ice shelves, and permafrost through different mechanisms; only the loss of ice stored on land adds substantial new water to the ocean directly, but every component can alter feedbacks or connected systems.
 
