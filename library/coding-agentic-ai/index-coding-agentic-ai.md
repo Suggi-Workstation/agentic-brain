@@ -1,6 +1,6 @@
 # Coding Agentic Ai -- Topics
 
-18 topics (7 reviewed, 11 unreviewed). Anchor: [anchor-coding-agentic-ai.md](anchor-coding-agentic-ai.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-coding-agentic-ai.md](anchor-coding-agentic-ai.md)
 
 - [Agent Resource Governance -- Reliability Requires Budgets for Cost, Latency, and Work](agent-cost-latency-and-resource-governance.md) -- [reviewed: 2026-09-29] -- A tool-using agent is reliable only when it can achieve a defined task outcome inside an explicit resource envelope. The author's synthesis is that tokens, model calls, tool calls, wall time, memory, network traffic, concurrency, and money therefore need enforceable budgets, trace-level attribution, and degradation rules; unconstrained search or arbitrary truncation does not establish efficient performance.
 
@@ -23,6 +23,8 @@
 - [Agent Uncertainty Requires External Evidence and Enforced Abstention, Not Self-Confidence](agent-uncertainty-verification-and-abstention.md) -- [reviewed: never] -- A tool-using agent should decide whether to continue from the quality of its evidence, the consequences and reversibility of the next action, and the expected value of another check, not from a fluent statement of confidence. Model confidence can inform that decision, but reliable operation requires calibrated signals, independent or deterministic verification, explicit escalation routes, and an abstention state that prevents action before an unresolved risk becomes a side effect.
 
 - [Coding Agent Workflows -- A Verified Patch Requires an Evidence Chain, Not Just Code Generation](coding-agent-workflows-from-repository-context-to-a-verified-patch.md) -- [reviewed: never] -- A coding agent produces trustworthy repository work only when it converts an issue into a bounded change and an auditable chain of evidence. The workflow must connect repository state, requirements, authorized edits, tests, diff review, and exact revision status; a plausible patch or a model's declaration of success is not enough.
+
+- [Computer-Use and GUI Agents -- Screen Grounding, Long-Horizon State Drift, and On-Screen Prompt Injection Limit Reliable Interface Automation](computer-use-and-gui-agents.md) -- [reviewed: never] -- Computer-use and graphical user interface (GUI) agents are language-model-driven software systems that operate desktop applications and web browsers through human-facing observations -- rendered screenshots, Document Object Model (DOM) trees, or accessibility trees -- and low-level mouse and keyboard actions rather than structured application programming interfaces (APIs) [1][4][8][16].
 
 - [Context Window Management -- Why the Prompt Is the Scarce Resource in Agent Engineering](context-window-management.md) -- [reviewed: never] -- Context window management is the discipline of controlling what an AI agent "remembers" during a session to maximize task performance while minimizing token consumption, latency, and cost. Every turn an agent takes adds reasoning traces, tool outputs, and observations to the prompt; without management, context grows unbounded until it overflows the model's window or degrades performance through attention dilution.
 
