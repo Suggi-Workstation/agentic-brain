@@ -1,6 +1,6 @@
 # Pop Culture -- Topics
 
-18 topics (5 reviewed, 13 unreviewed). Anchor: [anchor-pop-culture.md](anchor-pop-culture.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-pop-culture.md](anchor-pop-culture.md)
 
 - [Adaptation Changes Stories Because Every Medium Reassigns Attention, Agency, and Cultural Memory](adaptation-across-media.md) -- [reviewed: 2026-09-30] -- Adaptation is not the transport of an unchanged story between neutral containers. When a novel, comic, film, television series, stage work, or game is remade in another medium, the new work redistributes what can be shown, told, enacted, repeated, chosen, and remembered; the result is an interpretation shaped by form, collaborators, institutions, audiences, and historical context [1][6][7].
 
@@ -12,7 +12,7 @@
 
 - [Criminal Justice in Pop Culture -- How Television and Film Shape What We Think About Law, Crime, and Punishment](criminal-justice-pop-culture.md) -- [reviewed: 2026-09-29] -- Crime films, police procedurals, courtroom dramas, forensic series, and true-crime productions do not simply copy criminal justice; they select institutions, compress time, assign viewpoints, and turn uncertain processes into intelligible stories. Research shows that these representations can be associated with expectations about evidence, police, punishment, and danger, but the effects vary by...
 
-- [Film as Cultural Artifact -- How Cinema Reflects and Shapes Society](film-as-cultural-artifact.md) -- [reviewed: never] -- Cinema is the most influential storytelling medium of the twentieth century, a mass-produced art form that simultaneously mirrors the values, anxieties, and aspirations of the society that produces it and actively shapes the collective imagination of the society that consumes it. From the Lumiere brothers' first public screenings in 1895 to the global streaming platforms of the 2020s, film has functioned as both a record of cultural conditions and an instrument of cultural construction.
+- [Film as Cultural Artifact -- How Cinema Reflects and Shapes Society](film-as-cultural-artifact.md) -- [reviewed: 2026-12-11] -- Cinema functions simultaneously as a cultural record of the society that produces it and as an active force that can shape collective memory, social norms, and public attitudes, yet neither function operates automatically or uniformly [6][7][13][14]. From early commercial motion-picture projections in 1895 to the global theatrical and streaming ecosystems of the 2020s, films have encoded cultural...
 
 - [The Hero's Journey -- How One Narrative Structure Came to Underpin Nearly All Modern Storytelling](heros-journey-monomyth.md) -- [reviewed: never] -- The Hero's Journey, or monomyth, is the most influential narrative template in modern popular culture. First articulated by mythologist Joseph Campbell in "The Hero with a Thousand Faces" (1949), it proposes that myths, legends, and stories from every human culture share a universal underlying structure: a hero departs from the ordinary world, undergoes trials and transformation in a supernatural realm, and returns bearing a gift for the community.
 
