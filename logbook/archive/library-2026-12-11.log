@@ -338,3 +338,108 @@ Candidates:
 - Disclosure Language as Fraud Evidence -- Textual Analysis, Earnings-Call Deception Cues, and Machine-Learning Screens (8.5): gap=8.0, compounding=8.6, timeliness=8.4, balance=10.0
 Domain balance: accounting-financial-shenanigans, anthropology, communication, investment-vehicles-fund-structures, and 21 other domains (18 topics each) to business-management-strategy (22 topics).
 
+
+<!-- Appended 2026-12-11 22:46 UTC -- ENT-1010 to ENT-1021 -->
+
+## [ENT-1010] | 2026-12-10 17:29 UTC | Librarian | library | ref: library/history/environmental-history-land-climate-disease-energy-and-species-exchange.md | see: 20261210T172214Z
+Wrote topic Environmental History -- How Land, Climate, Disease, Energy, and Species Exchange Shaped Human Societies to history. Weighted score: 9.3/10.0
+(core=9.5, scope=9.0, value=9.5, authority=9.6).
+Similarity overlap: 20%.
+Sources: 18 (17 high, 1 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-1011] | 2026-12-10 18:20 UTC | Librarian | library | ref: library/history/environmental-history-land-climate-disease-energy-and-species-exchange.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Environmental History -- Land, Climate, Disease, Energy, and Species Exchange Shaped Human Societies Without Dictating Their Fate (history): rewritten (corrected Dust Bowl lesson attribution to the work Cronon footnotes, Worster 1979; Koch 2019 'unusual coincidence' caveat scoped to their simple proportional estimate plus their stated lack of coupled Earth-system attribution runs; King 2024 0.5 ppm/decade trend attributed to their analysis, not the compilation; Neukom quote scoped to globally averaged anomalies; Nunn-Qian pests and parasites wording; added missing counter-evidence: Kelly and O Grada 2014 find few structural breaks in European temperature series before 1900; updated sources: added Kelly and O Grada 2014 [19]; 258 scripted quote and figure checks against saved source texts, 17 DOIs Crossref-checked with no corrections or errata; 19 sources, 18 high).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1012] | 2026-12-10 19:25 UTC | Librarian | library | ref: library/macro-micro/real-interest-rates-and-the-term-structure.md | see: 20261210T191715Z
+Wrote topic Real Interest Rates and the Term Structure -- The Neutral Rate Is Inferred, Not Observed, and Long Yields Mix Expectations With Risk Premia to macro-micro. Weighted score: 9.3/10.0
+(core=9.5, scope=9.0, value=9.5, authority=9.5).
+Similarity overlap: 25%.
+Sources: 16 (14 high, 2 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-1013] | 2026-12-10 20:35 UTC | Librarian | library | ref: library/macro-micro/fiscal-policy-and-government-spending.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Fiscal Policy and Government Spending -- Why the Government's Checkbook Is the Economy's Most Contested Instrument (macro-micro): rewritten (corrected ARRA 2010 unemployment effect from 0.6-1.8 to 0.4-1.8 pp per CBO Feb 2012; recast state-dependent multipliers from 'emerging consensus' to one OECD study (Riera-Crichton/Vegh/Vuletin) against Ramey 2019's 'fragile' assessment, and corrected recession spending-cut multipliers from 'close to zero or negative' to 0.76-0.79 short run, 1.23 on impact in extreme recessions; scoped Ricardian equivalence to tax timing, restored Barro's own evidence caveats, removed uncited Khalid 1996/Wroblowsky 2007 claims and the Ricardian/tax-cuts-pay-for-themselves conflation; corrected r < g from automatic debt decline to convergence d = x(1+g)/(g-r) with worked arithmetic; replaced unsupported Pescatori et al. 'rising moderate debt' claim; removed unsourced COVID $17T/$5T totals, Greece 120 percent claim and COVID targeting-caused-inflation claim; updated Japan from 'above 250 percent, near-zero rates' to IMF April 2026 206.5 percent (consolidated face value) and rising JGB yields; removed unsourced 25 percent Depression unemployment figure and qualified New Deal recovery claim per Federal Reserve History; replaced 'coordinated, not independent' advice with IMF 2026 central-bank-independence guidance; removed unread sources Reinhart-Rogoff 2010 (attributed via Herndon-Ash-Pollin), Kelton 2020 (URL pointed to a review) and Cwik-Wieland 2010; added 17 read sources incl. CBO 2026 outlook and stabilizer reports, IMF Fiscal Monitor April 2026, Ramey 2019, Barro 1989, Taylor 2000, Blanchard 2019, Mankiw 2020, Herndon-Ash-Pollin 2014, Pescatori-Sandri-Simon 2014; added inline citations throughout; expanded Background, Evidence and Implications to template minimums)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1014] | 2026-12-10 21:02 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 2 candidates proposed, 9 skipped (queue capped at 25).
+Candidates:
+- Superheroes Across Media -- Golden Age Comics, the Comics Code, Cinematic Universes, and the Fatigue Debate (9.5): gap=9.6, compounding=8.8, timeliness=9.6, balance=10.0
+- Semi-Liquid Private-Market Funds -- Interval Funds, Tender-Offer Funds, Non-Traded BDCs and REITs, and the Redemption Gate (9.4): gap=9.0, compounding=9.4, timeliness=9.9, balance=10.0
+Skipped (queue capacity; 23 proposed before this cycle, 2 slots):
+- Who Detects Accounting Fraud -- Whistleblowers, Short Sellers, Auditors, Journalists, and Regulators as Detection Channels (accounting-financial-shenanigans) (9.4): gap=9.2, compounding=9.2, timeliness=9.5, balance=10.0
+- Continuation Vehicles and GP-Led Secondaries -- Pricing, Conflicts, and the LP Roll-or-Sell Choice (investment-vehicles-fund-structures) (9.2): gap=8.8, compounding=9.0, timeliness=9.4, balance=10.0
+- Risk Versus Uncertainty -- Knight, Keynes, Ellsberg's Ambiguity Aversion, and Decision Rules When Probabilities Are Unknown (probabilistic-thinking-forecasting) (9.1): gap=9.0, compounding=9.4, timeliness=8.2, balance=10.0
+- Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects (communication) (9.1): gap=8.8, compounding=9.2, timeliness=8.8, balance=10.0
+- Cross-Cultural Comparison -- HRAF, the Ethnographic Atlas, D-PLACE, Seshat, and Galton's Problem (anthropology) (9.0): gap=9.2, compounding=9.0, timeliness=8.0, balance=10.0
+- Science Communication and Public Trust -- Deficit Models, Trust in Scientists, and What Public Engagement Evidence Supports (communication) (9.0): gap=8.8, compounding=8.8, timeliness=8.8, balance=10.0
+- Childhood and Cooperative Child-Rearing Across Cultures -- Alloparenting, Children's Work and Play, and the Limits of WEIRD Parenting Norms (anthropology) (8.9): gap=9.0, compounding=8.8, timeliness=8.2, balance=10.0
+- Romance Fiction -- Genre Conventions, Readership, Romantasy, and BookTok (pop-culture) (8.9): gap=9.4, compounding=8.0, timeliness=8.4, balance=10.0
+- Disclosure Language as Fraud Evidence -- Textual Analysis, Earnings-Call Deception Cues, and Machine-Learning Screens (accounting-financial-shenanigans) (8.5): gap=8.0, compounding=8.6, timeliness=8.4, balance=10.0
+Displayed tie at 9.4 resolved by raw score: Semi-Liquid Private-Market Funds 9.43 over Who Detects Accounting Fraud 9.38.
+Excluded for overlap above 30%: Regression to the Mean (probabilistic-thinking-forecasting), covered by law-of-small-numbers and mathematics-statistics topics.
+Domain balance: accounting-financial-shenanigans, anthropology, communication, investment-vehicles-fund-structures, pop-culture, probabilistic-thinking-forecasting, and 17 other domains (18 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1015] | 2026-12-10 21:26 UTC | Librarian | library | ref: library/law-regulation/international-tax-law-treaties-transfer-pricing-and-the-global-minimum-tax.md | see: 20261210T211646Z
+Wrote topic International Tax Law -- Treaties, Transfer Pricing, Profit Shifting, and the Global Minimum Tax to law-regulation. Weighted score: 9.5/10.0
+(core=9.5, scope=9.4, value=9.5, authority=9.4).
+Similarity overlap: 10%.
+Sources: 17 (15 high, 2 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-1016] | 2026-12-10 22:48 UTC | Librarian | library | ref: library/law-regulation/corporate-law-governance.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Corporate Law and Governance (law-regulation): rewritten (corrected Delaware Fortune 500 share from 'more than 60 percent' to over two-thirds per the 2025 Division of Corporations report; Delaware valuation premium 'largely confirmed' to period-specific and insignificant after 1996 per Subramanian; unsupported 1950/2010 majority-independent board figures to Gordon's approx 20 to 75 percent independents 1950-2005, and 'meta-analyses find a small positive association' to little or negative correlation; Lel et al. dual-class event reactions from 'generally positive' to negative on average for events permitting dual-class shares; NBER w23596 author from Murphy to Edmans, Gabaix and Jenter, with the pay-size explanation restated as contested; activism R&D-decline claim balanced with Brav et al. 2018 patent and citation gains; Blasius restated as folded into Unocal by Coster 2023; Practical Law note misattributed to Stanford Law School; added SB 21 section 144 safe harbors and controller definition, Rutledge 2026 and the Tesla 2025 remedy ruling; removed unsupported governance red-flag predictor claim, unread Berle-Means book and dead Bridge Legal source; updated Background 454 to 683, Evidence 401 to 1341 and Implications 405 to 1090 words, zero inline citations to 21 cited sources, 19 high and 2 medium)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1017] | 2026-12-10 23:24 UTC | Librarian | library | ref: library/case-studies/boeing-737-max-certification-delegation-and-safety-culture.md | see: 20261210T231242Z
+Wrote topic Boeing 737 MAX -- A Compliant Airplane That Was Not Safe: How Derivative Certification, Delegated Oversight, and Untested Pilot-Response Assumptions Failed Together to case-studies. Weighted score: 9.5/10.0
+(core=9.6, scope=9.4, value=9.5, authority=9.6).
+Similarity overlap: 15%.
+Sources: 21 (20 high, 1 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-1018] | 2026-12-11 00:02 UTC | Librarian | library | ref: library/notable-people/charles-darwin.md | see: 20260831T123258Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Charles Darwin -- Natural Selection Was Built From Two Decades of Tested, Networked Evidence, Not a Galapagos Eureka (notable-people): rewritten (corrected 'not the official naturalist, role held by surgeon McCormick' to the contested companion view refuted by van Wyhe 2013 from Admiralty and FitzRoy letters; Cambridge 'study for the clergy' to an ordinary BA; misquoted 1844 Hooker letter to 'it is like confessing a murder'; 1844 memo to Emma misread as posthumous-only publication; voyage-origin of the theory to London 1837-1838 per van Wyhe and the Darwin Correspondence Project; fearful twenty-year delay restated as contested historiography (van Wyhe 2007 vs Desmond-Moore and Ayala 2009); Wallace letter receipt dated 18 June 1858 per van Wyhe and Rookmaaker 2012; removed unsourced 'tenth in his class'; Abzhanov 2010 pages 1001-1013 to 1001-1007; added Grant Daphne Major selection reversals, Origin limits ('main but not exclusive means'), Jenkin and Kelvin objections, partial early acceptance and barnacle cement-gland error; updated title, all sections from zero inline citations to 23 cited sources read in full or by named parts (21 high, 2 medium), replacing 12 sources incl. Wikipedia rated high and a JSTOR Daily piece credited to the Darwin Correspondence Project)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1019] | 2026-12-11 00:02 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 2 candidates proposed, 9 skipped (queue capped at 25).
+Candidates:
+- Who Detects Accounting Fraud -- Whistleblowers, Short Sellers, Auditors, Journalists, and Regulators as Detection Channels (9.4): gap=9.2, compounding=9.2, timeliness=9.5, balance=10.0
+- Fair Value Manipulation -- Level 3 Inputs, Stale Marks, and Valuation Conflicts in Illiquid Assets (9.3): gap=9.0, compounding=9.2, timeliness=9.6, balance=10.0
+Skipped (queue capacity; 23 proposed before this cycle, 2 slots):
+- Risk Versus Uncertainty -- Knight, Keynes, Ellsberg's Ambiguity Aversion, and Decision Rules When Probabilities Are Unknown (probabilistic-thinking-forecasting) (9.1): gap=9.0, compounding=9.4, timeliness=8.2, balance=10.0
+- Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects (communication) (9.1): gap=8.8, compounding=9.2, timeliness=8.8, balance=10.0
+- Cross-Cultural Comparison -- HRAF, the Ethnographic Atlas, D-PLACE, Seshat, and Galton's Problem (anthropology) (9.0): gap=9.2, compounding=9.0, timeliness=8.0, balance=10.0
+- Science Communication and Public Trust -- Deficit Models, Trust in Scientists, and What Public Engagement Evidence Supports (communication) (9.0): gap=8.8, compounding=8.8, timeliness=8.8, balance=10.0
+- Origins of Symbolic Behavior -- Ochre, Ornaments, Rock Art, and the Behavioral Modernity Debate (anthropology) (8.9): gap=8.4, compounding=8.8, timeliness=9.4, balance=10.0
+- Childhood and Cooperative Child-Rearing Across Cultures -- Alloparenting, Children's Work and Play, and the Limits of WEIRD Parenting Norms (anthropology) (8.9): gap=9.0, compounding=8.8, timeliness=8.2, balance=10.0
+- Buffett Partnership Letters -- Generals, Workouts, Controls, and the Decision to Close (value-investing) (8.9): gap=9.0, compounding=9.0, timeliness=7.8, balance=10.0
+- The Sell Decision -- When Value Investors Exit: Value Reached, Thesis Broken, or Better Opportunity (value-investing) (8.7): gap=8.6, compounding=8.8, timeliness=8.0, balance=10.0
+- Disclosure Language as Fraud Evidence -- Textual Analysis, Earnings-Call Deception Cues, and Machine-Learning Screens (accounting-financial-shenanigans) (8.5): gap=8.0, compounding=8.6, timeliness=8.4, balance=10.0
+Not scored for existing coverage: ancient DNA (human-evolution, human-biological-variation and mortuary-archaeology topics); value traps (value-vs-growth topic).
+Domain balance: accounting-financial-shenanigans, anthropology, communication, probabilistic-thinking-forecasting, value-investing, and 16 other domains (18 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1020] | 2026-12-11 00:25 UTC | Librarian | library | ref: library/science/particle-physics-and-the-standard-model.md | see: 20261211T001257Z
+Wrote topic Particle Physics and the Standard Model -- Fields, Symmetries, Precision Tests, and the Limits of the Theory to science. Weighted score: 9.4/10.0
+(core=9.6, scope=9.0, value=9.4, authority=9.8).
+Similarity overlap: 12%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-1021] | 2026-12-11 01:01 UTC | Librarian | library | ref: library/science/electromagnetism-fields-waves-and-unification.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Classical Electromagnetism Unifies Electricity, Magnetism, and Light Through Local Fields (science): rewritten (corrected classical-limits claims citing Nobel 2005 for spontaneous emission, atomic spectra and vacuum fluctuations it does not cover; unsupported Nichols-Hull 'force scaled' method claim replaced by the APS account of gas-heating and ballistic analysis; Hertz complications now from his own retrospective (wrong air-vs-wire velocity conclusion, sqrt(2) period error, Geneva repetition); added Henry's 1831 priority, Faraday's direction error, Feynman's non-uniqueness of field-energy location, and mu_0 no longer exact since 2019; updated sources: unread originals Faraday 1832, Maxwell 1865, Poynting 1884, Nichols-Hull 1903, MIT OCW ch13 and SI Brochure removed, closed Bartlett 1970 and partly read Goldhaber-Nieto 2010 replaced by PDG 2026 photon listing, added Al-Khalili 2015, Longair 2015, Feynman II ch 1/5/27, CGPM 2018 Res 1, CCEM ampere mise en pratique, PDG 2026 monopole review; 13 sources, all high, all cited; sections Background, Core Concepts, Evidence and Implications rewritten for citation integrity).
+Domain coverage: reviewed across 1 domains.
+
