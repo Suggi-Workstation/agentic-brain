@@ -1,10 +1,12 @@
 # Technology -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-technology.md](anchor-technology.md)
+20 topics (6 reviewed, 14 unreviewed). Anchor: [anchor-technology.md](anchor-technology.md)
 
 - [AI Inference Systems -- Serving Trained Models Is Bounded by Memory Traffic, Scheduling, and Measurement Boundaries More Than by Peak Compute](ai-inference-systems.md) -- [reviewed: 2026-11-07] -- An AI inference system turns a trained model into a service that answers requests within latency, cost, and energy limits. For large language models (LLMs) the work splits into a parallel prefill phase and a token-by-token decode phase that rereads the model weights and a growing key-value (KV) cache at every step, so memory bandwidth, memory capacity, batching policy, and scheduling often decide performance more than peak arithmetic throughput [2][5][9].
 
 - [Applied Cryptography Is Secure Only When Primitives, Protocols, and Key Lifecycles Align](applied-cryptography-primitives-protocols-key-management.md) -- [reviewed: 2026-09-30] -- Applied cryptography turns mathematical mechanisms into systems that protect confidentiality, integrity, authenticity, and selected forms of freshness, but a secure primitive does not make an application secure by itself. Security emerges only when randomness, keys, algorithms, protocol state, identity, implementation behavior, and operational change are composed under one explicit threat model and verified at their real boundaries [8][9][10][14].
+
+- [Autonomous Vehicles -- Driverless Fleets Scale Faster Than Their Safety Can Be Proven](autonomous-vehicles-perception-planning-and-safety-cases.md) -- [reviewed: never] -- An automated driving system replaces the human driver's perception, prediction, planning and control inside a bounded operational design domain, and by April 2026 one such system, Waymo's, was giving more than 500,000 fully autonomous rides a week in U.S. cities [12]. Road testing alone cannot establish in advance that such a system is safer than human drivers, because fatal crashes are rare...
 
 - [Blockchain and Distributed Ledgers Change Where Trust Resides, Not Whether Trust Exists](blockchain-distributed-ledgers.md) -- [reviewed: 2026-09-24] -- Blockchains are replicated, cryptographically linked ledgers whose participants use a consensus process to decide which updates are accepted. Permissionless designs can reduce dependence on a central operator, but no ledger eliminates trust: users still rely on cryptography, software, network assumptions, governance, key custody, and the accuracy of data supplied from outside the ledger [6].
 
