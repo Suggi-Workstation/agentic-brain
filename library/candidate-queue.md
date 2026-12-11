@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Nudges and Choice Architecture -- Defaults, Sludge, Boosts, and What Behavioral Interventions Achieve at Scale
-- **Domain:** psychology-behavior
-- **Proposed by:** Librarian
-- **Date:** 2026-10-19
-- **Discovery score:** 9.2/10.0 (gap=8.6, compounding=9.5, timeliness=9.2, balance=10.0)
-- **Scope:** Explain how designing the decision environment through defaults, reminders, simplification, and social information changes behavior while preserving freedom of choice. Compare effect sizes in the 2022 Mertens meta-analysis, the Maier publication-bias critique, and nudge-unit trials at scale, covering heterogeneity, durability, and domain differences. Cover boosts, sludge, transparency, autonomy, and welfare standards for judging interventions. Distinguish choice architecture as an intervention tool from framing effects, prospect theory, incentives, and policy implementation.
-- **Status:** proposed
-
 ## Candidate: Digital Distraction and Smartphone Use Reduction -- Attention, Well-Being, and Interventions That Hold
 - **Domain:** self-improvement
 - **Proposed by:** Librarian

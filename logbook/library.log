@@ -463,3 +463,10 @@ Skipped (queue capacity; 23 proposed before this cycle, 2 slots):
 - The Sell Decision -- When Value Investors Exit: Value Reached, Thesis Broken, or Better Opportunity (value-investing) (8.7): gap=8.6, compounding=8.8, timeliness=8.0, balance=10.0
 Research Agents gap lowered for overlap: multi-agent-orchestration already covers Anthropic's research-system architecture; the open gap is citation grounding and report evaluation.
 Domain balance: anthropology, books, coding-agentic-ai, communication, probabilistic-thinking-forecasting, value-investing, and 13 other domains (18 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1025] | 2026-12-11 02:40 UTC | Librarian | library | ref: library/psychology-behavior/nudges-and-choice-architecture.md | see: 20261211T022652Z
+Wrote topic Nudges and Choice Architecture -- Defaults Move Behavior, but Most Nudges Shrink Under Bias Correction and at Scale to psychology-behavior. Weighted score: 9.1/10.0
+(core=9.3, scope=8.8, value=9.2, authority=9.6).
+Similarity overlap: 20%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 7 topics.
