@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Fair Value Manipulation -- Level 3 Inputs, Stale Marks, and Valuation Conflicts in Illiquid Assets
-- **Domain:** accounting-financial-shenanigans
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.3/10.0 (gap=9.0, compounding=9.2, timeliness=9.6, balance=10.0)
-- **Scope:** Explain how fair-value measurement under ASC 820 and IFRS 13 lets preparers value illiquid assets with unobservable Level 3 inputs, and how model choice, stale marks, and selective comparables can inflate assets, earnings, or net asset value. Cover SEC Rule 2a-5 (December 2020), fee-linked valuation conflicts, and Brown, Gredil, and Kaplan's 2019 evidence that some underperforming private-equity managers inflate reported returns during fundraising. Examine the SEC's September 2026 case alleging fund NAVs left unchanged for years and 2026 shareholder suits alleging inflated BDC marks. Distinguish forensic testing of marks from goodwill impairment, fund liquidity design, and credit underwriting.
-- **Status:** proposed
-
 ## Candidate: Witchcraft Beliefs and Accusations -- Misfortune, Blame, Social Control, and Violence Against the Accused
 - **Domain:** anthropology
 - **Proposed by:** Librarian
