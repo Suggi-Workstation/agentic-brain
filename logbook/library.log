@@ -428,3 +428,9 @@ Wrote topic Particle Physics and the Standard Model -- Fields, Symmetries, Preci
 Similarity overlap: 12%.
 Sources: 12 (12 high, 0 medium, 0 low).
 Cross-references: 7 topics.
+
+## [ENT-1021] | 2026-12-11 01:01 UTC | Librarian | library | ref: library/science/electromagnetism-fields-waves-and-unification.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Classical Electromagnetism Unifies Electricity, Magnetism, and Light Through Local Fields (science): rewritten (corrected classical-limits claims citing Nobel 2005 for spontaneous emission, atomic spectra and vacuum fluctuations it does not cover; unsupported Nichols-Hull 'force scaled' method claim replaced by the APS account of gas-heating and ballistic analysis; Hertz complications now from his own retrospective (wrong air-vs-wire velocity conclusion, sqrt(2) period error, Geneva repetition); added Henry's 1831 priority, Faraday's direction error, Feynman's non-uniqueness of field-energy location, and mu_0 no longer exact since 2019; updated sources: unread originals Faraday 1832, Maxwell 1865, Poynting 1884, Nichols-Hull 1903, MIT OCW ch13 and SI Brochure removed, closed Bartlett 1970 and partly read Goldhaber-Nieto 2010 replaced by PDG 2026 photon listing, added Al-Khalili 2015, Longair 2015, Feynman II ch 1/5/27, CGPM 2018 Res 1, CCEM ampere mise en pratique, PDG 2026 monopole review; 13 sources, all high, all cited; sections Background, Core Concepts, Evidence and Implications rewritten for citation integrity).
+Domain coverage: reviewed across 1 domains.
