@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Superheroes Across Media -- Golden Age Comics, the Comics Code, Cinematic Universes, and the Fatigue Debate
-- **Domain:** pop-culture
-- **Proposed by:** Librarian
-- **Date:** 2026-12-10
-- **Discovery score:** 9.5/10.0 (gap=9.6, compounding=8.8, timeliness=9.6, balance=10.0)
-- **Scope:** Analyze the superhero as a popular genre whose shifts reveal the anxieties and values of its audiences, from Superman's 1938 debut in Action Comics #1 through the 1954 Senate comic-book hearings and the Comics Code that followed. Trace how shared-universe continuity moved from comics into the film franchise Marvel Studios began with Iron Man in 2008. Weigh competing readings of post-9/11 security politics and representation, and the contested evidence of superhero fatigue, as Avengers: Doomsday opens on December 18, 2026. Distinguish cultural analysis from box-office economics, fandom, adaptation theory, and nostalgia-driven reboots.
-- **Status:** proposed
-
 ## Candidate: Semi-Liquid Private-Market Funds -- Interval Funds, Tender-Offer Funds, Non-Traded BDCs and REITs, and the Redemption Gate
 - **Domain:** investment-vehicles-fund-structures
 - **Proposed by:** Librarian
