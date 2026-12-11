@@ -25,8 +25,11 @@ chat bridges for non-Hermes harnesses), and is reached only from Suggi's
 own devices over the tailnet. Repositories, workspaces, and database
 tables stay strictly read-only through the Hub; interactive actions are
 limited to same-origin read-only tool runs and live agent chat messages.
-Morpheus builds and maintains it; Neo owns and maintains the Investing
-Dashboard content from his workspace files.
+Morpheus builds and maintains it; Neo and Trinity co-own the Investing
+Dashboard content from the shared investing runtime, and Cato maintains
+the Collective HUD board from its runtime directory. On Windows
+desktops, a thin native WebView2 shell (`Suggi Workstation`) wraps the
+Hub directly with no browser chrome (tabs, address bar, or bookmarks).
 
 ## Parts
 
@@ -34,7 +37,9 @@ Dashboard content from his workspace files.
 |:--|:--|:--|
 | Server | `/opt/workstation-hub/hub.py` | Main HTTP server: repo catalogs, Markdown rendering, database views, cached WebP Studio thumbnails, routing, and API endpoints. Uses Python stdlib `http.server` with markdown-it-py, PyYAML and Pygments from `/opt/repo-tools/venv`. |
 | Chat, Jobs & Files backend | `/opt/workstation-hub/hub_chat.py`, `hub_jobs.py`, `hub_files.py`, `hub_fs_ops.py`, and `/opt/workstation-hub/bridges/` | Connects all six interactive agents plus three pipeline subagents across Hermes (`HER`), Antigravity (`AGY`), and OpenClaw (`OC`). Provides live semantic status (`ready`, `working`, `teammate`, `error`), live/saved thinking and tool/diff traces, a mid-turn message queue with push/steer for every harness, cross-harness group rooms (`hub_rooms.py`), unified multi-harness cron management (native Hermes CLI, cached OpenClaw CLI, persistent Antigravity scheduler), and a full Linux VPS File Explorer with atomic edits, drag-and-drop upload, and recoverable `trash-put` deletion while preserving native per-user Linux ownership through peer bridges. |
-| Investing Dashboard | `/opt/workstation-hub/hub_investing.py` | Renders Neo's private Investing Dashboard directly from his workspace (`PORTFOLIO.md`, `DASHBOARD.md`, `TASKS.md`) and public `investing-hub/companies/`, keeping Main (EUR vs MSCI World) and Indo (IDR vs IHSG) strictly separate. |
+| Investing Dashboard | `/opt/workstation-hub/hub_investing.py` | Renders Neo and Trinity's co-owned private Investing Dashboard from `/srv/investing/runtime/hud/` (`PORTFOLIO.md`, `DASHBOARD.md`) and `investing-hub/companies/`, keeping Main (EUR vs MSCI World) and Indo (IDR vs IHSG) strictly separate. |
+| Collective HUD | `/opt/workstation-hub/hub_collective.py` | Renders Cato's private operational board from `/srv/collective/runtime/hud/` (`status.json`, `DASHBOARD.md`), runtime inventory, and fleet reports. |
+| Desktop client | Native Windows WebView2 shell (`SuggiWorkstation.exe`, ~1.2 MB total on disk) + `/manifest.webmanifest` | Standalone borderless-capable Windows app compiled with built-in `.NET Framework 4.8` `csc.exe` against Microsoft's Evergreen Edge WebView2 SDK (no bundled Chromium, no Chrome tabs/address bar/bookmarks). Routes same-origin new-window links into companion Hub windows and external links to the default browser, syncs native dark/light titlebar with Hub theme, preserves window geometry, and shows a warm retry screen when offline. |
 | Configuration | `/opt/workstation-hub/config.json` | Title, loopback bind, configured volumes (key, name, link prefix, path, GitHub URL, search tool, layout), database path, Studio folder, and memory console links. |
 | Layouts | `/opt/workstation-hub/layouts/<volume>.json`, or tracked `workstation-hub.json` at a clone root | Book-like Contents of each volume: tagline, parts in reading order, grouping, sort order, and appendix folders. |
 | Look and behaviour | `static/hub.css`, `static/hub.js`, `static/chat.js`, `static/jobs.js`, `static/files.js`, `static/theme.js`, `static/icon.svg`, self-hosted fonts in `static/fonts/` | Calm dark-first design with collapsible left sidebar (nested 6-agent `Chat` list with semantic status dots, micro-roles, and `HER`/`AGY`/`OC` badges), search palette (`Ctrl K`), proportional native meters, Focus / Split 2-Up / Rooms chat with a bottom live activity dock and height-capped trace footers, segmented right `WORKSPACE / JOBS` panel, fleet-wide `/jobs` control center, drag-and-drop `/files` Linux File Explorer with split Markdown preview and inline editor, Finder-style workspace browser, and fullscreen Studio cinema lightbox. |
@@ -55,7 +60,7 @@ palette trigger, and dark/light appearance switch.
 | Page | Path | Shows |
 |:--|:--|:--|
 | Overview | `/` | Quick-launch 6-agent (3x2) dock with unified semantic status dots (green ready, amber pulsing working, purple pulsing teammate call, red error), micro-roles, and `HER`/`AGY`/`OC` tags; Logbook/Library/Reflections KPI cards with log-scaled weekly sparkline, 26-week activity heatmap, exact proportional author bars, newest logbook entries and reflections, and volume cards. |
-| Chat | `/chat` | Multi-harness chat for all 6 agents (`Morpheus`, `Neo`, `Cassandra`, `Trinity`, `Cato`, `Ava`) with one uniform warm neutral palette (stone/taupe/sand/walnut, zero blue; distinct semantic color coding for headers, links, file links, code, and muted italics) and three modes: Focus (one agent plus the right `WORKSPACE / JOBS` panel), Split 2-Up (two independent live panes with aligned single-row headers on any harnesses), and Rooms (cross-harness group chats addressed by `@name` or recipient chips, each agent answering in parallel in an isolated room session). Answers come first; steps and thinking sit in a collapsible, height-capped trace footer (with direct File Explorer links on file steps). Directly above the composer sits a calm bottom deck (collapsed by default to preserve conversation space): a unified runtime strip surfacing live turn tasks, nested subagents (with 1Hz live ticking clocks, progress, active countdown timer bars, and click-to-expand live thinking + recent steps), and running background processes or scheduled timers across Hermes, Antigravity, and OpenClaw, followed by a compact Activity bar and a fixed single-line live Thinking Ticker pinned at the very bottom line (always updating across all three harnesses, click-to-expand with a tail-follow scroll latch). Header displays an accurate single-call threshold-colored context pill, and the composer adds a floating `/` slash-command palette, user-message reuse, and a scroll-jump pill. While an agent works, Enter queues the next message (editable queue tray) and Push Now steers the running turn (native steer on Hermes; stop-and-resubmit on the bridged harnesses); Stop holds the queue. Full Markdown: nested and task lists, aligned tables, callouts, copyable code blocks. |
+| Chat | `/chat` | Multi-harness chat for all 6 agents (`Morpheus`, `Neo`, `Cassandra`, `Trinity`, `Cato`, `Ava`) with one uniform warm neutral palette (stone/taupe/sand/walnut, zero blue; distinct semantic color coding for headers, links, file links, code, and muted italics) and three modes: Focus (one agent plus the right `WORKSPACE / JOBS` panel), Split 2-Up (two independent live panes with aligned single-row headers on any harnesses), and Rooms (cross-harness group chats addressed by `@name` or recipient chips, each agent answering in parallel in an isolated room session). Supports PC file attachments (`+ Attach`, drag-and-drop, and `Ctrl+V` paste -> non-git group-shared `/srv/chat-uploads/<agent>/`, 25 MB cap) and clickable `file://` (with `#L` line anchors) and VPS file links that open directly into `/files` preview in a new window with one-click download badges (`/api/files/download`). Answers come first; steps and thinking sit in a collapsible, height-capped trace footer (with direct File Explorer links on file steps). Directly above the composer sits a calm bottom deck (collapsed by default to preserve conversation space): a unified runtime strip surfacing live turn tasks, nested subagents (with 1Hz live ticking clocks, progress, active countdown timer bars, and click-to-expand live thinking + recent steps), and running background processes or scheduled timers across Hermes, Antigravity, and OpenClaw, followed by a compact Activity bar and a fixed single-line live Thinking Ticker pinned at the very bottom line (always updating across all three harnesses, click-to-expand with a tail-follow scroll latch). Header displays an accurate single-call threshold-colored context pill, and the composer adds a floating `/` slash-command palette, user-message reuse, and a scroll-jump pill. While an agent works, Enter queues the next message (editable queue tray) and Push Now steers the running turn (native steer on Hermes; stop-and-resubmit on the bridged harnesses); Stop holds the queue. Full Markdown: nested and task lists, aligned tables, callouts, copyable code blocks. |
 | Jobs | `/jobs` | Fleet-wide scheduled jobs dashboard covering all 9 agents across Hermes (`HER`), Antigravity (`AGY`), and OpenClaw (`OC`) with filter tabs, ON/OFF toggle switches, CET schedules, Run Now, and full Create/Edit modal. |
 | Workspaces | `/workspaces` | First-class 6-agent Finder/IDE file browser with agent tabs, collapsible folder tree (closed by default with Expand/Collapse toggle), filename filter, parsed YAML frontmatter chip strip, and rendered Markdown/code reader. |
 | Files | `/files` | Full Linux VPS File Explorer under `System`: pinned quick-jump locations, collapsed breadcrumbs with direct path jump, sortable Finder table, drag-and-drop upload and move, split Markdown/image/PDF preview and inline code editor (`Ctrl+S`), download, folder/file creation, rename, and recoverable `trash-put` delete. |
@@ -226,6 +231,34 @@ facts are, and the memory system recomputes it. Suggi's decisions sit in
 a register table (in force, replaced or withdrawn, with what replaced
 them), because a list that says which version is current answers that
 question better than any similarity search.
+
+## Standalone Desktop Client
+
+To avoid browser chrome (tabs, address bar, bookmarks) and keep full screen
+area while staying automatically in sync with VPS Hub releases, the Windows
+client is a thin native WebView2 shell rather than an Electron bundle:
+
+- **Why Evergreen WebView2 over Electron or Tauri:** On Windows, both
+  Electron and WebView2/Tauri run Chromium processes (~105-145 MB private
+  working set for one window), so RAM is comparable, while Electron adds
+  ~350+ MB of bundled Chromium per app and requires rebuilding every 8 weeks
+  for engine security patches. A thin `.NET Framework 4.8` WinForms +
+  official `Microsoft.Web.WebView2` NuGet wrapper compiles directly with
+  Windows' built-in `csc.exe` (~40 KB `.exe`, ~1.2 MB total folder with the
+  three Microsoft WebView2 DLLs), uses the OS-updated Evergreen WebView2
+  runtime, and needs zero Visual Studio or Rust toolchain installs.
+- **Window and link hygiene:** Per-monitor DPI awareness (`PerMonitorV2`),
+  dark/light native titlebar synced via `DwmSetWindowAttribute` and a
+  `data-theme` observer, custom multi-resolution icon, single-instance
+  focus activation (`Ctrl+N` opens a second independent Hub window),
+  `F11` borderless fullscreen, remembered monitor bounds, and a warm-neutral
+  offline retry screen. Same-origin `NewWindowRequested` targets open in a
+  companion Hub window; external `https://` links open in the default
+  browser. Native file upload, drag-and-drop, clipboard paste, and downloads
+  work directly without wrapper workarounds.
+- **Server-side PWA fallback:** The Hub also serves `/manifest.webmanifest`
+  with `display_override: ["window-controls-overlay", "standalone"]` for
+  secondary devices (laptop or mobile).
 
 ## Operations
 
