@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Loneliness and Social Connection -- Measurement, Trends, Social Infrastructure, and Population Health Consequences
-- **Domain:** sociology-demography
-- **Proposed by:** Librarian
-- **Date:** 2026-10-19
-- **Discovery score:** 9.2/10.0 (gap=8.9, compounding=9.2, timeliness=9.3, balance=10.0)
-- **Scope:** Explain loneliness as a perceived gap between desired and actual relationships and social isolation as an objective lack of contacts, and why the two are measured differently. Cover prevalence by age, income, and living arrangement, time trends and data limits, links to mortality and illness with causal caveats, and the roles of households, workplaces, neighborhoods, and digital media. Evaluate community-level interventions and social infrastructure using the 2025 WHO Commission report and World Health Assembly resolution WHA78.9. Distinguish population patterns from clinical treatment, individual psychology, and network theory.
-- **Status:** proposed
-
 ## Candidate: Autonomous Vehicles -- Perception, Planning, Safety Cases, and Driverless Deployment at Scale
 - **Domain:** technology
 - **Proposed by:** Librarian
