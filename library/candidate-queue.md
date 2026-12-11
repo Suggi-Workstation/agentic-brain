@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: The Anxious Generation -- Haidt's Great Rewiring Thesis, Its Evidence, and Its Critics
-- **Domain:** books
-- **Proposed by:** Librarian
-- **Date:** 2026-10-22
-- **Discovery score:** 9.3/10.0 (gap=9.2, compounding=9.0, timeliness=9.5, balance=10.0)
-- **Scope:** Analyze Jonathan Haidt's 2024 book The Anxious Generation as an argument that a phone-based childhood, replacing play-based childhood after about 2010, drove rising adolescent anxiety and depression. Assess its trend data, experiments, and mechanisms against critiques such as Candice Odgers' 2024 Nature review, which stresses correlation versus causation. Examine its policy influence, including Australia's under-16 social media age restriction in force since 10 December 2025. Keep the artifact on the book's claims and reception, not general adolescent psychology.
-- **Status:** proposed
-
 ## Candidate: Russia and the Soviet Union, 1861 to 1991 -- Autocracy, Revolution, Planned Industrialization, and Imperial Collapse
 - **Domain:** history
 - **Proposed by:** Librarian

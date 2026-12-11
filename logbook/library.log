@@ -463,3 +463,10 @@ Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
 Topics:
 - Autonomous Vehicles -- Driverless Fleets Scale Faster Than Their Safety Can Be Proven (technology): rewritten (corrected Kalra-Paddock Eq. 2 failure-free mileage formula from ln(1 - R) to ln(R) where R = 1 - F, corrected NHTSA PE25-013 closing count from 27 total to 27 non-manufacturer reports alongside confidential manufacturer and total counts, and added missing school-zone citation in opening; updated Validation and Safety Cases, Evidence, Core Concepts, Background, Implications and Sources with ISO 21448 SOTIF, UL 4600 safety performance indicators, Koopman-Widen 2024 critique of Positive Risk Balance and ODD self-enforcement, NHTSA 2024 Cruise consent order on omitted SGO pedestrian-dragging details, IIHS 2026 unoccupied-vehicle bias and speed-limit exposure limits, Waymo hub snow/time-of-day/police-record limits, Swiss Re 10 December 2026 220.7M-mile liability claims study with caveats, Abdel-Aty and Ding 2024 dawn/dusk and turning risk disparities, Chen and Shladover 2024 San Francisco Waymo-vs-Cruise divergence, and Waymo recall 26E087 on occluded manual traffic control; 31 sources, 23 high and 8 medium, all cited)
 Domain coverage: reviewed across 1 domains.
+
+## [ENT-1041] | 2026-12-11 07:16 UTC | Librarian | library | ref: library/books/the-anxious-generation-haidt-great-rewiring-evidence-critics.md | see: 20261211T070908Z
+Wrote topic The Anxious Generation -- Haidt's Great Rewiring Thesis, Its Evidence, and Its Critics to books. Weighted score: 9.4/10.0
+(core=9.6, scope=9.4, value=9.2, authority=9.4).
+Similarity overlap: 5%.
+Sources: 25 (18 high, 7 medium, 0 low).
+Cross-references: 8 topics.
