@@ -1,6 +1,6 @@
 # Notable People -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-notable-people.md](anchor-notable-people.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-notable-people.md](anchor-notable-people.md)
 
 - [Abraham Lincoln -- How a Self-Educated Frontier Lawyer Became America's Greatest Crisis Leader](abraham-lincoln.md) -- [reviewed: 2026-09-24] -- Abraham Lincoln rose from a frontier childhood and limited formal schooling to lead the United States through civil war, preserve the Union, make emancipation a Union war aim, and support the constitutional abolition of slavery. His record is instructive not because it was flawless, but because it shows a leader revising policy under pressure, using argument and evidence, managing powerful...
 
@@ -9,6 +9,8 @@
 - [Alan Turing -- First Principles Became Practical Through Collaboration](alan-turing.md) -- [reviewed: 2026-09-30] -- Alan Mathison Turing (1912-1954) was a British mathematician and logician who made foundational contributions to computability, wartime cryptanalysis, early digital computer design, machine intelligence, and mathematical models of morphogenesis [1][2]. At Bletchley Park his work on German Enigma was part of a collective effort built on Polish cryptanalysis and developed with mathematicians, engineers, operators, linguists, and intelligence staff [6][7][8][9][10].
 
 - [Albert Einstein -- Why the Reluctant Revolutionary Redefined How We Understand Space, Time, and the Responsibility of the Scientist](albert-einstein.md) -- [reviewed: 2026-10-01] -- Albert Einstein (1879-1955) was a German-born theoretical physicist who replaced Newtonian absolutes of space and time with special relativity, established mass-energy equivalence, helped found quantum theory, and recast gravitation in geometric terms [1][2]. He later argued that quantum mechanics was empirically successful but incomplete, pursued unsuccessful unified-field programs, and approved the statement that became the Russell-Einstein Manifesto seven days before his death [12][15][19].
+
+- [Benjamin Franklin -- Practical Reason, Civic Institutions, and Managed Self-Presentation Turned a Colonial Printer Into an International Statesman](benjamin-franklin.md) -- [reviewed: never] -- Benjamin Franklin (1706-1790) rose from a runaway Boston printing apprentice to become colonial America's foremost publisher, electrical experimentalist, civic institution builder, and Revolutionary diplomat [1][13][19][28]. Across eight decades, he turned print media, voluntary associations, open scientific inquiry, and deliberate persona management into public authority, shaping Philadelphia's...
 
 - [Charles Darwin -- Natural Selection Was Built From Two Decades of Tested, Networked Evidence, Not a Galapagos Eureka](charles-darwin.md) -- [reviewed: 2026-12-11] -- Charles Darwin (1809-1882) was an English naturalist whose theory of evolution by natural selection was first announced publicly, jointly with Alfred Russel Wallace's independent essay, at the Linnean Society of London in 1858, and argued at length in On the Origin of Species in 1859 [5][6][8]. Historians who have worked through his letters and notebooks reject the story that he discovered...
 
