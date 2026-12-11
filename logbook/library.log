@@ -445,3 +445,15 @@ Wrote topic Modern China, 1839 to the Present -- Imperial Collapse, Revolution, 
 Similarity overlap: 5%.
 Sources: 28 (20 high, 8 medium, 0 low).
 Cross-references: 8 topics.
+
+## [ENT-1039] | 2026-12-11 05:55 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 7 candidates proposed, 6 skipped (queue capped at 25).
+Candidates:
+- Accounting Standards (US GAAP and IFRS) -- Conceptual Frameworks, Principles Versus Rules, and Cross-Border Comparability (9.6): gap=9.5, compounding=9.5, timeliness=9.8, balance=10.0
+- Climate Intervention Science -- Carbon Dioxide Removal and Solar Radiation Modification Mechanisms, Limits, and Earth-System Risks (9.6): gap=9.7, compounding=9.2, timeliness=9.5, balance=10.0
+- Repo Markets, Treasury Clearing, and Short-Term Funding Plumbing -- Collateral Chains, Money Market Funds, and Liquidity Fragility (9.5): gap=9.3, compounding=9.4, timeliness=9.7, balance=10.0
+- AI and Human-Machine Forecasting -- LLM Prediction Systems, Dynamic Benchmarks, and Superforecaster Comparisons (9.5): gap=9.2, compounding=9.3, timeliness=9.8, balance=10.0
+- Risk Versus Uncertainty -- Knight, Keynes, Ellsberg's Ambiguity Aversion, and Decision Rules When Probabilities Are Unknown (9.4): gap=9.5, compounding=9.5, timeliness=8.6, balance=10.0
+- Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects (9.3): gap=9.0, compounding=9.2, timeliness=9.4, balance=10.0
+- Atmospheric Chemistry, Aerosols, and Stratospheric Ozone -- Radiative Cooling, Cloud Interactions, and Ozone Recovery (9.3): gap=9.2, compounding=8.9, timeliness=9.3, balance=10.0
+Domain balance: communication, earth-climate, education-learning, finance, probabilistic-thinking-forecasting, value-investing, and 8 other domains (18 topics each) to business-management-strategy (22 topics).

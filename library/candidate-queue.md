@@ -153,3 +153,59 @@
 - **Discovery score:** 9.3/10.0 (gap=9.0, compounding=9.5, timeliness=9.2, balance=10.0)
 - **Scope:** Analyze John Maynard Keynes's The General Theory of Employment, Interest and Money (1936) as an argument that effective demand, not wage flexibility, determines output and employment, so an economy can rest with involuntary unemployment. Cover the consumption function and multiplier, the marginal efficiency of capital, liquidity preference, and chapter 12 on long-term expectation, animal spirits, and professional investment as a newspaper beauty competition. Assess its reception, from Hicks's IS-LM interpretation to monetarist and new classical critiques, and ninetieth-anniversary reassessments in 2026. Keep the entry on the book's argument, not fiscal-policy evidence or business-cycle theory.
 - **Status:** proposed
+
+## Candidate: Accounting Standards (US GAAP and IFRS) -- Conceptual Frameworks, Principles Versus Rules, and Cross-Border Comparability
+- **Domain:** finance
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.6/10.0 (gap=9.5, compounding=9.5, timeliness=9.8, balance=10.0)
+- **Scope:** Explain how US GAAP and IFRS govern financial reporting through FASB and IASB conceptual frameworks, standard-setting due process, and recognition and measurement rules. Compare principles-based and rules-based design, examine the limits of Norwalk convergence, and contrast key divergences in leases, inventory, impairment reversals, and statement presentation. Assess how IFRS 18 (effective January 1, 2027) and FASB ASU 2024-03 on expense disaggregation (effective for annual periods beginning after December 15, 2026) reshape comparability. Distinguish normal reporting architecture from forensic fraud detection, ratio analysis, and tax accounting.
+- **Status:** proposed
+
+## Candidate: Climate Intervention Science -- Carbon Dioxide Removal and Solar Radiation Modification Mechanisms, Limits, and Earth-System Risks
+- **Domain:** earth-climate
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.6/10.0 (gap=9.7, compounding=9.2, timeliness=9.5, balance=10.0)
+- **Scope:** Examine the physical, chemical, and biogeochemical mechanisms of deliberate climate interventions across carbon dioxide removal (CDR) and solar radiation modification (SRM). Compare conventional land-based CDR against durable novel methods -- direct air capture, bioenergy with carbon capture, enhanced rock weathering, and ocean alkalinity enhancement -- using the 3rd Edition of The State of Carbon Dioxide Removal (2026) on durability and deployment gaps. Analyze SRM proposals including stratospheric aerosol injection and marine cloud brightening, covering radiative forcing, precipitation shifts, ozone impacts, and termination shock. Distinguish Earth-system science from climate treaties, carbon-market policy, and ethics.
+- **Status:** proposed
+
+## Candidate: Repo Markets, Treasury Clearing, and Short-Term Funding Plumbing -- Collateral Chains, Money Market Funds, and Liquidity Fragility
+- **Domain:** finance
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.5/10.0 (gap=9.3, compounding=9.4, timeliness=9.7, balance=10.0)
+- **Scope:** Explain how repurchase agreements, tri-party and bilateral repo venues, money market funds, collateral haircuts, and Fed liquidity facilities supply short-term wholesale funding. Analyze how collateral rehypothecation, dealer balance-sheet constraints, and the LIBOR-to-SOFR transition transmit funding stress across markets, drawing on the 2008 repo run, September 2019 spike, and March 2020 Treasury dash for cash. Cover the SEC mandatory U.S. Treasury central clearing deadlines (December 31, 2026 for cash and June 30, 2027 for repo). Distinguish wholesale funding plumbing from retail banking, payment stablecoins, and OTC derivatives.
+- **Status:** proposed
+
+## Candidate: AI and Human-Machine Forecasting -- LLM Prediction Systems, Dynamic Benchmarks, and Superforecaster Comparisons
+- **Domain:** probabilistic-thinking-forecasting
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.5/10.0 (gap=9.2, compounding=9.3, timeliness=9.8, balance=10.0)
+- **Scope:** Evaluate how large language models and agentic forecasting systems generate calibrated probabilities for future events using retrieval, decomposition, ensemble aggregation, and post-hoc calibration. Examine dynamic contamination-free benchmarks such as ForecastBench (Karger and colleagues, ICLR 2025), which uses difficulty-adjusted Brier scores to compare frontier models against human superforecasters and the general public, alongside Metaculus AI tournaments. Assess where machines excel or fail -- combination questions, tail risks, base rates, and calibration drift -- and evidence on human-AI hybrid teams. Distinguish forecasting performance from general LLM benchmarks, prediction markets, and scoring-rule theory.
+- **Status:** proposed
+
+## Candidate: Risk Versus Uncertainty -- Knight, Keynes, Ellsberg's Ambiguity Aversion, and Decision Rules When Probabilities Are Unknown
+- **Domain:** probabilistic-thinking-forecasting
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.4/10.0 (gap=9.5, compounding=9.5, timeliness=8.6, balance=10.0)
+- **Scope:** Analyze the distinction between risk (known probabilities) and uncertainty (unknown or unmeasurable probabilities), tracing Frank Knight (1921), John Maynard Keynes (1921, 1937), and Leonard Savage's subjective expected utility axioms. Evaluate Daniel Ellsberg's 1961 paradox, empirical evidence on ambiguity aversion, and formal decision rules for deep uncertainty including maximin expected utility, minimax regret, smooth ambiguity models, and robust decision making. Examine how model misspecification and unquantifiable priors shape policy choices in macroeconomics, climate risk, and emerging technology. Distinguish Knightian uncertainty from expected-value calculation, Bayesian updating with known likelihoods, and general black-swan narratives.
+- **Status:** proposed
+
+## Candidate: Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects
+- **Domain:** communication
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.3/10.0 (gap=9.0, compounding=9.2, timeliness=9.4, balance=10.0)
+- **Scope:** Trace how mass communication research explains when media shape beliefs, attitudes, and priorities, from Lazarsfeld's minimal-effects and two-step flow models to agenda setting (McCombs and Shaw), priming, news framing, cultivation theory, and selective exposure. Evaluate experimental and meta-analytic effect sizes showing why persuasion depends on audience predispositions, source credibility, and repetition. Examine platform-intermediated effects as the Reuters Institute Digital News Report 2026 (48 markets) finds social and video networks (54 percent) overtaking TV and news sites while news trust falls to 37 percent. Distinguish media-effects theory from propaganda techniques, platform governance, and cognitive decision framing.
+- **Status:** proposed
+
+## Candidate: Atmospheric Chemistry, Aerosols, and Stratospheric Ozone -- Radiative Cooling, Cloud Interactions, and Ozone Recovery
+- **Domain:** earth-climate
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.3/10.0 (gap=9.2, compounding=8.9, timeliness=9.3, balance=10.0)
+- **Scope:** Explain the chemical and radiative processes governing Earth's atmosphere, covering tropospheric oxidants, particulate aerosols, aerosol-cloud microphysics (Twomey and Albrecht effects), and stratospheric ozone formation and catalytic destruction. Analyze how sulfate and black-carbon aerosols mask greenhouse warming, examining the debate over the January 2020 IMO marine fuel sulfur cap reducing ship-track brightening and accelerating warming (Yuan and colleagues, 2024). Trace CFC-driven ozone depletion and recovery under the Montreal Protocol and Kigali Amendment through the WMO/UNEP 2026 Ozone Assessment Executive Summary (October 2026). Distinguish atmospheric chemistry from synoptic weather circulation, carbon-cycle budgets, and deliberate geoengineering.
+- **Status:** proposed
