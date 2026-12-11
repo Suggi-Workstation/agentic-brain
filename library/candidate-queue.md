@@ -201,3 +201,11 @@
 - **Discovery score:** 9.3/10.0 (gap=9.2, compounding=8.9, timeliness=9.3, balance=10.0)
 - **Scope:** Explain the chemical and radiative processes governing Earth's atmosphere, covering tropospheric oxidants, particulate aerosols, aerosol-cloud microphysics (Twomey and Albrecht effects), and stratospheric ozone formation and catalytic destruction. Analyze how sulfate and black-carbon aerosols mask greenhouse warming, examining the debate over the January 2020 IMO marine fuel sulfur cap reducing ship-track brightening and accelerating warming (Yuan and colleagues, 2024). Trace CFC-driven ozone depletion and recovery under the Montreal Protocol and Kigali Amendment through the WMO/UNEP 2026 Ozone Assessment Executive Summary (October 2026). Distinguish atmospheric chemistry from synoptic weather circulation, carbon-cycle budgets, and deliberate geoengineering.
 - **Status:** proposed
+
+## Candidate: Continuation Vehicles and GP-Led Secondaries -- Pricing, Valuation Conflicts, and the LP Roll-or-Sell Choice
+- **Domain:** investment-vehicles-fund-structures
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.6/10.0 (gap=9.4, compounding=9.4, timeliness=9.8, balance=10.0)
+- **Scope:** Explain how general partners move assets from an aging fund into a continuation vehicle, comparing single-asset and multi-asset structures, fee and carry resets, status-quo roll options, and GP reinvestment. Analyze the sponsor's dual buyer-seller conflict, price discovery, fairness opinions, and LPAC oversight. Assess scale and governance via Jefferies H1 2026 data ($62 billion GP-led, 53 percent of $118 billion volume) and ILPA's October 2026 guidance recommending 20 clear business days for LP elections. Distinguish continuation vehicles from closed-end PE funds, semi-liquid retail funds, and LP-led sales.
+- **Status:** proposed
