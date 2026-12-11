@@ -121,29 +121,44 @@ discipline on their own private banks:
   Discovery coverage) so each automated cycle across either harness starts
   with distilled prior lessons.
 
-### Domain-Shared Bank (`investing-shared`, Four-Folder Tree)
+### Domain-Shared Bank (`investing-shared`, Four-Folder / Twelve-Page Tree)
 
 In addition to private banks and fleet-wide `core-shared`, domain peers
-co-owning a specialized subject can share a scoped domain bank (matching
-three-tier multi-agent memory architectures where team truth stays distinct
-from individual working reasoning and global rules):
+co-owning a specialized subject share a scoped domain bank paired with
+version-controlled Markdown artifacts (following the hybrid memory + authored
+reference architecture: exact formulas, cited essays, and canonical valuation
+frameworks remain in Git-tracked Markdown to avoid summarization drift and
+preserve citations, while living Hindsight pages synthesize evolving cross-session
+intelligence automatically):
 
 - **`investing-shared`** (co-owned by Neo and Trinity via `hindsight_investing`
   MCP; auto-consolidation on, empty mission) organizes shared investing
-  knowledge into four folders holding four living delta pages
-  (`refresh_after_consolidation: true`, `min_refresh_interval_seconds: 1800`,
-  `fact_types: ["observation"]`, `exclude_mental_models: true`, weekly Sunday
+  knowledge into four folders holding twelve living delta pages
+  (`fact_types: ["observation"]`, `exclude_mental_models: true`, weekly Sunday
   `03:00 UTC` full rebuild):
-  - `01-Mandates-and-Portfolio/`: *Portfolio Mandates, Benchmarks and Preferences*
-  - `02-Craft-and-Learnings/`: *Valuation Craft, Accounting Pitfalls and Scars*
-  - `03-Companies-and-Disagreements/`: *Verified Company Facts and Peer Disagreements*
-  - `04-Runtime-and-HUD/`: *Investing HUD, Runtime and Database Architecture*
-- **Epistemic independence (anti-anchoring):** Each investor's unfinished
-  working thesis and in-progress valuation assumptions remain strictly in its
-  own private bank until independent primary-filing analysis is complete. Only
-  selective shared facts, mandates, craft scars, architecture decisions, and
-  completed attributed comparisons (`[author: Neo|Trinity]`, date) are retained
-  to `investing-shared`; superseded facts are retired via `invalidate_memory`.
+  - `01-Mandates-and-Portfolios/` (3 pages; `refresh_after_consolidation: true`,
+    `min_refresh_interval_seconds: 1800`): *Portfolio Mandates, Benchmarks and
+    Preferences*; *Main EUR and Indo IDR Portfolio Overview*; *Watchlist,
+    Screening Pipeline and Idea Triage*.
+  - `02-Investing-Craft-and-Frameworks/` (4 pages; nightly `02:00 UTC` when
+    stale): *Valuation Craft, DCF and Owner Earnings*; *Business Quality, Moats
+    and Capital Allocation*; *Accounting Red Flags and Analytical Scars*; *Macro
+    Regimes, Markets and Sector Economics*.
+  - `03-Companies-and-Disagreements/` (3 pages; `refresh_after_consolidation:
+    true`, `min_refresh_interval_seconds: 1800`): *Verified Company Facts and
+    Primary Filing Notes*; *Peer Disagreements and Second-Opinion Ledger*;
+    *Earnings Reviews, Catalysts and Thesis Updates*.
+  - `04-Runtime-HUD-and-Data/` (2 pages; `refresh_after_consolidation: true`,
+    `min_refresh_interval_seconds: 1800`): *Investing HUD, Runtime and Database
+    Architecture*; *Data Feeds, Primary Sources and Tooling Playbook*.
+- **Epistemic independence (anti-anchoring):** Each investor's personal
+  `knowledge/` and `frameworks/` folders and private bank hold independent
+  deep-dives and unfinished working theses until primary-filing analysis is
+  complete. Shared canonical frameworks and published company reports live in
+  `investing-hub` (Git-tracked, exact citations); evolving lessons, verified
+  facts, mandates, tooling findings, and completed attributed comparisons
+  (`[author: Neo|Trinity]`, date) flow into `investing-shared`, with superseded
+  facts retired via `invalidate_memory`.
 
 ### Shared Bank (`core-shared`, Two-Folder Tree)
 
