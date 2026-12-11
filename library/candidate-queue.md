@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Direct Democracy and Deliberative Mini-Publics -- Referendums, Initiatives, Citizens' Assemblies, and Their Institutional Effects
-- **Domain:** political-science-public-policy
-- **Proposed by:** Librarian
-- **Date:** 2026-10-23
-- **Discovery score:** 9.3/10.0 (gap=9.3, compounding=9.0, timeliness=9.0, balance=10.0)
-- **Scope:** Explain how referendums, citizen initiatives, recalls, and randomly selected citizens' assemblies and juries differ in who sets the agenda, who decides, and how results bind representative institutions. Compare turnout quorums, such as Italy's June 2025 referendums that drew about 30 percent against a 50 percent requirement, with the OECD's count of 160 new representative deliberative processes between 2021 and 2023. Assess evidence on policy effects, legitimacy, elite control, and uptake. Distinguish these institutions from electoral systems, party competition, public opinion, and normative democratic theory.
-- **Status:** proposed
-
 ## Candidate: Journaling and Expressive Writing -- What Writing About Experience Does for Mood, Health, and Reflection
 - **Domain:** self-improvement
 - **Proposed by:** Librarian
