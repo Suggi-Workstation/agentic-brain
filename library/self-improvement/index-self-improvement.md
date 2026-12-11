@@ -1,6 +1,6 @@
 # Self Improvement -- Topics
 
-20 topics (6 reviewed, 14 unreviewed). Anchor: [anchor-self-improvement.md](anchor-self-improvement.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-self-improvement.md](anchor-self-improvement.md)
 
 - [Commitment Devices Work Best When Accountability Preserves Autonomy and Failure Remains Reversible](commitment-devices-and-accountability-systems.md) -- [reviewed: 2026-09-30] -- A commitment system makes a chosen future action easier to execute by specifying cues, exposing progress, or attaching consequences before temptation and inattention arrive. Evidence supports implementation intentions, recorded progress, reminders, and some voluntary contracts, but it also shows that public pressure and financial penalties can suppress enrollment, mis-target users, or make failure needlessly costly [1][2][3][9][11][12].
 
@@ -12,7 +12,7 @@
 
 - [Digital Distraction and Smartphone Use Reduction -- Cutting Use Helps Modestly, and Only the Changes People Keep Hold](digital-distraction-and-smartphone-use-reduction.md) -- [reviewed: 2026-12-11] -- People who want to use their smartphones and social media less can now draw on randomized trials, which show that some reduction methods cause measurable but modest improvements in sustained attention, mood, stress, sleep or subjective control [1][2][4][12]. The same trials show low or partial compliance, motivated samples, self-reported outcomes and use that drifts back toward baseline once an intervention ends [1][2][4][12].
 
-- [Emotion Regulation in Practice Works by Fitting the Strategy to the Situation, Not by Mastering One Technique](emotion-regulation-in-practice.md) -- [reviewed: never] -- Emotion regulation is the set of attempts people make to influence which emotions they have, when they have them, and how those emotions are experienced and expressed. Experimental, diary, and field research links reappraisal, situation selection, acceptance, distraction, and if-then planning to less unwanted emotion, but each works under particular conditions of intensity, controllability,...
+- [Emotion Regulation in Practice Depends on Context, Goals, and Effort, Not on One Universal Technique](emotion-regulation-in-practice.md) -- [reviewed: 2026-12-11] -- Emotion regulation is the set of attempts people make to influence which emotions they have, when they have them, and how those emotions are experienced and expressed [9]. Laboratory and field experiments show that reappraisal, acceptance, distraction, situation selection, and if-then planning can shift emotional responses, whereas daily-life studies find smaller, more selective effects --...
 
 - [Exercise and Cognitive Performance -- Benefits Are Real but Smaller and Less Universal Than Popular Claims](exercise-and-cognitive-performance.md) -- [reviewed: 2026-09-24] -- Exercise can improve some cognitive outcomes, but the average effects are usually small, vary by population and test, and do not prove that every workout makes a person think better [8][9][10]. The most defensible conclusion is that physical activity supports cognitive health while acute performance gains, structural brain changes, and proposed molecular mechanisms remain outcome-specific rather than guaranteed [6][7][10][12].
 
