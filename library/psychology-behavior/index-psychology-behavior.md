@@ -1,6 +1,6 @@
 # Psychology Behavior -- Topics
 
-18 topics (5 reviewed, 13 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
+19 topics (5 reviewed, 14 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
 
 - [Attention, Salience, and Cognitive Control -- What Enters Awareness Shapes What We Decide](attention-salience-and-cognitive-control.md) -- [reviewed: 2026-09-28] -- Attention is not a neutral window onto the world; it is a selective system that gives some external stimuli and internal representations priority over competing alternatives. Visual processing, working memory, and cognitive control are capacity-limited under the conditions studied, so selected information is processed more deeply and is more likely to guide responses and later memory [4][6][7].
 
@@ -25,6 +25,8 @@
 - [Memory Is Reconstructed -- Later Information Can Rewrite Event Recall](memory-reconstruction-and-the-misinformation-effect.md) -- [reviewed: never] -- Remembering an event is a reconstruction from encoded details, retrieval cues, prior knowledge, and information acquired afterward, not a literal replay of a fixed record [3][5][11]. The misinformation effect occurs when misleading post-event information lowers accuracy for the original event or is later reported as part of that event [2][5][15].
 
 - [Motivated Reasoning and Identity-Protective Cognition -- Belonging Can Recruit Reason Against Evidence](motivated-reasoning-and-identity-protective-cognition.md) -- [reviewed: never] -- Motivated reasoning occurs when a goal changes how a person searches for, recalls, interprets, or evaluates evidence, while identity-protective cognition is the narrower case in which the protected conclusion signals loyalty to a valued group or self-concept ([1] [2] [6] [17]). The central danger is not an inability to reason: reasoning skill can supply better arguments for a preferred conclusion when belonging, status, or self-integrity is at stake ([4] [8] [9]).
+
+- [Nudges and Choice Architecture -- Defaults Move Behavior, but Most Nudges Shrink Under Bias Correction and at Scale](nudges-and-choice-architecture.md) -- [reviewed: never] -- Choice architecture is the design of the setting in which people choose: which option happens if they do nothing, how options are ordered and described, when reminders arrive, and how much paperwork stands between a person and a decision. A nudge changes that setting to make one behavior more likely without forbidding options or materially changing incentives [1][2].
 
 - [Overconfidence -- Why Humans Systematically Overestimate Themselves and How It Warps Every Decision](overconfidence.md) -- [reviewed: never] -- Overconfidence is the cognitive bias in which people hold unwarranted certainty in their own abilities, knowledge, and judgments. It is not a single error but a family of three distinct distortions: people overestimate their own performance, overplace themselves relative to others, and overestimate the precision of their beliefs.
 
