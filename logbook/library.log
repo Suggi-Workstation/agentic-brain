@@ -406,3 +406,9 @@ Wrote topic Nuclear Power Plant Engineering -- Reactor Physics, Safety Systems, 
 Similarity overlap: 10%.
 Sources: 22 (18 high, 4 medium, 0 low).
 Cross-references: 9 topics.
+
+## [ENT-1033] | 2026-12-11 04:45 UTC | Librarian | library | ref: library/mathematics-statistics/information-theory.md | see: 20260728T123100Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Information Theory -- Shannon's Probabilistic Framework Sets Asymptotic Compression and Channel Limits That Tighten at Finite Blocklengths (mathematics-statistics): rewritten (corrected 11 factual, formula, attribution, and scope mismatches including inverse-vs-logarithmic self-information, Hartley's H = n log s formula, disavowed von Neumann naming myth and uniform vs Gibbs-Boltzmann entropy form, binary-only 2^n AEP count, English n-gram vs 100-letter entropy attribution, Gallager LDPC 1962/1963 dates, turbo-code 0.7 dB unconstrained vs 0.5 dB binary-input AWGN gap, polar-code vs BEC LDPC capacity-achieving scope, Landauer k ln 2 entropy vs kT ln 2 heat dissipation unit error, Tishby-Pereira-Bialek 1999 Information Bottleneck authorship, and false See Also description of statistical-inference.md; expanded Background, Core Concepts, Evidence, and Implications to pass G12 minimums with finite-blocklength dispersion and separation breakdown, Abbe-Sandon 2023 Reed-Muller capacity proof, Akaike 1974 AIC validation, Saxe et al. 2018 Information Bottleneck refutation, and Poole et al. 2019 variational MI bound limits; added complete inline citations, removed unsourced trivia and Wikipedia/syllabus/unread book entries, and built 17 verified high-authority primary sources)
+Domain coverage: reviewed across 1 domains.
