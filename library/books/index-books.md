@@ -1,6 +1,6 @@
 # Books -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-books.md](anchor-books.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-books.md](anchor-books.md)
 
 - [A Random Walk Down Wall Street -- Why Most Investors Cannot Beat the Market and What to Do About It](a-random-walk-down-wall-street.md) -- [reviewed: 2026-09-09] -- A Random Walk Down Wall Street, first published by Burton G. Malkiel in 1973 and updated through thirteen editions, argues that stock prices follow a random walk -- future price changes cannot be predicted from past price movements -- making it nearly impossible for most investors to consistently outperform broad market indexes.
 
@@ -14,7 +14,7 @@
 
 - [Influence -- Cialdini's Seven Principles Organize Compliance Tactics but Do Not Make Persuasion Automatic](influence-psychology-of-persuasion.md) -- [reviewed: 2026-09-30] -- Robert Cialdini's *Influence*, first published in 1984 and expanded in 2021, organizes recurring reasons for compliance into seven principles: reciprocation, commitment and consistency, social proof, liking, authority, scarcity, and unity [1][2]. Its durable contribution is a usable taxonomy that connects field observation with experimental social psychology, but the evidence shows conditional effects rather than seven mechanisms that invariably produce agreement [3][8][10][13][14].
 
-- [Man's Search for Meaning -- Why Purpose, Not Pleasure, Is What Keeps People Alive](mans-search-for-meaning.md) -- [reviewed: never] -- Viktor Frankl's Man's Search for Meaning (1946) argues that the primary human drive is not pleasure, as Freud held, nor power, as Adler held, but the will to meaning -- and that even in the worst circumstances a person retains the freedom to choose their attitude toward what happens to them. The book combines a firsthand account of Frankl's years in Nazi concentration camps with the outline of logotherapy, the meaning-centered school of psychotherapy he founded.
+- [Man's Search for Meaning -- Frankl Argues That Purpose Sustains Endurance, While Evidence Shows Narrower Effects](mans-search-for-meaning.md) -- [reviewed: 2026-12-11] -- Viktor Frankl's *Man's Search for Meaning* (1946) argues that the primary human drive is not pleasure, as Sigmund Freud held, nor superiority, as Alfred Adler held, but the will to meaning -- and that even under extreme deprivation a person retains inner freedom to choose an attitude toward unavoidable suffering [1][2][9][10].
 
 - [Poor Charlie's Almanack -- Editorial Design Turns Speeches Into a Practical Decision System](poor-charlies-almanack.md) -- [reviewed: never] -- Poor Charlie's Almanack is most useful not as a biography or an investment formula, but as Peter D. Kaufman's designed collection of Charlie Munger's speeches, commentary, examples, and retrospective notes. Its repeated mental models, cases, sidebars, and cross-disciplinary references turn dispersed practitioner wisdom into a memorable decision system, while the same editorial method leaves...
 
