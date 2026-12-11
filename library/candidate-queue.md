@@ -193,3 +193,19 @@
 - **Discovery score:** 9.7/10.0 (gap=9.8, compounding=9.5, timeliness=9.7, balance=10.0)
 - **Scope:** Examine how human societies organize child caregiving beyond the biological mother, tracing Sarah Blaffer Hrdy's cooperative-breeding thesis, Sear and Mace's (2008) kin-survival synthesis, and critiques of WEIRD nuclear-family norms. Evaluate Chaudhary and colleagues' 2024 remote-sensing study of Agta and BaYaka proximity networks (major unrelated-campmate, sibling, and subadult care) alongside Tanaka and colleagues' August 2026 study of !Xun and Baka children (allomaternal holding in 9 percent versus 15 percent of intervals). Assess links between non-kin allocare, societal prosociality, and globalization-driven caregiving shifts. Distinguish anthropological caregiving systems from formal schooling, developmental psychology, and parenting advice.
 - **Status:** proposed
+
+## Candidate: The Institutional Imperative, Career Risk, and Agency Constraints in Value Investing -- Why Delegated Capital Fails Conventionally and Sustains Mispricing
+- **Domain:** value-investing
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.8, timeliness=9.7, balance=10.0)
+- **Scope:** Analyze how delegated-capital agency constraints sustain mispricing, from Warren Buffett's 1989 institutional imperative and Keynes's observation on failing conventionally to Shleifer and Vishny's (1997) performance-based limits of arbitrage. Evaluate empirical evidence on career-risk herding and closet indexing across Chevalier and Ellison (1999), Cremers and Petajisto (2009), and Scheld and colleagues' March 2026 study finding bank-affiliated active funds roughly 10 percentage points more likely to closet index. Assess how redemption risk and short horizons create opportunity for patient value investors. Distinguish investment-manager agency constraints from corporate governance, fund structures, and tracking-error budgets.
+- **Status:** proposed
+
+## Candidate: Depreciation and Useful-Life Extension Shenanigans -- Stretching Asset Lives, Salvage Assumptions, and the AI-Infrastructure Earnings Boost
+- **Domain:** accounting-financial-shenanigans
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.6, timeliness=9.9, balance=10.0)
+- **Scope:** Explain how companies inflate earnings under ASC 250-10-45-17 and IAS 8 by prospectively stretching depreciable lives or salvage values without restating prior periods. Examine Waste Management's $1.7 billion restatement (SEC v. Buntrock) alongside Keating and Zimmerman (1999) and Beaulieu and colleagues (2023) on opportunistic estimate revisions. Contrast FY2025 10-K server disclosures: Meta extended most server lives to 5.5 years (-$2.92 billion depreciation), whereas Amazon shortened an AI-exposed subset from six to five years (+$1.4 billion depreciation). Distinguish forensic depreciation testing from initial capitalization, honest amortization adjustments, and standard asset accounting.
+- **Status:** proposed
