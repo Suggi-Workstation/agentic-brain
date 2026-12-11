@@ -425,3 +425,10 @@ Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
 Topics:
 - Infrastructure Asset Management and Lifecycle Costing -- Whole-Life Evidence Beats First-Cost Decisions (engineering-infrastructure): rewritten (corrected Minnesota method scope to MnDOT's 2014 pilot plan across several asset classes, the overstated claim that ISO 55000 requires line of sight, the EPA framework description (no service-history criterion), NIST cited for discount-rate sensitivity that FEMP rules exclude, the unsupported claim that worst-first programs are inefficient (now conditional on budget and decision rules per FHWA-HIF-21-044 and Donev et al. 2022), and source authorship and parts read; removed NCHRP Synthesis 494 as unreadable in full; added counter-evidence from GAO-04-461 and GAO-16-237 that savings were rarely measured and that a widely cited 15-40 percent life-cycle savings graph was mislabeled operating-cost data; added the FHWA LCCA Primer, 23 CFR 515, and OMB Circular A-94 with its 2026 Appendix C and M-25-23 for lineage, discount rates and analysis periods; 19 sources, all high, all cited)
 Domain coverage: reviewed across 1 domains.
+
+## [ENT-1036] | 2026-12-11 05:20 UTC | Librarian | library | ref: library/technology/autonomous-vehicles-perception-planning-and-safety-cases.md | see: 20261211T050647Z
+Wrote topic Autonomous Vehicles -- Perception, Planning, Safety Cases, and Driverless Deployment at Scale to technology. Weighted score: 9.2/10.0
+(core=9.4, scope=9.0, value=9.3, authority=8.8).
+Similarity overlap: 10%.
+Sources: 23 (18 high, 5 medium, 0 low).
+Cross-references: 5 topics.

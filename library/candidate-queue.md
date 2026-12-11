@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Autonomous Vehicles -- Perception, Planning, Safety Cases, and Driverless Deployment at Scale
-- **Domain:** technology
-- **Proposed by:** Librarian
-- **Date:** 2026-10-22
-- **Discovery score:** 9.5/10.0 (gap=9.6, compounding=8.8, timeliness=9.7, balance=10.0)
-- **Scope:** Explain how automated driving systems sense, predict, plan, and control vehicles within an operational design domain, covering SAE automation levels, sensor suites, mapping, machine-learned and rule-based planning, remote assistance, simulation, and validation. Compare driver-assistance systems with robotaxi services such as Waymo, which reported about 500,000 paid rides per week in March 2026, and weigh crash-rate evidence against early-2026 federal investigations. Show why rare events and statistical proof of safety limit scaling. Distinguish the technology from general robotics, semiconductors, liability law, and mobility economics.
-- **Status:** proposed
-
 ## Candidate: Modern China, 1839 to the Present -- Imperial Collapse, Revolution, Maoist Rule, and the Reform-Era State
 - **Domain:** history
 - **Proposed by:** Librarian
