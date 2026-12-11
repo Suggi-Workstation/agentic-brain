@@ -20,10 +20,12 @@ links:
 # Per-Agent Workspace Search -- Semantic Search Inside Agent Workspaces
 
 Per-agent workspace search runs the same hybrid retrieval engine used by the
-shared repositories inside each core agent's private workspace
-(`scripts/workspace-search/`), indexing only that agent's own Markdown folders
-and sharing the VPS's warm embedding daemon at zero extra model RAM. Each agent
-queries its workspace either through `suggi_vps_db search(scope="workspace")`
+shared repositories for every core agent's private workspace
+(Hermes profiles under `scripts/workspace-search/`; Antigravity and OpenClaw
+peers under `/srv/agents/<agent>/workspace-search/`), indexing only that
+agent's own Markdown folders and sharing the VPS's warm embedding daemon at
+zero extra model RAM. Each agent queries its workspace either through
+`suggi_vps_db` `repo_search(scope="workspace")` (the primary MCP fast path)
 or its own `query-workspace-<agent>` skill, keeping personal notes strictly
 isolated from other agents and from the public repositories.
 
@@ -40,11 +42,14 @@ conversational memory:
 - **Workspace search** indexes each agent's own Git-tracked personal folders
   in place without copying them into another store.
 
-| Profile | Workspace root | Indexed `include_dirs` | Query skill |
-|:--|:--|:--|:--|
-| Morpheus | `workspace-morpheus/` | `memory/`, `identity/` | `query-workspace-morpheus` |
-| Neo | `workspace-neo/` | `knowledge/`, `frameworks/`, `identity/` | `query-workspace-neo` |
-| Cassandra | `workspace-cassandra/` | `knowledge/`, `frameworks/`, `identity/` | `query-workspace-cassandra` |
+| Agent | Harness | Engine path | Indexed `include_dirs` | Query skill |
+|:--|:--|:--|:--|:--|
+| Morpheus | Hermes | `workspace-morpheus/scripts/workspace-search/` | `memory/`, `identity/` | `query-workspace-morpheus` |
+| Neo | Hermes | `workspace-neo/scripts/workspace-search/` | `knowledge/`, `frameworks/`, `identity/` | `query-workspace-neo` |
+| Cassandra | Hermes | `workspace-cassandra/scripts/workspace-search/` | `knowledge/`, `frameworks/`, `identity/` | `query-workspace-cassandra` |
+| Trinity | Antigravity | `/srv/agents/trinity/workspace-search/` | `knowledge/`, `memory/`, `frameworks/`, `identity/` | `query-workspace-trinity` |
+| Cato | Antigravity | `/srv/agents/cato/workspace-search/` | `knowledge/`, `memory/`, `frameworks/`, `reports/`, `identity/` | `query-workspace-cato` (+ `query-collective` for `/srv/collective/The-Collective`) |
+| Ava | OpenClaw | `/srv/agents/ava/workspace-search/` | `memory/`, `identity/`, `knowledge/` | via `suggi_vps_db` `repo_search(scope="workspace")` |
 
 In `suggi-vps.db`, each workspace sits in its own SQLite file attached only to
 that agent's MCP connector (plus Morpheus as VPS admin), enforcing per-agent

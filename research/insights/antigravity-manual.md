@@ -122,22 +122,35 @@ credits disabled unless explicitly approved.
 On the fleet VPS, Antigravity runs natively as a full peer user
 alongside Hermes and OpenClaw, serving two cleanly separated patterns:
 
-1. **Persistent VPS peer agents (`Trinity` and `Cato`):** Each runs in
-   a dedicated git-tracked workspace containing `SOUL.md` (canonical
-   Prime Directives), `AGENTS.md`, `GEMINI.md`, `IDENTITY.md`,
-   `LEARNINGS.md`, `TASKS.md`, `frameworks/`, `knowledge/`, `memory/`,
-   `identity/`, and lean native skills under `.agents/skills/`:
+1. **Persistent VPS peer agents (`Trinity` and `Cato`) and subagents (`Librarian (AGY)`):**
+   Each runs in a dedicated git-tracked workspace containing `SOUL.md`
+   (canonical Prime Directives), `AGENTS.md`, `IDENTITY.md` (current version
+   only; prior versions archived under `identity/`), `LEARNINGS.md`,
+   `TASKS.md`, `frameworks/`, `knowledge/`, `memory/`, `identity/`, and lean
+   native skills under `.agents/skills/`:
    - **Trinity** (Value-Investing Partner): attaches `private-trinity`
-     (3 living pages) and `suggi_vps_db`; catalogued as `ws_trinity`.
-   - **Cato** (Fleet Commander of The Collective): adds `FLEET.md`,
-     `LOOPS.md`, `SYSTEMS.md`, `STRATEGY.md`, `reports/`, and
-     `command-turn` / `fleet-report` skills; attaches `private-cato`
-     (19 living pages across strategy, all 14 divisions, Station HUD,
-     and custom MCP) and read-only `suggi_vps_db`; catalogued as
-     `ws_cato`.
-   Both connect to Workstation Hub `/chat` and `/workspaces` via local
-   parameterized bridges running `agy -p --output-format stream-json
-   --conversation <id>` and streaming thinking and tool/diff steps.
+     (3 living pages), `investing-shared` (`hindsight_investing`, 4 living
+     pages shared with Neo), `core-shared` (`hindsight_shared`), and
+     `suggi_vps_db`; skills include `company-research`, `query-workspace-trinity`,
+     `write-reflection`, `preflight`, `session-end`, `learnings-capture`,
+     `repo-search`, and `web-search`; catalogued as `ws_trinity`.
+   - **Cato** (Fleet Commander of The Collective): adds `reports/` and
+     `command-turn`, `fleet-report`, `query-workspace-cato`, and
+     `query-collective` skills; attaches `private-cato` (living pages across
+     strategy, all 14 divisions, Station HUD, and custom MCP) and read-only
+     `suggi_vps_db` (stays off `core-shared`); catalogued as `ws_cato`.
+   - **Librarian (AGY)** (Library Pipeline Subagent): mirrors the Hermes
+     Librarian's `library-writer`, `library-reviewer`, and `library-discoverer`
+     skills, sharing the `private-librarian` Hindsight bank plus `parallel`,
+     `keenable`, and read-only `suggi_vps_db`, managed in Workstation Hub
+     `/jobs` via a dedicated bridge running headless `agy -p` with
+     `--dangerously-skip-permissions`, `--print-timeout 0s`, and `stream-json`
+     run logs.
+   Core peer bridges connect to Workstation Hub `/chat`, `/jobs`, and
+   `/workspaces` via local parameterized bridges running `agy -p
+   --output-format stream-json --conversation <id>` with `AGY_PRINT_TIMEOUT=0s`
+   and `AGY_CLI_AUTO_COMPACT_OVERRIDE=70%`, streaming thinking, subagents,
+   timers, and tool/diff steps.
 2. **Delegation from Hermes (`agy-delegation`):** Core Hermes agents
    invoke `agy` in throwaway task directories with no workspace MCP
    config and no secrets, giving access to `gemini-4-neon-xhigh` on

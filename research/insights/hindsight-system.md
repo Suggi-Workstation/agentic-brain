@@ -115,10 +115,35 @@ discipline on their own private banks:
 - `private-cato` (Antigravity Collective Fleet Commander): 3 folders /
   19 pages (`01-Command-and-Strategy/` [3], `02-The-14-Divisions/` [14],
   `03-Infrastructure-and-Tooling/` [2]).
-- `private-librarian` (Hermes Library pipeline subagent): 1 folder / 3
-  learning pages (`01-Library-Learnings/`: Writer pitfalls, Reviewer
-  audit patterns, Discovery coverage) injected via `session_context` so
-  each automated cycle starts with distilled prior lessons.
+- `private-librarian` (shared by both the Hermes `Librarian` and Antigravity
+  `Librarian (AGY)` pipeline subagents): 1 folder / 3 learning pages
+  (`01-Library-Learnings/`: Writer pitfalls, Reviewer audit patterns,
+  Discovery coverage) so each automated cycle across either harness starts
+  with distilled prior lessons.
+
+### Domain-Shared Bank (`investing-shared`, Four-Folder Tree)
+
+In addition to private banks and fleet-wide `core-shared`, domain peers
+co-owning a specialized subject can share a scoped domain bank (matching
+three-tier multi-agent memory architectures where team truth stays distinct
+from individual working reasoning and global rules):
+
+- **`investing-shared`** (co-owned by Neo and Trinity via `hindsight_investing`
+  MCP; auto-consolidation on, empty mission) organizes shared investing
+  knowledge into four folders holding four living delta pages
+  (`refresh_after_consolidation: true`, `min_refresh_interval_seconds: 1800`,
+  `fact_types: ["observation"]`, `exclude_mental_models: true`, weekly Sunday
+  `03:00 UTC` full rebuild):
+  - `01-Mandates-and-Portfolio/`: *Portfolio Mandates, Benchmarks and Preferences*
+  - `02-Craft-and-Learnings/`: *Valuation Craft, Accounting Pitfalls and Scars*
+  - `03-Companies-and-Disagreements/`: *Verified Company Facts and Peer Disagreements*
+  - `04-Runtime-and-HUD/`: *Investing HUD, Runtime and Database Architecture*
+- **Epistemic independence (anti-anchoring):** Each investor's unfinished
+  working thesis and in-progress valuation assumptions remain strictly in its
+  own private bank until independent primary-filing analysis is complete. Only
+  selective shared facts, mandates, craft scars, architecture decisions, and
+  completed attributed comparisons (`[author: Neo|Trinity]`, date) are retained
+  to `investing-shared`; superseded facts are retired via `invalidate_memory`.
 
 ### Shared Bank (`core-shared`, Two-Folder Tree)
 
@@ -142,7 +167,7 @@ each Hermes profile directory (`/home/hermes/.hermes/profiles/<profile>`).
 
 | Path | Responsibility | Handling |
 |:--|:--|:--|
-| `/srv/hindsight/compose.yaml` | Defines PostgreSQL (`pgvector/pgvector:pg18`) and Hindsight API (`ghcr.io/vectorize-io/hindsight:1.3.1`), digest-pinned, mounts, non-secret model settings, resource limits | Deployment source of truth; inspect before changes |
+| `/srv/hindsight/compose.yaml` | Defines PostgreSQL (`pgvector/pgvector:pg18`) and Hindsight API (`ghcr.io/vectorize-io/hindsight:1.3.2`), digest-pinned, mounts, non-secret model settings, resource limits | Deployment source of truth; inspect before changes |
 | `/srv/hindsight/data/postgres/` | PostgreSQL storage for documents, facts, entities, vectors, observations, pages, and operations (mounted to `/var/lib/postgresql/18/docker`) | Authoritative mutable memory store; never treat as cache |
 | `/srv/hindsight/cache/` | Model cache mounted to `/home/hindsight/.cache` | Reusable disk cache |
 | `/srv/hindsight/secrets/` | Local-only env files (`claude.env`, `service.env`, `postgres.env`) | Never print, copy into instructions, or commit |
@@ -159,7 +184,7 @@ at `P/plugins/hindsight/`.
 
 | Component | Deployed setting | Purpose |
 |:--|:--|:--|
-| Hindsight server | Official `ghcr.io/vectorize-io/hindsight:1.3.1` (digest-pinned) | Native API, MCP, Control Plane, background workers |
+| Hindsight server | Official `ghcr.io/vectorize-io/hindsight:1.3.2` (digest-pinned) | Native API, MCP, Control Plane, background workers |
 | Database | `pgvector/pgvector:pg18` (digest-pinned) | Relational, full-text, and vector storage |
 | Embedder | Local CPU `hindsight-ai/hs-embed-1` (384-dim) | Zero-API-cost vector indexing and query embedding |
 | Primary recall ranker | Hosted `hs-decide-1-flash` (`HINDSIGHT_API_RECALL_DECISION_MODEL_PROVIDER: hindsight`, prune on, 2 s timeout) | Evaluates up to 50 recall candidates per query and prunes unhelpful hits |
@@ -201,9 +226,13 @@ search (`hs-embed-1`) and repository search (`Yuan-embedding-2.0-en`, see
   mental models, and pages; edit (`update_memory`) and soft-retire/restore
   (`invalidate_memory`) raw facts; create/update/refresh pages. No bulk delete
   or clear tools are exposed, keeping curation reversible.
-- **`hindsight_shared`** (every core profile): bound to `/mcp/core-shared/` for
-  deliberate shared `retain`/`sync_retain`, `recall`, `reflect`, fact curation,
-  and page management.
+- **`hindsight_investing`** (Neo and Trinity): bound to `/mcp/investing-shared/`
+  for selective shared investing mandates, valuation craft scars, verified
+  company facts, HUD/runtime decisions, and completed attributed comparisons.
+- **`hindsight_shared`** (every shared-org core peer: Morpheus, Neo,
+  Cassandra, Trinity, Ava): bound to `/mcp/core-shared/` for deliberate shared
+  `retain`/`sync_retain`, `recall`, `reflect`, fact curation, and page
+  management.
 - **Database mirror and review:** `suggi-vps.db` mirrors each bank read-only
   every two minutes (`memory`, `memory_fts`, `mental_model`, `memory_retired`,
   plus `shared_memory*`) for exact SQL queries, date filters, and
