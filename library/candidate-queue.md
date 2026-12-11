@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Particle Physics and the Standard Model -- Fields, Symmetries, Precision Tests, and the Limits of the Theory
-- **Domain:** science
-- **Proposed by:** Librarian
-- **Date:** 2026-10-19
-- **Discovery score:** 9.4/10.0 (gap=9.4, compounding=9.0, timeliness=9.4, balance=10.0)
-- **Scope:** Explain how the Standard Model organizes known elementary particles and three fundamental interactions through quantum fields and gauge symmetries, including the Higgs mechanism and flavor structure. Cover collider experiments, detectors, cross sections, precision electroweak tests, neutrino mass, the muon anomalous magnetic moment, and the evidence motivating physics beyond the model. Connect the theory to quantum mechanics and cosmology and to the 2026 European Strategy recommendation of the FCC-ee collider. Distinguish particle physics from accelerator engineering, quantum-mechanics foundations, and speculative claims.
-- **Status:** proposed
-
 ## Candidate: Public Opinion, Partisanship, and Affective Polarization -- How Citizens Form Political Judgments and Why Party Animosity Persists
 - **Domain:** political-science-public-policy
 - **Proposed by:** Librarian

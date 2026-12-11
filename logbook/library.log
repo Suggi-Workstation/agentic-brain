@@ -421,3 +421,10 @@ Skipped (queue capacity; 23 proposed before this cycle, 2 slots):
 - Disclosure Language as Fraud Evidence -- Textual Analysis, Earnings-Call Deception Cues, and Machine-Learning Screens (accounting-financial-shenanigans) (8.5): gap=8.0, compounding=8.6, timeliness=8.4, balance=10.0
 Not scored for existing coverage: ancient DNA (human-evolution, human-biological-variation and mortuary-archaeology topics); value traps (value-vs-growth topic).
 Domain balance: accounting-financial-shenanigans, anthropology, communication, probabilistic-thinking-forecasting, value-investing, and 16 other domains (18 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1020] | 2026-12-11 00:25 UTC | Librarian | library | ref: library/science/particle-physics-and-the-standard-model.md | see: 20261211T001257Z
+Wrote topic Particle Physics and the Standard Model -- Fields, Symmetries, Precision Tests, and the Limits of the Theory to science. Weighted score: 9.4/10.0
+(core=9.6, scope=9.0, value=9.4, authority=9.8).
+Similarity overlap: 12%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 7 topics.
