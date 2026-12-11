@@ -1,6 +1,6 @@
 # Psychology Behavior -- Topics
 
-20 topics (6 reviewed, 14 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
 
 - [Attention, Salience, and Cognitive Control -- What Enters Awareness Shapes What We Decide](attention-salience-and-cognitive-control.md) -- [reviewed: 2026-09-28] -- Attention is not a neutral window onto the world; it is a selective system that gives some external stimuli and internal representations priority over competing alternatives. Visual processing, working memory, and cognitive control are capacity-limited under the conditions studied, so selected information is processed more deeply and is more likely to guide responses and later memory [4][6][7].
 
@@ -14,7 +14,7 @@
 
 - [Emotion and Decision-Making -- Affect Guides Risk, Attention, and Judgment](emotion-and-decision-making.md) -- [reviewed: 2026-12-11] -- Emotion is not an interruption of otherwise rational choice; it is part of the machinery that assigns value, directs attention, anticipates consequences, and prepares action. Affect can improve a decision when it carries relevant information, but it can bias judgment when an incidental feeling is mistaken for evidence, when arousal overwhelms probability information, or when a discrete emotion imports the wrong appraisal into a new problem [1][2][4].
 
-- [Framing Effects -- Why the Same Information Produces Radically Different Decisions](framing-effects.md) -- [reviewed: never] -- Framing effects are the systematic influence that the presentation of information -- rather than its objective content -- exerts on human decisions. When logically identical options are described differently, people reliably reverse their preferences: they become risk-averse when outcomes are framed as gains and risk-seeking when the same outcomes are framed as losses.
+- [Framing Effects -- Equivalent Descriptions Shift Risky Choices, but Real-World Persuasion Is Conditional](framing-effects.md) -- [reviewed: 2026-12-11] -- Framing effects are systematic shifts in judgment or choice produced by altering how logically equivalent options, attributes, or behavioral consequences are described, first formalized by Amos Tversky and Daniel Kahneman (1981) as a challenge to expected utility theory's principle of description invariance [1][17].
 
 - [Habit Formation and Automaticity -- Stable Cues Turn Repeated Actions into Defaults, Not Immutable Commands](habit-formation-and-automaticity.md) -- [reviewed: never] -- A habit is a learned process in which a contextual cue automatically activates an impulse toward a response, so repeated behavior can become less dependent on moment-to-moment deliberation [1][13]. Repetition matters because it builds a cue-response association, but repetition is not a universal clock: context stability, reward, behavioral complexity, measurement choice, competing goals, and individual variation all affect what forms and what is later expressed [3][8][15][16].
 
