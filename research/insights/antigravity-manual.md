@@ -151,6 +151,13 @@ alongside Hermes and OpenClaw, serving two cleanly separated patterns:
    --output-format stream-json --conversation <id>` with `AGY_PRINT_TIMEOUT=0s`
    and `AGY_CLI_AUTO_COMPACT_OVERRIDE=70%`, streaming thinking, subagents,
    timers, and tool/diff steps.
+   **Automatic Hindsight lifecycle hooks (`.agents/hooks.json`):** Both
+   Trinity and Cato wire native `PreInvocation` (Turn-1 briefing pages +
+   per-turn observation recall, deduped once per user message and skipping
+   subagents, injected via `injectSteps.systemMessage`) and `Stop` (async
+   turn-delta retention to `private-<agent>` tagged `scope:private`) through
+   a lightweight stdlib hook (`/opt/workstation-hub/bridges/agy_hindsight_hook.py`),
+   giving Antigravity peers automatic memory parity with Hermes.
 2. **Delegation from Hermes (`agy-delegation`):** Core Hermes agents
    invoke `agy` in throwaway task directories with no workspace MCP
    config and no secrets, giving access to `gemini-4-neon-xhigh` on
