@@ -1,6 +1,6 @@
 # Portfolio Risk Management -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-portfolio-risk-management.md](anchor-portfolio-risk-management.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-portfolio-risk-management.md](anchor-portfolio-risk-management.md)
 
 - [Behavioral Aspects of Risk Tolerance -- Why Investor Psychology Determines Portfolio Success](behavioral-aspects-of-risk-tolerance.md) -- [reviewed: 2026-09-21] -- A portfolio is successful only if its investor can keep holding and managing it through the conditions for which it was designed. Financial capacity, stated willingness, perceived risk, recent experience, loss aversion, and overconfidence jointly shape that behavior, so an allocation that is mathematically efficient but behaviorally intolerable is not an effective allocation ([1] [9] [10]).
 
@@ -29,6 +29,8 @@
 - [Risk Parity and Factor-Based Portfolio Construction -- Why Allocating by Risk Beats Allocating by Capital](risk-parity-and-factor-based-construction.md) -- [reviewed: never] -- Risk parity is a portfolio construction approach that allocates capital based on each asset's risk contribution rather than its dollar weight, ensuring no single asset class dominates the portfolio's risk profile. Factor-based construction extends this logic by targeting systematic return drivers -- value, momentum, quality, size, and low volatility -- that academic research has identified as persistent sources of excess returns across markets and decades.
 
 - [Sequence Risk Makes Withdrawal Portfolios Depend on Return Order, Not Average Return Alone](sequence-of-returns-risk-and-withdrawal-portfolios.md) -- [reviewed: never] -- Sequence-of-returns risk arises when contributions or withdrawals make otherwise identical return sets produce different wealth paths. In retirement decumulation, a large early loss can combine with continuing withdrawals to deplete capital before later gains arrive, so portfolio survival depends on the order of returns, spending policy, inflation, longevity, allocation, costs, and model assumptions rather than on average return alone [1][7].
+
+- [Strategic Asset Allocation and the Total Portfolio Approach -- Allocation Governance Depends on How Risk Authority Is Delegated, Not on Labels Alone](strategic-asset-allocation-and-the-total-portfolio-approach.md) -- [reviewed: never] -- Institutional investors govern long-term portfolio risk primarily through two operating models: strategic asset allocation (SAA), in which a governing board sets fixed target weights, asset-class benchmarks, and rebalancing ranges across discrete sleeves, and the total portfolio approach (TPA), in which the board approves a high-level risk anchor -- commonly a simple liquid reference portfolio...
 
 - [Tail Risk Hedging -- Why the Best Portfolios Pay for Insurance They Hope to Never Use](tail-risk-hedging.md) -- [reviewed: never] -- Tail risk hedging is a portfolio construction discipline that sacrifices a small, steady amount of annual return -- typically 1-3% -- to purchase convex instruments that pay off massively during market crashes. The core insight is that avoiding catastrophic drawdowns improves geometric compounding more than the hedge costs in arithmetic terms, because a 50% loss requires a 100% gain to recover.
 
