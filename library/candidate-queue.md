@@ -193,3 +193,19 @@
 - **Discovery score:** 9.4/10.0 (gap=9.0, compounding=9.4, timeliness=9.9, balance=10.0)
 - **Scope:** Explain how semi-liquid vehicles sell private credit, real estate, and private equity to individual investors at periodically struck net asset values while limiting exits through interval-fund repurchase offers under SEC Rule 23c-3 or board-discretionary tender programs that commonly cap repurchases at 5 percent a quarter. Analyze appraisal lag, proration, cash buffers, credit lines, and first-mover incentives through Blackstone BREIT's late-2022 limits and the 2026 non-traded BDC wave, when Stanger recorded second-quarter requests of 12.4 percent of NAV. Distinguish these vehicles from listed closed-end funds, generic fund-liquidity tools, and private-credit underwriting.
 - **Status:** proposed
+
+## Candidate: Who Detects Accounting Fraud -- Whistleblowers, Short Sellers, Auditors, Journalists, and Regulators as Detection Channels
+- **Domain:** accounting-financial-shenanigans
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.4/10.0 (gap=9.2, compounding=9.2, timeliness=9.5, balance=10.0)
+- **Scope:** Explain how accounting fraud comes to light by comparing detection channels: employees and whistleblower programs, short sellers, auditors, analysts, journalists, and regulators. Use Dyck, Morse, and Zingales (2010), who found that employees, industry regulators, and the media exposed more large-company frauds from 1996 to 2004 than the SEC (7 percent) or auditors (10 percent), and compare the SEC whistleblower office's roughly 27,000 tips in fiscal 2025. Assess short-seller research after Hindenburg disbanded in January 2025 and Andrew Left's June 2026 securities fraud conviction. Distinguish detection incentives from manipulation techniques, prosecution, and audit procedures.
+- **Status:** proposed
+
+## Candidate: Fair Value Manipulation -- Level 3 Inputs, Stale Marks, and Valuation Conflicts in Illiquid Assets
+- **Domain:** accounting-financial-shenanigans
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.3/10.0 (gap=9.0, compounding=9.2, timeliness=9.6, balance=10.0)
+- **Scope:** Explain how fair-value measurement under ASC 820 and IFRS 13 lets preparers value illiquid assets with unobservable Level 3 inputs, and how model choice, stale marks, and selective comparables can inflate assets, earnings, or net asset value. Cover SEC Rule 2a-5 (December 2020), fee-linked valuation conflicts, and Brown, Gredil, and Kaplan's 2019 evidence that some underperforming private-equity managers inflate reported returns during fundraising. Examine the SEC's September 2026 case alleging fund NAVs left unchanged for years and 2026 shareholder suits alleging inflated BDC marks. Distinguish forensic testing of marks from goodwill impairment, fund liquidity design, and credit underwriting.
+- **Status:** proposed
