@@ -5,647 +5,982 @@ tier: library-topic
 domain: psychology-behavior
 author: Librarian
 tags: [framing-effects, prospect-theory, behavioral-economics, kahneman, tversky, decision-making, choice-architecture, nudge]
-links: [library/psychology-behavior/prospect-theory.md, library/psychology-behavior/cognitive-biases.md, library/psychology-behavior/system-1-vs-system-2-thinking.md]
+links: [library/psychology-behavior/prospect-theory.md, library/psychology-behavior/cognitive-biases.md, library/psychology-behavior/system-1-vs-system-2-thinking.md, library/psychology-behavior/nudges-and-choice-architecture.md]
+reviewed: 2026-12-11
 ---
 
-# Framing Effects -- Why the Same Information Produces Radically Different Decisions
+# Framing Effects -- Equivalent Descriptions Shift Risky Choices, but Real-World Persuasion Is Conditional
 
-Framing effects are the systematic influence that the presentation of
-information -- rather than its objective content -- exerts on human
-decisions. When logically identical options are described differently,
-people reliably reverse their preferences: they become risk-averse when
-outcomes are framed as gains and risk-seeking when the same outcomes are
-framed as losses. First formalized by Amos Tversky and Daniel Kahneman
-in their 1981 Science paper "The Framing of Decisions and the Psychology
-of Choice," framing effects violate a foundational axiom of rational
-choice theory -- descriptive invariance, the principle that preferences
-should depend only on outcomes, not on how they are described. The
-phenomenon is among the most robust and most replicated findings in
-behavioral science, and it carries direct consequences for medicine,
-public policy, marketing, finance, and any field where decisions are
-shaped by the words used to present them.
+Framing effects are systematic shifts in judgment or choice produced by
+altering how logically equivalent options, attributes, or behavioral
+consequences are described, first formalized by Amos Tversky and Daniel
+Kahneman (1981) as a challenge to expected utility theory's principle
+of description invariance [1][17]. Across multinational replications and
+meta-analyses, risky-choice framing produces a reliable, medium-sized
+shift toward risk aversion under gain frames and risk seeking under loss
+frames, whereas attribute framing shifts evaluations more consistently
+than behavioral intentions and goal-framed health messages show small or
+null effects on actual behavior [6][12][17]. Competing explanations --
+prospect theory, fuzzy-trace theory, the explicated valence account,
+query theory, and pragmatic information leakage -- demonstrate that
+framing reflects reference-dependent valuation, attentional search, and
+communicative inference rather than simple irrationality, making
+balanced multi-frame presentation more defensible than single-frame
+persuasion [5][6][17][18][19].
 
 ## Background
 
-The intellectual origins of framing effects lie in the collision between
-expected utility theory and the accumulating empirical evidence of human
-irrationality that Kahneman and Tversky assembled throughout the 1970s.
-Expected utility theory, formalized by John von Neumann and Oskar
-Morgenstern in 1944, held that rational agents evaluate outcomes in terms
-of their effect on total wealth, weight each outcome by its objective
-probability, and choose the option that maximizes expected utility. A
-core axiom of this framework was descriptive invariance (sometimes called
-procedural invariance): the preference between two options should depend
-only on the outcomes and probabilities, not on how the problem is
-described. Two formulations of the same problem that are logically
-equivalent should produce the same choice.
+The modern study of framing effects began with the tension between
+expected utility theory and empirical demonstrations that preference
+orderings depend on problem wording [1][17]. Expected utility theory,
+axiomatized by John von Neumann and Oskar Morgenstern (1944, 1947), as
+cited by Tversky and Kahneman (1981) and Best and Charness (2015),
+models rational decision-makers as evaluating final states of wealth or
+welfare, weighting outcomes linearly by their probabilities, and
+choosing the option with the highest expected utility [1][8][17]. A
+foundational requirement of this framework is description invariance
+(also termed extensionality, and one component of preference invariance
+across formulation, context, and elicitation procedure): "Different
+representations of the same choice problem should yield the same
+preference," meaning preferences over co-extensive descriptions should
+not depend on wording, as Tversky and Kahneman (1986) stated and Sher
+and McKenzie (2006), Kuhberger (2023), and Druckman (2001) discuss
+[3][5][17].
 
-By the late 1970s, Kahneman and Tversky had already undermined this
-assumption through their 1979 prospect theory, which showed that people
-evaluate outcomes as gains and losses relative to a reference point
-rather than in absolute terms, weight probabilities nonlinearly, and feel
-losses roughly twice as intensely as equivalent gains. If the reference
-point is malleable -- if the same outcome can be framed as either a gain
-or a loss depending on how it is described -- then prospect theory
-predicts that framing should reverse preferences. The value function is
-concave for gains (producing risk aversion) and convex for losses
-(producing risk-seeking), so the identical outcome coded as a gain versus
-a loss should pull preferences in opposite directions.
+In 1979, Daniel Kahneman and Amos Tversky introduced prospect theory as
+a descriptive alternative to expected utility theory, proposing that
+people evaluate outcomes as gains and losses relative to a reference
+point rather than as absolute states, weight probabilities nonlinearly,
+and display an S-shaped value function that is concave for gains, convex
+for losses, and steeper for losses than for equivalent gains, as
+summarized by Tversky and Kahneman (1981), Ruggeri et al. (2020), and
+Kuhberger (2023) [1][10][17]. Across more than 600 empirical estimates
+from 1992 to 2017 reviewed by Brown et al. (2021), as reported by
+Kuhberger (2023), loss aversion averages lambda = 1.955, meaning losses
+carry roughly twice the subjective weight of equivalent gains [17].
+Because the reference point can shift with how a problem is formulated,
+prospect theory implied that rewording the same choice as a gain versus
+a loss should systematically alter risk preferences [1][17].
 
-The 1981 Science paper made this prediction concrete and demonstrated it
-empirically. Tversky and Kahneman presented the now-famous "Asian disease
-problem" to 152 participants. Participants were told to imagine that the
-United States was preparing for an outbreak of an unusual disease
-expected to kill 600 people, and asked to choose between two programs.
-When the programs were described in terms of lives saved (a gain frame),
-72 percent chose the certain option -- "200 people will be saved" -- over
-the risky gamble. When the identical programs were described in terms of
-deaths (a loss frame), 78 percent chose the risky gamble -- a one-third
-chance that no one would die and a two-thirds chance that 600 would die
--- over the certain "400 people will die." The objective outcomes were
-identical. Only the frame differed. Yet preference reversed
-dramatically.
+Tversky and Kahneman (1981) tested that implication in their landmark
+Science paper using classroom questionnaires completed by students at
+Stanford University and the University of British Columbia [1]. In the
+most famous demonstration -- later widely called the Asian disease
+problem (Problems 1 and 2) -- participants imagined an outbreak expected
+to kill 600 people and chose between a sure program and an
+equal-expected-value gamble [1][17]. In Problem 1 (N = 152, gain frame),
+72 percent chose Program A ("200 people will be saved") over Program B
+(1/3 probability that 600 will be saved and 2/3 probability that none
+will be saved, 28 percent) [1]. In Problem 2 (a separate group of
+N = 155, loss frame), only 22 percent chose Program C ("400 people will
+die") while 78 percent chose Program D (1/3 probability that nobody will
+die and 2/3 probability that 600 will die) [1]. Across both groups (307
+participants combined), identical objective consequences yielded a
+50-percentage-point shift from risk aversion to risk seeking [1].
 
-This was not a one-off curiosity. Tversky and Kahneman demonstrated
-preference reversals in monetary gambles both hypothetical and real, in
-questions about the loss of human lives, and in problems involving
-compound outcomes and mental accounting. They drew an explicit analogy
-to perceptual illusions: just as the apparent height of a mountain peak
-changes with your vantage point, the attractiveness of an option changes
-with the decision frame. Unlike perceptual illusions, however, there is
-no objective standard to resolve the inconsistency. The framing effect
-raised a deep problem for rational choice theory: if preferences depend
-on frames, and frames are arbitrary, then preferences themselves are
-not stable properties of the agent but artifacts of presentation.
+Tversky and Kahneman (1981) showed that framing effects were not limited
+to hypothetical life-and-death vignettes [1]. They documented framing
+reversals in concurrent monetary choices -- where 73 percent of 150
+respondents selected a stochastically dominated pair of options that
+zero of 86 respondents chose once combined transparently, with a similar
+60-percent violation persisting under real monetary payoffs (N = 126) --
+as well as in two-stage pseudocertainty gambles and psychological
+accounting problems involving lost theater tickets and product
+discounts [1]. Drawing an analogy to visual perspective, they observed
+that just as the apparent relative height of mountain peaks shifts with
+vantage point, option attractiveness shifts with decision frames, yet
+without an objective ruler to settle which preference is "true" [1].
+Notably, they explicitly cautioned that these effects are "by no means
+universal" and do not imply that preference reversals are "necessarily
+irrational" [1].
 
-The 1981 paper launched a research program that has continued for over
-four decades. Richard Thaler extended the work into consumer behavior
-and mental accounting. The Levin, Schneider, and Gaeth (1998) typology
-distinguished three kinds of framing -- risky choice, attribute, and
-goal framing -- bringing order to a literature that had used the term
-loosely. Thaler and Cass Sunstein's 2008 book "Nudge" translated framing
-and default effects into a policy framework of "libertarian paternalism,"
-showing that choice architecture could steer people toward better
-outcomes without restricting their freedom. The framing effect has been
-replicated in laboratories and field studies across cultures, age
-groups, professional populations, and domains ranging from medicine to
-finance to environmental policy. It remains one of the most cited and
-most practically consequential findings in the behavioral sciences.
+Over the next four decades, research moved from documenting anomalies to
+classifying types of framing, testing competing psychological and
+pragmatic theories, and auditing real-world generalizability
+[2][5][6][12][17][18][19]. Irwin Levin, Sandra Schneider, and Gary Gaeth
+(1998), as reviewed by Sher and McKenzie (2006), Akl et al. (2011), and
+Kuhberger (2023), separated valence-based equivalency framing into three
+distinct paradigms -- risky-choice framing, attribute framing, and goal
+framing -- resolving confusions caused by treating disparate tasks as
+one phenomenon [5][6][17]. James Druckman (2001) distinguished
+equivalency framing from emphasis framing in political communication and
+introduced unframed baselines for measuring single-frame effects [2][3]. Eric
+Johnson and Daniel Goldstein (2003) linked default rules to constructed
+preferences and status-quo reference points in organ donation [4].
+Shlomi Sher and Craig McKenzie (2006) challenged the assumption that
+logically equivalent frames carry identical information, demonstrating
+pragmatic information leakage [5]. Subsequent large-scale replications
+(Klein et al., 2014; Ruggeri et al., 2020; Rachev et al., 2021)
+confirmed the robustness of classic risky-choice framing while exposing
+cross-national variability and weak transfer to real-world health
+compliance [7][10][12]. Meanwhile, formal comparisons of fuzzy-trace
+theory, explicated valence models, and query theory (Zhou et al., 2021;
+Composto et al., 2025; DeKay, 2026) shifted debate from whether framing
+exists to which cognitive, attentional, and linguistic mechanisms
+generate it [11][18][19].
 
 ## Core Concepts
 
-### The Gain-Loss Asymmetry and Prospect Theory
+### Reference Dependence and Prospect Theory
 
-The engine beneath the framing effect is the value function from
-prospect theory. The value function has three properties that combine to
-make framing decisive. First, outcomes are evaluated as gains or losses
-relative to a reference point, not in absolute terms. Second, the
-function is concave for gains and convex for losses, producing risk
-aversion in the gain domain and risk-seeking in the loss domain. Third,
-the function is steeper for losses than for gains (loss aversion), so
-losses loom larger than equivalent gains.
+In prospect theory, a choice process proceeds in two phases: an editing
+or framing phase in which acts, outcomes, and contingencies are
+organized relative to a neutral reference outcome, followed by an
+evaluation phase in which edited prospects are valued [1][8]. Outcomes
+are coded as positive or negative deviations (gains or losses) from that
+reference point rather than as final asset states [1]. Three properties
+of the evaluation phase govern classic risky-choice framing [1][17].
+First, the value function v(x) is concave above the reference point
+(diminishing sensitivity to gains) and convex below it (diminishing
+sensitivity to losses), making a sure gain of 200 more attractive than
+a one-third chance of gaining 600, while making a sure loss of 400 more
+aversive than a two-thirds chance of losing 600 [1][17]. Second, v(x) is
+steeper for losses than for equivalent gains (loss aversion), so moving
+away from a reference point into loss hurts more than an equal gain
+pleases [1][17]. Third, stated probabilities p are transformed into
+nonlinear decision weights pi(p) that overweight low probabilities and
+underweight moderate and high probabilities, reinforcing the appeal of
+certainty over mere probability [1][17].
 
-The framing effect exploits the first property directly. The Asian
-disease problem works because "200 people will be saved" and "400 people
-will die" describe the identical outcome, but the first formulation sets
-the reference point at 600 deaths (so saving 200 is a gain) while the
-second sets it at zero deaths (so 400 deaths is a loss). Once the
-reference points differ, the concavity and convexity of the value
-function in each domain produce opposing risk attitudes. A sure gain is
-attractive because the value function is concave for gains -- the
-certain 200 lives saved feels better than the gamble's expected 200. A
-sure loss is unattractive because the value function is convex for
-losses -- the certain 400 deaths feels worse than the gamble's expected
-400, so people take the risk to avoid the sure loss.
+Cumulative prospect theory (Tversky and Kahneman, 1992), as summarized
+by Kuhberger (2023), refined probability weighting to be cumulative
+rather than separable, yielding a fourfold prediction: risk aversion for
+gains and risk seeking for losses at moderate-to-high probabilities,
+reversing to risk seeking for gains and risk aversion for losses at low
+probabilities [17]. However, meta-analytic and formal modeling
+evaluations reported in Kuhberger (2023) -- including Kuhberger,
+Schulte-Mecklenbeck, and Perner (1999) and Huizenga et al. (2023) --
+found only partial support for low-probability reversals in risky-choice
+framing tasks [17].
 
-This mechanism means that framing effects are not random noise or
-careless responding. They are the predictable output of a cognitive
-architecture that evaluates changes relative to a reference point and
-that treats gains and losses asymmetrically. Any intervention that
-shifts the reference point -- any change in how the status quo is
-described -- will shift the frame and can reverse preferences. This is
-why framing is so powerful and so difficult to eliminate: it operates
-on the same machinery that produces all of prospect theory's predictions.
+Two methodological distinctions are essential for interpreting
+prospect-theory framing evidence [2][17]. First, a framing effect (different
+descriptions of identical objective final outcomes) is distinct from a
+reflection effect (comparing actual gains against actual losses),
+although both rely on gain-loss curvature [17]. Second, researchers
+distinguish unidirectional framing effects (a choice shift between gain
+and loss conditions) from bidirectional framing effects (majority
+preference reversals across the 50-percent mark, where >50 percent
+choose the sure option in gains and >50 percent choose the gamble in
+losses) [2][17]. A study in which 33 percent choose the sure option in
+gains and 10 percent choose it in losses shows a statistically
+significant unidirectional shift without a bidirectional reversal,
+complicating tests of prospect theory's exact predictions [2][17].
 
-### Risky Choice Framing
+### Risky-Choice Framing
 
-Risky choice framing is the classic paradigm, exemplified by the Asian
-disease problem. It involves a choice between a sure option and a risky
-gamble, where the two are logically equivalent but described in terms of
-either gains or losses. The robust finding across hundreds of
-replications is that the gain frame produces risk aversion (preference
-for the sure option) and the loss frame produces risk-seeking
-(preference for the gamble).
+Risky-choice framing -- the first category in Levin, Schneider, and
+Gaeth's (1998) typology, as reviewed by Kuhberger (2023) -- asks
+decision-makers to choose between a sure option and a risky option of
+equal (or specified) expected value while varying whether outcomes are
+expressed in positive or negative terms [1][17]. The standard effect is
+a shift toward the sure option under gain wording and toward the risky
+option under loss wording [1][17].
 
-The effect size is substantial. In the original 1981 study, the
-preference reversal was 50 percentage points (72 percent versus 22
-percent choosing the sure option). A replication by Mandel (2001) found
-68.1 percent choosing the sure option in the survival frame versus 22.8
-percent in the mortality frame -- nearly identical to the original. A
-systematic review by Kuhberger (2023), synthesizing decades of risky
-choice framing studies, confirmed the effect is reliable and of medium
-magnitude, though it varies with problem description, probability
-levels, and population.
+Measurement of risky-choice framing depends on the baseline chosen [2].
+In a direct replication of Tversky and Kahneman's (1981) disease problem
+with 320 US university students, Druckman (2001) observed 68.1 percent
+choosing the sure option in the survival format (N = 69) and 22.8
+percent in the mortality format (N = 79), closely matching the original
+72-versus-22-percent split [1][2]. Adding a third condition presenting
+both survival and mortality figures simultaneously ("200 people will be
+saved and 400 people will die", N = 172), Druckman found that 43.6
+percent preferred the sure option -- roughly midway between the two
+single frames [2]. Comparing single frames against this empirically
+derived unframed baseline showed that survival and mortality frames
+pulled preferences by comparable magnitudes, whereas assuming a
+50-percent risk-neutral midpoint made the mortality frame look stronger
+than the survival frame [2].
 
-Risky choice framing is the most studied variant because it most
-directly tests the predictions of prospect theory. It demonstrates that
-the curvature of the value function is not merely a laboratory
-abstraction but a description of how people actually choose when the
-stakes are framed differently. The practical implication is immediate:
-anyone presenting a choice between a certain and a risky option has the
-power to shift preferences simply by choosing whether to describe
-outcomes as gains or losses.
+Across decades of research synthesized by Kuhberger (2023), risky-choice
+framing is robust and roughly medium in magnitude, though sensitive to
+task operationalization [17]. Kuhberger's (1998) meta-analysis of more
+than 100 studies (about 30,000 participants) reported a weighted mean
+unidirectional effect of Cohen's d = 0.31; a p-curve reanalysis by
+Steiger and Kuhberger (2018) reported a bias-adjusted estimate of
+d = 0.52 and a separate meta-analysis of 2016 experiments found
+d = 0.56, as summarized by Kuhberger (2023) [17]. These estimates align
+closely with large-scale replication estimates of d = 0.60 in Many
+Labs 1 (Klein et al., 2014) and Cohen's h = 0.612 across 49 countries in
+Im and Chen (2022), as reported by Rachev et al. (2021) and Kuhberger
+(2023) [7][12][17]. Yet there is no single universal effect size: task
+features such as probability levels, payoff magnitudes, domain, and
+description completeness shifted effects from d = 0.16 to d = 0.91
+across moderators in Steiger and Kuhberger (2018), as cited by Kuhberger
+(2023), and roughly a quarter of participants in the classic problem do
+not exhibit the reversal [1][17].
 
-### Attribute Framing
+### Attribute Framing and Information Leakage
 
-Attribute framing, distinguished by Levin, Schneider, and Gaeth (1998),
-involves describing a single attribute or characteristic of an object or
-event in either positive or negative terms. Unlike risky choice
-framing, there is no gamble involved -- just an evaluation. The classic
-example is ground beef described as "75 percent lean" versus "25 percent
-fat." Participants rate the "75 percent lean" beef as better tasting,
-higher quality, and less greasy than the "25 percent fat" beef, even
-though the descriptions are logically identical. The positive frame
-(lean) produces a more favorable evaluation than the negative frame
-(fat).
+Attribute framing -- the second category in Levin, Schneider, and
+Gaeth's (1998) typology, as reviewed by Sher and McKenzie (2006), Akl et
+al. (2011), and Kuhberger (2023) -- alters the positive or negative
+wording of a single attribute of an object, event, or intervention with
+no choice between a sure option and a gamble: for example, describing
+ground beef as "75% lean" versus "25% fat" (Levin and Gaeth, 1988,
+discussed by Sher and McKenzie, 2006, and Kuhberger, 2023) or describing
+a medical intervention by its survival rate versus its mortality rate
+[5][6][17]. The standard finding is a valence-consistent shift: objects
+described with positive labels receive more favorable evaluations than
+logically equivalent objects described with negative labels [5][17].
 
-Attribute framing operates through a simpler mechanism than risky
-choice framing. The negative descriptor activates negative associations
-and encodes the information in a less favorable light, while the
-positive descriptor does the reverse. There is no reference point shift
-and no risk attitude reversal -- just a direct effect of semantic
-framing on evaluation. This makes attribute framing the most practically
-pervasive variant: it appears in product descriptions ("90 percent fat
-free" versus "10 percent fat"), performance reviews ("passed 85 percent
-of tests" versus "failed 15 percent"), and news reporting ("employment
-rose to 95 percent" versus "unemployment stands at 5 percent").
+Levin et al. (1998), as discussed by Sher and McKenzie (2006) and
+Kuhberger (2023), proposed an associative encoding mechanism in which
+positive or negative labels prime congruent evaluations in memory
+[5][17]. However, Kuhberger (2023) notes that no comprehensive
+meta-analysis quantifies attribute framing across all domains, and
+domain-specific evidence points to sharp limits [17]. A meta-analysis of
+25 food-consumer studies (76 effect sizes) by Dolgopolova et al. (2021),
+as reported by Kuhberger (2023), found an overall effect of d = 0.47,
+driven by a large effect on attitudes (d = 0.82) but a near-zero effect
+on behavioral intentions (d = 0.05) [17]. Similarly, Poor and Isaac
+(2023), as cited by Kuhberger (2023), found that direct consumption
+experience diminishes or eliminates attribute framing, and Akl et al.'s
+(2011) Cochrane review of health messages found no consistent effect of
+attribute framing on persuasiveness or health behavior [6][17].
 
-The Levin et al. meta-analysis found that attribute framing produces
-reliable, medium-to-large effect sizes and that the effect is robust
-across populations and domains. Unlike risky choice framing, attribute
-framing does not require a gamble or a reference point -- it operates
-purely on how a single piece of information is encoded, which makes it
-both more common and harder to detect in everyday life.
+A major theoretical challenge to treating attribute framing as an
+irrational bias comes from Sher and McKenzie's (2006) information
+leakage framework [5]. They demonstrated that logical equivalence does
+not guarantee information equivalence, defined as the condition in which
+a listener can draw no choice-relevant inference from a speaker's choice
+between two frames [5]. Extending McKenzie and Nelson's (2003) reference
+point hypothesis, Sher and McKenzie showed across five experiments that
+speakers naturally describe proportions in terms of whatever property
+has increased relative to a background expectation or reference level
+(for example, calling a cup "half-full" when it started empty and
+"half-empty" when it started full), and that listeners spontaneously
+absorb this leaked cue [5]. Furthermore, even without a clear numerical
+reference point, speakers describe positively evaluated objects in
+positive terms (such as 30 successful projects out of 50) and poorly
+evaluated objects in negative terms (such as 20 failures out of 50),
+leaking an implicit recommendation [5]. Because knowing whether an
+attribute exceeds a norm or reflects speaker approval is rationally
+relevant to choice, valence-consistent shifts in attribute framing can
+represent functional sensitivity to conversational cues rather than
+cognitive error [5][17].
 
-### Goal Framing
+### Goal Framing and Its Empirical Limits
 
-Goal framing, the third type in the Levin et al. (1998) typology,
-involves persuading people to adopt a behavior by framing the
-consequences of acting or not acting in terms of gains or losses. A
-message encouraging women to perform breast self-examination might be
-gain-framed ("performing self-examination helps you discover tumors
-early, increasing your chances of successful treatment") or loss-framed
-("not performing self-examination means you may miss tumors, decreasing
-your chances of successful treatment"). The two messages advocate the
-same behavior but frame the stakes differently.
+Goal framing -- the third category in Levin et al.'s (1998) typology, as
+reviewed by Akl et al. (2011) and Kuhberger (2023) -- promotes a single
+target behavior by emphasizing either the positive consequences of
+performing it (gain frame: attaining a gain or avoiding a loss) or the
+negative consequences of failing to perform it (loss frame: suffering a
+loss or forgoing a gain) [6][17]. Rothman and Salovey (1997), as
+summarized by Akl et al. (2011) and Kuhberger (2023), proposed that
+gain-framed messages should better motivate disease-prevention behaviors
+(perceived as low-risk actions maintaining health, such as sunscreen use
+or vaccination), whereas loss-framed messages should better motivate
+disease-detection behaviors (perceived as carrying short-term risk of
+discovering illness, such as cancer screening) [6][17]. Later accounts
+added regulatory-focus theory (Higgins, 2000; Rothman et al., 2008), as
+reviewed by Kuhberger (2023), matching gain frames to promotion goals
+and loss frames to prevention goals [17].
 
-The empirical pattern for goal framing is more nuanced than for the
-other two types. For prevention behaviors (where the outcome of acting
-is relatively certain), gain-framed messages tend to be more persuasive
--- emphasizing the benefits of sunscreen use or regular exercise works
-better than emphasizing the costs of not doing them. For detection
-behaviors (where the outcome is uncertain -- a mammogram might find
-something or might not), loss-framed messages tend to be more
-persuasive. This interaction, documented extensively by Rothman and
-Salovey (1997), reflects the fit between the certainty of the frame and
-the certainty of the outcome: certain gains match gain frames, and
-uncertain threats match loss frames.
-
-Goal framing is the variant most directly relevant to public health and
-marketing communication. The practical lesson is that the same
-behavioral recommendation can be made more or less effective depending on
-whether it is framed as a gain or a loss and whether the target behavior
-is prevention or detection. This is not manipulation in the pejorative
-sense -- it is using evidence about how people process information to
-make beneficial messages more effective.
+Despite the intuitive appeal of this framework, systematic reviews and
+meta-analyses show that goal-framing effects on actual behavior are
+weak, inconsistent, and often indistinguishable from zero [6][17]. In
+the Cochrane systematic review of 35 controlled studies (16,342 health
+consumers, 51 comparisons), Akl et al. (2011) found little or no
+difference between gain- and loss-framed messages on actual health
+behavior across 16 comparisons (standardized mean difference
+SMD = -0.06, 95% CI [-0.15, 0.03], low-quality evidence), with no
+significant subgroup interaction across screening, prevention, and
+diagnostic messages (p = 0.62) [6]. Earlier meta-analyses by O'Keefe
+and Jensen (2007, 2009), as summarized by Akl et al. (2011) and
+Kuhberger (2023), likewise found tiny persuasion advantages (r = 0.03
+for prevention, driven largely by dental hygiene; r = -0.039 for
+screening, driven largely by breast cancer screening) that the authors
+judged negligible [6][17]. Summarizing later syntheses -- including
+Gallagher and Updegraff (2012), Nabi et al. (2020), Ainiwaer et al.
+(2021, 24 cancer RCTs finding no effect on attitudes or intentions and a
+short-run loss advantage on detection behavior that weakened over time),
+and Florence et al. (2022, 12 studies favoring positive framing vs. 10
+favoring negative framing in sustainable consumption) -- Kuhberger
+(2023) concluded that consistent empirical support for goal-framing
+effects is lacking [17].
 
 ### Default Effects and Choice Architecture
 
-Default effects are a distinct but closely related phenomenon in which
-the pre-selected option in a choice set dramatically influences the
-final choice, even when people are free to change it. Johnson and
-Goldstein (2003) documented the canonical evidence: in countries with
-opt-in organ donation systems (citizens must actively choose to become
-donors), consent rates ranged from 4 percent (Denmark) to 28 percent
-(Netherlands). In countries with opt-out systems (citizens are
-automatically enrolled and must actively opt out), consent rates ranged
-from 86 percent (Sweden) to nearly 100 percent (Austria and France).
-The default option did not just nudge behavior -- it effectively
-determined the outcome.
+Default rules -- the no-action outcome imposed when an individual does
+not actively choose -- operate alongside verbal framing by anchoring
+the decision-maker's status quo [4]. Johnson and Goldstein (2003)
+identified three mechanisms through which defaults shape constructed
+preferences: (1) implied endorsement, in which choosers infer that the
+policy-maker recommends the pre-selected option; (2) physical,
+cognitive, and emotional effort required to switch or make an active
+decision; and (3) status-quo reference dependence combined with loss
+aversion, making departure from the default feel like a loss [4].
 
-Default effects operate through a combination of mechanisms that overlap
-with framing. The default serves as an implicit reference point, so
-deviating from it feels like a loss (loss aversion). The default
-carries an implicit endorsement -- if the institution pre-selected it,
-it must be the recommended option. And the default requires no cognitive
-effort to maintain, while changing it requires System 2 engagement,
-which is costly and often skipped. These mechanisms make defaults
-extraordinarily powerful: in the organ donation case, a change in the
-default produced a 60-plus percentage point swing in consent rates, far
-larger than any informational campaign could achieve.
+Because virtually every institutional form or public policy carries a
+no-action default, choice architecture is unavoidable [4]. However,
+defaults differ from pure equivalency framing because switching options
+often entails real transaction or psychological costs, and observed
+differences in administrative consent rates do not translate one-for-one
+into downstream outcomes when families, clinicians, or institutional
+barriers intervene [4]. (See `nudges-and-choice-architecture.md` for
+broader evidence on defaults and choice architecture at scale.)
 
-Thaler and Sunstein's "Nudge" (2008) generalized this insight into a
-framework of choice architecture: because people are predictably
-influenced by defaults, framing, and starting points, the design of the
-choice environment is itself a policy decision. There is no neutral
-frame -- some default must be chosen, and that choice will shape
-behavior. The framework of "libertarian paternalism" argues that
-choice architects should use this influence to steer people toward
-outcomes they would choose for themselves if they were fully attentive
-and informed, while preserving their freedom to choose otherwise.
+### Equivalency Framing versus Emphasis Framing
 
-### Emphasis Framing versus Equivalence Framing
+Druckman (2001) established a foundational boundary between two
+concepts often conflated across psychology, economics, and political
+science [3]. First, he separated frames in communication (the words,
+images, and presentation styles a speaker uses) from frames in thought
+(the listener's internal mental conceptualization of what matters) [3].
+Second, he distinguished equivalency framing effects -- in which
+logically equivalent positive or negative formulations shift
+preferences, threatening description invariance -- from emphasis framing
+effects, in which a communicator highlights different subsets of
+substantively distinct, non-equivalent considerations (such as framing a
+hate-group rally around free speech versus public safety, or welfare
+spending around humanitarian assistance versus government expenditure)
+[3][17].
 
-An important theoretical distinction, drawn by Druckman (2001),
-separates equivalence framing from emphasis framing. Equivalence
-framing (the classic Tversky and Kahneman paradigm) presents logically
-identical information in different ways -- "saves 200 lives" versus
-"400 will die" -- and demonstrates that the formulation alone reverses
-preferences. Emphasis framing, by contrast, highlights different aspects
-of a choice that are not logically identical but are both true -- a
-political speech emphasizing economic growth versus emphasizing social
-inequality. The two types operate through different mechanisms and have
-different implications.
+Emphasis framing does not violate description invariance because
+re-weighting distinct, genuine considerations is compatible with
+reasoned choice [3][17]. Analyzing 380 published framing papers from
+1997 to 2007, Borah (2011), as cited by Kuhberger (2023), found that
+roughly 60 percent investigated emphasis framing and only about 20
+percent studied equivalency framing [17]. Moreover, Druckman (2001)
+reviewed evidence from Nelson, Oxley, and colleagues (1997a, 1998, 1999)
+showing that emphasis framing operates primarily through deliberate
+importance weighting rather than automatic accessibility, and is
+constrained by source credibility, prior predispositions, deliberation,
+and competing frames [3]. In natural communication, however, the two
+forms co-occur and interact: Hameleers and Boukes (2021) combined
+gain-versus-loss equivalency framing with emphasis on health versus
+economic domains during the COVID-19 pandemic and showed that
+equivalency framing was substantially stronger when paired with the
+domain facing higher perceived risk [13].
 
-Equivalence framing is the stronger test of rationality because it
-involves truly identical information. A preference reversal under
-equivalence framing is a clear violation of descriptive invariance.
-Emphasis framing is more common in real-world communication (politics,
-media, advertising) and is arguably less irrational: emphasizing
-different true aspects of a complex situation can legitimately shift
-what people care about. The distinction matters for evaluating the
-normative status of framing effects. Equivalence framing reveals a
-genuine cognitive flaw -- the same information should produce the same
-preference. Emphasis framing reveals the normal operation of salience
-and attention, which is harder to call irrational.
+### Competing Accounts: Fuzzy-Trace Theory, Explicated Valence, and Query Theory
 
-Research by Aaroe (2011) and others, replicated during the COVID-19
-pandemic, shows that the two types interact: the strongest media effects
-occur when equivalence framing (gain versus loss) and emphasis framing
-(domain emphasis) are combined and resonate with existing mental
-schemata. This integrated view explains why framing effects are so
-pervasive in real communication: professional communicators
-instinctively combine both types, and audiences process them together.
+Prospect theory accounts for classic risky-choice framing at a
+functional ("as-if") level, but three major competitors -- fuzzy-trace
+theory, the explicated valence account (together with the lower-bounding
+hypothesis), and query theory -- directly test the cognitive and
+linguistic processes underneath framing [11][18][19].
 
-### Fuzzy-Trace Theory as a Competing Explanation
+Fuzzy-trace theory (FTT; Reyna and Brainerd, 1991), as detailed by Zhou
+et al. (2021), Kuhberger (2023), and DeKay (2026), holds that people
+encode quantitative options in parallel verbatim and qualitative gist
+representations and default to the simplest categorical gist that
+discriminates between alternatives [11][17][19]. In the gain-framed
+disease problem, the certain option simplifies to "some people will be
+saved", whereas the gamble simplifies to "some people will be saved or
+no one will be saved"; because saving some dominates risking saving
+none, people choose the sure option [11][17][19]. In the loss frame,
+"some people will die" loses to "nobody will die or some people will
+die", flipping choice toward the gamble [11][17][19]. FTT makes sharp
+predictions when explicit complements are removed from the risky option
+-- a manipulation to which prospect theory is insensitive because
+v(0) = 0 [11][19]. Removing the zero complement (the 2/3 probability
+that no people will be saved) leaves both options with the gist "some
+saved", predicting elimination of the framing effect, whereas removing
+the nonzero complement ("1/3 chance 600 saved") pits "some saved"
+against "none saved", predicting amplification [11][19].
 
-Prospect theory is the dominant explanation for risky choice framing,
-but it is not the only one. Fuzzy-trace theory, developed by Charles
-Brainerd and Valerie Reyna, offers a competing account. Fuzzy-trace
-theory proposes that people encode information at two levels: a verbatim
-representation (the exact numbers and probabilities) and a gist
-representation (the fuzzy, qualitative meaning -- "some people will be
-saved" or "some people will die"). Decisions are based primarily on the
-gist representation, not the verbatim one.
+A second family of accounts focuses on option valence and linguistic
+ambiguity [17][19]. In the standard disease problem, the certain option
+is described incompletely (naming only 200 saved or 400 dying) while the
+risky option mentions both good and bad outcomes, creating an asymmetric
+mismatch across frames [17][19]. Under the explicated valence account
+(EVA; Tombu and Mandel, 2015), as formalized by DeKay (2026), the gain
+frame pits a purely positive certain option against a mixed-valence
+gamble, whereas the loss frame pits a purely negative certain option
+against a mixed-valence gamble [19]. Under the lower-bounding hypothesis
+(LBH; Mandel, 2014; Fisher and Mandel, 2021), as reviewed by DeKay
+(2026), incomplete phrases such as "200 people will be saved" are
+pragmatically interpreted as "at least 200 people will be saved",
+creating an apparent expected-value advantage for the incompletely
+described certain gain (and disadvantage for the incompletely described
+certain loss) [19]. Crucially, DeKay (2026) showed that standard FTT,
+original EVA, and LBH all predict zero framing effect when both options
+are matched and completely described -- a prediction that large-sample
+data now refute, favoring a rescaled EVA in which negations in certain
+options ("400 people will not be saved") carry less extreme valence than
+zero outcomes in risky options ("no one will be saved") [19].
 
-Under fuzzy-trace theory, the framing effect occurs because the gain
-frame encodes the gist as "some will be saved" (a good outcome,
-favoring the sure option) while the loss frame encodes the gist as "some
-will die" (a bad outcome, favoring the gamble to avoid it). The key
-prediction that distinguishes fuzzy-trace theory from prospect theory
-concerns incomplete descriptions. Kuhberger and Tanner (2010) showed
-that removing the zero complement of a risky option (stating only "a
-one-third chance that 600 will be saved" without stating "a two-thirds
-chance that no one will be saved") eliminates the framing effect.
-Fuzzy-trace theory predicts this because the incomplete description
-makes both options simplify to the same gist. Prospect theory does not
-predict this, because the zero outcome adds zero value to the gamble
-and should not change the prediction.
-
-Replications by Kutscher and Feldman (2019) with Chinese samples
-confirmed the Kuhberger and Tanner finding and showed it holds across
-varying probability and expected-value conditions -- results that favor
-fuzzy-trace theory. The debate is unresolved and reflects a deeper
-question about whether decision-making is primarily computational
-(prospect theory) or primarily intuitive and gist-based (fuzzy-trace
-theory). The two accounts may both be partially correct, operating at
-different levels of the cognitive process.
+Query theory (QT; Johnson et al., 2007; Weber et al., 2007, synthesized
+by Composto, Duncan, Johnson, and Weber, 2025) offers a step-by-step
+memory-and-attention process account applicable across risky,
+intertemporal, and multi-attribute choices [18]. QT proposes that
+decision-makers break choices into sequential internal queries ("why
+choose Option A?", "why choose Option B?"), that decision frames
+determine which option is queried first, and that output interference or
+retrieval-induced forgetting suppresses arguments retrieved for the
+second option [18]. Unlike emotional loss-aversion accounts, QT explains
+framing shifts through attentional priority and sequential memory
+retrieval [18]. Taken together, modern evidence points away from any
+single unitary theory: framing effects emerge from interacting
+linguistic, attentional, valence, and psychophysical processes
+[17][18][19].
 
 ## Evidence
 
-The empirical foundation for framing effects spans over four decades of
-experimental and field research across multiple disciplines, making it
-one of the most thoroughly documented phenomena in behavioral science.
+### Foundational Risky-Choice Demonstrations and Unframed Baselines
 
-### The Original Asian Disease Experiment
+Tversky and Kahneman (1981) provided the core experimental paradigm
+across ten choice problems administered to Stanford and University of
+British Columbia students [1]. Beyond the 72-percent (N = 152) versus
+22-percent (N = 155) sure-option shift in the Asian disease problem,
+they demonstrated that concurrent framing of two choices (Problem 3,
+N = 150) led 84 percent to take a sure $240 gain over a 25-percent
+chance at $1,000, and 87 percent to take a 75-percent chance of losing
+$1,000 over a sure $750 loss -- causing 73 percent to select the joint
+combination (A and D) that was strictly dominated by the combination
+(B and C) chosen by only 3 percent [1]. When the combined net gambles
+were displayed directly in Problem 4 (N = 86), 100 percent chose the
+dominant option and 0 percent chose the dominated one; when Problem 3
+was repeated with scaled-down real monetary payoffs (N = 126, 1 in 10
+paid), 60 percent still chose the dominated pair versus 6 percent for
+the dominant pair [1]. Problems 5 through 7 (N = 77, 85, and 81, with
+real-money chances) established the pseudocertainty effect (78 percent
+and 74 percent chose a sure or conditionally sure $30 win over an
+80-percent chance at $45, dropping to 42 percent when the equivalent
+unconditional probabilities of 25 percent vs. 20 percent were stated)
+[1]. Problems 8 and 9 (N = 183 and N = 200) showed that 88 percent would
+still buy a $10 theater ticket after losing a $10 bill, versus 46
+percent after losing a pre-purchased $10 ticket, while Problem 10
+(N = 93 and N = 88) showed 68 percent willing to drive 20 minutes to
+save $5 on a $15 calculator versus 29 percent to save $5 on a $125
+calculator [1].
 
-Tversky and Kahneman's 1981 Science paper presented the Asian disease
-problem to 152 participants at Stanford University and the University of
-British Columbia. In the gain frame, 72 percent chose the certain option
-(Program A: 200 people saved) over the risky gamble (Program B: one-third
-chance of 600 saved, two-thirds chance of none). In the loss frame, only
-22 percent chose the certain option (Program C: 400 deaths) while 78
-percent chose the gamble (Program D: one-third chance of no deaths,
-two-thirds chance of 600 deaths). The 50-point preference reversal was
-statistically significant and replicated across monetary and
-life-and-death domains. The study also demonstrated framing effects in
-compound outcomes, introducing the concept of mental accounting to
-explain why people treat the same loss differently depending on which
-mental account it is coded in.
+Druckman (2001) directly replicated the unaltered single-problem Asian
+disease task with 320 US university students and added a combined
+survival-and-mortality baseline [2]. Sure-option selection was 68.1
+percent in the survival frame (N = 69), 22.8 percent in the mortality
+frame (N = 79; difference z = 5.54, p < 0.01), and 43.6 percent in the
+combined frame (N = 172; marginally different from 50 percent, p < 0.10)
+[2]. No gender difference in framing susceptibility emerged (women: 61
+percent vs. 21 percent; men: 74 percent vs. 26 percent) [2].
 
-### The McNeil Medical Framing Study
+### Multinational Replications and Meta-Analytic Magnitude
 
-McNeil, Pauker, Sox, and Tversky (1982), publishing in the New England
-Journal of Medicine, demonstrated framing effects among physicians,
-patients, and graduate students facing a real medical decision: surgery
-versus radiation therapy for lung cancer. When outcomes were framed in
-terms of survival rates ("of 100 people having surgery, 90 live through
-the post-operative period"), surgery was strongly preferred. When the
-identical outcomes were framed in terms of mortality rates ("of 100
-people having surgery, 10 die during surgery or the post-operative
-period"), preference for surgery dropped substantially -- a swing of
-roughly 34 percentage points in physicians' recommendations.
+Unlike several social-psychology priming effects, classic risky-choice
+framing has replicated consistently across large, preregistered,
+multi-site projects [7][10][12][17]. In the Many Labs 1 project (Klein
+et al., 2014), 36 independent samples totaling 6,344 participants across
+27 laboratory and 9 online settings (25 US, 11 international) completed
+a standardized computer protocol covering 13 effects, including an
+adapted gain-versus-loss disease framing task [7]. Ten of the 13
+effects replicated consistently, and per the 2019 erratum, variation in
+effect sizes was driven overwhelmingly by which effect was tested
+(ICC = 0.67) rather than by sample or setting (ICC = 0.006) [7]. Across
+6,271 respondents completing the disease framing task, Many Labs 1
+yielded a weighted aggregate effect of d = 0.60 (99% CI [0.53, 0.67],
+p < 0.001; unweighted d = 0.62), statistically significant in the
+predicted direction in 86 percent of sites (0 percent reversed) with
+negligible between-site heterogeneity (Q(35) = 37.01, p = 0.37) and no
+moderation by US-versus-international location (p = 0.76) or
+lab-versus-online setting (p = 0.29) [7][12][17].
 
-This study is particularly important because it showed that framing
-effects are not limited to hypothetical classroom problems. The
-participants were physicians making recommendations about a real
-disease, and the framing shifted their clinical recommendations by over
-a third. The findings challenged the assumption that framing only
-affects the uninformed -- expert physicians were as susceptible as
-patients and students. The study has been cited over a thousand times and
-established medical decision-making as a major domain for framing
-research.
+Ruggeri et al. (2020; accepted author manuscript, N = 4,099 across 19
+countries and 13 languages, adjusting stakes to local incomes) directly
+replicated 17 choice items from Kahneman and Tversky's (1979) prospect
+theory paper [10]. Overall, 16 of 17 items (94.1 percent) and 12 of 13
+theoretical contrast pairs replicated in the pooled sample (89 percent
+of contrast tests across individual countries), including the classic
+$1,000-gain versus $2,000-loss endowment framing contrast [10]. However,
+77 percent of item-level effects were attenuated relative to 1979
+(chi^2 = 96.99, p < 0.0001), and awareness of loss aversion produced
+only weak, inconsistent reductions across contrasts [10].
 
-### The Levin, Schneider, and Gaeth Meta-Analysis
+During the first wave of the COVID-19 pandemic (March to May 2020),
+Rachev et al. (2021) administered the Disease problem to 88,181
+participants across 47 countries within the COVIDiSTRESS Global Survey
+[12]. The risky-choice framing effect was robust (B = 1.24, z = 29.94,
+p < 0.001, converted Cohen's d = 0.69), exceeding the Many Labs 1
+benchmark of d = 0.60 (estimated difference = 0.08, 95% Bayesian CI
+[0.04, 0.13], BF = 3,999; US subsample d = 0.75 vs. 0.63) [12]. Unlike
+Many Labs 1's narrower country set, Rachev et al. found substantial
+cross-national heterogeneity in both risk aversion (chi^2(46) = 515.75,
+p < 0.001) and framing magnitude (chi^2(46) = 314.51, p < 0.001) [12].
+Higher perceived stress (B = 0.03, p = 0.03, BF = 256.67) and higher
+coronavirus concerns (B = 0.05, p < 0.001, BF = 124.00) were positively
+associated with larger framing effects, though neither predicted overall
+risk aversion, and trust in government predicted neither [12]. Crucially,
+participants familiar with the problem (n = 6,946) showed a smaller
+framing effect than unfamiliar respondents (n = 69,370; B = -0.28,
+p < 0.001), and the framing manipulation showed zero association with
+reported compliance with real-world COVID-19 safety guidelines
+(B = 0.01, p = 0.37) [12].
 
-The Levin, Schneider, and Gaeth (1998) typology, published in the
-Journal of Experimental Social Psychology, synthesized the framing
-literature and identified three distinct types: risky choice framing,
-attribute framing, and goal framing. Their meta-analysis found that
-all three produce reliable effects but with different magnitudes and
-mechanisms. Attribute framing produced the largest and most consistent
-effects. Risky choice framing produced reliable but somewhat smaller
-effects, moderated by problem domain and probability levels. Goal
-framing showed the most variable effects, interacting with the type of
-behavior (prevention versus detection).
+### Health Information Framing and Behavioral Outcomes
 
-This meta-analysis was critical because it brought theoretical order
-to a fragmented literature. Before 1998, "framing effect" was used to
-describe many different phenomena, making it difficult to compare
-results across studies. The typology clarified that the three types
-operate through different mechanisms and should be studied separately.
-Subsequent meta-analyses by Kuhberger (1998, 2023) and Steiger and
-Kuhberger (2015) confirmed the reliability of each type while refining
-the estimates of effect size and moderators.
+Early clinical framing demonstrations -- such as McNeil, Pauker, Sox,
+and Tversky (1982), cited by Sher and McKenzie (2006) and Best and
+Charness (2015), comparing survival and mortality framing of lung-cancer
+therapies -- generated widespread expectations that wording changes
+alone strongly steer health behavior [5][6][8]. However, systematic
+evaluation of controlled health trials shows a much narrower effect [6].
+In the Cochrane review of 35 studies involving 16,342 health consumers
+(51 comparisons; 42 RCTs, 8 quasi-RCTs, 1 cross-over trial), Akl et al.
+(2011) stratified attribute framing (13 comparisons) and goal framing
+(38 comparisons) across understanding, perceived effectiveness,
+persuasiveness (hypothetical intentions or decisions), and actual
+behavior [6].
+
+For attribute framing, negative wording improved objective understanding
+in one study (SMD = -0.58, 95% CI [-0.94, -0.22], low-quality evidence)
+and positive wording yielded a non-significant small shift in perceived
+effectiveness across two studies (SMD = 0.36, 95% CI [-0.13, 0.85],
+low-quality evidence), but there was little or no difference in
+persuasiveness across 11 comparisons (SMD = 0.07, 95% CI [-0.23, 0.37],
+I^2 = 83%, low-quality evidence) or actual behavior in one study
+(SMD = 0.09, 95% CI [-0.14, 0.31], moderate-quality evidence) [6]. For
+goal framing, loss-framed messages increased perceived effectiveness
+for screening messages (5 studies, SMD = -0.30, 95% CI [-0.49, -0.10],
+I^2 = 0%, moderate-quality evidence) and showed a non-significant
+moderate point estimate for treatment persuasiveness (3 studies,
+SMD = -0.50, 95% CI [-1.04, 0.04], very low-quality evidence), yet
+produced no difference in screening persuasiveness (6 studies,
+SMD = 0.06), prevention persuasiveness (13 studies, SMD = 0.02), or
+actual health behavior across 16 comparisons (11,629 participants,
+SMD = -0.06, 95% CI [-0.15, 0.03], I^2 = 63%; 13 high-quality
+comparisons SMD = -0.07, 95% CI [-0.18, 0.04]) [6]. Akl et al.
+emphasized that most positive findings came from hypothetical surrogates
+rather than real behavior, where structural healthcare barriers and
+decay over time dominate [6].
 
 ### Default Effects in Organ Donation
 
-Johnson and Goldstein (2003), publishing in Science, provided the
-definitive evidence for default effects in the real world. Comparing
-organ donation consent rates across European countries, they found
-that opt-in countries (where citizens must actively register as donors)
-had consent rates between 4 and 28 percent, while opt-out countries
-(where citizens are presumed donors unless they opt out) had consent
-rates between 86 and nearly 100 percent. A complementary experimental
-study showed the same pattern in a controlled setting: when
-participants were asked to make an organ donation decision, those given
-an opt-in default donated at 42 percent while those given an opt-out
-default donated at 82 percent.
+Johnson and Goldstein (2003) combined an online experiment with
+cross-national European administrative and donation data to evaluate
+organ-donation defaults [4]. In the online experiment (N = 161), where
+participants could change their status with a single mouse click,
+consent was 42 percent under an opt-in default, 82 percent under an
+opt-out default, and 79 percent under a neutral no-default choice;
+opt-out did not differ significantly from neutral, while opt-in was
+significantly lower [4]. Across European registries, effective consent
+rates in four opt-in countries ranged from 4.25 percent (Denmark) and
+12 percent (Germany) to 17.17 percent (United Kingdom) and 27.5 percent
+(Netherlands), whereas presumed-consent countries ranged from 85.9
+percent (Sweden) to 98-99.98 percent (Belgium, Poland, Portugal,
+France, Hungary, and Austria), a gap of nearly 60 percentage points [4].
 
-This evidence is powerful because it isolates the default as the causal
-variable. The countries had similar cultures, similar medical systems,
-and similar attitudes toward organ donation as measured by surveys. The
-only systematic difference was the default rule, and it produced a
-60-plus percentage point difference in a life-or-death decision. The
-finding directly validates the prospect-theory prediction that
-reference points and loss aversion dominate decision-making when the
-costs of switching are non-trivial, and it provided the empirical
-foundation for Thaler and Sunstein's nudge framework.
+Importantly, Johnson and Goldstein (2003) explicitly noted that
+observational cross-country consent differences are confounded by
+educational campaigns, culture, family objections, physician hesitancy,
+and transplant infrastructure [4]. When they modeled actual cadaveric
+donations per million across 1991-2001 controlling for transplant
+infrastructure, education, and religion, presumed consent was associated
+with a 16.3-percent increase -- from 14.1 to 16.4 donors per million
+(p < 0.02) -- a meaningful public-health gain, but far smaller than the
+near-60-point separation in paper consent rates [4].
 
-### Moderators and Boundary Conditions
+### Mechanism Tests: Complements, Complete Descriptions, Information Leakage, and Query Theory
 
-Research has identified several factors that moderate the size of
-framing effects. A study by Guo, Trueblood, and Diederich (2017) and
-follow-up work by Diederich and Wyszynski (2017) found that time
-constraints amplify framing effects: under severe time pressure (one
-second), the tendency to take more risk in the loss frame versus the
-gain frame was significantly stronger than under relaxed time limits
-(three seconds). This finding supports the dual-process account -- when
-System 2 does not have time to engage, System 1's frame-dependent
-intuitions dominate.
+Four lines of experimental and meta-analytic evidence directly test why
+framing effects happen [5][11][18][19]. First, Sher and McKenzie (2006) tested
+information leakage with opaque naturalistic tasks [5]. When asked to
+pour water between a full cup and an empty cup and furnish a "half-empty"
+versus "half-full" cup (Experiment 1, N = 95 analyzed), 69 percent vs.
+46 percent chose the initially full cup (p = 0.023); requesting a
+"3/4-empty" vs. "1/4-full" cup yielded 29 percent vs. 7 percent
+(Experiment 2, N = 107 analyzed of 112, p = 0.005); and "1/4-empty" vs.
+"3/4-full" yielded a non-significant 70 percent vs. 60 percent overall
+(Experiment 3, N = 164 analyzed of 178, p = 0.17) that was strong among
+participants who did not deliberate over both pouring methods (59
+percent vs. 16 percent, p = 0.002) [5]. In frame-selection tasks,
+participants rolling loaded black-and-white dice described heterogeneous
+outcomes in terms of black 60 percent of the time when black was the
+minority color versus 31 percent when it was the majority color
+(Experiment 4, N = 145 heterogeneous sequences, chi^2 = 12.3,
+p < 0.001), and described a poorly portrayed R&D team in terms of
+"failures" far more often than a stellar team with the exact same record
+(Experiment 5, N = 158 analyzed of 161: 24 percent vs. 3 percent for 20
+failures and 30 successes, p = 0.007; 34 percent vs. 5 percent for 25
+failures and 25 successes, p = 0.002) [5].
 
-Aaroe (2011), studying framing during the COVID-19 pandemic, found
-that framing effects were strongest for health-related outcomes
-compared to economic outcomes and most pronounced when the type of
-intervention entailed the highest risk for the emphasized domain. The
-gain-versus-loss framing effect was moderated by domain emphasis and
-prior beliefs -- participants who believed they had already been
-infected showed weaker framing effects for the health domain, arguably
-because they felt less vulnerable. This research integrated equivalence
-and emphasis framing in a single design and showed that the strongest
-effects emerge from their interaction.
+Second, Zhou, Liu, Liao, and Li (2021) conducted a preregistered
+replication and extension of Kuhberger and Tanner (2010) across three
+Chinese online studies (total N = 2,917: Study 1 N = 1,119, Study 2
+N = 892, Study 3 N = 906) [11]. In their internal meta-analysis across
+task types, the classic risky-choice task (Type 1) produced a medium
+framing effect (Hedges' g = -0.46, 95% CI [-0.741, -0.176], p = 0.020),
+removing the risky option's zero complement (Type 2) eliminated the
+effect (g = 0.05, 95% CI [-0.227, 0.332], p = 0.531), and removing the
+nonzero complement (Type 3) amplified it sharply (g = -1.16, 95% CI
+[-1.504, -0.821], p = 0.005) [11]. This pattern persisted across small
+(25 percent), medium (47 percent), and large (72 percent) probabilities
+and across unequal expected-value ratios (0.8, 1.0, and 1.2), favoring
+categorical gist processing over verbatim prospect-theory computation
+[11].
 
-Individual differences also matter. Studies of older versus younger
-adults (Mikels and Reed, 2009; Mayhorn et al., 2002) found minimal age
-differences in framing susceptibility, suggesting the effect is a robust
-feature of human cognition rather than one that declines with cognitive
-aging. However, expertise in the specific domain can reduce framing
-effects -- experienced traders show smaller framing effects in financial
-decisions than novices, paralleling the finding that market experience
-reduces the endowment effect.
+Third, DeKay (2026) replicated and extended DeKay and Dou (2024) in a
+US Census-matched sample of 1,697 adults across all 18 combinations of
+good, bad, and complete descriptions for certain and risky options in
+four domains (disease, crops, investment, wildlife) [19]. Valence
+differences between risky and certain descriptions strongly predicted
+risky choice (b = 0.87, OR = 2.39, p < 0.001), with the standard
+mismatched framing effect (L6 vs. G4) reaching 23.7 percentage points
+(47.5 percent vs. 23.8 percent risky choices) and reversed or amplified
+effects emerging in other mismatched pairings [19]. Crucially, however,
+framing effects remained significant in 7 of 9 matched pairings and
+persisted when both options were completely described (L5 vs. G5,
+n = 477: 34.9 percent vs. 25.0 percent risky choices, b = 0.61, 95% CI
+[0.29, 0.93], OR = 1.84, p < 0.001) [19]. Standard FTT, standard EVA,
+and LBH failed to explain this residual framing effect; only a rescaled
+EVA (f = 0.61, weighting negations in certain options less extremely
+than zero outcomes in risky options) accounted for both effects across
+samples [19].
 
-### The Replication Landscape
+Fourth, Composto, Duncan, Johnson, and Weber (2025) meta-analyzed 27
+query-theory papers across multi-attribute, intertemporal, and risky
+choice [18]. Decision frames significantly shifted query order
+(33 effect sizes, n = 11,202, d+ = 0.34, 95% CI [0.27, 0.41],
+I^2 = 59.63%; trim-and-fill adjusted d+ = 0.23, 95% CI [0.15, 0.31];
+risky-choice subgroup k = 5, d+ = 0.34, p = 0.014) [18]. Query
+mechanisms partially mediated frame-to-choice effects in 10 of 15
+studies (n = 2,535; meta-regression proportion mediated = 0.55, 95% CI
+[0.31, 0.98]; sample-size-weighted pooled mean = 27 percent) [18]. Most
+decisively, experimentally reversing the natural query order across 13
+paired studies (n = 3,401) cut the framing effect on choice from
+d+ = 0.92 (95% CI [0.74, 1.09]) under natural order to d+ = 0.39
+(95% CI [0.25, 0.53]) under unnatural order (precision-weighted
+difference = 0.55, 95% CI [0.40, 0.70]) [18].
 
-A systematic review by Kuhberger (2023), synthesizing the accumulated
-evidence, confirmed that risky choice framing effects are reliable and
-of medium magnitude across hundreds of studies. The review noted that
-effect sizes vary with problem description, with studies using the
-original unaltered Asian disease problem tending to produce larger
-effects than studies using modified versions. Some replication
-attempts have produced smaller effects than the original, but
-methodological differences -- especially whether participants saw one
-problem or many, and whether the original wording was preserved --
-explain much of the variation. The core finding -- gain frames produce
-risk aversion, loss frames produce risk-seeking -- has survived decades
-of scrutiny and is considered one of the most robust findings in
-behavioral decision-making.
+### Moderators: Time Pressure, Foreign Language, Age, and Context
+
+Time pressure reliably amplifies framing in rapid pictorial risky-choice
+tasks, but the mechanism is contested [9][16]. Guo, Trueblood, and
+Diederich (2017) found across three experiments (Experiment 1 N = 195
+hypothetical choices, 1,000 ms vs. unlimited; Experiment 2 N = 13
+incentivized, 1,250 ms vs. unlimited; Experiment 3 N = 52 analyzed of 74
+incentivized, 1,000 ms vs. 3,000 ms) that shorter deadlines
+significantly increased framing effects (Experiment 1 F(1, 194) =
+76.175, p < 0.001; Experiment 3 F(1, 51) = 22.92, p < 0.001) [9].
+However, Roberts, Teoh, and Hutcherson (2022) replicated this task with
+eye tracking (N = 40 eye-tracking, N = 45 behavioral) and showed that
+the 1-second limit enlarged framing from d = 0.75 to d = 1.52
+exclusively in gain trials (loss trials unchanged, p = 0.98), driven by
+peripheral visual cues directing first fixations and truncated
+single-option information search (54.4 percent of time-pressured trials
+vs. 11.7 percent unconstrained) rather than pure System 1 emotion
+overriding System 2 [16]. Roberts et al. also noted that text-heavy
+time-pressure studies (e.g., Svenson and Benson, 1993) have found the
+opposite pattern -- smaller framing effects under time limits [16].
+
+Processing problems in a foreign language (the Foreign Language Effect,
+FLE) modestly attenuates framing and risk aversion, though heterogeneity
+is substantial [14][15]. Circi, Gatti, Russo, and Vecchi (2021; 17
+studies, 47 experiments) found a small-to-medium FLE in risk-aversion
+tasks (k = 9, Hedges' g = 0.28, 95% CI [0.17, 0.39], I^2 = 0%) and
+moral dilemmas (k = 38, g = 0.22, 95% CI [0.14, 0.30], I^2 = 64.74%);
+in moral dilemmas, linguistic distance moderated the effect, with
+different language branches showing g = 0.30 and same-branch pairs
+showing a null effect (g = 0.06, p = 0.28) [14]. Del Maschio et al.
+(2022; 15 articles, 91 experiments, 13,886 participants) similarly found
+a significant overall FLE favoring unbiased or utilitarian choices in L2
+(pooled OR = 1.34, 95% CI [1.1, 1.60], p = 0.001), with no moderation
+by age of acquisition, self-reported proficiency, problem type, or
+modality, but high heterogeneity (I^2 = 72.8%) and a wide 95-percent
+prediction interval ([0.29, 6.11]) spanning null and reversed outcomes
+in future studies [15].
+
+Individual-difference and contextual moderators are generally modest or
+domain-specific [3][8][13][17]. In a meta-analysis of 18 studies (3,232
+participants, 51 effect sizes), Best and Charness (2015) found that
+younger adults were slightly more likely than older adults to choose the
+risky option under positive framing (fixed-effect g = -0.25, 95% CI
+[-0.33, -0.18], p < 0.001, I^2 = 86.25%), driven in mixed-model
+moderator tests by small-amount financial scenarios (g = -0.40,
+p = 0.01) and large-amount mortality scenarios (g = -0.96, p < 0.001,
+k = 2), while finding no overall age difference under negative framing
+(g = -0.02, p = 0.59; large-amount mortality subgroup g = -1.35, k = 2)
+[8]. Kuhberger (2023) similarly reports no consistent relationship between
+framing susceptibility and dispositional cognitive styles, numeracy, or
+Big Five personality traits [17]. Contextual cues, by contrast, can
+strongly reshape framing: in Druckman (2001), adding party-endorsement
+labels to the Asian disease problem shrank the save-versus-die gap from
+68 vs. 24 percent to 74 vs. 59 percent when the respondent's own party
+endorsed the sure option [3]; and in Hameleers and Boukes (2021;
+N = 511 Dutch adults during COVID-19), gain-versus-loss framing shifted
+policy risk preferences strongly in health scenarios (51 percent vs. 18
+percent risk-seeking) and under higher domain-specific risk (three-way
+interaction complete lockdown vs. opening up, b = -1.39, OR = 0.25,
+p = 0.034), while weakening among respondents who believed they had
+already been infected (b = 1.47, OR = 4.35, p = 0.011) [13].
 
 ## Implications
 
 ### For Medical Decision-Making
 
-The McNeil et al. (1982) finding that framing shifts physician
-recommendations by over a third has profound implications for medical
-practice. When a physician tells a patient that a surgery has a "90
-percent survival rate," the patient is more likely to choose surgery
-than if the physician says it has a "10 percent mortality rate." The
-information is identical, but the frame changes the decision. This is
-not a hypothetical concern: it is a daily reality in every clinical
-encounter where treatment options are discussed. Physicians are
-constantly framing choices, often without realizing it, and the frames
-they choose systematically influence the treatments patients receive.
+Clinical communication routinely expresses probabilities as survival
+versus mortality or benefit versus side-effect rates, making attribute
+and risky-choice framing unavoidable in consent discussions [5][6].
+Because single-frame clinical messages can shift perceived effectiveness
+without reliably improving objective understanding or consistent health
+behavior -- and because negative attribute framing improved objective
+understanding in one included trial while positive framing raised
+perceived effectiveness slightly in two others -- Akl et al. (2011)
+concluded that presenting balanced information (both positive and
+negative outcomes, such as survival and mortality rates together) is the
+safest practice for patient decision aids [6].
 
-The implication is not that physicians should avoid framing -- some
-frame must be chosen. The implication is that physicians should be
-trained to recognize framing effects, to present information in
-balanced ways (offering both survival and mortality statistics), and to
-use decision aids that present information in multiple frames so
-patients can see how their preferences shift. Informed consent
-procedures that present only one frame are not fully informative,
-because they exploit the patient's framing susceptibility rather than
-mitigating it. The author's assessment is that standardized,
-multi-frame presentation of treatment outcomes should be a
-requirement for high-stakes medical decisions, not a recommendation.
+Dual-frame presentation does not guarantee complete immunity to framing,
+however [2][19]. While Druckman (2001) showed that combining survival
+and mortality descriptions moves choices toward an intermediate baseline
+[2], DeKay (2026) demonstrated that a smaller residual framing effect
+persists even when both options are completely described [19]. The
+author's assessment is that medical decision aids should pair dual-frame
+probabilities with explicit reflection prompts -- asking patients to
+consider reasons for and against each treatment in reversed order,
+consistent with query-theory debiasing [18] -- rather than assuming
+balanced wording alone eliminates preference instability.
 
-### For Public Policy and Nudge Design
+### For Public Policy and Choice Architecture
 
-Framing effects are the intellectual foundation of nudge theory and
-choice architecture. The Johnson and Goldstein (2003) organ donation
-evidence shows that a single default rule can shift a life-or-death
-decision by 60-plus percentage points -- an effect larger than any
-informational campaign. The Save More Tomorrow program, developed by
-Thaler and Benartzi, exploits framing and default effects to increase
-retirement savings: by asking employees to commit to future
-contribution increases (which feel costless because the sacrifice is in
-the future) and by making enrollment the default, participation rates
-rose from roughly 40 percent to over 90 percent.
+Policy evidence separates structural defaults from verbal message
+framing [4][6][12]. Defaults can produce large shifts in enrollment and
+measurable downstream gains, as Johnson and Goldstein (2003) documented
+in organ donation (nearly 60 percentage points in effective consent and
+an estimated 16.3-percent rise in actual cadaveric donation rates) [4].
+Yet defaults carry explicit ethical trade-offs between two
+misclassification errors -- failing to enroll willing donors versus
+enrolling unwilling ones -- alongside switching costs, prompting
+attention to alternatives such as mandated choice [4].
 
-The policy implication is that the design of choice environments is
-itself a policy decision with consequences as large as any tax or
-mandate. Because some default must be chosen, the question is not
-whether to nudge but which way to nudge. Thaler and Sunstein's framework
-of libertarian paternalism argues that choice architects should set
-defaults and frames that steer people toward outcomes they would choose
-for themselves if fully attentive and informed, while preserving their
-freedom to choose otherwise. The controversy is not about whether
-framing works -- it does -- but about who gets to set the frames and
-whether the nudged outcome genuinely reflects the individual's
-preferences or the choice architect's.
+By contrast, purely verbal framing in public-health crises has far
+narrower leverage than laboratory vignettes imply [12][13]. Rachev et
+al. (2021) found that although COVID-19 heightened framing effects on the
+hypothetical Disease problem across 47 nations, framing had no
+detectable carryover to reported compliance with pandemic safety
+guidelines [12]. Hameleers and Boukes (2021) similarly showed that
+framing effects on crisis policy support depend heavily on which domain
+and risk level are emphasized [13]. Policy-makers should therefore test
+communication interventions on actual behavioral outcomes rather than
+extrapolating from hypothetical framing vignettes [6][12].
 
-### For Marketing and Communication
+### For Health and Consumer Communication
 
-Framing is the single most leveraged tool in marketing communication.
-"Save $50" is more motivating than "spend $450" because the discount
-frame codes the purchase price against a higher reference point, making
-the saving feel like avoiding a loss. "90 percent fat free" sells better
-than "10 percent fat" because the positive frame produces a more
-favorable product evaluation. "Limited time offer" creates urgency by
-framing inaction as a loss of the opportunity. Every pricing, packaging,
-and advertising decision is a framing decision, and the frames that
-marketers choose systematically influence what consumers buy.
+Practitioners in public health and marketing should treat sweeping rules
+about single-frame persuasion -- such as the claim that gain frames
+always win for prevention and loss frames always win for detection --
+with skepticism [6][17]. Cochrane evidence (Akl et al., 2011) and recent
+meta-analytic syntheses (Kuhberger, 2023) show that goal-framing effects
+on actual behavior are near zero on average and highly heterogeneous
+[6][17]. In consumer attribute framing, Dolgopolova et al. (2021), as
+cited by Kuhberger (2023), showed that strong attitude shifts in food
+labels (d = 0.82) did not translate into purchase intentions (d = 0.05),
+and Poor and Isaac (2023), as cited by Kuhberger (2023), found that
+direct consumption experience erodes attribute framing [17].
 
-The goal-framing research (Rothman and Salovey, 1997) provides specific
-guidance: gain-framed messages work better for prevention behaviors
-(sunscreen, exercise, dental hygiene), while loss-framed messages work
-better for detection behaviors (screening tests, where the outcome is
-uncertain). Public health campaigns that ignore this distinction --
-using loss frames for prevention or gain frames for detection --
-leave persuasive power on the table. The practical lesson for
-communicators is to match the frame to the behavior: certain outcomes
-deserve gain frames, uncertain threats deserve loss frames.
+Sher and McKenzie's (2006) information-leakage findings add a further
+practical lesson for communicators: listeners treat positive or negative
+attribute frames as implicit signals about benchmarks and speaker
+endorsement [5]. When audiences recognize that a frame was selected
+strategically or by a non-credible source, persuasive leverage declines
+sharply, as Druckman (2001) demonstrated in his source-credibility
+experiments (where a free-speech vs. public-safety frame shifted
+tolerance under a credible newspaper, 4.22 vs. 2.56, p = 0.020, but had
+no effect under a tabloid source, 3.29 vs. 3.35, p = 0.47) [3].
 
-### For Negotiation and Persuasion
+### For Public Discourse and Deliberative Contexts
 
-In negotiation, framing determines what feels like a gain and what
-feels like a loss. Concessions framed as losses from one's current
-position are psychologically far more painful than identical concessions
-framed as forgone gains. A negotiator who frames their offer as a gain
-for the other party ("you will receive X") elicits more cooperation than
-one who frames it as a reduction from their own position ("I will give
-up Y"). The first offer in a negotiation anchors the entire range, and
-the frame in which it is presented shapes how the other party
-evaluates subsequent proposals.
+In political and organizational debates, framing effects are real but
+bounded [3]. Druckman (2001) showed that single-frame laboratory
+experiments overstate elite manipulation because real public discourse
+features competing frames, partisan or institutional cues, and
+source-credibility filters that allow audiences to anchor decisions in
+prior principles [3]. In Druckman's experiments, credible party labels
+substantially reduced susceptibility to arbitrary gain-loss wording, and
+exposure to competing frames pushed citizens back toward underlying
+values [3].
 
-The implication for anyone who persuades for a living -- salespeople,
-lawyers, politicians, managers -- is that the frame is often more
-important than the substance. Two offers with identical objective terms
-can be received very differently depending on how they are framed. The
-ethical line is the same as in policy: framing to help the audience make
-a decision aligned with their interests is legitimate persuasion;
-framing to exploit the audience's cognitive vulnerabilities against
-their interests is manipulation. The cognitive mechanism is identical;
-the ethical assessment depends on intent and outcome.
+For institutional decision-making and negotiation -- applying these
+findings as synthesis -- the strongest evidence-based defense against
+arbitrary framing is procedural rather than exhortatory. Composto et
+al.'s (2025) query-theory meta-analysis shows that forcing
+decision-makers to generate arguments in the unnatural order (evaluating
+the non-framed or non-default alternative first) cuts framing effects by
+more than half (from d = 0.92 to d = 0.39) [18]. Deliberately restating
+proposals in both gain and loss terms and reversing the order of
+argument generation directly targets the attentional and retrieval
+mechanisms that sustain framing [2][18].
 
-### For Investing and Financial Decisions
+### For Financial Decisions and Risk Management
 
-Framing effects are a primary driver of investor error. The disposition
-effect -- selling winners too early and holding losers too long -- is
-partly a framing effect: realizing a loss frames the decision as
-accepting a loss (painful, so postponed), while realizing a gain frames
-it as locking in a win (pleasurable, so rushed). Myopic loss aversion,
-documented by Benartzi and Thaler (1995), is a framing effect driven by
-evaluation frequency: investors who check portfolios daily experience
-far more loss frames than those who check annually, making equities feel
-riskier and driving them toward lower-return assets.
+Tversky and Kahneman (1981) demonstrated that narrow framing --
+evaluating concurrent risky choices in isolated minimal accounts rather
+than aggregating their joint distribution -- leads a majority of
+decision-makers to accept strictly dominated portfolios (73 percent
+hypothetically; 60 percent with real payoffs), whereas aggregating
+outcomes into a single combined distribution eliminated dominated
+choices completely (0 percent) [1]. Their psychological accounting
+problems further showed that coding the same monetary cost into a narrow
+transaction account versus overall wealth alters willingness to pay and
+effort to save identical sums [1].
 
-The implication for investors is to reframe deliberately. Evaluating
-a position in terms of long-term expected return rather than
-short-term paper gains and losses shifts the frame from loss-averse
-daily tracking to rational long-term assessment. Value investors like
-Warren Buffett and Charlie Munger explicitly train themselves to
-reframe market declines as opportunities rather than losses, which is
-an application of framing awareness to investment discipline. The
-practical prescription is to control the frame: choose evaluation
-horizons, reference points, and information presentations that
-minimize the influence of loss-averse framing on consequential
-financial decisions.
+Awareness of behavioral concepts alone is a weak safeguard: in Ruggeri
+et al.'s (2020) 19-country replication, self-reported familiarity with
+loss aversion had only weak, sporadic effects on prospect-theory choice
+contrasts [10], and in Rachev et al. (2021) familiarity with the Disease
+problem reduced but did not eliminate framing [12]. As a synthesis of
+these findings with Guo et al. (2017) and Roberts et al. (2022),
+financial decision processes are most likely to reduce framing distortions
+when they aggregate exposures into portfolio-level accounts, remove
+artificial short time deadlines that truncate visual information search,
+and require written evaluation of both upside and downside scenarios
+before committing capital [1][9][16][18].
+
+## Criticisms
+
+Four substantive criticisms constrain how framing effects should be
+interpreted [3][5][6][17]. First, Sher and McKenzie (2006) and Kuhberger
+(2023) challenge the claim that equivalency framing proves human
+irrationality [5][17]. In natural language, speakers' frame choices leak
+information about implicit reference points and evaluations, so
+logically equivalent descriptions are frequently not informationally
+equivalent; treating pragmatic sensitivity as irrational conflates
+logical equivalence with communicative neutrality [5][17].
+
+Second, formal models of risky-choice framing remain incomplete
+[10][17]. Kuhberger (2023) notes that neither expected utility theory
+nor prospect theory specifies an error model explaining why roughly a
+quarter of respondents do not reverse preferences in the classic disease
+problem, and model-comparison studies indicate that individuals often
+use hybrid strategies rather than any single formal model [17].
+Similarly, Ruggeri et al. (2020) emphasized that minority choice
+patterns and 77-percent effect-size attenuation across modern
+multinational samples warrant theoretical attention rather than
+dismissal as noise [10].
+
+Third, external validity from laboratory vignettes to field behavior is
+frequently overstated [6][12]. Akl et al. (2011) found that decades of
+health framing studies relied heavily on hypothetical surrogate outcomes
+while showing near-zero effects on actual behavior [6], and Rachev et
+al. (2021) found no carryover from risky-choice framing to real-world
+pandemic compliance [12]. Even reliable moderators such as the foreign
+language effect exhibit high between-study heterogeneity (I^2 = 72.8%
+and a prediction interval crossing null in Del Maschio et al., 2022)
+[15], and time-pressure amplification varies with pictorial versus
+text-heavy formats [16].
+
+Fourth, single-frame laboratory designs omit the competing frames,
+credible cues, and deliberative feedback present in real social and
+political environments [3]. As Druckman (2001) argued, once competing
+frames and source credibility enter the picture, framing effects shrink
+or vanish, showing that isolated laboratory demonstrations cannot be
+read directly as proof of pervasive real-world manipulation [3].
 
 ## Sources
 
 1. Tversky, A. & Kahneman, D. (1981). "The Framing of Decisions and the
    Psychology of Choice." Science, 211(4481), 453-458.
-   https://www.science.org/doi/10.1126/science.7455683 [high]
+   https://www.jku.at/fileadmin/gruppen/124/AOM/Master_Psychologie/Tversky___Kahneman_1981.pdf [high]
 
-2. Kahneman, D. & Tversky, A. (1979). "Prospect Theory: An Analysis of
-   Decision under Risk." Econometrica, 47(2), 263-291.
-   https://www.jstor.org/stable/1914185 [high]
+2. Druckman, J. N. (2001). "Evaluating framing effects." Journal of
+   Economic Psychology, 22(1), 91-101.
+   https://faculty.wcas.northwestern.edu/jnd260/pub/Druckman%20JEconPsych%202001.pdf [high]
 
-3. McNeil, B. J., Pauker, S. G., Sox, H. C., & Tversky, A. (1982). "On
-   the Elicitation of Preferences for Alternative Therapies." New
-   England Journal of Medicine, 306(21), 1259-1262.
-   https://pubmed.ncbi.nlm.nih.gov/7070445 [high]
+3. Druckman, J. N. (2001). "The Implications of Framing Effects for
+   Citizen Competence." Political Behavior, 23(3), 225-256.
+   https://faculty.wcas.northwestern.edu/jnd260/pub/Druckman%20Political%20Behavior%202001.pdf [high]
 
-4. Levin, I. P., Schneider, S. L., & Gaeth, G. J. (1998). "All Frames
-   Are Not Created Equal: A Typology and Critical Analysis of Framing
-   Effects." Organizational Behavior and Human Decision Processes,
-   76(2), 149-188. https://pubmed.ncbi.nlm.nih.gov/9831520 [high]
-
-5. Johnson, E. J. & Goldstein, D. G. (2003). "Do Defaults Save Lives?"
+4. Johnson, E. J. & Goldstein, D. (2003). "Do Defaults Save Lives?"
    Science, 302(5649), 1338-1339.
-   https://doi.org/10.1126/science.1091721 [high]
+   https://business.columbia.edu/sites/default/files-efs/pubfiles/1275/Johnson_Defaults.pdf [high]
 
-6. Thaler, R. H. & Sunstein, C. R. (2008). "Nudge: Improving Decisions
-   About Health, Wealth, and Happiness." Yale University Press.
-   [high]
+5. Sher, S. & McKenzie, C. R. M. (2006). "Information leakage from
+   logically equivalent frames." Cognition, 101(3), 467-494.
+   https://pages.ucsd.edu/~mckenzie/Sher&McKenzie2006Cognition.pdf [high]
 
-7. Kuhberger, A. (1998). "The Influence of Framing on Risky Decisions:
-   A Meta-analysis." Organizational Behavior and Human Decision
-   Processes, 75(1), 23-55.
-   https://www.sciencedirect.com/science/article/abs/pii/S0749597801929838 [high]
+6. Akl, E. A., Oxman, A. D., Herrin, J., Vist, G. E., Terrenato, I.,
+   Sperati, F., Costiniuk, C., Blank, D., & Schunemann, H. (2011).
+   "Framing of health information messages." Cochrane Database of
+   Systematic Reviews, 2011(12), CD006777.
+   https://pmc.ncbi.nlm.nih.gov/articles/PMC12926860/ [high]
 
-8. Rothman, A. J. & Salovey, P. (1997). "Shaping Perceptions to
-   Motivate Healthy Behavior: The Role of Message Framing."
-   Psychological Bulletin, 121(1), 3-19. [high]
+7. Klein, R. A., Ratliff, K. A., Vianello, M., Adams, R. B., Jr.,
+   Bahnik, S., Bernstein, M. J., et al. (2014). "Investigating Variation
+   in Replicability: A 'Many Labs' Replication Project." Social
+   Psychology, 45(3), 142-152 (erratum: Social Psychology, 50(3),
+   211-213, 2019).
+   https://econtent.hogrefe.com/doi/full/10.1027/1864-9335/a000178 [high]
 
-9. Kuhberger, A. & Tanner, C. (2010). "Risky Choice Framing: Task
-   Versions and a Test of the Fuzzy-Trace Theory." Journal of
-   Behavioral Decision Making, 23(3), 217-230.
-   https://www.cambridge.org/core/journals/judgment-and-decision-making/article/risky-choice-framing-with-various-problem-descriptions-a-replication-and-extension-study/F51ED69561D8C2DC734765B94E904A78 [high]
+8. Best, R. & Charness, N. (2015). "Age differences in the effect of
+   framing on risky choice: A meta-analysis." Psychology and Aging,
+   30(3), 688-698 (author manuscript).
+   https://pmc.ncbi.nlm.nih.gov/articles/PMC4556535/ [high]
 
-10. Aaroe, L. et al. (2021). "Effect of Gain-versus-Loss Framing of
-    Economic and Health Consequences on Preferences for Government
-    Interventions During the COVID-19 Pandemic." International Journal
-    of Public Opinion Research, 33(4), 927-944.
-    https://academic.oup.com/ijpor/article/33/4/927/6423103 [high]
+9. Guo, L., Trueblood, J. S., & Diederich, A. (2017). "Thinking Fast
+   Increases Framing Effects in Risky Decision Making." Psychological
+   Science, 28(4), 530-543.
+   http://www.psy.vanderbilt.edu/jdmlab/papers/Guo_PsySci_2017.pdf [high]
 
-11. Kahneman, D. (2011). "Thinking, Fast and Slow." Farrar, Straus and
-    Giroux. Chapters 25-29 cover framing, prospect theory, and loss
-    aversion in accessible form. [high]
+10. Ruggeri, K., Ali, S., Berge, M. L., Bertoldo, G., Bjorndal, L. D.,
+    Cortijos-Bernabeu, A., et al. (2020). "Not lost in translation:
+    Successfully replicating Prospect Theory in 19 countries" (accepted
+    author manuscript; published as "Replicating patterns of prospect
+    theory for decision under risk," Nature Human Behaviour, 4(6),
+    622-633).
+    https://ora.ox.ac.uk/objects/uuid:9da308a9-010d-4e44-9943-9cbd989e5e01 [high]
 
-12. Wikipedia contributors. "Framing effect (psychology)." Wikipedia,
-    The Free Encyclopedia.
-    https://en.wikipedia.org/wiki/Framing_effect_(psychology) [medium]
+11. Zhou, L., Liu, N., Liao, Y.-Q., & Li, A.-M. (2021). "Risky choice
+    framing with various problem descriptions: A replication and
+    extension study." Judgment and Decision Making, 16(2), 394-421.
+    https://www.cambridge.org/core/journals/judgment-and-decision-making/article/risky-choice-framing-with-various-problem-descriptions-a-replication-and-extension-study/F51ED69561D8C2DC734765B94E904A78 [high]
+
+12. Rachev, N. R., Han, H., Lacko, D., Gelpi, R., Yamada, Y., &
+    Lieberoth, A. (2021). "Replicating the Disease framing problem
+    during the 2020 COVID-19 pandemic: A study of stress, worry, trust,
+    and choice under risk." PLOS ONE, 16(9), e0257151 (correction:
+    PLOS ONE, 19(12), e0315440, 2024).
+    https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0257151 [high]
+
+13. Hameleers, M. & Boukes, M. (2021). "The Effect of Gain-versus-Loss
+    Framing of Economic and Health Prospects of Different COVID-19
+    Interventions: An Experiment Integrating Equivalence and Emphasis
+    Framing." International Journal of Public Opinion Research, 33(4),
+    927-945. https://academic.oup.com/ijpor/article/33/4/927/6423103 [high]
+
+14. Circi, R., Gatti, D., Russo, V., & Vecchi, T. (2021). "The foreign
+    language effect on decision-making: A meta-analysis." Psychonomic
+    Bulletin & Review, 28(4), 1131-1141.
+    https://link.springer.com/article/10.3758/s13423-020-01871-z [high]
+
+15. Del Maschio, N., Crespi, F., Peressotti, F., Abutalebi, J., &
+    Sulpizio, S. (2022). "Decision-making depends on language: A
+    meta-analysis of the Foreign Language Effect." Bilingualism:
+    Language and Cognition, 25(4), 617-630.
+    https://www.cambridge.org/core/journals/bilingualism-language-and-cognition/article/decisionmaking-depends-on-language-a-metaanalysis-of-the-foreign-language-effect/357CDDF948DB7FC3C101534F1EA3442A [high]
+
+16. Roberts, I. D., Teoh, Y. Y., & Hutcherson, C. A. (2022). "Time to
+    Pay Attention? Information Search Explains Amplified Framing Effects
+    Under Time Pressure." Psychological Science, 33(1), 90-104.
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC8985223/ [high]
+
+17. Kuhberger, A. (2023). "A systematic review of risky-choice framing
+    effects." EXCLI Journal, 22, 1012-1031.
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC10620856/ [high]
+
+18. Composto, J. W., Duncan, S. M., Johnson, E. J., & Weber, E. U.
+    (2025). "A meta-analysis of query theory, a psychological process
+    account of framing effects." Journal of Risk and Uncertainty, 71(1),
+    53-71. https://link.springer.com/article/10.1007/s11166-025-09458-6 [high]
+
+19. DeKay, M. L. (2026). "Risky-choice framing effects persist when
+    option descriptions are matched and complete: A replication and
+    extension of DeKay and Dou (2024)." Psychonomic Bulletin & Review,
+    33(4), 139. https://link.springer.com/article/10.3758/s13423-025-02771-w [high]
 
 ## See Also
 
-- `library/psychology-behavior/prospect-theory.md` -- the formal theory
-  that provides the value-function mechanism underlying framing effects;
-  framing is the presentation-level manifestation of prospect theory's
-  reference dependence.
-- `library/psychology-behavior/cognitive-biases.md` -- the broader
-  catalogue of systematic thinking errors; framing effects are one
-  bias among many, but one of the most practically consequential.
-- `library/psychology-behavior/system-1-vs-system-2-thinking.md` -- the
-  dual-process model that explains why framing works (System 1 encodes
-  the frame automatically) and why time pressure amplifies it (System 2
-  cannot override).
+- `library/psychology-behavior/prospect-theory.md` -- formal treatment
+  of reference points, the S-shaped value function, probability
+  weighting, mental accounting, and framing effects under risk.
+- `library/psychology-behavior/cognitive-biases.md` -- framework for
+  evaluating systematic judgment errors against explicit standards,
+  including representativeness, availability, anchoring, and adaptive
+  heuristics.
+- `library/psychology-behavior/system-1-vs-system-2-thinking.md` --
+  dual-process cognitive architecture discussing intuitive defaults,
+  deliberate intervention under time pressure, and the Cognitive
+  Reflection Test.
+- `library/psychology-behavior/nudges-and-choice-architecture.md` --
+  evidence on defaults, choice architecture, publication-bias
+  reanalyses, and behavioral interventions tested at scale.
