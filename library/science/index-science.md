@@ -1,6 +1,6 @@
 # Science -- Topics
 
-19 topics (5 reviewed, 14 unreviewed). Anchor: [anchor-science.md](anchor-science.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-science.md](anchor-science.md)
 
 - [Cell Biology -- Compartmentalized, Dynamic Cells Sustain Life Through Coordinated Transport, Signaling, Division, and Death](cell-biology.md) -- [reviewed: 2026-09-22] -- Cell biology explains how cells organize chemical reactions, exchange matter and information, reproduce, and sometimes execute regulated death. The cell is the basic structural and functional unit of cellular life, but no single cell plan is universal: bacterial, archaeal, and eukaryotic cells solve the same functional problems with different degrees and kinds of compartmentalization ([1] [2] [4]).
 
@@ -12,7 +12,7 @@
 
 - [Cosmology Tests an Expanding Hot Universe Through a Precise but Incomplete Lambda-CDM Model](cosmology-big-bang-dark-energy.md) -- [reviewed: 2026-09-29] -- Modern cosmology explains a large body of observations with a universe that has expanded and cooled from an early hot, dense state and whose large-scale evolution is described well by the Lambda-CDM model. The model fits cosmic microwave background, light-element, supernova, lensing, and galaxy-clustering evidence with a small parameter set, but its dominant dark components have not been identified in the laboratory and several tensions remain unsettled [1][2][3][4].
 
-- [Classical Electromagnetism Unifies Electricity, Magnetism, and Light Through Local Fields](electromagnetism-fields-waves-and-unification.md) -- [reviewed: never] -- Classical electromagnetism describes how charge and current source electric and magnetic fields, how changing fields propagate, and how those fields transfer energy and momentum to matter. Its central achievement is unification: electrostatics, circuits, magnets, induction, radio waves, and visible light are different regimes of one local field theory governed by Maxwell's equations and the Lorentz force [2][6][7].
+- [Classical Electromagnetism Unifies Electricity, Magnetism, and Light Through Local Fields](electromagnetism-fields-waves-and-unification.md) -- [reviewed: 2026-12-11] -- Classical electromagnetism describes how charge and current source electric and magnetic fields, how changing fields propagate, and how those fields transfer energy and momentum to matter. Its central achievement is unification: electrostatics, circuits, magnets, induction, radio waves, and visible light are different regimes of one local field theory governed by Maxwell's equations and the Lorentz force [2][4][6].
 
 - [Evolution by Natural Selection -- How Random Variation Plus Non-Random Selection Produces Complex Adaptation Without Design](evolution-by-natural-selection.md) -- [reviewed: never] -- Evolution by natural selection is the process by which heritable traits that improve an organism's chances of survival and reproduction become more common in a population over successive generations, while disadvantageous traits become rarer. First articulated by Charles Darwin in On the Origin of Species (1859) and later unified with Mendelian genetics in the Modern Synthesis of the 1930s-1940s, it remains the single most powerful explanatory framework in biology.
 
