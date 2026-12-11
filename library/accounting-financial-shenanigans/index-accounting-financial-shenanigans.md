@@ -1,6 +1,6 @@
 # Accounting Financial Shenanigans -- Topics
 
-20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-accounting-financial-shenanigans.md](anchor-accounting-financial-shenanigans.md)
+20 topics (8 reviewed, 12 unreviewed). Anchor: [anchor-accounting-financial-shenanigans.md](anchor-accounting-financial-shenanigans.md)
 
 - [Acquisition Accounting Tricks -- How Deal Structure, Purchase Price Allocation, and Earnouts Distort Reality](acquisition-accounting-tricks.md) -- [reviewed: 2026-09-09] -- Acquisition accounting can obscure operating performance because purchase price allocation, contingent payments, and acquired liabilities affect reported earnings long after a deal closes. The forensic task is to distinguish legitimate estimates from unsupported valuations, reserve releases, and classifications that flatter results.
 
@@ -12,7 +12,7 @@
 
 - [Cookie-Jar Reserves and Expense Capitalization -- Smooth Earnings Can Hide Volatility Rather Than Remove It](cookie-jar-reserves-and-expense-manipulation.md) -- [reviewed: 2026-09-29] -- Cookie-jar reserves and inappropriate capitalization move expense recognition between periods: an excessive accrual suppresses current income and can later be released, while an improperly capitalized operating cost avoids current expense by creating an asset. These devices can make reported earnings appear stable even when operating economics are volatile, so the forensic task is to reconstruct the timing, support, and reversals of estimates rather than accept management's labels.
 
-- [Fair Value Manipulation -- How Level 3 Discretion, Stale Marks, and Valuation Conflicts Distort Reported Illiquid Asset Values](fair-value-manipulation.md) -- [reviewed: never] -- Fair value manipulation occurs when financial statement preparers or fund managers exploit measurement discretion under ASC 820 and IFRS 13 -- particularly unobservable Level 3 inputs, model selection, selective comparables, and delayed mark updates -- to inflate reported asset values, smooth volatility, or defer losses.
+- [Fair Value Manipulation -- How Level 3 Discretion, Stale Marks, and Valuation Conflicts Distort Reported Illiquid Asset Values](fair-value-manipulation.md) -- [reviewed: 2026-12-11] -- Fair value manipulation occurs when financial statement preparers or fund managers exploit measurement discretion under ASC 820 and IFRS 13 -- particularly unobservable Level 3 inputs, model selection, selective comparables, and delayed mark updates -- to inflate reported asset values, smooth volatility, or defer losses.
 
 - [Forensic Accounting Methodology -- Detection Requires Converging Evidence, Not a Single Red Flag](forensic-accounting-methodology.md) -- [reviewed: 2026-10-01] -- Forensic accounting methodology is a structured process for moving from an anomalous financial pattern to a testable explanation and then to corroborating evidence. No ratio, checklist item, or statistical score proves manipulation by itself; reliable detection combines incentives, time-series and common-size analysis, cross-statement reconciliation, transaction economics, disclosures, counterparties, and independent evidence.
 
