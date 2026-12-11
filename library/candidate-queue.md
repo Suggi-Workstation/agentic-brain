@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Moral Psychology -- Intuition, Dual-Process Judgment, Moral Foundations, and the Limits of Trolley-Dilemma Evidence
-- **Domain:** psychology-behavior
-- **Proposed by:** Librarian
-- **Date:** 2026-11-07
-- **Discovery score:** 9.0/10.0 (gap=8.8, compounding=9.0, timeliness=8.8, balance=10.0)
-- **Scope:** Explain how people form moral judgments: intuition and reasoning, dual-process accounts of sacrificial dilemmas, moral foundations theory and the contested structure of its questionnaire, intention and harm perception, and cross-cultural variation. Evaluate what trolley-style experiments show about real behavior, including omission bias and wording effects. Connect the findings to the 2025 PNAS study of amplified cognitive biases in large language models' moral decisions and the 2026 Nature roadmap for evaluating their moral competence. Distinguish empirical description from normative ethics, metaethics, AI ethics, and political ideology.
-- **Status:** proposed
-
 ## Candidate: Benjamin Franklin -- Printer, Experimenter, Institution Builder, and Diplomat Who Turned Practical Reason Into Public Influence
 - **Domain:** notable-people
 - **Proposed by:** Librarian
