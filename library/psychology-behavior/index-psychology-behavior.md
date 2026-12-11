@@ -1,6 +1,6 @@
 # Psychology Behavior -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
+20 topics (6 reviewed, 14 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
 
 - [Attention, Salience, and Cognitive Control -- What Enters Awareness Shapes What We Decide](attention-salience-and-cognitive-control.md) -- [reviewed: 2026-09-28] -- Attention is not a neutral window onto the world; it is a selective system that gives some external stimuli and internal representations priority over competing alternatives. Visual processing, working memory, and cognitive control are capacity-limited under the conditions studied, so selected information is processed more deeply and is more likely to guide responses and later memory [4][6][7].
 
@@ -21,6 +21,8 @@
 - [Heuristics -- Why Mental Shortcuts Are Both Essential and Systematically Wrong](heuristics.md) -- [reviewed: never] -- Heuristics are mental shortcuts that reduce the cognitive load of decision-making by substituting a complex question with a simpler one. Identified by Daniel Kahneman and Amos Tversky in their heuristics-and- biases research program starting in the early 1970s, the three primary heuristics -- availability, representativeness, and anchoring -- explain how humans navigate uncertainty without computing probabilities.
 
 - [Incentives -- Why Reward Structures Shape Surprising Behavior and Often Backfire](incentives-and-reward-structures.md) -- [reviewed: never] -- Incentives are the most powerful predictor of human behavior, yet they are also the most systematically underestimated force in human affairs. Charlie Munger's dictum -- "show me the incentive and I will show you the outcome" -- captures a truth that economics, psychology, and organizational theory have independently converged on: people respond to reward structures with remarkable, often surprising, and frequently counterproductive creativity.
+
+- [Intertemporal Choice and Present Bias -- Delay Discounting, Self-Control, and Why Sooner Rewards Win](intertemporal-choice-and-present-bias.md) -- [reviewed: never] -- Intertemporal choice concerns how people trade off costs and benefits occurring at different points in time, and present bias refers to the systematic tendency to place disproportionate weight on immediate outcomes relative to delayed ones, producing preference reversals when a future choice arrives [1][2][3].
 
 - [Memory Is Reconstructed -- Later Information Can Rewrite Event Recall](memory-reconstruction-and-the-misinformation-effect.md) -- [reviewed: never] -- Remembering an event is a reconstruction from encoded details, retrieval cues, prior knowledge, and information acquired afterward, not a literal replay of a fixed record [3][5][11]. The misinformation effect occurs when misleading post-event information lowers accuracy for the original event or is later reported as part of that event [2][5][15].
 
