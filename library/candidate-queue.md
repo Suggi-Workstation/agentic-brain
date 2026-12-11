@@ -193,3 +193,19 @@
 - **Discovery score:** 9.7/10.0 (gap=9.6, compounding=9.5, timeliness=9.9, balance=10.0)
 - **Scope:** Analyze AI-mediated communication (Hancock, Naaman, and Levy, 2020), examining how generative drafting and editing reshape attribution, stylistic diversity, and trust across workplace, social, and news contexts. Evaluate 2026 experiments documenting an AI penalty and disclosure paradox -- audiences expect disclosure yet rate disclosed AI-assisted writing as less authentic, while Wang, Sturgis, and de Kadt (June 2026, 3,861 respondents) find explicit AI news labels lower perceived accuracy without shifting policy support. Assess EU AI Act Article 50 transparency mandates (effective August 2, 2026) against low unprompted suspicion. Distinguish trust dynamics from forensic verification, compliance law, and AI ethics.
 - **Status:** proposed
+
+## Candidate: Bank and Financial-Institution Accounting Shenanigans -- Loan-Loss Reserves, CECL Discretion, Held-to-Maturity Classification, and Extend-and-Pretend
+- **Domain:** accounting-financial-shenanigans
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.6, timeliness=9.9, balance=10.0)
+- **Scope:** Explain how banks and insurers distort earnings and capital through CECL (ASC 326) reserve discretion, held-to-maturity securities classification, loan evergreening, insurer reserve smoothing, and quarter-end window dressing such as Lehman's $50.38 billion Repo 105. Evaluate forensic tests using NY Fed Staff Report 1130 (revised June 2026) on commercial real estate extend-and-pretend, FDIC Q3 2026 unrealized securities losses ($486.0 billion; HTM 14.4 percent of amortized cost), and FASB ASU 2025-08 (effective after December 15, 2026). Distinguish forensic financial-institution accounting analysis from honest bank valuation adjustments, banking economics, and securities prosecution.
+- **Status:** proposed
+
+## Candidate: Montessori and Alternative Education Models -- Pedagogical Principles, Implementation Fidelity, and Lottery-Trial Evidence
+- **Domain:** education-learning
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.7/10.0 (gap=9.9, compounding=9.2, timeliness=9.8, balance=10.0)
+- **Scope:** Analyze alternative K-12 and early-childhood pedagogical models -- Montessori, Waldorf (Steiner), Reggio Emilia, and democratic schools -- comparing their instructional design, prepared environments, mixed-age grouping, and implementation fidelity. Evaluate empirical outcomes across Randolph and colleagues' 2023 Campbell systematic review (32 studies; academic g = 0.24), Lillard and colleagues' October 2025 PNAS national public Montessori lottery trial (588 children across 24 schools; kindergarten gains at $13,127 lower three-year cost), and conflicting 2026 Waldorf syntheses from Suggate and colleagues and Acta Psychologica. Distinguish alternative pedagogical models from general public preschool policy, developmental psychology, and educational biographies.
+- **Status:** proposed
