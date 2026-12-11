@@ -1,6 +1,6 @@
 # Finance -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
 
 - [Asset Management Economics -- Scale Expands Fee Revenue Faster Than Investment Capacity](asset-management-economics-incentives-scale-and-financial-intermediation.md) -- [reviewed: 2026-09-21] -- Asset managers are financial intermediaries that convert client mandates into portfolios while charging for selection, implementation, risk control, administration, and access. Their central economic tension is that revenue usually rises with assets under management, while investment capacity, client outcomes, and the ability to outperform do not necessarily scale at the same rate; incentives...
 
@@ -14,7 +14,7 @@
 
 - [Credit Analysis -- Why Assessing Default Risk Is the Discipline That Makes Lending Possible](credit-analysis-default-risk.md) -- [reviewed: 2026-10-01] -- Credit analysis evaluates whether an obligor can and will perform as promised, how much exposure will exist if default occurs, and how much value may be recovered. It combines cash-flow capacity, business and financial risk, instrument structure, collateral, covenants, market evidence, and quantitative models; no single ratio, rating, or model is a complete credit decision [1][2][3][11].
 
-- [Derivatives and Risk Transfer -- Contracts Reshape Exposure but Do Not Make Risk Disappear](derivatives-and-risk-transfer.md) -- [reviewed: never] -- A derivative is a contract whose value depends on an underlying price, rate, index, credit event, or other specified variable. It can separate that exposure from ownership of the underlying asset and assign it to parties with different objectives, information, and risk-bearing capacity. The central claim is that derivatives reshape the amount, timing, and location of risk; they do not erase the economic loss that occurs when the underlying state moves adversely ([1] [2]).
+- [Derivatives and Risk Transfer -- Contracts Reshape Exposure but Do Not Make Risk Disappear](derivatives-and-risk-transfer.md) -- [reviewed: 2026-12-11] -- A derivative is a contract whose value depends on an underlying price, rate, index, credit event, or other specified variable. It separates that exposure from ownership of the underlying asset and assigns it to parties with different objectives, information, and risk-bearing capacity. The central claim is that derivatives reshape the amount, timing, and location of risk; they do not erase the economic loss that occurs when the underlying state moves adversely [1][4].
 
 - [Dividend Policy and Share Buybacks -- Why Returning Capital to Shareholders Is a Strategic Choice, Not Arithmetic](dividend-policy-and-share-buybacks.md) -- [reviewed: never] -- Dividend policy and share buybacks are the two primary mechanisms by which companies return capital to shareholders, and the choice between them -- and the decision to return capital at all -- is among the most consequential and debated in corporate finance. In a frictionless world, the Modigliani-Miller dividend irrelevance theorem proves that payout policy does not affect firm value.
 
