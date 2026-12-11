@@ -193,3 +193,19 @@
 - **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.4, timeliness=9.8, balance=10.0)
 - **Scope:** Analyze spectator sports as mediated popular culture -- broadcast rituals staging national identity, gender norms, and political expression -- from Dayan and Katz (1992) to streaming fragmentation. Examine mega-events as rare synchronous gatherings through the Milano Cortina 2026 Winter Olympics (approximately 2.6 billion reach, IOC Final Report) and the 48-team 2026 FIFA World Cup final (38.9 million average US viewers on FOX; 15.8 million BBC peak). Weigh Cooky and colleagues' August 2026 study finding women's sports held 9.2 percent of televised sports-news airtime in 2024. Distinguish cultural analysis from fandom culture, league economics, and match recaps.
 - **Status:** proposed
+
+## Candidate: Fund-Level Leverage -- Subscription Credit Lines, NAV Facilities, and Synthetic IRR Engineering in Private Funds
+- **Domain:** investment-vehicles-fund-structures
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.6, timeliness=9.8, balance=10.0)
+- **Scope:** Explain how private funds borrow at the fund level via subscription credit lines backed by uncalled commitments, NAV facilities secured by underlying portfolios, and hybrid lines. Analyze how delayed capital calls and debt-funded distributions distort performance, citing Albertus and Denes (2026, JFQA), who find subscription lines lift annualized IRR by 1.9 percentage points and PME by 0.03. Assess cross-collateralization risk, LP-GP conflicts, ILPA's July 2024 NAV guidance, and KBRA's July 2026 report showing $23 billion in 2025 rated NAV issuance. Distinguish fund-level leverage from portfolio-company buyout debt, retail semi-liquid fund liquidity, and general corporate lending.
+- **Status:** proposed
+
+## Candidate: Science Communication and Public Trust -- Beyond the Deficit Model, Uncertainty Framing, Consensus Messaging, and Institutional Credibility
+- **Domain:** communication
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.6, timeliness=9.8, balance=10.0)
+- **Scope:** Examine how scientific knowledge is communicated to non-specialist publics, tracing the shift from the information-deficit model to dialogue, source credibility, consensus messaging, and uncertainty framing. Evaluate Cologna and colleagues' 2025 Nature Human Behaviour survey of 71,922 respondents across 68 countries showing majority trust in scientists alongside ideological divides, and Dries and colleagues' April 2026 Royal Society Open Science meta-analysis of 28 experiments finding no overall effect on source trust from disclosing uncertainty. Assess how prior beliefs, myside bias, and open-science transparency moderate persuasion. Distinguish science-communication dynamics from crisis emergency protocols, propaganda tactics, and philosophy of testimony.
+- **Status:** proposed
