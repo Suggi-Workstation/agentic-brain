@@ -1,6 +1,6 @@
 # Political Science Public Policy -- Topics
 
-19 topics (5 reviewed, 14 unreviewed). Anchor: [anchor-political-science-public-policy.md](anchor-political-science-public-policy.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-political-science-public-policy.md](anchor-political-science-public-policy.md)
 
 - [Bureaucracy and Public Administration -- The Executive Machinery That Turns Law Into Outcomes](bureaucracy-public-administration.md) -- [reviewed: 2026-09-20] -- Bureaucracy is the administrative apparatus through which modern states implement legislation, deliver public services, and enforce rules, while public administration is the discipline and practice that studies, designs, and reforms that apparatus. The field examines how recruitment, authority, discretion, procedure, and performance systems affect the conversion of legal mandates into outcomes.
 
@@ -12,7 +12,7 @@
 
 - [Electoral Systems and Voting Mechanics -- How the Rules of the Game Shape Political Outcomes](electoral-systems-voting-mechanics.md) -- [reviewed: 2026-09-30] -- Electoral systems are the rules that convert votes into offices and seats. Their formulas, district structures, thresholds, and ballot designs affect vote-seat proportionality, strategic coordination, party competition, and who obtains representation [2][3][4]. Those effects are systematic but conditional: social cleavages, party geography, information, and the rest of the constitutional system can strengthen, weaken, or redirect them [2][3][22].
 
-- [Federalism and Multi-Level Governance -- Why the Distribution of Power Matters](federalism-multi-level-governance.md) -- [reviewed: never] -- Federalism is the constitutional division of governmental authority between a national tier and constituent subnational units, each exercising direct power over citizens within its own sphere. Multi-level governance generalizes that idea: authority is dispersed across multiple territorial layers -- local, regional, national, and supranational -- and the resulting architecture determines how effectively a state translates collective demands into policy outcomes.
+- [Federalism and Multi-Level Governance -- Why the Distribution of Power Matters](federalism-multi-level-governance.md) -- [reviewed: 2026-12-11] -- Federalism is a political order that combines shared rule and self-rule: authority is divided between a common government and territorial member units, the division is entrenched in a constitution that neither level can change unilaterally, and both levels act directly on citizens [4]. Multi-level governance generalizes the idea to the dispersion of authority away from central states -- upward to...
 
 - [Interest Groups and Lobbying -- Organized Influence Systematically Biases Policy Toward Concentrated Interests](interest-groups-lobbying.md) -- [reviewed: never] -- Interest groups are organized associations that seek to influence public policy on behalf of shared constituencies. They are the primary mechanism through which societal interests are transmitted to government between elections, operating through direct lobbying, campaign finance, information provision, and public mobilization.
 
