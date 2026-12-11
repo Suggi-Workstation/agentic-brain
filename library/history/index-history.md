@@ -1,6 +1,6 @@
 # History -- Topics
 
-19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-history.md](anchor-history.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-history.md](anchor-history.md)
 
 - [The 1918 Influenza Pandemic Became a Global Catastrophe Through War Mobilization and Unequal State Capacity](1918-influenza-pandemic-war-public-health-and-demographic-change.md) -- [reviewed: 2026-09-22] -- The 1918-1920 influenza pandemic was not a biological event that merely coincided with the First World War: military mobilization, mass transport, and crowded institutions accelerated spread, while mortality varied with economic conditions and the local resources available for public health and care.
 
@@ -29,6 +29,8 @@
 - [The Meiji Restoration Built a Centralized Industrial State and Turned Japan Toward Empire](meiji-restoration-state-building-industrialization-and-imperial-turn.md) -- [reviewed: never] -- The Meiji Restoration was not a single transfer of power in 1868 but a sequence of civil conflict, centralization, social reform, constitutional construction, and industrial development that dismantled Tokugawa rule and created a new kind of Japanese state. Its leaders preserved the emperor as the source of political legitimacy while abolishing domains, taxing land, conscripting soldiers, organizing national education, importing technology, and eventually building a constitutional monarchy.
 
 - [Migration, Diaspora, and Border Regimes -- Human Mobility Remade States, Labor, and Identity, and States Answered by Monopolizing Movement](migration-diaspora-and-border-regimes.md) -- [reviewed: never] -- People have always moved, but between 1840 and 1940 cheap steam transport, industrial labor demand, and frontier settlement raised long-distance migration to at least 150 million voyages across three great circuits: the Atlantic, the Indian Ocean and Southeast Asia, and North Asia [1]. States answered this mobility by turning control over movement from a private and local prerogative into a...
+
+- [Modern China, 1839 to the Present -- Imperial Collapse, Revolution, and Party-State Planning Rebuilt State Capacity Without Resolving the Tension Between Control and Autonomy](modern-china-imperial-collapse-revolution-maoist-rule-and-reform-era-state.md) -- [reviewed: never] -- From the outbreak of the First Opium War in 1839 to the approval of China's 15th Five-Year Plan and National Development Planning Law in March 2026, modern Chinese history turned on the breakdown of the Qing agrarian empire, decades of fragmented and wartime state-rebuilding, the 1949 Communist revolution, and recurring realignments between centralized Party-state control and decentralized economic initiative [1][2][6][9][19][21].
 
 - [The Protestant Reformation Fractured Latin Christianity and Bound Confession to State Power](protestant-reformation-and-wars-of-religion.md) -- [reviewed: never] -- The Reformation was not a single protest that automatically liberated belief; it was a set of Lutheran, Reformed, Anglican, Radical, and Catholic reforms that divided western Christianity while creating new churches, disciplines, and political bargains [1][10][15]. Print accelerated those changes, but urban institutions, personal networks, princely choices, popular mobilization, and war determined which reforms survived [3][4][5][12].
 
