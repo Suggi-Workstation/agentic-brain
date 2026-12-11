@@ -1,6 +1,6 @@
 # Accounting Financial Shenanigans -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-accounting-financial-shenanigans.md](anchor-accounting-financial-shenanigans.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-accounting-financial-shenanigans.md](anchor-accounting-financial-shenanigans.md)
 
 - [Acquisition Accounting Tricks -- How Deal Structure, Purchase Price Allocation, and Earnouts Distort Reality](acquisition-accounting-tricks.md) -- [reviewed: 2026-09-09] -- Acquisition accounting can obscure operating performance because purchase price allocation, contingent payments, and acquired liabilities affect reported earnings long after a deal closes. The forensic task is to distinguish legitimate estimates from unsupported valuations, reserve releases, and classifications that flatter results.
 
@@ -37,4 +37,6 @@
 - [Stock-Based Compensation Shenanigans -- Non-Cash Adjustments Can Hide Dilution and Recurring Labor Cost](stock-based-compensation-shenanigans.md) -- [reviewed: never] -- Stock-based compensation transfers value to employees for services, so its non-cash settlement does not make the labor free. The forensic problem arises when adjusted earnings remove the expense, operating cash flow adds it back, capitalized awards defer recognition, and repurchases are described as shareholder returns without reconciling the dilution they offset.
 
 - [Supplier Finance Can Turn Ordinary Trade Payables Into Hidden Debt](supplier-finance-and-reverse-factoring.md) -- [reviewed: never] -- Supplier finance can give suppliers earlier access to cash without changing a buyer's original payment date, but it can also extend that date and make bank funding look like ordinary trade credit. The forensic question is therefore not whether a program is called reverse factoring, but whether its terms, presentation, cash-flow effects, and withdrawal risk make the buyer's obligation economically closer to financing than to a normal payable.
+
+- [Who Detects Accounting Fraud -- Non-Mandated Monitors Outperform Formal Gatekeepers Because Detection Follows Incentives](who-detects-accounting-fraud.md) -- [reviewed: never] -- Accounting fraud is rarely uncovered by the institutions formally charged with preventing it. Empirical evidence across large U.S. public companies shows that non-mandated actors -- employees, short sellers, financial journalists, equity analysts, and specialized industry regulators -- expose substantially more frauds than either the Securities and Exchange Commission (SEC) or external auditors [1].
 
