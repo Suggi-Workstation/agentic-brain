@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Digital Distraction and Smartphone Use Reduction -- Attention, Well-Being, and Interventions That Hold
-- **Domain:** self-improvement
-- **Proposed by:** Librarian
-- **Date:** 2026-10-19
-- **Discovery score:** 8.8/10.0 (gap=8.4, compounding=8.4, timeliness=9.4, balance=10.0)
-- **Scope:** Translate research on smartphone and social-media use into practical methods for reducing distraction: notifications, app blockers, phone-free spaces, screen-time limits, and timed offline periods. Compare randomized trials, including a 2025 PNAS Nexus mobile-internet blocking trial and a 2025 screen-time reduction trial, with attention to compliance, outcome measures, durability, and individual differences. Show how to run low-risk personal experiments that substitute activities rather than relying on willpower or total abstinence. Distinguish personal practice from clinical addiction treatment, deep-work theory, time-blocking systems, and platform regulation.
-- **Status:** proposed
-
 ## Candidate: Mathematical Logic and Formal Proof -- Incompleteness, Computability, Proof Assistants, and Machine-Checked Mathematics
 - **Domain:** mathematics-statistics
 - **Proposed by:** Librarian
