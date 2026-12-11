@@ -1,6 +1,6 @@
 # Self Improvement -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-self-improvement.md](anchor-self-improvement.md)
+20 topics (6 reviewed, 14 unreviewed). Anchor: [anchor-self-improvement.md](anchor-self-improvement.md)
 
 - [Commitment Devices Work Best When Accountability Preserves Autonomy and Failure Remains Reversible](commitment-devices-and-accountability-systems.md) -- [reviewed: 2026-09-30] -- A commitment system makes a chosen future action easier to execute by specifying cues, exposing progress, or attaching consequences before temptation and inattention arrive. Evidence supports implementation intentions, recorded progress, reminders, and some voluntary contracts, but it also shows that public pressure and financial penalties can suppress enrollment, mis-target users, or make failure needlessly costly [1][2][3][9][11][12].
 
@@ -23,6 +23,8 @@
 - [Habit Formation -- Why Willpower Is Not the Answer and Structure Is](habit-formation.md) -- [reviewed: never] -- Habit formation is the process by which repeated behaviors become automatic -- executed without conscious deliberation in response to environmental cues. Rooted in the basal ganglia's procedural memory systems, habits save cognitive energy but also make unwanted routines stubbornly persistent. The practical consequence is counterintuitive: lasting behavior change depends less on motivation and discipline than on deliberately engineering cues, routines, and rewards into self- reinforcing loops.
 
 - [Interleaved and Varied Practice Build Selection Skills That Repetition Hides](interleaved-and-varied-practice.md) -- [reviewed: never] -- Interleaved practice mixes tasks that require different responses, while varied practice changes the conditions or examples under which a skill is used. These methods often make practice look worse in the moment but can improve delayed retention, discrimination, and transfer when the variations match the decisions required outside practice [1][2][9].
+
+- [Journaling and Expressive Writing -- Structured Writing Yields Small, Conditional Benefits Rather Than Universal Relief](journaling-and-expressive-writing.md) -- [reviewed: never] -- Journaling and expressive writing encompass distinct, structured writing practices -- including emotional disclosure about distressing experiences, gratitude and benefit-finding journals, future-oriented positive writing, and guided self-reflection on coping -- rather than a single generic diary habit [1][3][13][17][21].
 
 - [Meditation and Mindfulness -- The Evidence for Cognitive Benefits Is Stronger Than You Think, but Weaker Than Its Advocates Claim](meditation-and-mindfulness.md) -- [reviewed: never] -- Meditation and mindfulness practices produce measurable improvements in attention, emotional regulation, stress resilience, and even brain structure -- but the effect sizes are moderate, not transformative, and the research literature has real limitations that popular coverage routinely ignores. A systematic look at the evidence shows that 8-12 weeks of consistent practice (roughly 10-30 minutes...
 
