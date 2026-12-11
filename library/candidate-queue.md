@@ -193,3 +193,19 @@
 - **Discovery score:** 9.3/10.0 (gap=9.0, compounding=9.2, timeliness=9.6, balance=10.0)
 - **Scope:** Explain how fair-value measurement under ASC 820 and IFRS 13 lets preparers value illiquid assets with unobservable Level 3 inputs, and how model choice, stale marks, and selective comparables can inflate assets, earnings, or net asset value. Cover SEC Rule 2a-5 (December 2020), fee-linked valuation conflicts, and Brown, Gredil, and Kaplan's 2019 evidence that some underperforming private-equity managers inflate reported returns during fundraising. Examine the SEC's September 2026 case alleging fund NAVs left unchanged for years and 2026 shareholder suits alleging inflated BDC marks. Distinguish forensic testing of marks from goodwill impairment, fund liquidity design, and credit underwriting.
 - **Status:** proposed
+
+## Candidate: Witchcraft Beliefs and Accusations -- Misfortune, Blame, Social Control, and Violence Against the Accused
+- **Domain:** anthropology
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.5/10.0 (gap=9.6, compounding=9.1, timeliness=9.4, balance=10.0)
+- **Scope:** Explain witchcraft beliefs as theories of misfortune that blame illness, death, and loss on hidden human malice, from Evans-Pritchard's 1937 Azande ethnography to quantitative comparison. Use Gershman's 2022 analysis of Pew surveys of more than 140,000 people in 95 countries and territories, where over 40 percent believed in the evil eye or curses, and examine who is accused, family and inheritance disputes, and links to weak institutions. Assess responses to accusation violence, including UN Human Rights Council resolution 47/8 (2021) and Ghana's Anti-Witchcraft Accusations Bill, reintroduced in July 2026. Distinguish this from theology, European witch-trial history, and medical anthropology.
+- **Status:** proposed
+
+## Candidate: The General Theory -- Keynes on Effective Demand, Liquidity Preference, Expectations, and Involuntary Unemployment
+- **Domain:** books
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.3/10.0 (gap=9.0, compounding=9.5, timeliness=9.2, balance=10.0)
+- **Scope:** Analyze John Maynard Keynes's The General Theory of Employment, Interest and Money (1936) as an argument that effective demand, not wage flexibility, determines output and employment, so an economy can rest with involuntary unemployment. Cover the consumption function and multiplier, the marginal efficiency of capital, liquidity preference, and chapter 12 on long-term expectation, animal spirits, and professional investment as a newspaper beauty competition. Assess its reception, from Hicks's IS-LM interpretation to monetarist and new classical critiques, and ninetieth-anniversary reassessments in 2026. Keep the entry on the book's argument, not fiscal-policy evidence or business-cycle theory.
+- **Status:** proposed

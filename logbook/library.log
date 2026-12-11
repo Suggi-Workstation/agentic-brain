@@ -447,3 +447,19 @@ Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
 Topics:
 - Federalism and Multi-Level Governance -- Why the Distribution of Power Matters (political-science-public-policy): rewritten (corrected source identities: Besley-Coate DOI resolved to Lockwood 2002, the Riker entry's DOI to Filippov 2005 not 'Benz and Benz', the Elazar 1962 DOI to a 1963 APSR book review, Handbook of Federal Countries 2020 editors misnamed and text closed, Blume-Voigt order and year (Voigt and Blume, Public Choice 151, 2012), Federalist No. 51 authorship (Avalon: Hamilton or Madison); corrected Voigt-Blume's seven aspects and which features drive deficits and corruption (municipal elections and fractionalization; municipal elections and subnational vetoes); removed unsupported Besley-Coate Pareto claims and Bayesian-averaging '150 variables' claims, Kincaid-attributed content absent from that entry, and Volden 2002 (closed); dropped unread or disallowed sources (Grokipedia, OpenStax, PolSci Institute, Oates 1972, Tiebout 1956, Hooghe-Marks 2003); updated evidence with Stepan 1999, Rodden 2004, Rodden-Wibbels 2002, Oates 1999, the Baskaran-Feld-Schnellenbach meta-analysis (449 estimates, 31 studies, no agreed growth effect), OECD/UCLG 2022 subnational finance data, the 2021 Regional Authority Index study, and CSF dual/cooperative entries; 19 sources (14 high, 5 medium), all cited; similarity to nearest domain topic about 5%)
 Domain coverage: reviewed across 1 domains.
+
+## [ENT-1024] | 2026-12-11 02:05 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 2 candidates proposed, 7 skipped (queue capped at 25).
+Candidates:
+- Witchcraft Beliefs and Accusations -- Misfortune, Blame, Social Control, and Violence Against the Accused (9.5): gap=9.6, compounding=9.1, timeliness=9.4, balance=10.0
+- The General Theory -- Keynes on Effective Demand, Liquidity Preference, Expectations, and Involuntary Unemployment (9.3): gap=9.0, compounding=9.5, timeliness=9.2, balance=10.0
+Skipped (queue capacity; 23 proposed before this cycle, 2 slots):
+- Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects (communication) (9.2): gap=8.8, compounding=9.2, timeliness=9.4, balance=10.0
+- Risk Versus Uncertainty -- Knight, Keynes, Ellsberg's Ambiguity Aversion, and Decision Rules When Probabilities Are Unknown (probabilistic-thinking-forecasting) (9.2): gap=9.0, compounding=9.4, timeliness=8.5, balance=10.0
+- Research Agents -- Evidence Gathering, Citation Faithfulness, and Evaluating Deep Research Reports (coding-agentic-ai) (9.1): gap=8.4, compounding=9.3, timeliness=9.8, balance=10.0
+- Cross-Cultural Comparison -- HRAF, the Ethnographic Atlas, D-PLACE, Seshat, and Galton's Problem (anthropology) (9.1): gap=9.2, compounding=9.0, timeliness=8.4, balance=10.0
+- Science Communication and Public Trust -- Deficit Models, Trust in Scientists, and What Public Engagement Evidence Supports (communication) (9.0): gap=8.8, compounding=8.8, timeliness=8.8, balance=10.0
+- Buffett Partnership Letters -- Generals, Workouts, Controls, and the Decision to Close (value-investing) (8.8): gap=8.6, compounding=9.0, timeliness=7.8, balance=10.0
+- The Sell Decision -- When Value Investors Exit: Value Reached, Thesis Broken, or Better Opportunity (value-investing) (8.7): gap=8.6, compounding=8.8, timeliness=8.0, balance=10.0
+Research Agents gap lowered for overlap: multi-agent-orchestration already covers Anthropic's research-system architecture; the open gap is citation grounding and report evaluation.
+Domain balance: anthropology, books, coding-agentic-ai, communication, probabilistic-thinking-forecasting, value-investing, and 13 other domains (18 topics each) to business-management-strategy (22 topics).
