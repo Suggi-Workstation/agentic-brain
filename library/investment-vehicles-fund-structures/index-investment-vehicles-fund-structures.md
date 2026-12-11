@@ -1,6 +1,6 @@
 # Investment Vehicles Fund Structures -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-investment-vehicles-fund-structures.md](anchor-investment-vehicles-fund-structures.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-investment-vehicles-fund-structures.md](anchor-investment-vehicles-fund-structures.md)
 
 - [Berkshire Hathaway as a Permanent-Capital Conglomerate -- Why a Public Holding Company Compounds Differently Than Any Fund](berkshire-hathaway-permanent-capital-conglomerate.md) -- [reviewed: 2026-09-24] -- Berkshire Hathaway is a publicly traded holding company that owns decentralized operating businesses and a concentrated equity portfolio; its chief executive controls major capital-allocation decisions, while shareholders normally exit by trading their shares rather than redeeming capital from Berkshire [1].
 
@@ -35,6 +35,8 @@
 - [Publicly Traded Partnerships -- Pass-Through Taxation Makes Structure, Not Yield, the Governing Risk](publicly-traded-partnerships-and-master-limited-partnerships.md) -- [reviewed: never] -- A publicly traded partnership can offer exchange liquidity while passing business income, deductions, and tax attributes to its partners, but that combination also transfers tax administration, sponsor conflicts, and capital-market dependence to the unitholder. The central claim is that an MLP should be analyzed first as a legal, tax, governance, and financing contract and only then as a quoted...
 
 - [REITs -- Why Mandatory Distribution and Pass-Through Taxation Create a Distinct Real Estate Vehicle With Structural Growth Constraints](reits-real-estate-investment-trusts.md) -- [reviewed: never] -- Real Estate Investment Trusts (REITs) are corporate entities that own, operate, or finance income-producing real estate and qualify for pass-through tax treatment under Subchapter M of the Internal Revenue Code. In exchange for distributing at least 90 percent of taxable income to shareholders as dividends, a REIT pays little or no corporate-level tax.
+
+- [Semi-Liquid Private-Market Funds -- Periodic NAV Repurchases Shift Liquidity Mismatch Into Proration Queues, Leverage, and Appraisal Lag Rather Than Eliminating It](semi-liquid-private-market-funds.md) -- [reviewed: never] -- Semi-liquid private-market funds -- primarily interval funds, tender-offer funds, non-traded perpetual-life business development companies (BDCs), and non-traded net asset value real estate investment trusts (NAV REITs) -- sell private credit, commercial real estate, and private equity to individual investors at periodically appraised net asset values while capping investor exits, commonly at 5 percent of shares or NAV per quarter [1][2][5][9].
 
 - [Sovereign Wealth Funds Preserve Public Wealth Only When Their Mandates Constrain Political Discretion](sovereign-wealth-funds.md) -- [reviewed: never] -- A sovereign wealth fund converts public surpluses, resource receipts, or reserve assets into an investment vehicle serving a stated public purpose. Its long horizon can support stabilization, intergenerational saving, pension reserves, or development, but permanence alone is not an advantage: durable public capital requires explicit funding and withdrawal rules, separated governing roles, professional investment authority, and public accountability [1][2].
 
