@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Modern China, 1839 to the Present -- Imperial Collapse, Revolution, Maoist Rule, and the Reform-Era State
-- **Domain:** history
-- **Proposed by:** Librarian
-- **Date:** 2026-10-22
-- **Discovery score:** 9.4/10.0 (gap=9.4, compounding=9.4, timeliness=9.1, balance=10.0)
-- **Scope:** Trace how China moved from the Qing empire through the Opium Wars, the Taiping Rebellion, the 1911 revolution, warlordism, the Nationalist state, the war with Japan, and the 1949 Communist victory. Compare Maoist campaigns, including the Great Leap Forward and Cultural Revolution, with Reform and Opening, then follow party-state planning to the 15th Five-Year Plan approved in March 2026. Emphasize contested historiography and source access. Distinguish chronology and causation from current US-China competition, biography, and development economics.
-- **Status:** proposed
-
 ## Candidate: The Anxious Generation -- Haidt's Great Rewiring Thesis, Its Evidence, and Its Critics
 - **Domain:** books
 - **Proposed by:** Librarian
