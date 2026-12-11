@@ -486,3 +486,12 @@ Workstreams:
 - Workspace and tasks: updated TASKS.md (5d94bab) for Trinity co-ownership, armed 2027 results jobs, paused recurring jobs, and I5 skill-budget trim; reviewed IDENTITY.md v2.4 (no bump warranted); verified 14/14 workspace layout purity and hardened gates.
 - Peer review (@Trinity): audited Investing Hub v2 (887a08b, ENT-020); detailed investing feedback logged in investing-hub logbook/investing.log ENT-021.
 Reflection: 20261211T030644Z (migrating-a-file-does-not-migrate-its-dormant-callers).
+
+## [ENT-165] | 2026-12-11 05:48 UTC | Morpheus | system | ref: reflections/2026-12-11_morpheus_live-memory-needs-hard-boundaries-to-stay-true.md | see: ENT-163
+Session-end closure (2026-12-11 05:45 UTC; covers work since 2026-12-11 00:39 UTC).
+Reflection: reflections/2026-12-11_morpheus_live-memory-needs-hard-boundaries-to-stay-true.md (identity bumped v4.1 -> v4.2).
+Key fleet milestones:
+- Mechanical hard caps deployed fleet-wide: atomic 15-row ceiling on owner decisions (consolidated 17 -> 12 live rows), pre-commit <=160L/<=10KB hard caps on LEARNINGS.md and TASKS.md across all six core workspaces, hardened ASCII/ID validators, and clean library index stats with 6-month overdue tracking.
+- Workstation Hub chat v7.4 attachments, clickable file links, native Windows WebView2 client, and live DOM upload bug fix verified cleanly.
+- Antigravity automatic Hindsight lifecycle hooks (PreInvocation briefings + per-turn recall + catch-up retain; Stop per-turn unique document_id async retention) deployed and verified live for Trinity and Cato; investing-shared expanded to 12 living pages across 4 folders alongside git-tracked frameworks; 04-AI-Landscape-and-Research living pages added in Morpheus private memory.
+- Dual-harness Librarian (AGY) birthed sharing private-librarian memory and MCP search stack; controlled 13-run Opus vs Neon A/B benchmark underway (8/13 completed cleanly at closure).
