@@ -1,6 +1,6 @@
 # History -- Topics
 
-20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-history.md](anchor-history.md)
+21 topics (7 reviewed, 14 unreviewed). Anchor: [anchor-history.md](anchor-history.md)
 
 - [The 1918 Influenza Pandemic Became a Global Catastrophe Through War Mobilization and Unequal State Capacity](1918-influenza-pandemic-war-public-health-and-demographic-change.md) -- [reviewed: 2026-09-22] -- The 1918-1920 influenza pandemic was not a biological event that merely coincided with the First World War: military mobilization, mass transport, and crowded institutions accelerated spread, while mortality varied with economic conditions and the local resources available for public health and care.
 
@@ -35,6 +35,8 @@
 - [The Protestant Reformation Fractured Latin Christianity and Bound Confession to State Power](protestant-reformation-and-wars-of-religion.md) -- [reviewed: never] -- The Reformation was not a single protest that automatically liberated belief; it was a set of Lutheran, Reformed, Anglican, Radical, and Catholic reforms that divided western Christianity while creating new churches, disciplines, and political bargains [1][10][15]. Print accelerated those changes, but urban institutions, personal networks, princely choices, popular mobilization, and war determined which reforms survived [3][4][5][12].
 
 - [The Renaissance and Enlightenment -- How the Revival of Classical Learning and the Cult of Reason Invented the Modern Mind](renaissance-and-enlightenment.md) -- [reviewed: never] -- The Renaissance and the Enlightenment were two linked intellectual movements, spanning roughly the fourteenth through the eighteenth centuries, that dismantled the medieval habit of deferring to inherited authority and replaced it with individual reason, empirical observation, and a belief in natural rights.
+
+- [Russia and the Soviet Union, 1861 to 1991 -- Coercive Modernization Built an Industrial Superpower Inside a Multiethnic Empire That Collapsed Along Its Own Institutional Fault Lines](russia-and-the-soviet-union-1861-1991-autocracy-revolution-and-collapse.md) -- [reviewed: never] -- Between the abolition of serfdom in 1861 and the dissolution of the Soviet Union in December 1991, successive imperial and communist states attempted to industrialize a vast, agrarian, multiethnic Eurasian polity without surrendering centralized political monopoly [1][2][3][5]. That trajectory produced rapid heavy industrialization, mass literacy, and superpower status, yet it did so through...
 
 - [The First World War Destroyed Europe's Imperial Order but Did Not Build a Stable Peace](the-first-world-war-collapse-of-empires-and-the-interwar-order.md) -- [reviewed: never] -- The First World War was a systemic rupture, not merely a four-year sequence of battles: industrial mobilization turned a Balkan crisis into a global conflict, destroyed four imperial regimes, and redistributed political and financial power. The settlement that followed created states and international institutions, but it left security, minority, debt, reparation, and legitimacy problems that destabilized the interwar order rather than resolving the causes of conflict.
 
