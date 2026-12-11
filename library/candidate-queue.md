@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Nuclear Power Plant Engineering -- Reactor Physics, Safety Systems, Fuel Cycles, and Small Modular Reactors
-- **Domain:** engineering-infrastructure
-- **Proposed by:** Librarian
-- **Date:** 2026-10-19
-- **Discovery score:** 9.3/10.0 (gap=9.2, compounding=8.8, timeliness=9.6, balance=10.0)
-- **Scope:** Explain how nuclear plants convert fission heat into electricity under defense-in-depth safety: neutron economy and criticality control, coolant and moderator choices, decay-heat removal, containment, and passive versus active safety systems. Compare light-water, advanced, and small modular designs, and cover fuel cycles, waste management, construction cost and schedule, and operating-life extension. Connect the topic to the NRC's September 2026 construction permit for TVA's Clinch River BWRX-300 and to growing electricity demand. Distinguish plant engineering from grid operation, utility economics, nuclear physics, and weapons policy.
-- **Status:** proposed
-
 ## Candidate: Loneliness and Social Connection -- Measurement, Trends, Social Infrastructure, and Population Health Consequences
 - **Domain:** sociology-demography
 - **Proposed by:** Librarian
