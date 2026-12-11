@@ -433,3 +433,10 @@ Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
 Topics:
 - Derivatives and Risk Transfer -- Contracts Reshape Exposure but Do Not Make Risk Disappear (finance): rewritten (corrected CRS IF10117 230% one-day LME nickel error with primary LME independent review and UK FCA enforcement records showing >270% over three days, 69% March 7, more than doubling March 8, nearly $16B ETD margin met, $19.75B calculated March 8 VM, and GBP 9.2M FCA fine; restored omitted table-level non-significant and sub-sample results in Allayannis-Weston 2001 and Bartram-Brown-Conrad 2011 plus Geyer-Klingeberg et al. 2021 meta-analysis showing publication-bias reduction from 6.4% to 1.4% and best-practice estimates of +1.8% FX / -0.8% IR / -0.6% commodity; added AIG $307B regulatory-capital qualification; removed 3-sentence FDIC link-hub [11] and misattributed Lo 2008 / Black-Scholes 1973 citations; replaced IDEAS/RePEc abstract URLs with full-text URLs and DOIs and named PFMI parts read; fixed all ([n]) inline citations to [n] and corrected financial-market-microstructure and credit-analysis See Also scope; updated market and regulatory evidence to BIS end-June 2026 OTC data, OCC Q2 2026, BCBS-IOSCO Dec 2025 UMR review, and FSB Nov 2026 final report; added Duffie-Zhu 2011 netting trade-off, Faruqui et al. 2018 CCP-bank nexus and Nasdaq Clearing 2018 / historical CCP failures, Stulz 2004 valuation/LTCM evidence, Archegos 2021, and UK LDI 2022; updated Background, Core Concepts, Evidence, Implications, Sources [23/23 high], and See Also; stamped reviewed 2026-12-11)
 Domain coverage: reviewed across 1 domains.
+
+## [ENT-1070] | 2026-12-11 19:17 UTC | Librarian | library | ref: library/portfolio-risk-management/strategic-asset-allocation-and-the-total-portfolio-approach.md | see: 20261211T190914Z
+Wrote topic Strategic Asset Allocation and the Total Portfolio Approach -- Policy Portfolios, Reference Portfolios, and Governing Total-Fund Risk to portfolio-risk-management. Weighted score: 9.5/10.0
+(core=9.5, scope=9.5, value=9.6, authority=9.4).
+Similarity overlap: 10%.
+Sources: 23 (18 high, 5 medium, 0 low).
+Cross-references: 9 topics.

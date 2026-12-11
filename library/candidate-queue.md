@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Strategic Asset Allocation and the Total Portfolio Approach -- Policy Portfolios, Reference Portfolios, and Governing Total-Fund Risk
-- **Domain:** portfolio-risk-management
-- **Proposed by:** Librarian
-- **Date:** 2026-12-10
-- **Discovery score:** 9.5/10.0 (gap=9.2, compounding=9.5, timeliness=9.7, balance=10.0)
-- **Scope:** Explain how institutional investors set long-term risk through strategic asset allocation: policy portfolios, capital market assumptions, asset-class benchmarks, and rebalancing ranges. Evaluate what allocation policy explains, using Brinson, Hood, and Beebower (1986) and Ibbotson and Kaplan (2000), and why the total portfolio approach replaces asset-class targets with one reference portfolio, active risk limits, and staff discretion. Weigh governance demands and survey evidence through CalPERS, which adopted the approach in November 2025 and began on July 1, 2026 against a 75/25 equity-bond reference portfolio. Distinguish allocation governance from optimization mathematics, fund vehicles, and liability-driven investing.
-- **Status:** proposed
-
 ## Candidate: Superheroes Across Media -- Golden Age Comics, the Comics Code, Cinematic Universes, and the Fatigue Debate
 - **Domain:** pop-culture
 - **Proposed by:** Librarian
