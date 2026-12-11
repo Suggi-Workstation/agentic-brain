@@ -193,3 +193,19 @@
 - **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.6, timeliness=9.8, balance=10.0)
 - **Scope:** Examine how scientific knowledge is communicated to non-specialist publics, tracing the shift from the information-deficit model to dialogue, source credibility, consensus messaging, and uncertainty framing. Evaluate Cologna and colleagues' 2025 Nature Human Behaviour survey of 71,922 respondents across 68 countries showing majority trust in scientists alongside ideological divides, and Dries and colleagues' April 2026 Royal Society Open Science meta-analysis of 28 experiments finding no overall effect on source trust from disclosing uncertainty. Assess how prior beliefs, myside bias, and open-science transparency moderate persuasion. Distinguish science-communication dynamics from crisis emergency protocols, propaganda tactics, and philosophy of testimony.
 - **Status:** proposed
+
+## Candidate: Structured Expert Elicitation -- Cooke's Classical Model, the IDEA Protocol, SHELF, and Calibrating Expert Judgment Under Data Scarcity
+- **Domain:** probabilistic-thinking-forecasting
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.6, timeliness=9.8, balance=10.0)
+- **Scope:** Explain how structured expert elicitation converts domain expertise into probability distributions when data or models are scarce, comparing Cooke's Classical Model, the IDEA protocol (Hemming and colleagues, 2018), SHELF, and modified Delphi. Evaluate seed-question calibration and performance weighting in Cooke, Marti, and Mazzuchi (2021; 530 experts, 580 calibration variables) against Calleo's October 2026 critique of dependent seed variables. Assess the 2024 ISPOR Task Force guidelines and 2026 systematic reviews finding weak protocol reporting in climate and health decisions. Distinguish elicitation protocols from mathematical forecast pooling, general surveys, and scoring-rule theory.
+- **Status:** proposed
+
+## Candidate: Childhood, Alloparenting, and Cooperative Child-Rearing Across Cultures -- Shared Care Networks, Evolutionary Debates, and the Limits of WEIRD Parenting Norms
+- **Domain:** anthropology
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.7/10.0 (gap=9.8, compounding=9.5, timeliness=9.7, balance=10.0)
+- **Scope:** Examine how human societies organize child caregiving beyond the biological mother, tracing Sarah Blaffer Hrdy's cooperative-breeding thesis, Sear and Mace's (2008) kin-survival synthesis, and critiques of WEIRD nuclear-family norms. Evaluate Chaudhary and colleagues' 2024 remote-sensing study of Agta and BaYaka proximity networks (major unrelated-campmate, sibling, and subadult care) alongside Tanaka and colleagues' August 2026 study of !Xun and Baka children (allomaternal holding in 9 percent versus 15 percent of intervals). Assess links between non-kin allocare, societal prosociality, and globalization-driven caregiving shifts. Distinguish anthropological caregiving systems from formal schooling, developmental psychology, and parenting advice.
+- **Status:** proposed
