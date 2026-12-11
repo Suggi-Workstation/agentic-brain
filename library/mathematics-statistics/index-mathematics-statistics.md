@@ -1,6 +1,6 @@
 # Mathematics Statistics -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-mathematics-statistics.md](anchor-mathematics-statistics.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-mathematics-statistics.md](anchor-mathematics-statistics.md)
 
 - [Bayesian Statistics -- Why Treating Probability as a Degree of Belief, Not a Long-Run Frequency, Changes Everything About How We Learn from Data](bayesian-statistics.md) -- [reviewed: 2026-09-21] -- Bayesian statistics represents uncertainty about unknown quantities with probability distributions and updates those distributions by combining a prior model with the likelihood of observed data. Its distinctive output is a posterior distribution conditional on the prior, likelihood, and data, not a guarantee that any one model is true.
 
@@ -17,6 +17,8 @@
 - [Information Theory -- How Claude Shannon Made Information a Measurable Quantity, Defined the Absolute Limits of Communication, and Built the Mathematical Foundation of the Digital Age](information-theory.md) -- [reviewed: never] -- Information theory is the mathematical framework, created by Claude Shannon in 1948, for quantifying information, measuring uncertainty, and determining the fundamental limits of data compression and reliable communication. Shannon's decisive move was to discard meaning entirely -- information became a property of probability distributions, and he proved that every communication channel has a fixed capacity below which error-free transmission is possible and above which it is impossible.
 
 - [Linear Algebra -- The Mathematics That Powers Modern Data Science and AI](linear-algebra.md) -- [reviewed: never] -- Linear algebra is the branch of mathematics concerned with vectors, vector spaces, linear transformations, and systems of linear equations. It provides the computational language in which virtually all modern data science, machine learning, and artificial intelligence are expressed: every neural network layer is a matrix multiplication, every dataset is a matrix, and dimensionality reduction from PCA to word embeddings runs on eigenvalues and singular value decomposition.
+
+- [Mathematical Logic and Formal Proof -- Formalization Makes Proof Mechanically Checkable, Yet Incompleteness, Undecidability, and Specification Fidelity Bound What Machines Certify](mathematical-logic-and-formal-proof.md) -- [reviewed: never] -- Mathematical logic converts proof from a persuasive social text into a mathematical object governed by explicit grammars, axioms, and mechanically checkable rules of inference [1][4]. That formalization enabled two discoveries that jointly define the subject: Goedel's incompleteness theorems and the Church-Turing undecidability results prove strict limits on what any formal system or mechanical...
 
 - [Monte Carlo Methods -- Random Sampling Turns Intractable Models into Quantified Estimates](monte-carlo-methods.md) -- [reviewed: never] -- Monte Carlo methods replace an analytically intractable calculation with repeated evaluations at sampled inputs, producing an estimate together with sampling uncertainty. Their power comes not from randomness alone but from constructing a valid estimator, reducing its variance, and diagnosing whether the realized computation explored the quantities that matter [3, 8].
 
