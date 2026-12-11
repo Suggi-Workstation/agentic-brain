@@ -1,6 +1,6 @@
 # Portfolio Risk Management -- Topics
 
-18 topics. Anchor: [anchor-portfolio-risk-management.md](anchor-portfolio-risk-management.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-portfolio-risk-management.md](anchor-portfolio-risk-management.md)
 
 - [Behavioral Aspects of Risk Tolerance -- Why Investor Psychology Determines Portfolio Success](behavioral-aspects-of-risk-tolerance.md) -- [reviewed: 2026-09-21] -- A portfolio is successful only if its investor can keep holding and managing it through the conditions for which it was designed. Financial capacity, stated willingness, perceived risk, recent experience, loss aversion, and overconfidence jointly shape that behavior, so an allocation that is mathematically efficient but behaviorally intolerable is not an effective allocation ([1] [9] [10]).
 

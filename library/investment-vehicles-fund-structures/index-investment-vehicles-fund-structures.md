@@ -1,6 +1,6 @@
 # Investment Vehicles Fund Structures -- Topics
 
-18 topics. Anchor: [anchor-investment-vehicles-fund-structures.md](anchor-investment-vehicles-fund-structures.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-investment-vehicles-fund-structures.md](anchor-investment-vehicles-fund-structures.md)
 
 - [Berkshire Hathaway as a Permanent-Capital Conglomerate -- Why a Public Holding Company Compounds Differently Than Any Fund](berkshire-hathaway-permanent-capital-conglomerate.md) -- [reviewed: 2026-09-24] -- Berkshire Hathaway is a publicly traded holding company that owns decentralized operating businesses and a concentrated equity portfolio; its chief executive controls major capital-allocation decisions, while shareholders normally exit by trading their shares rather than redeeming capital from Berkshire [1].
 

@@ -120,13 +120,16 @@ def extract_title_and_teaser(filepath):
     return title, teaser, reviewed
 
 
-def generate_domain_index(domain, domain_path, topics):
+def generate_domain_index(domain, domain_path, topics, reviewed_count=None):
     """Generate the per-domain index-<domain>.md file."""
     index_file = os.path.join(domain_path, f"index-{domain}.md")
+    if reviewed_count is None:
+        reviewed_count = sum(1 for _, _, _, rev in topics if rev)
+    unreviewed_count = len(topics) - reviewed_count
     lines = []
     lines.append(f"# {domain.replace('-', ' ').title()} -- Topics")
     lines.append("")
-    lines.append(f"{len(topics)} topics."
+    lines.append(f"{len(topics)} topics ({reviewed_count} reviewed, {unreviewed_count} unreviewed)."
                  f" Anchor: [anchor-{domain}.md](anchor-{domain}.md)")
     lines.append("")
 
@@ -209,27 +212,34 @@ def main():
     # Generate per-domain indexes
     for domain, count, desc, topics in domain_data:
         domain_path = os.path.join(LIBRARY_DIR, domain)
-        generate_domain_index(domain, domain_path, topics)
+        reviewed_count, _ = review_counts[domain]
+        generate_domain_index(domain, domain_path, topics, reviewed_count=reviewed_count)
 
     # Generate master index
+    total_reviewed = sum(rc for rc, _ in review_counts.values())
+    total_overdue = sum(oc for _, oc in review_counts.values())
+    total_unreviewed = total_topics - total_reviewed
+    pct_reviewed = round(100 * total_reviewed / total_topics) if total_topics else 0
+
     master_lines = []
     master_lines.append("# Library Master Index")
     master_lines.append("")
+    master_lines.append(
+        f"**{total_topics} topics** across **{len(domains)} domains** -- "
+        f"**{total_reviewed} reviewed** ({pct_reviewed}%), "
+        f"**{total_unreviewed} unreviewed**, "
+        f"**{total_overdue} overdue** (6+ months)."
+    )
     ts = now.strftime("%Y-%m-%d %H:%M UTC")
-    master_lines.append(f"<!-- Regenerated {ts} -->")
-    master_lines.append("<!-- Source of truth: filesystem."
-                        " This file is derived, never maintained by hand. -->")
-    master_lines.append("<!-- To verify: ls library/<domain>/*.md -->")
+    master_lines.append(f"Last updated: {ts} (auto-generated from the filesystem).")
     master_lines.append("")
-    master_lines.append(f"**{total_topics} topics across {len(domains)}"
-                        f" domains**")
+    master_lines.append(
+        "*A topic becomes **overdue** once 6 calendar months have passed since its last "
+        "`reviewed:` date (UTC). Domains with the highest **Unreviewed** count are prioritized first.*"
+    )
     master_lines.append("")
-    master_lines.append("Reviewed = topics reviewed at least once; overdue = the subset last reviewed")
-    master_lines.append("at least six calendar months ago, calculated in UTC when this index is generated.")
-    master_lines.append("Topics minus Reviewed gives the never-reviewed count.")
-    master_lines.append("")
-    master_lines.append("| Domain | Topics | Reviewed | Description |")
-    master_lines.append("|:--|--:|:--|:--|")
+    master_lines.append("| Domain | Topics | Reviewed | Unreviewed | Description |")
+    master_lines.append("|:--|--:|:--|--:|:--|")
 
     for domain, count, desc, topics in domain_data:
         short_desc = desc
@@ -237,7 +247,10 @@ def main():
             short_desc = "(no anchor description)"
         link = f"[{domain}]({domain}/index-{domain}.md)"
         reviewed_count, overdue_count = review_counts[domain]
-        master_lines.append(f"| {link} | {count} | {reviewed_count} ({overdue_count} overdue) | {short_desc} |")
+        unreviewed_count = count - reviewed_count
+        master_lines.append(
+            f"| {link} | {count} | {reviewed_count} ({overdue_count} overdue) | {unreviewed_count} | {short_desc} |"
+        )
 
     master_lines.append("")
 
@@ -248,7 +261,7 @@ def main():
         with open(master_file, "r", encoding="ascii") as f:
             previous = f.read()
     # Preserve the last material regeneration date on clock-only refreshes.
-    stamp_line = r"^<!-- Regenerated [^\n]* -->\n"
+    stamp_line = r"^Last updated: [^\n]*\n"
     if re.sub(stamp_line, "", previous, count=1, flags=re.M) != re.sub(
             stamp_line, "", content, count=1, flags=re.M):
         with open(master_file, "w", encoding="ascii") as f:

@@ -1,6 +1,6 @@
 # Notable People -- Topics
 
-18 topics. Anchor: [anchor-notable-people.md](anchor-notable-people.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-notable-people.md](anchor-notable-people.md)
 
 - [Abraham Lincoln -- How a Self-Educated Frontier Lawyer Became America's Greatest Crisis Leader](abraham-lincoln.md) -- [reviewed: 2026-09-24] -- Abraham Lincoln rose from a frontier childhood and limited formal schooling to lead the United States through civil war, preserve the Union, make emancipation a Union war aim, and support the constitutional abolition of slavery. His record is instructive not because it was flawless, but because it shows a leader revising policy under pressure, using argument and evidence, managing powerful...
 

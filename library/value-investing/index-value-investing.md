@@ -1,6 +1,6 @@
 # Value Investing -- Topics
 
-18 topics. Anchor: [anchor-value-investing.md](anchor-value-investing.md)
+18 topics (8 reviewed, 10 unreviewed). Anchor: [anchor-value-investing.md](anchor-value-investing.md)
 
 - [Berkshire Hathaway Annual Reports 1965-1975 -- How a Spite-Bought Textile Mill Became the Seed of a Compounding Empire](berkshire-annual-reports-1965-1975.md) -- [reviewed: 2026-09-19] -- Berkshire Hathaway's annual reports from 1965 through 1975 document the decade in which Warren Buffett transformed a failing New England textile manufacturer into the shell of a compounding holding company. Read in sequence, these eleven reports trace the arc from a Graham-style cigar-butt asset purchase, through the acquisition of National Indemnity and the discovery of insurance float, to the early portfolio investments in Blue Chip Stamps, See's Candies, and the Washington Post.
 

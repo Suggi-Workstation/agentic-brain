@@ -1,6 +1,6 @@
 # Engineering Infrastructure -- Topics
 
-18 topics. Anchor: [anchor-engineering-infrastructure.md](anchor-engineering-infrastructure.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-engineering-infrastructure.md](anchor-engineering-infrastructure.md)
 
 - [Buildings and Urban Infrastructure -- Engineered Systems That Shape the Vertical City](buildings-and-urban-infrastructure.md) -- [reviewed: 2026-09-23] -- A building is simultaneously a structure, an environmental-control system, a long-lived asset, and a node in urban infrastructure. Its performance depends on coordinated decisions about loads, materials, mechanical services, energy, information, maintenance, and connections to power, water, transport, waste, and communications networks.
 

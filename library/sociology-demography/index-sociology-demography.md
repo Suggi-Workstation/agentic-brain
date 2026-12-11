@@ -1,6 +1,6 @@
 # Sociology Demography -- Topics
 
-18 topics. Anchor: [anchor-sociology-demography.md](anchor-sociology-demography.md)
+18 topics (5 reviewed, 13 unreviewed). Anchor: [anchor-sociology-demography.md](anchor-sociology-demography.md)
 
 - [Census and Survey Measurement -- Official Population Data Are Produced, Not Simply Found](census-and-survey-measurement.md) -- [reviewed: 2026-09-28] -- Censuses and surveys do not passively copy a population into a table; institutions define a target population, build a frame, ask questions, pursue responses, adjust incomplete records, and protect confidentiality before publishing statistics.[1][2] Those operations can produce indispensable evidence while also creating coverage, sampling, nonresponse, measurement, processing, and disclosure-avoidance errors.
 

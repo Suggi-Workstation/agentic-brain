@@ -1,6 +1,6 @@
 # Communication -- Topics
 
-18 topics. Anchor: [anchor-communication.md](anchor-communication.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-communication.md](anchor-communication.md)
 
 - [Data Visualizations Communicate Evidence Only When Encoding, Context, and Access Remain Verifiable](data-visualization-and-statistical-graphics.md) -- [reviewed: 2026-09-30] -- Data visualization turns values and relationships into spatial, visual, and interactive forms so an audience can compare evidence, detect structure, and make a decision. A chart is not truthful merely because its plotted numbers are correct: its encodings, scales, transformations, labels, uncertainty, narrative emphasis, accessibility, and provenance must preserve the meaning and limits of the underlying evidence [2][3][5][6].
 

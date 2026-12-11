@@ -1,6 +1,6 @@
 # Political Science Public Policy -- Topics
 
-18 topics. Anchor: [anchor-political-science-public-policy.md](anchor-political-science-public-policy.md)
+18 topics (5 reviewed, 13 unreviewed). Anchor: [anchor-political-science-public-policy.md](anchor-political-science-public-policy.md)
 
 - [Bureaucracy and Public Administration -- The Executive Machinery That Turns Law Into Outcomes](bureaucracy-public-administration.md) -- [reviewed: 2026-09-20] -- Bureaucracy is the administrative apparatus through which modern states implement legislation, deliver public services, and enforce rules, while public administration is the discipline and practice that studies, designs, and reforms that apparatus. The field examines how recruitment, authority, discretion, procedure, and performance systems affect the conversion of legal mandates into outcomes.
 

@@ -1,6 +1,6 @@
 # Finance -- Topics
 
-18 topics. Anchor: [anchor-finance.md](anchor-finance.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
 
 - [Asset Management Economics -- Scale Expands Fee Revenue Faster Than Investment Capacity](asset-management-economics-incentives-scale-and-financial-intermediation.md) -- [reviewed: 2026-09-21] -- Asset managers are financial intermediaries that convert client mandates into portfolios while charging for selection, implementation, risk control, administration, and access. Their central economic tension is that revenue usually rises with assets under management, while investment capacity, client outcomes, and the ability to outperform do not necessarily scale at the same rate; incentives...
 

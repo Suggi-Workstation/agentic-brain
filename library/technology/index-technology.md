@@ -1,6 +1,6 @@
 # Technology -- Topics
 
-19 topics. Anchor: [anchor-technology.md](anchor-technology.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-technology.md](anchor-technology.md)
 
 - [AI Inference Systems -- Serving Trained Models Is Bounded by Memory Traffic, Scheduling, and Measurement Boundaries More Than by Peak Compute](ai-inference-systems.md) -- [reviewed: 2026-11-07] -- An AI inference system turns a trained model into a service that answers requests within latency, cost, and energy limits. For large language models (LLMs) the work splits into a parallel prefill phase and a token-by-token decode phase that rereads the model weights and a growing key-value (KV) cache at every step, so memory bandwidth, memory capacity, batching policy, and scheduling often decide performance more than peak arithmetic throughput [2][5][9].
 

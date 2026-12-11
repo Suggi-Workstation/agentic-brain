@@ -1,6 +1,6 @@
 # Mathematics Statistics -- Topics
 
-18 topics. Anchor: [anchor-mathematics-statistics.md](anchor-mathematics-statistics.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-mathematics-statistics.md](anchor-mathematics-statistics.md)
 
 - [Bayesian Statistics -- Why Treating Probability as a Degree of Belief, Not a Long-Run Frequency, Changes Everything About How We Learn from Data](bayesian-statistics.md) -- [reviewed: 2026-09-21] -- Bayesian statistics represents uncertainty about unknown quantities with probability distributions and updates those distributions by combining a prior model with the likelihood of observed data. Its distinctive output is a posterior distribution conditional on the prior, likelihood, and data, not a guarantee that any one model is true.
 

@@ -1,6 +1,6 @@
 # Ethics Philosophy -- Topics
 
-21 topics. Anchor: [anchor-ethics-philosophy.md](anchor-ethics-philosophy.md)
+21 topics (9 reviewed, 12 unreviewed). Anchor: [anchor-ethics-philosophy.md](anchor-ethics-philosophy.md)
 
 - [Aesthetics and Artistic Value Depend on Form, Interpretation, Experience, and Institutions](aesthetics-and-artistic-value.md) -- [reviewed: 2026-10-01] -- A work matters artistically through no single property: perceptible form, expressive or cognitive achievement, informed experience, historical context, and practices of recognition can each supply reasons for valuing it. Beauty remains important, but conceptual art, cross-cultural traditions, technological reproduction, and generative AI show why neither beauty, popularity, scarcity, price, nor an institution's approval can serve as a complete measure of artistic value [1][4][5][7][8].
 

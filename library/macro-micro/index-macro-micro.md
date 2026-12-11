@@ -1,6 +1,6 @@
 # Macro Micro -- Topics
 
-19 topics. Anchor: [anchor-macro-micro.md](anchor-macro-micro.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-macro-micro.md](anchor-macro-micro.md)
 
 - [Auction Design Makes Private Information Usable Only When Rules Align Incentives](auction-design-and-mechanism-design.md) -- [reviewed: 2026-09-30] -- Mechanism design works backward from a desired allocation to rules under which self-interested participants reveal enough information for that allocation to emerge. Auction design is its most visible application: the bidding language, sequence, information policy, winner rule, and payment rule jointly determine participation, strategy, efficiency, revenue, and vulnerability to collusion [1][5][6].
 

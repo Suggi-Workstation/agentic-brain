@@ -1,6 +1,6 @@
 # Valuation Screening -- Topics
 
-20 topics. Anchor: [anchor-valuation-screening.md](anchor-valuation-screening.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-valuation-screening.md](anchor-valuation-screening.md)
 
 - [Comparable Company Analysis Is a Controlled Comparison, Not a Peer Median](comparable-company-analysis-peer-selection-and-market-implied-value.md) -- [reviewed: 2026-10-01] -- Comparable company analysis converts the observed prices of selected public peers into a market-implied enterprise-value or equity-value range for a target.[1][2][3] Its reliability depends on controlling the valuation date, peer economics, claim perimeter, accounting definitions, forecast period, and statistical treatment.
 

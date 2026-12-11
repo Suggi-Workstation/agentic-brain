@@ -1,6 +1,6 @@
 # Anthropology -- Topics
 
-18 topics. Anchor: [anchor-anthropology.md](anchor-anthropology.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-anthropology.md](anchor-anthropology.md)
 
 - [Cultural Transmission Persists Through Diverse Learning Networks, Not Copying Alone](cultural-transmission-and-social-learning.md) -- [reviewed: 2026-09-28] -- Cultural continuity does not depend on a single channel or a passive transfer of complete traditions. Knowledge, norms, and skills persist because learners observe, participate, imitate, practice, receive feedback, and selectively attend to different models across the life course [2][7][17]. Distributed learning networks also create opportunities for retention, recombination, innovation, and cultural change [11][12].
 

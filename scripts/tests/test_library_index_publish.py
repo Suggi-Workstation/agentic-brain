@@ -281,8 +281,8 @@ if {always!r} or attempt == 1:
         subprocess.run([sys.executable, "-B", "scripts/index-library.py"],
                        cwd=self.seed, env=self.env, check=True, capture_output=True)
         master = self.seed / "library/index-library.md"
-        master.write_text(re.sub(r"^<!-- Regenerated [^\n]* -->$",
-                                 "<!-- Regenerated 2000-01-01 00:00 UTC -->",
+        master.write_text(re.sub(r"^Last updated: [^\n]*$",
+                                 "Last updated: 2000-01-01 00:00 UTC (auto-generated from the filesystem).",
                                  master.read_text(), flags=re.M), encoding="ascii")
         self.git(self.seed, "add", "library/index-library.md", "library/science/index-science.md")
         self.git(self.seed, "commit", "-m", "current indexes with old generation timestamp")

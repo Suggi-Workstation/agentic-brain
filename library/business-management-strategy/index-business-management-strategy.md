@@ -1,6 +1,6 @@
 # Business Management Strategy -- Topics
 
-22 topics. Anchor: [anchor-business-management-strategy.md](anchor-business-management-strategy.md)
+22 topics (10 reviewed, 12 unreviewed). Anchor: [anchor-business-management-strategy.md](anchor-business-management-strategy.md)
 
 - [Corporate Governance and Board Effectiveness -- Why the Architecture Between Owners and Operators Determines Firm Outcomes](corporate-governance-board-effectiveness.md) -- [reviewed: 2026-09-09] -- Corporate governance allocates decision rights and accountability among the people who finance, direct, and operate a company. Boards are central to this system: they oversee leadership, major decisions, and the information needed to identify risks, but their effectiveness depends on incentives, competence, and the surrounding institutions rather than a formal independence label alone.
 

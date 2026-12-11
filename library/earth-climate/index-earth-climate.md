@@ -1,6 +1,6 @@
 # Earth Climate -- Topics
 
-18 topics. Anchor: [anchor-earth-climate.md](anchor-earth-climate.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-earth-climate.md](anchor-earth-climate.md)
 
 - [Atmospheric Science and Weather Systems -- How Circulation Organizes Earth's Weather and Climate](atmospheric-science-weather-systems.md) -- [reviewed: 2026-09-21] -- Earth's atmosphere is a rotating, stratified fluid that redistributes energy and moisture while producing weather from local storms to planetary circulation. Its zonal-mean circulation includes thermally direct Hadley cells, an eddy-driven midlatitude circulation, polar cells, and jet streams, but the real atmosphere is less regular than the familiar three-cell diagram ([1] [2] [21]).
 

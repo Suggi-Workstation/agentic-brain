@@ -47,9 +47,11 @@ class LibraryIndexTests(unittest.TestCase):
         self.write("science/current.md", "---\nreviewed: 2026-09-14\n---\n# Current\n\nCurrent topic.\n")
         self.write("science/due.md", "---\nreviewed: 2026-03-14\n---\n# Due\n\nDue topic.\n")
         master = self.generate(datetime(2026, 9, 14, tzinfo=timezone.utc))
-        self.assertIn("| Domain | Topics | Reviewed | Description |", master)
-        self.assertIn("| [science](science/index-science.md) | 3 | 2 (1 overdue) | Unchanged description. |", master)
+        self.assertIn("| Domain | Topics | Reviewed | Unreviewed | Description |", master)
+        self.assertIn("| [science](science/index-science.md) | 3 | 2 (1 overdue) | 1 | Unchanged description. |", master)
+        self.assertNotIn("<!--", master)
         domain = (self.library / "science/index-science.md").read_text()
+        self.assertIn("3 topics (2 reviewed, 1 unreviewed).", domain)
         self.assertIn("-- [reviewed: never] -- Never reviewed.", domain)
         self.assertIn("-- [reviewed: 2026-09-14] -- Current topic.", domain)
         self.assertIn("-- [reviewed: 2026-03-14] -- Due topic.", domain)
@@ -74,7 +76,7 @@ class LibraryIndexTests(unittest.TestCase):
                    "\nreviewed: '2026-09-14'\n---\n# Long\n\nA topic.\n")
         self.write("science/body.md", "---\nname: body\n---\n# Body\n\nreviewed: 2026-09-14\n")
         master = self.generate(datetime(2026, 9, 14, tzinfo=timezone.utc))
-        self.assertIn("| 2 | 1 (0 overdue) |", master)
+        self.assertIn("| 2 | 1 (0 overdue) | 1 |", master)
         self.assertIn("[Long](long.md)", (self.library / "science/index-science.md").read_text())
 
     def test_calendar_boundaries_match_existing_review_eligibility(self):
@@ -103,7 +105,7 @@ class LibraryIndexTests(unittest.TestCase):
         third = self.generate(datetime(2026, 9, 14, tzinfo=timezone.utc))
         self.assertIn("1 (0 overdue)", first)
         self.assertIn("1 (1 overdue)", third)
-        self.assertIn("<!-- Regenerated 2026-09-14 00:00 UTC -->", third)
+        self.assertIn("Last updated: 2026-09-14 00:00 UTC", third)
         self.assertEqual((self.library / "science/index-science.md").read_bytes(), domain)
 
 

@@ -1,6 +1,6 @@
 # Self Improvement -- Topics
 
-18 topics. Anchor: [anchor-self-improvement.md](anchor-self-improvement.md)
+18 topics (5 reviewed, 13 unreviewed). Anchor: [anchor-self-improvement.md](anchor-self-improvement.md)
 
 - [Commitment Devices Work Best When Accountability Preserves Autonomy and Failure Remains Reversible](commitment-devices-and-accountability-systems.md) -- [reviewed: 2026-09-30] -- A commitment system makes a chosen future action easier to execute by specifying cues, exposing progress, or attaching consequences before temptation and inattention arrive. Evidence supports implementation intentions, recorded progress, reminders, and some voluntary contracts, but it also shows that public pressure and financial penalties can suppress enrollment, mis-target users, or make failure needlessly costly [1][2][3][9][11][12].
 

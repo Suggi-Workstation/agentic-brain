@@ -1,6 +1,6 @@
 # Case Studies -- Topics
 
-19 topics. Anchor: [anchor-case-studies.md](anchor-case-studies.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-case-studies.md](anchor-case-studies.md)
 
 - [The 2008 Financial Crisis -- How Housing Losses Became a Global Funding Emergency](2008-financial-crisis.md) -- [reviewed: 2026-09-09] -- The 2007-2009 financial crisis turned a downturn in U.S. housing into a global funding and credit emergency through weak underwriting, leveraged exposures, and fragile short-term financing. Lehman Brothers' bankruptcy and AIG's near-failure in September 2008 intensified an already developing crisis, with severe consequences for production, employment, and household wealth.
 
