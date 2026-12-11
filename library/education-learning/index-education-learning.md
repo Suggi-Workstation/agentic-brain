@@ -1,6 +1,6 @@
 # Education Learning -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-education-learning.md](anchor-education-learning.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-education-learning.md](anchor-education-learning.md)
 
 - [Assessment and Testing -- Score Meaning Depends on What a Test Samples and How Its Results Are Used](assessment-and-testing.md) -- [reviewed: 2026-09-23] -- Assessment shapes what learners practice, but a score is not a direct reading of knowledge. Its meaning depends on a coordinated model of learning, tasks that elicit relevant evidence, a defensible interpretation process, and evidence that the proposed use is valid, reliable, and fair ([1] [2]). The practical objective is therefore not to choose one universally superior format, but to build an...
 
@@ -11,6 +11,8 @@
 - [Curriculum Design and Sequencing -- Coherence Requires Alignment, Evidence, and Adaptation](curriculum-design-and-sequencing.md) -- [reviewed: 2026-09-29] -- Curriculum design specifies what learners should know or be able to do, what evidence will show that learning, and how instruction will build toward it. Sequence matters because prior knowledge, task complexity, assessment, and available time constrain what can productively come next, but research does not support one universal path for every learner or subject [6][8][10][16].
 
 - [Deliberate Practice -- Structured Feedback Improves Skill, but Hours Alone Do Not Explain Expertise](deliberate-practice.md) -- [reviewed: 2026-09-29] -- Deliberate practice is improvement-oriented training organized around a defined performance, a diagnosed weakness, repeated attempts, and informative feedback [1][2][8]. It is not generic repetition and does not create a universal 10,000-hour guarantee: accumulated practice is positively associated with performance, but estimates vary with the domain, sample, definition, and measurement method [3][4][5][6][7][9].
+
+- [Early Childhood Education and Care -- Long-Run Program Value Depends on Counterfactual Care, Quality, and Non-Test Pathways](early-childhood-education-and-care.md) -- [reviewed: never] -- Early childhood education and care (ECEC) programs reliably raise short-term academic readiness at kindergarten entry, yet standardized achievement gains typically attenuate within one to three years of elementary school, and evaluations of scaled-up modern programs span from durable attainment gains to negative middle-grade test scores [5][9][10][18].
 
 - [Economics of Education and Credentialing -- Education Creates Value Through Skills, Information, and Institutional Access](economics-of-education-and-credentialing.md) -- [reviewed: 2026-10-19] -- Education is an economic investment whose payoff cannot be reduced to a degree premium. It can develop productive knowledge, reveal information to employers who cannot directly observe productivity, and provide access to occupations governed by formal qualifications. [1][2][11] The economic value of a program therefore depends on completion, acquired capabilities, credential recognition, price,...
 
