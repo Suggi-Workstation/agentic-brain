@@ -1,6 +1,6 @@
 # Sociology Demography -- Topics
 
-18 topics (5 reviewed, 13 unreviewed). Anchor: [anchor-sociology-demography.md](anchor-sociology-demography.md)
+19 topics (5 reviewed, 14 unreviewed). Anchor: [anchor-sociology-demography.md](anchor-sociology-demography.md)
 
 - [Census and Survey Measurement -- Official Population Data Are Produced, Not Simply Found](census-and-survey-measurement.md) -- [reviewed: 2026-09-28] -- Censuses and surveys do not passively copy a population into a table; institutions define a target population, build a frame, ask questions, pursue responses, adjust incomplete records, and protect confidentiality before publishing statistics.[1][2] Those operations can produce indispensable evidence while also creating coverage, sampling, nonresponse, measurement, processing, and disclosure-avoidance errors.
 
@@ -13,6 +13,8 @@
 - [Education as a Social Institution -- Schooling Produces Opportunity and Reproduces Hierarchy](education-as-a-social-institution.md) -- [reviewed: 2026-09-28] -- Education is not only a process by which individuals acquire knowledge. It is a social institution that defines legitimate knowledge, assigns people to tracks and credentials, forms peer networks, and connects family origins to occupations and status; because those processes can build capability and reproduce inequality at the same time, neither "education equalizes" nor "education merely preserves privilege" is an adequate general account.
 
 - [Fertility Decline and Family Formation -- Births Fall Through Interacting Changes in Timing, Partnership, Intentions, and Institutions](fertility-decline-and-family-formation.md) -- [reviewed: never] -- Fertility decline is a population-level outcome produced by the interaction of childbearing timing, completed family size, partnership formation, reproductive intentions, health, work, housing, care, gender relations, and institutions. No single preference or cost explains the same observed rate everywhere: period measures can fall when births are delayed, while persistent constraints can also turn postponement into fewer lifetime births and reshape population age structure.
+
+- [Loneliness and Social Connection -- Population Structure, Living Arrangements, and Social Infrastructure Shape Distinct Forms of Disconnection](loneliness-and-social-connection.md) -- [reviewed: never] -- Loneliness is the painful subjective gap between a person's desired and actual social relationships, whereas social isolation is an objective scarcity of social contacts, roles, or participation; the two states correlate only weakly to moderately in population surveys and require separate measurement [1][4][5][13][16].
 
 - [Migration -- The Demographic Process That Reshapes Sending and Receiving Societies](migration-causes-patterns-and-consequences.md) -- [reviewed: never] -- Migration is the movement of people across a boundary -- a household, a city, a region, or a national border -- to establish a new place of residence. It is one of the three demographic processes, alongside fertility and mortality, that determine how populations change in size, structure, and distribution, and it is the only one of the three that operates across administrative and political borders.
 
