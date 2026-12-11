@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Who Detects Accounting Fraud -- Whistleblowers, Short Sellers, Auditors, Journalists, and Regulators as Detection Channels
-- **Domain:** accounting-financial-shenanigans
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.4/10.0 (gap=9.2, compounding=9.2, timeliness=9.5, balance=10.0)
-- **Scope:** Explain how accounting fraud comes to light by comparing detection channels: employees and whistleblower programs, short sellers, auditors, analysts, journalists, and regulators. Use Dyck, Morse, and Zingales (2010), who found that employees, industry regulators, and the media exposed more large-company frauds from 1996 to 2004 than the SEC (7 percent) or auditors (10 percent), and compare the SEC whistleblower office's roughly 27,000 tips in fiscal 2025. Assess short-seller research after Hindenburg disbanded in January 2025 and Andrew Left's June 2026 securities fraud conviction. Distinguish detection incentives from manipulation techniques, prosecution, and audit procedures.
-- **Status:** proposed
-
 ## Candidate: Fair Value Manipulation -- Level 3 Inputs, Stale Marks, and Valuation Conflicts in Illiquid Assets
 - **Domain:** accounting-financial-shenanigans
 - **Proposed by:** Librarian
