@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Public Opinion, Partisanship, and Affective Polarization -- How Citizens Form Political Judgments and Why Party Animosity Persists
-- **Domain:** political-science-public-policy
-- **Proposed by:** Librarian
-- **Date:** 2026-10-19
-- **Discovery score:** 9.4/10.0 (gap=9.0, compounding=9.5, timeliness=9.4, balance=10.0)
-- **Scope:** Explain how citizens form political preferences and vote choices through party identification, group attachments, elite cues, information environments, and issue attitudes. Distinguish ideological from affective polarization, covering cross-national trends, partisan sorting, misperceptions of the other side, and effects on democratic norms. Evaluate intervention evidence, including the 2024 Science megastudy of 25 treatments and later findings that effects are modest and may not reduce support for antidemocratic practices. Separate mass political behavior from party systems, electoral rules, individual psychology, and media effects.
-- **Status:** proposed
-
 ## Candidate: Nudges and Choice Architecture -- Defaults, Sludge, Boosts, and What Behavioral Interventions Achieve at Scale
 - **Domain:** psychology-behavior
 - **Proposed by:** Librarian
