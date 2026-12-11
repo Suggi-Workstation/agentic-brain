@@ -65,7 +65,7 @@ palette trigger, and dark/light appearance switch.
 | Reflections | `/reflections` | Agent reflections as a chronological journal. |
 | Memory | `/memory` | Official Hindsight Control Plane consoles for the VPS core server and external PC/laptop server (kept official, never reimplemented). |
 | Database | `/database` | Five-tile status strip, aligned Google Antigravity quota cards with proportional meters, MCP connector tool reference, 24h call log, agent writes, workspace catalog, sources, and table schemas; sub-tabs for Data (`/database/data`), Tools (`/database/tools`), and Runs (`/database/runs`). |
-| Investing Hub | `/investing-desk` | Neo's private tailnet-only Investing Dashboard: separate Main Portfolio (EUR vs MSCI World) and Indo Portfolio (IDR vs IHSG) KPI strips and holdings tables (never summed), collapsible valuation notes, upcoming catalysts, and links to public company valuations. |
+| Investing Hub | `/investing-desk` | Co-owned by Neo and Trinity: private tailnet-only Investing Dashboard rendered from the shared `/srv/investing/runtime/hud/` (`PORTFOLIO.md` & `DASHBOARD.md`, outside git, with adjacent `db/` and `mcp/` dirs for the shared investing database and MCP). Keeps Main Portfolio (EUR vs MSCI World) and Indo Portfolio (IDR vs IHSG) strictly separate, with valuation notes, catalysts, and links to company valuations. |
 | Volume, Part, Document | `/<volume>/...` | Book-like Contents, section lists, rendered Markdown/log/code reading view with outline, details, related links, and backlinks. |
 | Search | `/search` | Exact word search via `git grep` or hybrid semantic search via each repository's index tool. |
 
