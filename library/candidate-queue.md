@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Intertemporal Choice and Present Bias -- Delay Discounting, Self-Control, and Why Sooner Rewards Win
-- **Domain:** psychology-behavior
-- **Proposed by:** Librarian
-- **Date:** 2026-10-23
-- **Discovery score:** 9.3/10.0 (gap=9.3, compounding=9.4, timeliness=8.6, balance=10.0)
-- **Scope:** Explain how people trade immediate against delayed outcomes: exponential, hyperbolic, and quasi-hyperbolic discounting, preference reversals, and present bias. Evaluate measurement and evidence, including the 2021 Economic Journal meta-analysis of 220 present-bias estimates, corrections for selective reporting, differences between money and effortful tasks, and the 2018 marshmallow-test replication. Connect the findings to self-control, saving, procrastination, and commitment. Distinguish descriptive intertemporal choice from prospect theory, ego depletion, habit formation, and normative debates about discount rates.
-- **Status:** proposed
-
 ## Candidate: Direct Democracy and Deliberative Mini-Publics -- Referendums, Initiatives, Citizens' Assemblies, and Their Institutional Effects
 - **Domain:** political-science-public-policy
 - **Proposed by:** Librarian
