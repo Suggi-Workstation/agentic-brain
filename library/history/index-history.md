@@ -1,6 +1,6 @@
 # History -- Topics
 
-21 topics (8 reviewed, 13 unreviewed). Anchor: [anchor-history.md](anchor-history.md)
+21 topics (9 reviewed, 12 unreviewed). Anchor: [anchor-history.md](anchor-history.md)
 
 - [The 1918 Influenza Pandemic Became a Global Catastrophe Through War Mobilization and Unequal State Capacity](1918-influenza-pandemic-war-public-health-and-demographic-change.md) -- [reviewed: 2026-09-22] -- The 1918-1920 influenza pandemic was not a biological event that merely coincided with the First World War: military mobilization, mass transport, and crowded institutions accelerated spread, while mortality varied with economic conditions and the local resources available for public health and care.
 
@@ -18,7 +18,7 @@
 
 - [Historiography and Historical Method -- Warranted Accounts Come From Criticized Evidence, Explicit Inference, and Revisable Narrative](historiography-and-historical-method.md) -- [reviewed: 2026-12-11] -- Historians do not recover the past intact; they construct warranted accounts from traces that survived selective creation, preservation, description, and access [1][3][5]. Historical method makes that construction answerable to evidence through source criticism, contextualization, corroboration, chronology, comparison, and explicit causal reasoning, while historiography tests how earlier questions, conceptual frames, and narrative choices shaped what could be seen [1][2][17].
 
-- [The History of Capitalism -- How Banking, the Corporation, and Fiat Money Turned Regional Trade into a Global System of Compounding Wealth](history-of-capitalism.md) -- [reviewed: never] -- Capitalism is not a natural state of human affairs but a specific set of institutions -- private property, credit, the joint-stock corporation, and managed money -- assembled piecemeal over roughly six centuries, from Italian merchant banking in the 1300s to the fiat-money global markets of today. Its history is the story of how these institutional inventions lowered the cost of trust between...
+- [The History of Capitalism -- How Banking, the Corporation, and Managed Money Turned Regional Trade into a Global System of Compounding Wealth](history-of-capitalism.md) -- [reviewed: 2026-12-11] -- Capitalism is not a natural state of human affairs but a specific, historically variable set of institutions -- legally enforceable property rights, credit and banking, the joint-stock corporation, wage and commodity markets, and state-backed monetary orders -- assembled incrementally over more than eight centuries, from northern Italian deposit banking and double-entry accounting in the twelfth...
 
 - [History of Science and Technology -- How Knowledge and Tools Co-Evolved to Transform Civilization](history-of-science-and-technology.md) -- [reviewed: never] -- The history of science and technology is the story of how systematic inquiry into nature and the practical tools that inquiry produced transformed human civilization from a species of stone-tool users into a planetary force. Science and technology did not develop as separate streams -- they co-evolved, each driving the other, with instruments extending human perception, institutions preserving and accelerating knowledge, and paradigm shifts rewriting what was considered knowable.
 
