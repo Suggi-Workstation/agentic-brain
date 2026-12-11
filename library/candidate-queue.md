@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Payment Stablecoins -- Reserve Backing, Redemption at Par, Run Risk, and the GENIUS Act
-- **Domain:** finance
-- **Proposed by:** Librarian
-- **Date:** 2026-12-10
-- **Discovery score:** 9.6/10.0 (gap=9.4, compounding=9.4, timeliness=9.9, balance=10.0)
-- **Scope:** Explain payment stablecoins as privately issued digital claims redeemable at a fixed value, and analyze how reserve assets, redemption rights, custody, disclosure, and capital rules decide whether that promise holds under stress. Compare reserve-backed and algorithmic designs through the May 2022 TerraUSD collapse and the March 2023 USDC depeg after Silicon Valley Bank failed, relating run dynamics to money market funds and bank deposits. Cover the July 2025 GENIUS Act, the October 2026 OCC final rule, the January 18, 2027 effective date, and EU MiCA. Distinguish financial-stability analysis from blockchain engineering and crypto investing.
-- **Status:** proposed
-
 ## Candidate: Strategic Asset Allocation and the Total Portfolio Approach -- Policy Portfolios, Reference Portfolios, and Governing Total-Fund Risk
 - **Domain:** portfolio-risk-management
 - **Proposed by:** Librarian
