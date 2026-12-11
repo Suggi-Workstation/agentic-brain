@@ -1,6 +1,6 @@
 # Pop Culture -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-pop-culture.md](anchor-pop-culture.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-pop-culture.md](anchor-pop-culture.md)
 
 - [Adaptation Changes Stories Because Every Medium Reassigns Attention, Agency, and Cultural Memory](adaptation-across-media.md) -- [reviewed: 2026-09-30] -- Adaptation is not the transport of an unchanged story between neutral containers. When a novel, comic, film, television series, stage work, or game is remade in another medium, the new work redistributes what can be shown, told, enacted, repeated, chosen, and remembered; the result is an interpretation shaped by form, collaborators, institutions, audiences, and historical context [1][6][7].
 
@@ -14,7 +14,7 @@
 
 - [Film as Cultural Artifact -- How Cinema Reflects and Shapes Society](film-as-cultural-artifact.md) -- [reviewed: 2026-12-11] -- Cinema functions simultaneously as a cultural record of the society that produces it and as an active force that can shape collective memory, social norms, and public attitudes, yet neither function operates automatically or uniformly [6][7][13][14]. From early commercial motion-picture projections in 1895 to the global theatrical and streaming ecosystems of the 2020s, films have encoded cultural...
 
-- [The Hero's Journey -- How One Narrative Structure Came to Underpin Nearly All Modern Storytelling](heros-journey-monomyth.md) -- [reviewed: never] -- The Hero's Journey, or monomyth, is the most influential narrative template in modern popular culture. First articulated by mythologist Joseph Campbell in "The Hero with a Thousand Faces" (1949), it proposes that myths, legends, and stories from every human culture share a universal underlying structure: a hero departs from the ordinary world, undergoes trials and transformation in a supernatural realm, and returns bearing a gift for the community.
+- [The Hero's Journey -- How Campbell's Monomyth Became a Dominant Commercial Template Without Being Universal](heros-journey-monomyth.md) -- [reviewed: 2026-12-11] -- The Hero's Journey, or monomyth, is a three-phase comparative mythology framework formulated by Joseph Campbell in *The Hero with a Thousand Faces* (1949) and later operationalized into commercial screenwriting and media design by figures such as George Lucas and Christopher Vogler [1][4][16]. Campbell proposed that heroic myths across cultures share a single underlying cycle -- separation from...
 
 - [Horror Turns Cultural Anxiety Into Monsters, Rules, and Rehearsals Across Media](horror-as-cultural-anxiety-genre-fear-and-social-change-across-media.md) -- [reviewed: never] -- Horror converts fears about bodies, families, technologies, identities, institutions, and social disorder into monsters, threatened spaces, and encounters that audiences can experience at a distance. Its cultural value does not lie in a simple claim that every monster equals one social problem; it lies in the genre's repeated testing of what a society calls normal, what it excludes, and how those boundaries change across literature, film, television, and games ([1] [3] [5] [9]).
 
