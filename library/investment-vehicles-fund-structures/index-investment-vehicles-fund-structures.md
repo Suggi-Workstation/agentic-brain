@@ -1,6 +1,6 @@
 # Investment Vehicles Fund Structures -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-investment-vehicles-fund-structures.md](anchor-investment-vehicles-fund-structures.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-investment-vehicles-fund-structures.md](anchor-investment-vehicles-fund-structures.md)
 
 - [Berkshire Hathaway as a Permanent-Capital Conglomerate -- Why a Public Holding Company Compounds Differently Than Any Fund](berkshire-hathaway-permanent-capital-conglomerate.md) -- [reviewed: 2026-09-24] -- Berkshire Hathaway is a publicly traded holding company that owns decentralized operating businesses and a concentrated equity portfolio; its chief executive controls major capital-allocation decisions, while shareholders normally exit by trading their shares rather than redeeming capital from Berkshire [1].
 
@@ -14,7 +14,7 @@
 
 - [Fund-of-Funds Structures Add Diversification and Access Only When Their Second Cost Layer Earns Its Keep](fund-of-funds-structures-and-fee-layering.md) -- [reviewed: 2026-09-30] -- A private-market fund of funds pools investor capital and commits it to multiple external funds, replacing a set of direct limited-partner relationships with one delegated portfolio. The structure can broaden manager and vintage exposure, consolidate diligence and reporting, and improve access, but it also adds fees, governance dependencies, valuation layers, and another institution whose judgment must be evaluated [1][10][11].
 
-- [Fund Succession and Key-Person Risk -- Durable Vehicles Must Outlive the Judgment That Built Them](fund-succession-and-key-person-risk.md) -- [reviewed: never] -- This topic argues that an investment vehicle is durable only if it can preserve decision quality, aligned control, and service continuity when an important leader leaves. Key-person clauses can pause new commitments, while regulatory and manager-selection frameworks show that broader resilience also depends on authority, ownership, investment knowledge, client trust, and operating responsibility ([1] [2] [3] [9]).
+- [Fund Succession and Key-Person Risk -- Durable Vehicles Must Outlive the Judgment That Built Them](fund-succession-and-key-person-risk.md) -- [reviewed: 2026-12-11] -- This topic argues that an investment vehicle is durable only if it can preserve decision quality, aligned control, and service continuity when an important leader leaves. Contractual key-person clauses can pause new commitments, while U.S. statutory assignment and continuity regimes, institutional governance standards, and empirical studies across public and private funds show that broader...
 
 - [Hedge Fund Structures -- How Fee Arrangements, Lockups, and Leverage Shape Manager Incentives and Systemic Risk](hedge-fund-structures-fee-arrangements-lockups-leverage.md) -- [reviewed: never] -- Hedge funds are privately organized investment partnerships that use performance-based fees, restricted liquidity, and leveraged capital to pursue absolute returns uncorrelated with market direction. Invented by Alfred Winslow Jones in 1949, the hedge fund structure has grown into a global industry managing over $5 trillion across thousands of funds.
 
