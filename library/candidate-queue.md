@@ -201,3 +201,11 @@
 - **Discovery score:** 9.7/10.0 (gap=9.9, compounding=9.2, timeliness=9.8, balance=10.0)
 - **Scope:** Analyze alternative K-12 and early-childhood pedagogical models -- Montessori, Waldorf (Steiner), Reggio Emilia, and democratic schools -- comparing their instructional design, prepared environments, mixed-age grouping, and implementation fidelity. Evaluate empirical outcomes across Randolph and colleagues' 2023 Campbell systematic review (32 studies; academic g = 0.24), Lillard and colleagues' October 2025 PNAS national public Montessori lottery trial (588 children across 24 schools; kindergarten gains at $13,127 lower three-year cost), and conflicting 2026 Waldorf syntheses from Suggate and colleagues and Acta Psychologica. Distinguish alternative pedagogical models from general public preschool policy, developmental psychology, and educational biographies.
 - **Status:** proposed
+
+## Candidate: Sports as Mediated Popular Culture -- Broadcast Ritual, National Identity, Gender Representation, and the Platform Shift
+- **Domain:** pop-culture
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.4, timeliness=9.8, balance=10.0)
+- **Scope:** Analyze spectator sports as mediated popular culture -- broadcast rituals staging national identity, gender norms, and political expression -- from Dayan and Katz (1992) to streaming fragmentation. Examine mega-events as rare synchronous gatherings through the Milano Cortina 2026 Winter Olympics (approximately 2.6 billion reach, IOC Final Report) and the 48-team 2026 FIFA World Cup final (38.9 million average US viewers on FOX; 15.8 million BBC peak). Weigh Cooky and colleagues' August 2026 study finding women's sports held 9.2 percent of televised sports-news airtime in 2024. Distinguish cultural analysis from fandom culture, league economics, and match recaps.
+- **Status:** proposed
