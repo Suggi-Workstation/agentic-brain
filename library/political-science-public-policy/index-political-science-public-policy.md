@@ -1,6 +1,6 @@
 # Political Science Public Policy -- Topics
 
-19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-political-science-public-policy.md](anchor-political-science-public-policy.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-political-science-public-policy.md](anchor-political-science-public-policy.md)
 
 - [Bureaucracy and Public Administration -- The Executive Machinery That Turns Law Into Outcomes](bureaucracy-public-administration.md) -- [reviewed: 2026-09-20] -- Bureaucracy is the administrative apparatus through which modern states implement legislation, deliver public services, and enforce rules, while public administration is the discipline and practice that studies, designs, and reforms that apparatus. The field examines how recruitment, authority, discretion, procedure, and performance systems affect the conversion of legal mandates into outcomes.
 
@@ -9,6 +9,8 @@
 - [Comparative Political Regimes -- How Institutional Design Separates Democracies From Autocracies and Why the Boundary Is Blurring](comparative-political-regimes.md) -- [reviewed: 2026-09-21] -- Political regimes are the formal and informal rules that determine access to power, the exercise of authority, and rulers' accountability. Comparative research distinguishes democratic and autocratic regimes by examining elections, political freedoms, executive constraints, and the de facto operation of institutions rather than constitutional labels alone ([6] [12]).
 
 - [Corruption, Accountability, and Institutional Quality -- Why Governance Failures Persist and How Systems Resist Reform](corruption-accountability-institutional-quality.md) -- [reviewed: 2026-09-29] -- Transparency International defines corruption as the abuse of entrusted power for private gain, a definition that covers public, private, and civil-society settings rather than public office alone [1]. This topic examines public-sector corruption as a problem of delegated authority, collective action, institutional purpose, and accountable government [2][4][6][8].
+
+- [Direct Democracy and Deliberative Mini-Publics -- Referendums, Initiatives, and Citizens' Assemblies Reshape Policy and Legitimacy Only When Institutional Rules Constrain Elites and Align Incentives](direct-democracy-and-deliberative-mini-publics.md) -- [reviewed: never] -- Direct democracy instruments -- referendums, citizen initiatives, agenda initiatives, and recalls -- and deliberative mini-publics -- citizens' assemblies, citizens' juries, deliberative polls, and initiative reviews -- insert non-electoral citizen participation into representative government through sharply different architectures of agenda control, participant selection, and legal authority [1][2][3][5].
 
 - [Electoral Systems and Voting Mechanics -- How the Rules of the Game Shape Political Outcomes](electoral-systems-voting-mechanics.md) -- [reviewed: 2026-09-30] -- Electoral systems are the rules that convert votes into offices and seats. Their formulas, district structures, thresholds, and ballot designs affect vote-seat proportionality, strategic coordination, party competition, and who obtains representation [2][3][4]. Those effects are systematic but conditional: social cleavages, party geography, information, and the rest of the constitutional system can strengthen, weaken, or redirect them [2][3][22].
 
