@@ -1,6 +1,6 @@
 # Psychology Behavior -- Topics
 
-21 topics (7 reviewed, 14 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
+21 topics (8 reviewed, 13 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
 
 - [Attention, Salience, and Cognitive Control -- What Enters Awareness Shapes What We Decide](attention-salience-and-cognitive-control.md) -- [reviewed: 2026-09-28] -- Attention is not a neutral window onto the world; it is a selective system that gives some external stimuli and internal representations priority over competing alternatives. Visual processing, working memory, and cognitive control are capacity-limited under the conditions studied, so selected information is processed more deeply and is more likely to guide responses and later memory [4][6][7].
 
@@ -16,7 +16,7 @@
 
 - [Framing Effects -- Equivalent Descriptions Shift Risky Choices, but Real-World Persuasion Is Conditional](framing-effects.md) -- [reviewed: 2026-12-11] -- Framing effects are systematic shifts in judgment or choice produced by altering how logically equivalent options, attributes, or behavioral consequences are described, first formalized by Amos Tversky and Daniel Kahneman (1981) as a challenge to expected utility theory's principle of description invariance [1][17].
 
-- [Habit Formation and Automaticity -- Stable Cues Turn Repeated Actions into Defaults, Not Immutable Commands](habit-formation-and-automaticity.md) -- [reviewed: never] -- A habit is a learned process in which a contextual cue automatically activates an impulse toward a response, so repeated behavior can become less dependent on moment-to-moment deliberation [1][13]. Repetition matters because it builds a cue-response association, but repetition is not a universal clock: context stability, reward, behavioral complexity, measurement choice, competing goals, and individual variation all affect what forms and what is later expressed [3][8][15][16].
+- [Habit Formation and Automaticity -- Stable Cues Turn Repeated Actions into Defaults, Not Immutable Commands](habit-formation-and-automaticity.md) -- [reviewed: 2026-12-11] -- A habit is a learned process in which a contextual cue automatically activates an impulse toward a response, so repeated behavior can become less dependent on moment-to-moment deliberation [1][11]. Repetition matters because it builds a cue-response association, but repetition is not a universal clock: context stability, reward, behavioral complexity, measurement choice, competing goals, and individual variation all affect what forms and what is later expressed [3][7][13][14][20][22][23].
 
 - [Heuristics -- Why Mental Shortcuts Are Both Essential and Systematically Wrong](heuristics.md) -- [reviewed: never] -- Heuristics are mental shortcuts that reduce the cognitive load of decision-making by substituting a complex question with a simpler one. Identified by Daniel Kahneman and Amos Tversky in their heuristics-and- biases research program starting in the early 1970s, the three primary heuristics -- availability, representativeness, and anchoring -- explain how humans navigate uncertainty without computing probabilities.
 
