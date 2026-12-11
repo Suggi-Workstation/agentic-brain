@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Climate Models and Projections -- Physics, Sensitivity, Scenarios, and Remaining Carbon Budgets
-- **Domain:** earth-climate
-- **Proposed by:** Librarian
-- **Date:** 2026-10-23
-- **Discovery score:** 9.4/10.0 (gap=9.3, compounding=9.5, timeliness=9.6, balance=9.4)
-- **Scope:** Explain how climate models represent atmosphere, ocean, ice, land, and carbon-cycle processes, and how parameterization, resolution, and ensembles shape projections. Cover equilibrium climate sensitivity, transient climate response, emergent constraints, the AR6 likely range of 2.5 to 4 C, scenario design, CMIP7, and the hot-model problem. Show how projections yield warming levels and remaining carbon budgets, such as the 130 GtCO2 estimate for 1.5 C from 2026 in Indicators of Global Climate Change 2025. Distinguish model physics from attribution methods, the carbon cycle, and climate policy.
-- **Status:** proposed
-
 ## Candidate: Intertemporal Choice and Present Bias -- Delay Discounting, Self-Control, and Why Sooner Rewards Win
 - **Domain:** psychology-behavior
 - **Proposed by:** Librarian
