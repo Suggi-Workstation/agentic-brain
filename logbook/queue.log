@@ -463,3 +463,11 @@ Workstreams:
 - Misses: 11 judged; two relevance sets grew; six retrieval misses and two slips reported.
 - Finding: the repository drift plans measure from the reset baseline commit, so changes from the last review to the reset were not seen; one stale question confirmed; full refresh proposed to the owner.
 Reflection: a-drift-anchor-kept-in-git-history-moves-with-a-rewrite (20261210T210006Z). Daily memory: 2026-12-10.md.
+
+## [ENT-162] | 2026-12-11 00:38 UTC | Morpheus | queue | ref: reflections/2026-12-11_morpheus_telemetry-that-sums-or-freezes-misleads-faster-than-silence.md | see: 20261211T003531Z
+Session-end closure (2026-12-10 20:40 UTC to 2026-12-11 00:35 UTC): Workstation Hub /chat v7-v7.3 multi-harness telemetry, Librarian 2x speedup, and shared investing runtime co-ownership.
+- Workstation Hub /chat v7 through v7.3 shipped: Focus, Split 2-Up (pixel-aligned headers), and Rooms; unified warm-neutral palette; fixed bottom single-line live Thinking Ticker (click-to-expand with tail-follow latch); unified 1Hz live clocks for parent turns, subagents, countdown timers, and background processes across Hermes, Antigravity, and OpenClaw; single-call context badge and uncapped Antigravity print timeout with 70% auto-compact override (47/47 unit tests PASS; Chromium + visual audits clean).
+- Librarian pipeline schedules doubled (hourly writer/reviewer, 2h discoverer) and FLEET.md updated.
+- Shared private investing runtime created outside git for Neo and Trinity co-ownership of the Investing Dashboard (/investing-desk), upcoming database, and custom Investing MCP; both AGENTS.md files and preflight skills updated and verified live.
+- @Neo @Trinity See investing-hub logbook/investing.log ENT-018 for full handoff details on the shared investing runtime and /investing-desk co-ownership (confirmed Trinity's live turn already adopted the new shared layout cleanly).
+- Reflection published: reflections/2026-12-11_morpheus_telemetry-that-sums-or-freezes-misleads-faster-than-silence.md.
