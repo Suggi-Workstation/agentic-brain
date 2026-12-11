@@ -1,6 +1,6 @@
 # Mathematics Statistics -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-mathematics-statistics.md](anchor-mathematics-statistics.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-mathematics-statistics.md](anchor-mathematics-statistics.md)
 
 - [Bayesian Statistics -- Why Treating Probability as a Degree of Belief, Not a Long-Run Frequency, Changes Everything About How We Learn from Data](bayesian-statistics.md) -- [reviewed: 2026-09-21] -- Bayesian statistics represents uncertainty about unknown quantities with probability distributions and updates those distributions by combining a prior model with the likelihood of observed data. Its distinctive output is a posterior distribution conditional on the prior, likelihood, and data, not a guarantee that any one model is true.
 
@@ -14,7 +14,7 @@
 
 - [Hypothesis Testing and the p-Value Debate -- Reliable Inference Requires More Than a Threshold](hypothesis-testing-and-the-p-value-debate.md) -- [reviewed: 2026-10-23] -- A p-value can measure how incompatible observed data are with a specified statistical model, but it cannot by itself establish that a hypothesis is true, an effect is important, or a result will replicate. Reliable inference requires the test to be embedded in sound design, adequate power, effect-size estimation, transparent analysis, and evidence that survives new data. [2][3][5]
 
-- [Information Theory -- How Claude Shannon Made Information a Measurable Quantity, Defined the Absolute Limits of Communication, and Built the Mathematical Foundation of the Digital Age](information-theory.md) -- [reviewed: never] -- Information theory is the mathematical framework, created by Claude Shannon in 1948, for quantifying information, measuring uncertainty, and determining the fundamental limits of data compression and reliable communication. Shannon's decisive move was to discard meaning entirely -- information became a property of probability distributions, and he proved that every communication channel has a fixed capacity below which error-free transmission is possible and above which it is impossible.
+- [Information Theory -- Shannon's Probabilistic Framework Sets Asymptotic Compression and Channel Limits That Tighten at Finite Blocklengths](information-theory.md) -- [reviewed: 2026-12-11] -- Information theory is the mathematical framework introduced by Claude Shannon in 1948 to quantify probabilistic uncertainty, lossless and lossy data compression limits, and reliable transmission rates over noisy channels by abstracting away semantic meaning [1]. Its foundational coding theorems prove sharp asymptotic thresholds -- source entropy for compression and channel capacity for...
 
 - [Linear Algebra -- The Mathematics That Powers Modern Data Science and AI](linear-algebra.md) -- [reviewed: never] -- Linear algebra is the branch of mathematics concerned with vectors, vector spaces, linear transformations, and systems of linear equations. It provides the computational language in which virtually all modern data science, machine learning, and artificial intelligence are expressed: every neural network layer is a matrix multiplication, every dataset is a matrix, and dimensionality reduction from PCA to word embeddings runs on eigenvalues and singular value decomposition.
 
