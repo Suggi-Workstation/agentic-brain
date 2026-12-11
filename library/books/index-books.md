@@ -1,6 +1,6 @@
 # Books -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-books.md](anchor-books.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-books.md](anchor-books.md)
 
 - [A Random Walk Down Wall Street -- Why Most Investors Cannot Beat the Market and What to Do About It](a-random-walk-down-wall-street.md) -- [reviewed: 2026-09-09] -- A Random Walk Down Wall Street, first published by Burton G. Malkiel in 1973 and updated through thirteen editions, argues that stock prices follow a random walk -- future price changes cannot be predicted from past price movements -- making it nearly impossible for most investors to consistently outperform broad market indexes.
 
@@ -19,6 +19,8 @@
 - [Poor Charlie's Almanack -- Editorial Design Turns Speeches Into a Practical Decision System](poor-charlies-almanack.md) -- [reviewed: never] -- Poor Charlie's Almanack is most useful not as a biography or an investment formula, but as Peter D. Kaufman's designed collection of Charlie Munger's speeches, commentary, examples, and retrospective notes. Its repeated mental models, cases, sidebars, and cross-disciplinary references turn dispersed practitioner wisdom into a memorable decision system, while the same editorial method leaves...
 
 - [Sapiens -- How Shared Fictions, Not Biology, Made Humans the Masters of the Planet](sapiens-a-brief-history-of-humankind.md) -- [reviewed: never] -- Yuval Noah Harari's "Sapiens: A Brief History of Humankind" (2014) argues that Homo sapiens conquered the world not through physical superiority or individual intelligence, but through a unique cognitive capacity: the ability to create and collectively believe in shared fictions. Money, nations, corporations, religions, and human rights are all "intersubjective realities" -- things that exist only because millions of people agree they exist.
+
+- [The Anxious Generation -- Haidt's Great Rewiring Thesis Galvanized Policy While Outrunning Causal Consensus](the-anxious-generation-haidt-great-rewiring-evidence-critics.md) -- [reviewed: never] -- Jonathan Haidt's *The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness* (2024) argues that two converging shifts -- overprotection of children in the physical world since the 1980s and underprotection online during the rapid spread of smartphones and social media between 2010 and 2015 -- drove an international surge in adolescent anxiety, depression, and self-harm [1][7].
 
 - [The Beginning of Infinity -- Deutsch Makes Error Correction, Not Prediction, the Engine of Open-Ended Progress](the-beginning-of-infinity-deutsch-explanations-progress-fallibilism.md) -- [reviewed: never] -- David Deutsch's *The Beginning of Infinity* argues that people make progress by creating explanations, exposing them to criticism, and replacing errors rather than by deriving knowledge from authority or repeated observations. Its bold synthesis connects Popperian fallibilism to computation, physics, biological and cultural evolution, political institutions, aesthetics, and a conditional case for progress without a final limit [1][2][3].
 
