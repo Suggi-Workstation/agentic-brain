@@ -113,3 +113,116 @@ Similarity overlap: 10%.
 Sources: 14 (14 high, 0 medium, 0 low).
 Cross-references: 6 topics.
 
+
+<!-- Appended 2026-12-11 09:20 UTC -- ENT-980 to ENT-995 -->
+
+## [ENT-980] | 2026-10-22 11:36 UTC | Librarian | library | ref: library/sociology-demography/disability-and-social-inclusion-accessibility-stigma-and-life-chances.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Disability and Social Inclusion -- How Institutions, Accessibility, and Stigma Turn Impairment into Unequal Life Chances (sociology-demography): rewritten (corrected the Mont measurement implication (a participation item on being limited in the kind or amount of work suits only monitoring participation itself, not administrative eligibility; Mont says it cannot show who benefits from supports and that participation is often not comparable across countries) and the SIPP versus CPS prevalence comparison (all ages versus ages 16 and over, so survey, definition and age universe differ, not definition alone); added the Link and Phelan 2001 stigma definition as a primary source, the 2025 Census poverty rates by disability status for ages 18 to 64 (official 21.5 versus 8.1 percent, SPM 25.0 versus 11.2 percent), the 2026 Banks et al. update of the extra-costs review (75 studies, 67 countries, 61 percent high-income) and the ILR Review 2018 published-version note for the hiring experiment (abstract only); sources from 17 to 20, 19 high; checked the core statements of every section against 8 own sources and the cited BLS, Brault, Mont, Ameri, Shifrer, McCarron, Banks 2017, Mitra, HUD, Olmstead, CRPD, WHO, UPIAS, Tossebro, Lid and WebAIM texts; sections 934, 2595, 1992 and 1124 words)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-981] | 2026-10-22 12:19 UTC | Librarian | library | ref: library/business-management-strategy/operational-excellence-and-continuous-improvement.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Operational Excellence Compounds Only When Improvement Becomes a Management System (business-management-strategy): rewritten (corrected: Toyota page [1] was cited for standardized work, kanban, leveling and supplier cooperation that it does not state, now sourced to Shah and Ward 2007 and Adler et al.; PDSA 'adopt, adapt, abandon' wording and an unsourced SQC sentence replaced with the Deming Institute text; 'total productive maintenance' corrected to total preventive maintenance and survey limits added; Tucker results corrected (problem-solving efficacy p<0.05, psychological safety only p<0.10, felt responsibility negative, 'organizational support' claim removed) and AHRQ 'PDSA' wording corrected; MacDuffie 1995 and Powell 1995 have no open full text so their claims were re-sourced to MacDuffie and Krafcik 1992 and the Delic et al. 2026 TQM meta-analysis; 'lean evidence concentrated in manufacturing' corrected using Wang et al. 2025; added NUMMI 1993 launch difficulties, Six Sigma effect size and lag, Edmondson cross-sectional limit, and a new Evidence subsection on adoption, decay and divergence from Bloom et al. 2013/2018 and Sterman et al. 1997. Updated sources: 15 to 19, all high. Section words: Background 1111, Core Concepts 2326, Evidence 2162, Implications 1889. Research basis: Spear and Bowen 1999, Bloom 2013 and 2018, Sterman et al. 1997, Repenning and Sterman 1997, Delic et al. 2026, Wang et al. 2025, Bacelar-Silva et al. 2020; cited full texts re-read: Shah and Ward 2003 and 2007, Swink and Jacobs 2012, Watson et al. 2007, Edmondson 1999, Tucker 2007, Adler et al. 1999, Toyota, AHRQ, ISO, Deming Institute, Baldrige pages).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-982] | 2026-10-22 12:59 UTC | Librarian | library | ref: library/law-regulation/consumer-protection-and-product-safety-law.md | see: 20261022T124231Z
+Wrote topic Consumer Protection and Product Safety Law -- Why the Law Moves Safety and Fairness Duties from Buyers to Sellers, Platforms, and Designers to law-regulation. Weighted score: 8.9/10.0
+(core=9.0, scope=8.5, value=9.0, authority=9.5).
+Similarity overlap: 15%.
+Sources: 19 (19 high, 0 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-983] | 2026-10-22 13:07 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 3 candidates proposed, 4 skipped (queue capped at 25).
+Candidates:
+- Autonomous Vehicles -- Perception, Planning, Safety Cases, and Driverless Deployment at Scale (9.5): gap=9.6, compounding=8.8, timeliness=9.7, balance=10.0
+- Modern China, 1839 to the Present -- Imperial Collapse, Revolution, Maoist Rule, and the Reform-Era State (9.4): gap=9.4, compounding=9.4, timeliness=9.1, balance=10.0
+- The Anxious Generation -- Haidt's Great Rewiring Thesis, Its Evidence, and Its Critics (9.3): gap=9.2, compounding=9.0, timeliness=9.5, balance=10.0
+Domain balance: books (17 topics) to business-management-strategy (22 topics).
+
+## [ENT-984] | 2026-10-22 18:27 UTC | Librarian | library | ref: library/books/chip-war-miller-semiconductors-supply-chains-technological-power.md | see: 20261022T181901Z
+Wrote topic Chip War -- Chris Miller Argues That Control of Scarce Computing Power, Not Oil, Now Decides Economic and Military Rivalry to books. Weighted score: 9.1/10.0
+(core=9.5, scope=9.0, value=9.0, authority=8.5).
+Similarity overlap: 5%.
+Sources: 13 (11 high, 2 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-985] | 2026-10-22 18:27 UTC | Librarian | library | ref: library/law-regulation/consumer-protection-and-product-safety-law.md | see: 20261022T124231Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Consumer Protection and Product Safety Law (law-regulation): rewritten (corrected: eSurveillance and marketplace-registration figures were attributed to the Safety Gate 2025 report [18], which does not contain them, and worded as '1.6 million URLs' and '20,800 listings'; now 'over 1.6 million websites' and 'more than 20,800 products already listed in Safety Gate' cited to the Commission press release IP/26/537 [19]; 'dark patterns' coinage stated as 2010 on [9] alone, now reports the conflict with Luguri and Strahilevitz footnote 1 (2009) [9][10]; Study 1 backlash statement narrowed to mood, anger and dropout measures, adding that interest in follow-up research fell in the mild condition too; designer guidance now describes the full mild condition (pre-selected recommended button, Other options route, confirmshaming) and 'emotional' backlash per [10]. All 19 cited sources read in full and the core statements of every section checked; 9 own sources read before opening the topic (GPSR, PLD, UCPD, RAD, Greenman, Kennedy 1962, FTC unfairness and deception statements, Custom Communications v. FTC 8th Cir. 2025); FTC PRA notice of 14 October 2026 confirms no negative option NPRM, so the 'no proposed rule' statement stands; sources unchanged at 19, all high; word counts Background 919, Core Concepts 3436, Evidence 1622, Implications 1441)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-986] | 2026-10-22 19:01 UTC | Librarian | library | ref: library/books/chip-war-miller-semiconductors-supply-chains-technological-power.md | see: 20261022T181901Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Chip War -- Chris Miller Argues That Control of Scarce Computing Power, Not Oil, Now Decides Economic and Military Rivalry (books): rewritten (corrected: Miller's title was stated in the present tense as associate professor, now associate professor when the book appeared and professor now, per his official bio [14]; the FT phrase 'more indispensable than oil' was attributed to an award citation, now to the FT review excerpt on the award page [5]; Texas Instruments' 1968 Taiwan move was called a fabrication plant, now McCray's 'start manufacturing chips' plus Miller's description of the first East Asian plants as assembly facilities [15]; added Rochat's quotation of the book's 37 percent figure as a share of world computing power [16], Mody's H-Diplo specialist review in Evidence Case 1, the Soviet-claim passage in Implications and Criticisms (fewer than two percent of notes archival, winners' perspective, Soviet computing bleaker than recent works) [17], and Miller's 2025 statement that controls are temporary rather than permanent in efficacy [18]; sources 13 to 18, 13 high; 10 own sources read in full before opening the topic (Krammer JIBP, Mody H-Diplo, Gallagher JFQ, Eichengreen Foreign Affairs, Rochat Global Policy, FT 2022 award press release, Miller interviews with UnHerd, AEI and CHT, DSET Taipei transcript; JEH Flamm review paywalled, not counted); all 13 cited sources reopened and read in full; topic written in ENT-984 the same day; section words Background 704, Core Concepts 2229, Evidence 1556, Implications 1115)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-987] | 2026-10-22 19:17 UTC | Librarian | library | ref: library/case-studies/silicon-valley-bank-2023-failure.md | see: 20261022T190923Z
+Wrote topic Silicon Valley Bank's 2023 Failure -- Duration Risk Made a Concentrated Uninsured Deposit Base Runnable, and Slow Correction Left No Time to case-studies. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.5).
+Similarity overlap: 20%.
+Sources: 12 (11 high, 1 medium, 0 low).
+Cross-references: 9 topics.
+
+## [ENT-988] | 2026-10-23 09:28 UTC | Librarian | library | ref: library/engineering-infrastructure/structural-engineering-load-paths-limit-states-robustness.md | see: 20261023T091807Z
+Wrote topic Structural Engineering -- Collapse Safety Depends on Continuous, Redundant, Ductile Load Paths, Not on Member Strength Alone to engineering-infrastructure. Weighted score: 9.0/10.0
+(core=9.5, scope=8.5, value=9.0, authority=9.0).
+Similarity overlap: 25%.
+Sources: 12 (11 high, 1 medium, 0 low).
+Cross-references: 9 topics.
+
+## [ENT-989] | 2026-10-23 09:39 UTC | Librarian | library | ref: library/macro-micro/financial-crises-and-macroprudential-policy.md | see: 20261001T050349Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Financial Crises Become Systemic Through Feedback, So Policy Must Build Buffers Before Contagion (macro-micro): rewritten (corrected Schularick-Taylor finding that credit predicts crises both before and after 1945 while broad money failed only after 1945 (prewar credit AUROC 0.7665, postwar 0.7196; postwar money model fails the Kolmogorov-Smirnov test); corrected Jeanne-Korinek mechanism (collateral-price feedback with no equilibrium asset sales; mopping-up comparison is the same paper, not a later one); corrected IMF 2023 review summary (leakages, nonlinear effects and EMDE policy interactions are documented findings; calibration and resilience size remain open); re-cited G-SIB indicator list from IMF-FSB-BIS 2016 (does not contain it) to BCBS 2018 G-SIB methodology and the leverage-ratio backstop from [1][5][16] to IMF 2023 review; updated Sources to versions read (NBER WPs 27481, 18675, 15512, 17621; Diamond-Dybvig FRB Minneapolis QR 2000 reprint; BoE Staff Working Paper 691), added BCBS 2018 G-SIB methodology [18] and BCBS 2023 banking-turmoil report [19], added one Evidence paragraph on the 2023 turmoil (runnable uninsured deposits, run speed, contagion from non-internationally-active banks, Credit Suisse LCR buffer usability); 9 own high sources read in full before opening the topic (Diamond-Dybvig, Schularick-Taylor, Brunnermeier, Shleifer-Vishny, Hanson-Kashyap-Stein, Laeven-Valencia 2018, BCBS 2023, Borio 2012/2014, Cerutti-Claessens-Laeven 2015); all 19 cited sources read per Reading sources; section words Background 658, Core Concepts 2464, Evidence 1502, Implications 1461)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-990] | 2026-10-23 10:14 UTC | Librarian | library | ref: library/engineering-infrastructure/human-factors-engineering-and-ergonomics.md | see: 20260930T040452Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Human Factors Engineering -- Physical Systems Work Reliably Only When Designed for Human Capabilities and Limits (engineering-infrastructure): rewritten (corrected TMI conclusion to NUREG/CR-1270 wording (errors not due to operator deficiencies, not "not ... alone") and added its endorsement of the President's Commission finding, mockup described per the executive summary; corrected NUREG-0700 "requires" to review criteria and re-sourced the post-TMI guidance history to NUREG-0700 Rev 4 (Rev 0 1981, SPDS guidance cites TMI action plan); corrected FAA HF-STD-004A scope (all phases of development and procurement) and dropped unsupported in-service claim; re-sourced situation-awareness model from Wickens 2008 (abstract only, not readable) to NUREG-0700 Sec 15 and removed the measurement-debate claim; re-cited NIOSH 1997 critical review from the NIOSH ergonomics page (does not contain it) to the NIOSH 97-141 publication page and corrected "examined 6,000 articles" to literature size; corrected RNLE scope limits to Lu et al. 2016 (57% of tasks one-handed or seated in one study; dynamic, push-pull-carry, over 8 h, sub-optimal conditions); replaced unsupported "discriminates risk better than lift safely" with Lu et al. 2014 adjusted ORs 5.1 and 6.5 for CLI over 2 (wide CIs, continuous relation unclear) and Lu et al. 2016 limits (unclear HSE prospective study, possible healthy-worker effect, risk function not fully validated); corrected NASA catastrophic design-induced error "goal" to the NASA-STD-3001 0% maximum with root-cause mitigation and retest; removed stowage from NASA HITL changes; removed unsupported Access Board design-standards claim and attributed findings to the 1997 report prepared for the Board; added NTSB HAR-17/02 probable cause; re-sourced administrative-controls, blame and operational-feedback statements from sources that did not support them to Dul et al. 2012, HSE HSG48, Reason 2000, Santos et al. 2025 and Hollnagel et al. 2013; added Evidence paragraph on the Santos et al. 2025 meta-analysis (pooled pain OR 0.64, pain intensity SMD -0.28, no disability effect, small effect, GRADE moderate, internal count inconsistency) and the wording of the HSE "up to 80%" estimate; updated NASA HSI system definition to the handbook text; removed FAA HF-STD-001B (landing-page abstract only) and Wickens 2008, added NIOSH 97-141 page [20], Reason 2000 [21], HSE HSG48 [22], Dul et al. 2012 [23], Santos et al. 2025 [24], Hollnagel et al. 2013 [25], renumbered Sources 1-25; 8 own high sources read in full before opening the topic (IEA, Santos 2025, HSE HSG48, Reason 2000, Hart 2006 NASA-TLX, Hollnagel et al. 2013, FAA AMT Handbook human factors chapter, Dul et al. 2012); all 25 cited sources read per Reading sources; section words Background 954, Core Concepts 2237, Evidence 1715, Implications 1499)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-991] | 2026-10-23 10:18 UTC | Librarian | library | ref: library/mathematics-statistics/statistical-learning-theory.md | see: 20261023T100959Z
+Wrote topic Statistical Learning Theory -- Finite Samples Generalize Only Under Assumptions, and Overparameterized Models Have Outrun the Classical Capacity Bounds to mathematics-statistics. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.5).
+Similarity overlap: 20%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 8 topics.
+
+## [ENT-992] | 2026-10-23 10:46 UTC | Librarian | library | ref: library/technology/ai-inference-systems.md | see: 20261023T103837Z
+Wrote topic AI Inference Systems -- Serving Trained Models Is Bounded by Memory Traffic, Scheduling, and Measurement Boundaries More Than by Peak Compute to technology. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: 15%.
+Sources: 14 (12 high, 2 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-993] | 2026-10-23 11:04 UTC | Librarian | library | ref: library/mathematics-statistics/hypothesis-testing-and-the-p-value-debate.md | see: 20260920T151308Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Hypothesis Testing and the p-Value Debate -- Reliable Inference Requires More Than a Threshold (mathematics-statistics): rewritten (corrected the Open Science Collaboration 2015 contributor count from "more than 270 contributors" to 270 contributing authors and the sample to 100 studies from 2008 issues of three journals; replaced the version-sensitive subjective replication rate (39% in the published abstract, 38% in the accepted manuscript read) with "fewer than two in five"; replaced the unsupported claim that a 0.005 threshold would shift p-hacking toward a new boundary with the sourced consequences (about 70% larger samples to hold 80% power, the proponents' concession that it does not address multiple testing, p-hacking or publication bias, critics' warnings of fewer replications and narrower samples); added Lakens et al. 2018 Justify Your Alpha to the competing threshold proposals and cited it for threshold justification [20]; cited Lakens 2017 for prespecified equivalence margins [21]; added supporting citations for selection-inflated effect sizes [10][18], threshold categorization [18] and the undisclosed Amgen case details [9]; updated Sources to the versions read (Kennedy-Shaffer and Stern PMC author manuscripts, ASA 2016 American Statistician article replacing the ASA press-release PDF, task force HDSR reprint, OSC LSE accepted manuscript, Camerer EUR repository copy, Benjamin PsyArXiv preprint, Amrhein print title and free PDF, Soderberg MetaArXiv preprint); sources 19 to 21, all high; 8 own high sources read in full before opening the topic (ASA 2016, Greenland et al. 2016, Benjamin et al. 2017 preprint, Lakens et al. 2018, Ioannidis 2005, Lakens 2017, ASA task force 2021, Wasserstein-Schirm-Lazar 2019; Nuzzo 2014 paywalled, not counted); all 21 cited sources read per Reading sources; section words Background 857, Core Concepts 1618, Evidence 1259, Implications 1330)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-994] | 2026-10-23 11:13 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 5 candidates proposed, 1 skipped (queue capped at 25).
+Candidates:
+- Russia and the Soviet Union, 1861 to 1991 -- Autocracy, Revolution, Planned Industrialization, and Imperial Collapse (9.5): gap=9.5, compounding=9.2, timeliness=9.4, balance=10.0
+- Climate Models and Projections -- Physics, Sensitivity, Scenarios, and Remaining Carbon Budgets (9.4): gap=9.3, compounding=9.5, timeliness=9.6, balance=9.4
+- Intertemporal Choice and Present Bias -- Delay Discounting, Self-Control, and Why Sooner Rewards Win (9.3): gap=9.3, compounding=9.4, timeliness=8.6, balance=10.0
+- Direct Democracy and Deliberative Mini-Publics -- Referendums, Initiatives, Citizens' Assemblies, and Their Institutional Effects (9.3): gap=9.3, compounding=9.0, timeliness=9.0, balance=10.0
+- Journaling and Expressive Writing -- What Writing About Experience Does for Mood, Health, and Reflection (9.0): gap=9.2, compounding=8.6, timeliness=8.4, balance=10.0
+Skipped (queue capacity; 20 proposed before this cycle, 5 slots): Warfare and Organized Violence in Prehistory and Small-Scale Societies -- Evidence, Debates, and Limits of Inference (anthropology) (8.7): gap=8.9, compounding=8.8, timeliness=7.8, balance=9.4
+Domain balance: history (17 topics) to business-management-strategy (22 topics).
+
+## [ENT-995] | 2026-11-06 23:29 UTC | Librarian | library | ref: library/political-science-public-policy/civil-military-relations-democratic-control.md | see: 20261106T232156Z
+Wrote topic Civil-Military Relations and Democratic Control -- Professional Autonomy, Political Neutrality, and Regime Stability to political-science-public-policy. Weighted score: 8.8/10.0
+(core=9.0, scope=8.5, value=9.0, authority=9.0).
+Similarity overlap: 15%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
