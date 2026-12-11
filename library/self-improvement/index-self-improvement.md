@@ -1,6 +1,6 @@
 # Self Improvement -- Topics
 
-18 topics (5 reviewed, 13 unreviewed). Anchor: [anchor-self-improvement.md](anchor-self-improvement.md)
+19 topics (5 reviewed, 14 unreviewed). Anchor: [anchor-self-improvement.md](anchor-self-improvement.md)
 
 - [Commitment Devices Work Best When Accountability Preserves Autonomy and Failure Remains Reversible](commitment-devices-and-accountability-systems.md) -- [reviewed: 2026-09-30] -- A commitment system makes a chosen future action easier to execute by specifying cues, exposing progress, or attaching consequences before temptation and inattention arrive. Evidence supports implementation intentions, recorded progress, reminders, and some voluntary contracts, but it also shows that public pressure and financial penalties can suppress enrollment, mis-target users, or make failure needlessly costly [1][2][3][9][11][12].
 
@@ -9,6 +9,8 @@
 - [Decision Journals -- Writing Before the Outcome Preserves Evidence for Better Review](decision-journals.md) -- [reviewed: 2026-09-24] -- A decision journal is a contemporaneous record of a choice, the information available when it was made, and any forecast that can later be resolved. Such a record preserves evidence that memory and outcome knowledge can otherwise reshape, but the journal is not itself proven to improve every kind of decision [1][2][4].
 
 - [Deliberate Practice -- How Focused Training Improves Skill, and What It Cannot Explain](deliberate-practice.md) -- [reviewed: 2026-09-24] -- Deliberate practice is a demanding form of training organized around a specific performance weakness, an attainable next goal, repeated attempts, informative feedback, and revision. In its strictest formulation, a qualified teacher or coach selects individualized tasks and helps the learner interpret errors; broader formulations also include self-designed, improvement-focused practice.
+
+- [Digital Distraction and Smartphone Use Reduction -- Cutting Use Helps Modestly, and Only the Changes People Keep Hold](digital-distraction-and-smartphone-use-reduction.md) -- [reviewed: never] -- People who want to use their smartphones and social media less can now draw on randomized trials, which show that some reduction methods cause measurable but modest improvements in sustained attention, mood, stress, sleep or subjective control [1][2][4][12]. The same trials show low or partial compliance, motivated samples, self-reported outcomes and use that drifts back toward baseline once an intervention ends [1][2][4][12].
 
 - [Emotion Regulation in Practice Works by Fitting the Strategy to the Situation, Not by Mastering One Technique](emotion-regulation-in-practice.md) -- [reviewed: never] -- Emotion regulation is the set of attempts people make to influence which emotions they have, when they have them, and how those emotions are experienced and expressed. Experimental, diary, and field research links reappraisal, situation selection, acceptance, distraction, and if-then planning to less unwanted emotion, but each works under particular conditions of intensity, controllability,...
 
