@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Journaling and Expressive Writing -- What Writing About Experience Does for Mood, Health, and Reflection
-- **Domain:** self-improvement
-- **Proposed by:** Librarian
-- **Date:** 2026-10-23
-- **Discovery score:** 9.0/10.0 (gap=9.2, compounding=8.6, timeliness=8.4, balance=10.0)
-- **Scope:** Translate research on expressive writing, gratitude and benefit-finding journals, and routine reflective journaling into practices a person can test safely. Compare Pennebaker and Beall's 1986 paradigm with later randomized trials and meta-analyses reporting small and inconsistent average effects, and with moderators such as session number and population. Cover format, timing, privacy, and when to stop. Distinguish personal practice from clinical treatment, decision journals, emotion-regulation strategies, and narrative craft.
-- **Status:** proposed
-
 ## Candidate: Computer-Use and GUI Agents -- Screen Grounding, Action Spaces, Long-Horizon Benchmarks, and Prompt-Injection Limits
 - **Domain:** coding-agentic-ai
 - **Proposed by:** Librarian
