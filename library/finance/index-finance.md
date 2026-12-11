@@ -1,6 +1,6 @@
 # Finance -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
 
 - [Asset Management Economics -- Scale Expands Fee Revenue Faster Than Investment Capacity](asset-management-economics-incentives-scale-and-financial-intermediation.md) -- [reviewed: 2026-09-21] -- Asset managers are financial intermediaries that convert client mandates into portfolios while charging for selection, implementation, risk control, administration, and access. Their central economic tension is that revenue usually rises with assets under management, while investment capacity, client outcomes, and the ability to outperform do not necessarily scale at the same rate; incentives...
 
@@ -31,6 +31,8 @@
 - [Integrated Financial Models Support Decisions Only When Statements, Drivers, and Controls Reconcile](integrated-financial-modeling.md) -- [reviewed: never] -- An integrated financial model converts operating assumptions into mutually consistent income statements, balance sheets, cash flow statements, and financing schedules; its value comes from making those relationships testable rather than from producing a precise-looking forecast.[1][3] A model supports decisions only when its purpose, inputs, statement links, scenarios, controls, and limitations are visible enough for another informed person to challenge them.
 
 - [Mergers and Acquisitions -- Why Most Deals Destroy Value and How the Few Succeed](mergers-and-acquisitions-mechanics.md) -- [reviewed: never] -- Mergers and acquisitions (M&A) are the mechanisms by which companies combine, restructure ownership, and reallocate corporate assets across the economy. They include mergers (two firms becoming one legal entity), acquisitions (one firm purchasing another), and leveraged buyouts (acquisitions financed primarily with debt against the target's own assets).
+
+- [Payment Stablecoins Maintain Par Only When Reserve Quality, Redemption Access, and Regulatory Guardrails Hold Under Stress](payment-stablecoins.md) -- [reviewed: never] -- Payment stablecoins are privately issued digital monetary claims that promise redemption at a fixed face value -- overwhelmingly one U.S. dollar -- without deposit insurance or direct central bank liquidity backstops [1][5][16]. Historical crises and empirical market evidence demonstrate that a par promise holds under stress only when reserve assets remain liquid and unencumbered, primary-market...
 
 - [Securitization Broadens Funding by Reordering Cash Flows but Can Concentrate Hidden Tail Risk](securitization-and-structured-finance.md) -- [reviewed: never] -- Securitization converts pools of loans or receivables into marketable claims, while structured finance uses priorities, reserves, triggers, and other contractual rules to divide the same pool into securities with different exposures. The mechanism can widen credit supply and place risks with investors willing to bear them, but it becomes fragile when legal separation is mistaken for economic...
 
