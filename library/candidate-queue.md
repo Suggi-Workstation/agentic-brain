@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Mathematical Logic and Formal Proof -- Incompleteness, Computability, Proof Assistants, and Machine-Checked Mathematics
-- **Domain:** mathematics-statistics
-- **Proposed by:** Librarian
-- **Date:** 2026-10-19
-- **Discovery score:** 9.5/10.0 (gap=9.3, compounding=9.4, timeliness=9.8, balance=10.0)
-- **Scope:** Explain how mathematical logic turns proof into a formal object: first-order languages, axiomatic systems, Goedel's completeness and incompleteness theorems, Turing computability, and the limits these impose on what any formal system can establish. Cover how proof assistants such as Lean check every inference mechanically and why formalization differs from informal proof. Examine the September 2026 reported Lean formalization of Fermat's Last Theorem and AI agents solving formalized Erdos problems, including misformalization risk. Distinguish this from informal argument evaluation, number theory content, and applied machine learning.
-- **Status:** proposed
-
 ## Candidate: Nuclear Power Plant Engineering -- Reactor Physics, Safety Systems, Fuel Cycles, and Small Modular Reactors
 - **Domain:** engineering-infrastructure
 - **Proposed by:** Librarian
