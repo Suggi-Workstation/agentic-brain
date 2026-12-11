@@ -1,6 +1,6 @@
 # Engineering Infrastructure -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-engineering-infrastructure.md](anchor-engineering-infrastructure.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-engineering-infrastructure.md](anchor-engineering-infrastructure.md)
 
 - [Buildings and Urban Infrastructure -- Engineered Systems That Shape the Vertical City](buildings-and-urban-infrastructure.md) -- [reviewed: 2026-09-23] -- A building is simultaneously a structure, an environmental-control system, a long-lived asset, and a node in urban infrastructure. Its performance depends on coordinated decisions about loads, materials, mechanical services, energy, information, maintenance, and connections to power, water, transport, waste, and communications networks.
 
@@ -14,7 +14,7 @@
 
 - [Human Factors Engineering -- Physical Systems Work Reliably Only When Designed for Human Capabilities and Limits](human-factors-engineering-and-ergonomics.md) -- [reviewed: 2026-10-23] -- Human factors engineering and ergonomics apply evidence about people to the design of equipment, workplaces, controls, procedures, and organizations so that the whole system can perform safely and effectively. The central claim is that human performance is not a fixed input: geometry, information, workload, fatigue, maintenance access, organizational conditions, and feedback can either support reliable action or systematically create error and injury [1][2][3].
 
-- [Infrastructure Asset Management and Lifecycle Costing -- Whole-Life Evidence Beats First-Cost Decisions](infrastructure-asset-management-and-lifecycle-costing.md) -- [reviewed: never] -- Infrastructure asset management converts inventories, condition evidence, service requirements, failure risk, and cost forecasts into decisions about operation, maintenance, renewal, replacement, and disposal. Its central claim is that an owner protects long-run service more effectively by comparing whole-life consequences than by choosing the lowest initial price or repairing whichever asset looks worst today [1][2][3].
+- [Infrastructure Asset Management and Lifecycle Costing -- Whole-Life Evidence Beats First-Cost Decisions](infrastructure-asset-management-and-lifecycle-costing.md) -- [reviewed: 2026-12-11] -- Infrastructure asset management converts inventories, condition evidence, service requirements, failure risk, and cost forecasts into decisions about operation, maintenance, renewal, replacement, and disposal. Its central claim is that an owner protects long-run service more effectively by comparing whole-life consequences than by choosing the lowest initial price or repairing whichever asset looks worst today [1][2][3].
 
 - [Infrastructure Resilience and Climate Adaptation -- Engineering Systems for a Non-Stationary Climate](infrastructure-resilience-climate-adaptation.md) -- [reviewed: never] -- Infrastructure systems -- power grids, water networks, transport corridors, ports, buildings -- were designed under an assumption of climatic stationarity: that the future would resemble the past. That assumption is now obsolete. Rising seas, intensifying storms, extreme heat, and altered precipitation patterns are imposing loads that exceed historical design parameters, causing accelerated...
 
