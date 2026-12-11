@@ -6,711 +6,693 @@ domain: political-science-public-policy
 author: Librarian
 tags: [federalism, multi-level-governance, fiscal-federalism, intergovernmental-relations, decentralization, comparative-politics, constitutional-design]
 links: [library/political-science-public-policy/state-capacity.md, library/political-science-public-policy/electoral-systems-voting-mechanics.md, library/political-science-public-policy/index-political-science-public-policy.md]
+reviewed: 2026-12-11
 ---
 
 # Federalism and Multi-Level Governance -- Why the Distribution of Power Matters
 
-Federalism is the constitutional division of governmental authority between a national tier and constituent subnational units, each exercising direct power over citizens within its own sphere. Multi-level governance generalizes that idea: authority is dispersed across multiple territorial layers -- local, regional, national, and supranational -- and the resulting architecture determines how effectively a state translates collective demands into policy outcomes. The distribution of power is not an administrative detail; it is the institutional variable that shapes democratic accountability, fiscal capacity, policy innovation, and the capacity of a political system to accommodate heterogeneous populations without fracturing.
+Federalism is a political order that combines shared rule and self-rule: authority is divided between a common government and territorial member units, the division is entrenched in a constitution that neither level can change unilaterally, and both levels act directly on citizens [4]. Multi-level governance generalizes the idea to the dispersion of authority away from central states -- upward to supranational bodies, downward to regional and local governments, and sideways to public-private networks [7]. How power is distributed across these levels affects accountability, fiscal outcomes, policy experimentation, and the accommodation of territorially concentrated minorities, but the cross-national evidence on those effects is mixed and depends heavily on which institutional features are measured [8][10].
 
 ## Background
 
-The intellectual history of federalism begins with the practical problem of
-constructing a durable republic across a large and heterogeneous territory.
-The American Founders confronted this problem directly in the late
-eighteenth century. Under the Articles of Confederation (1781-1789), the
-national government possessed no independent power to tax or to regulate
-commerce; it could only requisition funds from states that frequently
-ignored the requests. The resulting fiscal paralysis and inability to
-suppress domestic insurrection, most notably Shays' Rebellion in
-Massachusetts, drove the call for a stronger union. The Federalist Papers,
-written by Alexander Hamilton, James Madison, and John Jay under the pen
-name "Publius" between October 1787 and May 1788, provided the theoretical
-defense for the constitutional bargain that emerged at the Philadelphia
-Convention (Library of Congress, Federalist Papers: Primary Documents in
-American History).
+The 1787 American founding marks a clear development in federal thought [4].
+The Articles of Confederation of 1781 among the thirteen American states had
+established a center too weak for law enforcement, defense, and securing
+interstate commerce; the Constitutional Convention that met from May 25 to
+September 17, 1787 was restricted to revising the Articles but recommended
+more fundamental change, and the resulting Constitution took effect in 1789
+[4]. The Federalist Papers, 85 essays written by Alexander Hamilton, James
+Madison, and John Jay between October 1787 and May 1788 under the pen name
+"Publius," were published in New York newspapers to urge ratification of the
+proposed Constitution over the existing Articles [1].
 
-Federalist No. 10, written by Madison, argued that an extended republic
-would control the violence of faction by multiplying the number of
-interests and parties, making it less probable that any single faction
-could form a tyrannical majority. Federalist No. 51, attributed to Hamilton
-or Madison, articulated the structural logic: in a compound republic,
-power surrendered by the people is first divided between two distinct
-governments (national and state), and then subdivided among separate
-departments within each. This produces a "double security" to the rights of
-the people -- the different governments control each other while each
-controls itself (Avalon Project, Yale Law School, Federalist No. 51; OpenStax,
-American Government 4e, Appendix C). The Founders' contribution was not
-merely the invention of federalism -- confederal arrangements predated the
-Constitution -- but the design of a federation in which the central
-government acts directly on citizens, levies its own taxes, and operates
-its own agencies across the entire territory, distinguishing it from a
-confederation where the central government depends on constituent units for
-implementation.
+Federalist No. 10, by Madison, argued that an extended republic controls
+the effects of faction: "Extend the sphere, and you take in a greater
+variety of parties and interests; you make it less probable that a
+majority of the whole will have a common motive to invade the rights of
+other citizens" [3]. Federalist No. 51 (listed by the Avalon Project as
+"Hamilton or Madison") stated the structural logic: "In the compound
+republic of America, the power surrendered by the people is first divided
+between two distinct governments, and then the portion allotted to each
+subdivided among distinct and separate departments. Hence a double
+security arises to the rights of the people" [2]. A central feature of the
+1787 design, as the Stanford Encyclopedia of Philosophy (SEP) notes, is
+that a federation unites not only member units, as a confederation does,
+but also the citizenry directly [4].
 
-The nineteenth and early twentieth centuries saw federalism spread beyond
-the United States. Switzerland, Canada (1867), and Australia (1901)
-adopted federal constitutions. Germany constructed a federal democracy
-from the rubble of the Nazi era after 1949, with a Basic Law that
-deliberately embedded cooperative federalism as a structural feature: the
-Bundesrat, composed of members of state (Land) governments voting on
-instructions from their cabinets, gives the states direct participation in
-federal legislation (Forum of Federations, German federalism; the
-subsidiarity principle; and the European Union). India's constitution
-(1950) created a federal structure under Article 1 as a "Union of States,"
-a formulation that emphasizes the indivisibility of the union while
-enumerating exclusive and concurrent legislative subjects in its Seventh
-Schedule. Scholars such as Alfred Stepan have classified India as a "union
-state" rather than a pure federation, noting that the Indian Constitution
-never uses the word "federation" and that states do not possess a right
-to secede (PolSci Institute, Exploring Different Patterns of Federalism).
+Federal constitutions spread beyond the United States. The SEP lists the
+United States, Canada, Switzerland, and Australia as federal orders formed
+by previously independent units coming together; many count Switzerland
+from 1291 to 1847 as a confederation [4]. Federal polities
+in West Germany and Austria were established after World War II [7], and
+German federalism took the form of "executive federalism": the Bundesrat
+is composed of members of the state (Land) governments, who vote on
+instructions from their cabinets [15]. India's Constitution of 1950
+declares that "India, that is Bharat, shall be a Union of States"; in the
+Constituent Assembly the Drafting Committee chairman explained that the
+phrase "Union of States" was used to make clear that states had no right
+to secede [19]. Stepan reports that the chairman, B. R. Ambedkar, also
+told the assembly that the Indian federation was created not by an
+agreement among the states but by an act of the constituent assembly [5].
 
-The theoretical study of federalism took a decisive turn with William H.
-Riker's 1964 work, Federalism: Origin, Operation, Significance. Riker
-applied rational choice and game-theoretic reasoning to federalism,
-dismissing earlier ideological or normative scholarship as lacking
-scientific foundation. He defined the federal bargain as a constitutional
-agreement between prospective national leaders and officials of
-constituent governments, struck for the purpose of aggregating territory
-to better lay taxes and raise armies. Riker argued that two conditions
-drive the bargain: national politicians desire to expand territorial
-control (usually to meet a military or diplomatic threat) but cannot do so
-by conquest, so they offer concessions to constituent rulers; and
-constituent rulers accept because they prefer the bargain to the
-alternative of absorption or defeat (Springer, Riker and Federalism;
-JSTOR, Military Interpretation of Federal Constitutions: A Critique). Riker
-further contended that political parties, not constitutional structure,
-are the primary force determining whether a federation centralizes or
-decentralizes in practice -- a claim that remains contentious but
-foundational to the field.
+William H. Riker's Federalism: Origin, Operation, Significance (1964)
+supplied the bargaining account of federal origins [7]. As summarized by
+Stepan, Riker treated every longstanding federation as the result of a
+bargain in which previously sovereign polities give up part of their
+sovereignty to pool resources for collective security and other goals, and
+for Riker this was the only type of federalism [5]. Rodden describes Riker's
+bargain as aimed at military defense against a common enemy, to which other
+collective goods such as free trade and a common currency can be added [8].
+Riker argued that political pressures, and in particular the structure of
+the party system, are decisive in shaping the federal bargain (Riker 1964,
+1987, as summarized by Hooghe and Marks [7]); Riker and Schaps had argued in
+1957 that party-system centralization is the key determinant of
+intergovernmental policy inconsistency [9]. Riker also doubted the
+independent effect of federal constitutions: "Nothing happens in a
+federation because of the federal constitutional arrangements that could not
+happen otherwise in fundamentally the same way" (Riker 1975, as quoted by
+Voigt and Blume [10]). Stepan's 1999 essay challenged the single-path
+account by distinguishing "coming-together," "holding-together," and
+coercive "putting-together" federations [5].
 
-Daniel Elazar, working from the 1960s through the 1990s, provided the
-most influential alternative theoretical framework. Elazar characterized
-federalism as a family of arrangements built on one core idea: the
-combination of self-rule and shared rule. He argued that "dual federalism"
--- the notion that national and state governments operate in separate,
-watertight spheres -- never truly existed in practice, even in the
-nineteenth century; the relationship between nation and states has always
-been cooperative (Elazar, The American Partnership, 1962; reviewed in
-JSTOR). Elazar's framework distinguished federations from confederations
-and unitary systems and identified multiple federal "patterns" -- unions,
-consociations, and asymmetrical arrangements -- that scholars use to
-classify systems that do not fit the textbook federation model (PolSci
-Institute, Exploring Different Patterns of Federalism).
+Later scholarship, including that of Daniel Elazar and Ronald Watts,
+explicated the central terms [4]. The SEP adopts the
+formula that a federal political order is "the genus of political
+organization that is marked by the combination of shared rule and
+self-rule" (Watts 1998), with federations as one species alongside unions,
+confederations, leagues, decentralized unions, and hybrids such as the
+European Union (Elazar 1987; Watts 1998) [4]. In the American case, Morton
+Grodzins and Elazar showed that overlap, cooperation, and resource sharing
+between federal and state governments occurred even during the era of
+"dual federalism"; one encyclopedia assessment adds that these instances
+were "more often exceptions than the rule" [17].
 
-The fiscal dimension of federalism received its canonical treatment from
-Wallace E. Oates in Fiscal Federalism (1972). Oates formalized the
-trade-off between centralization and decentralization in the provision of
-public goods: sub-central governments may struggle to coordinate on
-inter-jurisdictional externalities or to exploit economies of scale, but
-centralized provision imposes the cost of policy uniformity -- a single
-level of public good per capita in every region, regardless of differing
-local preferences. Oates's "decentralization theorem" holds that there is
-an efficient level of decentralization where the benefit of less policy
-uniformity is balanced against the loss from less efficient
-internalization of externalities (Oates, 1972; Besley and Coate,
-Distributive Politics and the Costs of Centralization, Journal of Public
-Economics). This framework became the foundation for "first-generation"
-fiscal federalism, which assumed benevolent governments maximizing social
-welfare, and for "second-generation" fiscal federalism, which introduced
-political economy, rent-seeking, and accountability considerations (Mookherjee,
-Political Decentralization, Boston University).
+The fiscal dimension was formalized by Wallace E. Oates. His
+"decentralization theorem" (Oates 1972, p. 54, quoted in Oates 1999)
+holds that, absent cost savings from centralized provision and absent
+interjurisdictional externalities, welfare is at least as high, and
+typically higher, if each jurisdiction provides its own efficient level of
+a local public good than if a single uniform level is imposed on all [6].
+Rodden argues that the links between such theories and empirical analysis
+were "quite tenuous in the first generation of empirical studies," which
+relied heavily on expenditure shares [8].
 
-In the late twentieth century, the study of federalism expanded into the
-broader concept of multi-level governance. Liesbet Hooghe and Gary Marks
-distinguished two ideal types. Type I multi-level governance echoes
-classical federalism: authority is dispersed to a limited number of
-general-purpose, non-overlapping jurisdictions at a limited number of
-levels, producing a stable, nested architecture. Type II multi-level
-governance conceives of a complex, fluid patchwork of innumerable,
-overlapping, task-specific jurisdictions that can be created, dissolved,
-or reconfigured as governance demands change. The European Union, they
-argued, combines both types: its primary architecture is Type I (few
-tiers, bundled competencies), but features such as treaty derogations,
-distinct policy "pillars," independent agencies, and the flexibility clause
-of the Amsterdam Treaty exhibit Type II characteristics (Hooghe and Marks,
-Types of Multi-Level Governance, European Integration online Papers, 2001;
-Cambridge University Press, Unraveling the Central State, but How?,
-American Political Science Review).
-
-The resurgence of interest in federalism since the 1990s reflects a
-global trend toward decentralization. Blume and Voigt note that nearly
-forty percent of the world's population lives in federal states, and even
-paradigmatically unitary states such as the United Kingdom and France have
-devolved authority to subnational tiers. No EU country became more
+From the 1990s, scholars generalized federalism into multi-level
+governance. Liesbet Hooghe and Gary Marks cited a survey finding that 63 of
+75 developing countries were undergoing some decentralization, and reported
+from their own index that no European Union (EU) country became more
 centralized after 1980, while half decentralized authority to a regional
-tier (Blume and Voigt, The Economic Effects of Federalism and
-Decentralization, Public Choice; Hooghe and Marks, 2001). The intellectual
-lineage thus runs from the Founders' constitutional design, through
-Riker's rational-choice theory and Elazar's cooperative framework, to
-Oates's fiscal formalization and Hooghe and Marks's multi-level governance
-typology -- each responding to the same fundamental question: how should
-authority be distributed across territorial levels to produce effective,
-accountable, and legitimate governance.
+tier [7]. Voigt and Blume counted
+about two dozen federal states among roughly 200 sovereign states,
+containing nearly 40 percent of the world's population [10]; the
+OECD/UCLG World Observatory's 2022 database covers 135 countries, of which
+22 are federations [13].
 
 ## Core Concepts
 
 ### The Federal Bargain and the Definition of Federation
 
-A federation is a particular kind of state in which governmental authority
-is constitutionally divided between a common, central government and
-constituent regional units, and that division is protected by a written
-constitution that neither level can unilaterally alter. The defining
-difference from a confederation is that a federation stresses the
-supremacy of the common government: the central government interacts
-directly with citizens, levies its own taxes, and runs its own agencies
-across the entire territory. In a confederation, by contrast, the
-constituent units retain sovereignty and the central authority depends on
-them for implementation (PolSci Institute, Exploring Different Patterns of
-Federalism). Riker's formulation captures the origin of this arrangement:
-the federal bargain is a constitutional agreement between national leaders
-seeking to aggregate territory and constituent rulers seeking to preserve
-their position, struck when the national leaders cannot achieve expansion
-by conquest alone (Riker, 1964; Springer, Riker and Federalism). This
-bargain produces two constitutive features: a constitutional division of
-powers (enumerated and concurrent competencies) and an institutional
-mechanism for adjudicating disputes over jurisdiction, typically a supreme
-or constitutional court. The practical example is the United States
-Constitution, which enumerates federal powers in Article I, Section 8,
-reserves residual powers to the states under the Tenth Amendment, and
-relies on the Supreme Court to police the boundary.
+A federation divides power territorially between constituent units and a
+common government; the division is typically entrenched in a constitution
+that neither a member unit nor the common government can alter
+unilaterally, both levels act directly on citizens, and both are directly
+elected [4]. In a unitary state, by contrast, decentralized authority can
+typically be revoked by the central legislature at will [4]; the OECD/UCLG
+report likewise defines unitary states as those in which the central
+government decides which powers are delegated or devolved, while federal
+governments cannot unilaterally alter the self-governing status of the
+federated entities [13]. A confederation has a weaker center: member units
+may legally exit, the center exercises only delegated authority and is
+subject to member vetoes, its decisions bind member units rather than
+citizens, and it lacks an independent fiscal or electoral base [4].
+
+Rodden argues that federalism is better understood as a process than as a
+fixed distribution of authority: federalism "is not a particular
+distribution of authority between governments, but rather a
+process--structured by a set of institutions--through which authority is
+distributed and redistributed" [8]. Its distinguishing feature is that for
+some central decisions the consent or cooperation of subnational units is
+required [8]. Federal bargains therefore protect the units through
+constitutional language, a credible independent constitutional court, and
+majority or supermajority requirements among territorial units; the usual
+compromise between small and large units is a population-based lower chamber
+and a highly malapportioned upper chamber [8]. The SEP adds that, despite
+constitutional entrenchment, some centralization often occurs through the
+interpretations of a federal-level court [4].
+
+Stepan's typology classifies federations by origin, structure, and
+consequence. Coming-together federations such as the United States,
+Switzerland, and Australia pool the sovereignty of previously autonomous
+units; holding-together federations such as India (constitution of 1950),
+Spain (1978), and Belgium (1993) devolve power constitutionally to keep a
+threatened multinational state together; putting-together federations
+such as the USSR were assembled by coercion [5]. Stepan characterizes the
+United States as "coming-together" in origin, "constitutionally
+symmetrical" in structure, and "demos-constraining" in its consequences,
+and argues that most democratic federations have not followed that model
+[5].
 
 ### Dual, Cooperative, and Competitive Federalism
 
-Three models describe how the constitutional division of powers operates
-in practice. Dual federalism posits that national and state governments
-occupy separate, non-overlapping spheres of authority -- the "layer cake"
-metaphor. Each level is supreme within its own domain. Elazar argued that
-this model is largely a theoretical construct: his study of nineteenth-
-century American federalism found that the relationship between nation and
-states was always cooperative, with state and federal officials devising
-pragmatic arrangements for shared projects. Cooperative federalism -- the
-"marble cake" -- describes a system in which the constituent levels share
-responsibility for many functions, bringing concurrent powers into play
-rather than emphasizing separate spheres (Elazar, 1991, p. 67; Taylor and
-Francis, Exploring the Tool-kit of European Integration Theory).
+Dual federalism holds that federal and state governments both have power
+over individuals but within "separate and distinct spheres," a model often
+compared to a layer cake; in the United States it was the predominant
+theory for interpreting the Constitution from 1789 to 1901 [17].
+Cooperative federalism holds instead that national and state governments
+share power, with agencies at both levels carrying out programs jointly,
+which gives citizens and organized interests many access points [18]. The
+term dates from the 1930s, but the practice reaches back to
+nineteenth-century land grants such as the Swamp Lands Acts and the
+Morrill Act of 1862; it expanded with the New Deal and later turned toward
+exacting federal mandates, and John Kincaid dates the cooperative period
+narrowly to 1954-1978 [18]. Stepan describes American power as "vertically
+devolved and shared in 'marble-cake' federalism" [5]. The SEP labels the
+general pattern interlocking or cooperative federalism and notes that
+responsiveness may benefit from it, "but often at the cost of transparency
+and accountability" [4]. German federalism is a strong form of this
+interlocking: the Laender administer federal law under procedures tightly
+regulated by federal rules and share in federal legislation through the
+Bundesrat [15].
 
-Competitive federalism, formalized by Albert Breton and developed by Dye,
-Kenyon, and Kincaid, treats governments as rivals competing for residents,
-businesses, and revenue. Intergovernmental competition (vertical) pits
-different orders of government -- national versus state, state versus local
--- against each other. Interjurisdictional competition (horizontal) pits
-governments at the same level -- state versus state, municipality versus
-municipality -- against each other, driven by population mobility: people
-and firms "vote with their feet." The advantages attributed to
-interjurisdictional competition include greater fiscal discipline, better
-efficiency, more innovation, and "races to the top" as governments compete
-to attract and retain residents and businesses. The risks include races
-to the bottom -- wasteful tax incentives, reduced environmental or welfare
-standards, and a "beggar-thy-neighbor" dynamic (Center for the Study of
-Federalism, Competitive Federalism, by John Kincaid; JSTOR,
-Intergovernmental Political Competition in American Federalism).
+Competitive federalism treats governments as rivals for scarce benefits
+such as investment, or for the avoidance of costs such as a large welfare
+population [16]. Kincaid distinguishes intergovernmental (vertical)
+competition among different orders of government, driven partly by forum
+shopping, from interjurisdictional (horizontal) competition among states
+or localities, driven by population mobility as people and firms "vote with
+their feet" [16]. The advantages attributed to interjurisdictional
+competition include greater fiscal discipline, efficiency, innovation, and
+races to the top; the common criticism is a race to the bottom through
+wasteful tax incentives, weakened environmental regulation, and reduced
+welfare spending [16].
 
 ### Fiscal Federalism and the Decentralization Theorem
 
-Fiscal federalism concerns the financial relationships among levels of
-government: who taxes, who spends, and how transfers flow between tiers.
-Oates's decentralization theorem provides the analytical core. The benefit
-of decentralization is responsiveness: subnational governments can tailor
-the type and quantity of public goods to local preferences, avoiding the
-uniformity that centralized provision imposes. The cost of decentralization
-is the failure to internalize inter-jurisdictional externalities and to
-exploit economies of scale in public good provision. The efficient level of
-decentralization balances the benefit of less uniformity against the cost
-of less efficient coordination (Oates, 1972; Besley and Coate, Distributive
-Politics and the Costs of Centralization). The theorem yields two
-predictions: decentralization gains are higher when regions are
-heterogeneous in their preferences, and when inter-regional spillovers are
-small. Centralization Pareto-dominates decentralization only when all net
-spillovers are positive and there is minimal heterogeneity (Besley and
-Coate).
+Fiscal federalism concerns who taxes, who spends, and how funds flow
+between tiers. The traditional theory assigns macroeconomic stabilization,
+income redistribution, and national public goods such as defense to the
+central government, and goods whose benefits are confined to a
+jurisdiction to decentralized governments; Oates calls these "guidelines"
+rather than firm "principles" [6]. The case for decentralization assumes
+that centralized provision will be uniform [6]. Oates notes that a fully
+informed central planner could differentiate local outputs, and answers
+that local governments know local preferences and costs better and that
+political or constitutional pressures push central programs toward
+uniformity [6]. The welfare gain from decentralization rises with the
+heterogeneity of demands and, because the demand for local public goods is
+typically price-inelastic, may be large [6].
 
-The financing of subnational government involves three mechanisms: own-
-source revenues (taxes levied directly by the subnational tier), tax-base
-sharing (one level collects, proceeds split by formula), and intergovernmental
-transfers (grants from a higher tier to a lower one). Transfers take two
-main forms: unconditional grants (general revenue sharing, giving the
-recipient discretion over use) and conditional grants (specific-purpose
-transfers tied to particular programs or standards). Shah's analysis for
-the IMF identifies the design principles: equity, benefit-cost spillover
-compensation, allocative efficiency, autonomy, transparency, and
-equalization. In practice, transfer systems in developing countries often
-emerge from ad hoc decisions without adequate consideration of these
-criteria, contributing to subnational fiscal imbalances (Shah, Theory and
-Practice of Intergovernmental Transfers, IMF).
+Subnational governments are financed by own-source taxes, shared revenues,
+and grants. Shah's survey for the International Monetary Fund (IMF)
+distinguishes tax-base sharing, revenue sharing, and conditional or
+unconditional, matching or nonmatching transfers, and matches each to an
+objective: open-ended matching grants for benefit spillovers, conditional
+nonmatching grants for minimum service standards, and general equalization
+transfers for differences in fiscal capacity [12]. Rodden's data show that
+revenue collected subnationally often is not revenue controlled
+subnationally: on OECD tax-autonomy measures the United States, Canada, and
+Switzerland are "in a class by themselves" [8]. Across 122 countries in
+2020, grants made up 51.5 percent of subnational revenue, 44.9 percent in
+federal and 53 percent in unitary countries [13].
 
 ### The Tiebout Mechanism and Competitive Provision
 
-Charles Tiebout's 1956 paper, "A Pure Theory of Local Expenditures,"
-provides the theoretical foundation for competitive provision of public
-goods through jurisdictional competition. Tiebout proposed that in a system
-of many local governments offering different bundles of taxes and public
-services, rational citizens will sort themselves across jurisdictions,
-moving to the community whose tax-service package best matches their
-preferences. This "voting with one's feet" mechanism produces an efficient
-provision of local public goods without the need for a central authority to
-aggregate preferences. The Tiebout model rests on strong assumptions:
-perfect citizen mobility, full information, many communities, no
-externalities or economies of scale, and communities small enough that
-individual moves do not affect the tax-service package (Tiebout, 1956,
-Journal of Political Economy). The model has been influential as a
-theoretical benchmark, but its assumptions are rarely met in practice. The
-real-world relevance of competitive federalism -- and the question of
-whether jurisdictional competition produces races to the top or races to
-the bottom -- remains an active empirical question (Center for the Study
-of Federalism, Competitive Federalism).
+Charles Tiebout's 1956 model has highly mobile households "vote with their
+feet" by choosing the jurisdiction whose fiscal package best suits them; in
+the limiting case it yields a first-best outcome that mimics a competitive
+market [6]. Oates stresses that the gains from decentralization are
+enhanced by such mobility but not wholly dependent on it: efficient levels
+of a local public good, such as air quality, differ between Los Angeles and
+Chicago even if nobody moves [6]. The mechanism's empirical reach is
+limited. Rodden observes that in much of the world ethnic and linguistic
+ties impede mobility, and that interjurisdictional migration is more often
+a desperate move to escape poverty than an expression of preferences about
+local services [8]. Germany illustrates a different constraint: its fiscal
+system is "biased against encouraging internal migrations," reflecting a
+value placed on staying in one's home region [15].
 
 ### Vertical and Horizontal Distribution of Powers
 
-The vertical distribution of powers concerns the assignment of functions
-across levels of government. The subsidiarity principle, prominent in
-German federalism and enshrined in European Union law, holds that
-decisions should be taken at the lowest level capable of effectively
-addressing the issue, with higher levels intervening only when lower
-levels cannot achieve the objective. This principle pushes authority
-downward unless there is a clear functional reason for centralization
-(forum of Federations, German federalism; the subsidiarity principle). The
-horizontal distribution concerns how power is divided within a level --
-typically the separation of executive, legislative, and judicial functions
--- but in the federalism context, the horizontal dimension also refers to
-the relationships among constituent units at the same level (state-to-state
-relations, interstate compacts, and interlocal competition).
+The vertical distribution assigns functions across levels. The principle
+of subsidiarity, written into Article 3b of the Maastricht Treaty,
+allows the Community to act outside its exclusive competences "only if and
+insofar as" member states cannot sufficiently achieve the objectives [15].
+Its intellectual roots lie in twentieth-century Catholic social philosophy
+[6]; Lehmbruch traces it to the encyclical Quadragesimo Anno (1931) and
+argues that, although Germany pressed for its inclusion, "the reality of
+German federalism is far away from it" [15]. The horizontal dimension
+covers relations among units at the same level, including interstate and
+interlocal competition [16].
 
-The tension between these dimensions is structural. Germany embeds
-vertical cooperation through the Bundesrat, where state governments
-participate directly in federal legislation. But this creates gridlock when
-the opposition party controls the Bundesrat: for more than twenty of the
-fifty-one years since the Basic Law was adopted, the federal government
-had no majority in the Federal Council, allowing the opposition to veto
-tax legislation and other important laws. The German system thus embeds an
-in-built tension between party competition and the need for federal-state
-cooperation (Forum of Federations). Fiscal equalization mechanisms in
-Germany seek to ensure uniform standards of public services across the
-Laender, operationalizing the cooperative model (Eduindex, Center-State
-Relations in Federal Systems).
+Germany shows how vertical interlocking interacts with party competition.
+Because federal and state governments must cooperate to legislate,
+problems arise when the opposition holds a majority in the Bundesrat:
+Lehmbruch reported in 2000 that "of the fifty-one years since the present
+constitution was voted, for more than twenty years the Federal Government
+had no majority in the Federal Council," allowing the opposition to veto
+important laws, including most tax legislation [15]. Revenue sharing
+under Article 106 of the Basic Law is meant to guarantee the "uniformity of
+living conditions in the federal territory" [15].
 
 ### Multi-Level Governance: Type I and Type II
 
-Hooghe and Marks's typology generalizes federalism into a broader framework
-for understanding authority dispersion. Type I governance is characterized
-by: (1) general-purpose jurisdictions that bundle multiple tasks; (2)
-non-intersecting memberships (each citizen belongs to exactly one
-jurisdiction at each level); (3) a limited number of jurisdictional levels;
-and (4) a system-wide, durable architecture with formal institutions
-(legislature, executive, courts). This is the classical federal model:
-territorial governments at local, regional, and national levels, each
-handling a broad range of functions for a defined population.
+Hooghe and Marks distinguish two ideal types [7]. Type I governance has
+general-purpose jurisdictions that bundle many tasks, non-intersecting
+memberships, a limited number of jurisdictions and levels, and a durable
+system-wide architecture; its intellectual home is federalism [7]. Type II
+governance has task-specific jurisdictions, intersecting memberships, no
+limit on the number of jurisdictions or levels, and a flexible design;
+examples include Swiss inter-communal associations (178 in the canton of
+Zurich in 1994) and American special districts [7]. Type II jurisdictions
+emphasize problem-solving with low distributional conflict and are
+efficient only where policy can be targeted at well-defined constituencies;
+Type I jurisdictions reduce coordination costs by keeping the number of
+jurisdictions small. Hooghe and Marks conclude that the two types "are good
+at different things, and co-exist because they are complementary" [7].
 
-Type II governance is characterized by: (1) task-specific jurisdictions
-that handle a single function (a school district, a water authority, a
-transit agency); (2) intersecting memberships (citizens may belong to many
-overlapping jurisdictions simultaneously); (3) many jurisdictional levels
-operating at diverse territorial scales; and (4) flexibility --
-jurisdictions can be created, dissolved, or reconfigured as governance
-demands change. The logic is functional: each public good should be
-provided by the jurisdiction that effectively internalizes its benefits
-and costs, producing a "marble cake" of overlapping authorities. Type II
-governance is biased toward exit (citizens or constituent units can leave
-a jurisdiction that no longer serves their needs) rather than voice (the
-deliberative politics characteristic of Type I) (Hooghe and Marks, 2001;
-Cambridge University Press, American Political Science Review).
-
-The two types embody contrasting visions of collective decision-making.
-Type I jurisdictions are suited to political deliberation about basic
-value choices -- who gets what, when, and how -- because they bundle
-decision-making in a limited number of jurisdictions at a few levels,
-reaping economies of scale in translating citizen preferences into policy.
-They sustain political parties, elections, and professional politicians.
-Type II jurisdictions are suited to the efficient provision of specific
-public goods, decomposing decision-making to insulate it from unrelated
-conflicts. The European Union combines both: its primary architecture is
-Type I, but its functional flexibility (variable treaty participation,
-distinct policy pillars, independent agencies) exhibits Type II
-characteristics. The tension between the two types is not resolvable by
-design choice alone; it reflects a deeper trade-off between democratic
-deliberation and functional efficiency (Hooghe and Marks, 2001).
+The argument rests on transaction costs. Quoting Scharpf, they note that
+as the number of affected parties increases, negotiated solutions "incur
+exponentially rising and eventually prohibitive transaction costs" [7].
+Type I barriers to change are high, so fundamental jurisdictional change
+tends to follow regime collapse, and territorial identity -- which they
+distinguish from mere heterogeneity of policy preferences -- stabilizes
+existing jurisdictions [7]. The EU combines both types: most EU policies
+apply to a single unified jurisdiction, but treaty derogations, separate
+policy "pillars," independent agencies, and the Amsterdam Treaty's
+flexibility clause have Type II features [7].
 
 ## Comparative Federal Systems
 
 ### The United States
 
-The American federal system is the archetype of the modern federation.
-The Constitution enumerates federal powers (Article I, Section 8), reserves
-residual powers to the states (Tenth Amendment), and relies on the Supreme
-Court to police the boundary. The system has been characterized by robust
-state autonomy, tempered by an expanding national role in the twentieth
-century -- driven by Supreme Court interpretations (particularly the
-Commerce Clause), national policy imperatives (the New Deal, civil rights),
-and fiscal interventions (federal grants-in-aid). States retain significant
-authority in education, criminal law, and local governance. Riker argued
-that the United States was a highly centralized federation from its
-beginning, with only political parties acting to push power toward the
-periphery (Springer, Riker and Federalism; Eduindex, Center-State Relations
-in Federal Systems).
+Under the Tenth Amendment, powers not defined in the U.S. Constitution or
+prohibited to the states are reserved to the states, and the boundary has
+turned on how narrowly the Commerce, Necessary and Proper, and Supremacy
+Clauses and the Tenth Amendment are read [17]. Stepan places the United
+States at the demos-constraining end of democratic federations: equal Senate
+representation meant that in 1990 one vote for senator in Wyoming was worth
+66 in California; its upper-house Gini index of about .49 is exceeded among
+twelve federal democracies only by Brazil (.52) and Argentina (.61); and
+residual power lies with the states [5]. Cooperative arrangements grew
+through grants, the New Deal, and later federal mandates [18].
 
 ### Germany
 
-Germany's federalism, established by the 1949 Basic Law, is the leading
-example of cooperative federalism. The Bundesrat gives state governments
-direct participation in federal legislation: state civil servants staff the
-Bundesrat's specialized committees and can control the ordinances that
-regulate implementation details. The German fiscal system embeds
-cooperation through fiscal equalization (Finanzausgleich), which transfers
-revenue from wealthier to poorer Laender to ensure uniform public-service
-standards. The system's high consensus thresholds can produce gridlock
-when party control of the Bundestag and Bundesrat diverges (Forum of
-Federations; Eduindex).
+Lehmbruch describes the German system as "executive federalism" [15]. State
+governments sit in the Bundesrat, state civil servants staff its
+legislative committees, and the state bureaucracies "can control the
+ordinances that regulate the details of implementation" [15]. The Laender
+have practically no autonomous taxing power: the main taxes are shared at
+fixed quotas set by federal law, and fiscal competition between the states
+is excluded [15]. Bundesrat votes are weighted (three, four, or six by
+population) rather than equal, which Stepan places closer to the
+demos-enabling end than the United States [5]. Voters treat German state
+elections as federal midterm contests because they determine the
+composition of the Bundesrat [8].
 
 ### India
 
-India's federal system is notable for its constitutional specificity and
-the diversity it must accommodate. The Seventh Schedule delineates
-exclusive Union, concurrent, and State legislative subjects. Article 1
-declares India a "Union of States," emphasizing indivisibility: states do
-not possess a right to secede, and the constitutional arrangement did not
-arise from an agreement among pre-existing sovereign states. Scholars
-classify India as a "union state" -- power is devolved but ultimate
-sovereignty remains centralized. Fiscal federalism combines tax devolution
-through the Finance Commission with statutory and discretionary grants,
-reflecting efforts to balance autonomy with national priorities and to
-manage linguistic and regional diversity (PolSci Institute; Eduindex;
-IJMER, Comparative Federalism and Multi-Level Governance).
+India is a holding-together federation. Article 1 makes India a "Union of
+States" [19], and Article 3, as Stepan describes it, lets the lower house by
+simple majority eliminate states, carve new states out of existing ones, or
+change their names; between 1962 and 1987 India created six new states in
+the northeast, mostly carved out of Assam [5]. Its upper-house Gini index of
+.10 is among the lowest of the federations Stepan compares [5]. The
+Constitution makes special provisions for nine states [13], and subnational
+governments account for over half of public tax revenue [13]. Rodden notes
+that the constitutional authority to dismiss state governments ("president's
+rule") has been used with diminishing frequency without constitutional
+change [8].
 
-### The European Union as Quasi-Federalism
+### The European Union and Quasi-Federal Cases
 
-The European Union is the most studied case of quasi-federalism. It is not
-a state, yet it exercises real supranational authority over a defined
-territory, legislates directly on citizens, and adjudicates through the
-European Court of Justice. The EU's architecture combines Type I
-governance (bundled competencies, a limited number of tiers, formal
-institutions) with Type II flexibility (variable treaty participation, the
-flexibility clause of the Amsterdam Treaty, distinct policy pillars,
-independent agencies). Scholars debate whether the EU is a federation in
-embryo, a new federal model, or a sui generis polity. Spain's post-fascist
-state is also described as quasi-federal despite Catalonia's agitation for
-independence, while Belgium has become formally federal. The UK's devolution
-to Scotland and Wales, with ultimate sovereignty remaining centralized,
-places it in the "union state" category (Hooghe and Marks, 2001; Springer,
-The Forum of Federations Handbook of Federal Countries 2020; PolSci
-Institute).
+The EU's classification is disputed. The SEP notes that many count it as a
+confederation, although it has several elements typical of federations [4];
+Stepan calls it "functionally federal" but expects it to keep a presumption
+of freedom of exit [5]; and Rodden places the EU Council of Ministers, for
+most important policy issues, at the end of his continuum of territorial
+representation where delegates are appointed, small states are
+overrepresented, and change requires supermajorities or unanimity [8].
+Classification of other cases is contested. Hooghe and Marks describe Spain
+as quasi-federal since democratization and Belgium as transformed into a
+federal regime run mainly by regional governments [7]; Stepan counts the
+Spanish (1978) and Belgian (1993) constitutions as federal [5]; and the
+OECD/UCLG report treats the United Kingdom as a unitary country that has
+added federal traits since devolution began in 1998 [13].
 
 ## Evidence
 
-### The Oates Decentralization Theorem and Its Extensions
+### Oates's Theorem and the Determinants of Decentralization
 
-The empirical core of fiscal federalism rests on Oates's formalization.
-Oates (1972) showed that if policy uniformity is assumed -- centralized
-provision delivers the same quantity of public good per capita in every
-region -- then the surplus gains from decentralization are higher when
-regions are heterogeneous in preferences and when inter-regional spillovers
-are small. Besley and Coate extended this analysis, investigating
-efficiency gains from decentralization in both aggregate-surplus and
-Pareto terms. They found that centralization Pareto-dominates
-decentralization only when all net spillovers are positive and there is
-minimal heterogeneity. Even with no spillovers, some region will strictly
-gain from centralization due to cost-pooling, so decentralization can never
-be Pareto-preferred in that case -- a result that qualifies the simple
-pro-decentralization intuition (Besley and Coate, Distributive Politics and
-the Costs of Centralization, Journal of Public Economics, 2003). This work
-establishes that the centralization-decentralization trade-off is not
-unidirectional: the optimal assignment depends on the specific
-characteristics of the public good, the heterogeneity of preferences, and
-the structure of externalities.
+Oates reports that the potential welfare gains from decentralization should
+help explain how decentralized public sectors are [6]. In a sample of
+countries he found what he calls "some (perhaps vague) evidence" that the
+central government's fiscal share varied inversely with an index of
+"sectionalism," and Strumpf and Oberholzer-Gee found that U.S. states'
+decisions to give counties a local option on alcohol depended on the
+heterogeneity of preferences across counties [6]. Across countries, the
+central government accounted on average for 65 percent of public
+expenditure in 18 industrialized countries and 89 percent in 25 developing
+countries in Oates's 1985 study [6]. Rodden reports that studies by Oates
+and Panizza find land area, ethnolinguistic heterogeneity, wealth, and
+democracy positively associated with expenditure decentralization, but
+warns that expenditure shares are a poor proxy for the policy and political
+devolution the theories address [8]. More recent data show the same
+federal-unitary gap: in 2020 subnational governments accounted for 41.9
+percent of public spending in federal countries and 17.1 percent in unitary
+countries [13].
 
-### The Blume and Voigt Cross-Country Assessment
+### The Voigt and Blume Cross-Country Assessment
 
-Blume and Voigt conducted a cross-country assessment of the economic
-effects of federalism and decentralization, analyzing up to eighty
-countries. Their central methodological contribution was the argument
-that institutional details matter: a simple federalism dummy variable
-neglects potentially important institutional variation. They identified
-seven aspects of federalism and decentralization -- subnational
-expenditure, fiscal independence, subnational democracy, federal veto,
-federal competence, composition of parliament, and the degree to which
-subnational units participate in federal legislation -- and found that
-these aspects appear in various combinations. Federally constituted
-states can be highly centralized; unitary states can be highly
-decentralized. Their findings were mixed: some federal features
-(particularly federal veto power and legislative participation by
-subnational units) were associated with larger budget deficits, more
-welfare spending, lower government efficiency, and higher corruption. Yet
-labor and total factor productivity were significantly higher in federally
-constituted states (Blume and Voigt, The Economic Effects of Federalism and
-Decentralization -- A Cross-Country Assessment, Public Choice, 2011). This
-evidence complicates the simple narrative that federalism is uniformly
-beneficial or uniformly costly: different institutional features produce
-different outcomes across fiscal policy, government effectiveness, and
-economic productivity.
+Voigt and Blume tested whether the economic effects of federalism depend on
+institutional details, using a cross-section of up to 80 countries [10].
+Their companion paper's principal component analysis of 25 indicators had
+identified seven largely independent aspects: token executive elections,
+subnational expenditure, fiscal independence, subnational democracy, federal
+veto, federal competence, and the composition of parliament [10]. Federally
+constituted states can be highly centralized and unitary states highly
+decentralized [10]. Three aspects -- electing municipal governments locally,
+empowering federal units to veto at least some federal legislation, and the
+fractionalization of parliament -- showed problematic effects [10]. Locally
+elected municipal governments and parliamentary fractionalization were
+associated with larger deficits: a one-standard-deviation increase in the
+municipal-election indicator was connected with a deficit about 2 points of
+GDP higher, and in fractionalization with 0.8 points [10]. Locally elected
+municipal governments and subnational veto power were associated with lower
+government effectiveness and higher corruption [10]. The federalism dummy
+was not significant for budget surplus, social and welfare spending,
+government effectiveness, or graft, while particular aspects were [10].
+Output per worker and total factor productivity were higher in federal
+states, a result the authors ascribe to the subnational share of
+expenditures [10]. The authors caution that the number of observations
+differs by indicator, so some differences could reflect the sample rather
+than the variable [10]. Their review of earlier studies finds the
+cross-country evidence on federalism's effects on governance and growth
+ambiguous, which they attribute partly to insufficient distinction between
+federalism and decentralization and to coarse measures [10].
 
-### Fiscal Decentralization and Growth: The Bayesian Model Averaging Study
+### Decentralization and Growth: The Meta-Analysis
 
-A Bayesian model averaging approach examined the link between growth and
-federalism, confronting the methodological challenge that over 150
-variables have been identified as determinants of economic growth in the
-literature. The study found that federalism -- whether fiscal, political,
-or administrative -- had never been well-established among these
-determinants. The theoretical channels are bidirectional: decentralized
-decisions can stimulate growth by tailoring policy to local conditions and
-improving accountability, but they can also create inter-jurisdictional
-spillovers that distort local tax and fiscal incentives, negatively
-affecting growth. Additional arguments run in both directions: economies of
-scale (centralization may lower unit costs), macroeconomic stability
-(decentralization may impair fiscal discipline), and governance
-(decentralization may improve information and accountability but increase
-capture). The meta-analysis by Baskaran, Feld, and Schnellenbach found
-that the empirical evidence on fiscal decentralization and growth is mixed
-and context-dependent, with no robust single-sign effect (Journal of
-Comparative Economics, 2014; Baskaran et al., Economic Inquiry, 2016).
+Baskaran, Feld, and Schnellenbach assembled 449 estimates from 31 empirical
+studies of fiscal decentralization and growth [11]. Individual studies point
+in different directions. Davoodi and Zou found a weakly significant negative
+effect in 46 countries over 1970-1989, concentrated in developing countries;
+Hatfield and Kosec found that doubling the number of county governments in a
+U.S. metropolitan area raised the average annual growth rate of earnings per
+employee by 17 percent over 1969-2006; and Asatryan and Feld, using Bayesian
+model averaging, found that an initial negative effect of tax autonomy is
+not robust to fixed effects, five-year averages, and influential
+observations such as Switzerland [11]. The meta-analysis concludes that the
+choice of decentralization measure strongly affects results and that "no
+final agreement can be reached" on the growth effect without a consensus on
+how to measure decentralization; the authors also raise publication bias as
+one possible explanation for patterns in the estimates [11].
 
-### The Tiebout Mechanism: Theoretical Benchmark and Empirical Limits
+### Fiscal Federalism and Macroeconomic Management
 
-Tiebout's 1956 model remains the theoretical benchmark for competitive
-provision of local public goods. Its strength is the demonstration that
-decentralized jurisdictional competition can, under ideal conditions,
-produce an efficient allocation of public goods without a central planner.
-Its limitation is that the idealizing assumptions -- perfect mobility, full
-information, many small communities, no externalities, no economies of
-scale -- are rarely satisfied. Empirical studies of jurisdictional
-competition find evidence consistent with Tiebout sorting (communities do
-differ in their tax-service packages, and citizens do sort by preference),
-but also evidence of races to the bottom, particularly in welfare benefits
-(Volden, "The Politics of Competitive Federalism: A Race to the Bottom in
-Welfare Benefits?" American Journal of Political Science, 2002). The
-theoretical value of the model lies less in its predictive accuracy than
-in its identification of the mechanism -- exit through mobility -- that
-disciplines subnational governments in a federal system.
+Rodden and Wibbels analyzed 15 federations from 1978 to 1996 [9].
+Expenditure decentralization was associated with stronger overall fiscal
+balances -- a 1 percent increase was associated with about a 0.8 percent
+increase in the surplus as a share of expenditures -- but higher vertical
+fiscal imbalance, meaning greater reliance of provinces on grants and shared
+revenue, was associated with weaker balances and higher inflation. Greater
+partisan alignment between central and provincial executives was
+associated with better outcomes [9]. The authors conclude that "neither the
+supposed virtues nor the pathologies of federalism are clear-cut," and that
+if fiscal discipline is a concern, fiscal decentralization should be
+accompanied by autonomous provincial taxing capacity; Argentina illustrates
+the worst case of decentralized spending with feeble revenue powers [9].
+Their sample contains federations only [9].
 
-### The European Multi-Level Governance Evidence
+### The Tiebout Mechanism and the Race to the Bottom
 
-Hooghe and Marks's empirical analysis of regionalization in the EU
-provides evidence for the dispersion of authority predicted by the
-multi-level governance framework. Their index of regional authority --
-measuring formal authority of regions, special territorial autonomy for
-minorities, the role of regions in central government, and whether regional
-government is elected -- revealed deep and broad reallocation of authority
-from central states to regions. The greatest changes occurred in France,
-Italy, Spain, and Belgium. No EU country became more centralized after
-1980, while half decentralized authority to a regional tier. The
-territorial scales of government across the EU range between three and six
-levels -- a far cry from the near-infinite jurisdictional dispersion of
-Type II governance, confirming that the primary European architecture is
-Type I. The EU combines this with Type II flexibility in specific niches:
-cross-border cooperation (such as the Upper Rhine Valley, involving Swiss
-cantons, a French department, and a German district), independent European
-agencies, and treaty derogations (Hooghe and Marks, 2001). This evidence
-demonstrates that multi-level governance is not a theoretical construct
-but an empirical reality, and that the Type I / Type II distinction
-captures real variation in how authority is organized.
+The theoretical literature on interjurisdictional competition reaches
+opposite conclusions depending on assumptions: in the basic models
+competition is efficient and "there is no race to the bottom," while
+models with large jurisdictions or restricted tax instruments produce
+suboptimal public outputs [6]. Oates calls the "race to the bottom"
+terminology "quite misleading" and, after reviewing studies of strategic
+interaction, concludes that "the jury is still out" on the welfare
+implications of competition [6]. The 1996 U.S. welfare reform, which
+shifted primary responsibility for poor relief to the states and replaced
+matching grants with block grants, is a test case: the theory predicts
+that the threat of household mobility will lead decentralized governments
+to provide too little assistance to the poor [6].
+
+### The European and Global Multi-Level Governance Evidence
+
+Hooghe and Marks's index of regionalization for the 14 larger EU countries
+since 1950 shows the greatest changes in France, Italy, Spain, and Belgium
+[7]. The territorial scales of government across the EU range from three to
+six levels, "a far cry from the near infinite jurisdictional dispersion
+conceived in Type II governance" [7]. Across 28 issue areas, policy making
+in 1950 was determined exclusively in territorial states; by 2000 no area
+was exclusively national [7]. Type II arrangements cluster at the edges of
+Type I governance, for example in the Upper Rhine Valley, where Swiss
+cantons, a French departement, and a German district developed a wide range
+of trans-national jurisdictions [7]. The authors describe their evidence as
+mostly "stylized facts" and their answers as "tentative" [7].
+
+The updated Regional Authority Index released with a 2021 study covers 95
+countries from 1950 through 2018 and disaggregates regional authority into
+ten dimensions, five of self-rule and five of shared rule [14]. Using it,
+Shair-Rosenfield and colleagues find that the effect of linguistically
+distinct regions on regional authority depends on the regime: in an analysis
+of 1,698 regions in 74 countries, where one third of the regions in a
+country are language regions the predicted regional authority score is 5.2
+under authoritarian rule and 15.0 under democracy [14].
 
 ### Intergovernmental Transfers: Design and Dysfunction
 
-Shah's analysis of intergovernmental transfers in developing countries
-provides case-study evidence of how transfer design affects governance
-outcomes. In Mexico, specific-purpose transfers lacked transparent
-criteria and were mired in political controversy. In Nigeria, the record
-was mixed: some grants followed objective criteria with federally set
-service standards, while others lacked any transparency. In China, Colombia,
-the Philippines, and Thailand, specific-purpose grants lacked transparent
-allocation criteria. In Pakistan, federal transfers functioned as vehicles
-for federal bureaucratic control over provincial spending priorities,
-ignoring fiscal needs and capacities. These cases demonstrate that the
-design of intergovernmental transfers -- the concrete mechanism through
-which fiscal federalism operates -- determines whether decentralization
-produces accountability or dependency. The economic principles of equity,
-spillover compensation, and efficiency, when ignored in favor of ad hoc or
-politically motivated allocation, convert transfers from tools of
-empowerment into instruments of central control (Shah, Theory and Practice
-of Intergovernmental Transfers, IMF).
+Shah's 1995 review of transfer systems in developing countries found that
+practice usually departed from the design principles [12]. Specific-purpose
+transfers in Mexico lacked transparent criteria and were "mired in political
+controversy"; Nigeria had a mixed record; in China, Colombia, the
+Philippines, and Thailand specific-purpose grants lacked transparent
+allocation criteria; and in Pakistan federal transfers "worked as vehicles
+for federal bureaucratic control over provincial spending priorities" [12].
+In Pakistan, deficit grants (discontinued in 1992) encouraged provinces to
+run higher deficits, and large increases in transfers to municipalities in
+Brazil and Mexico reduced local tax effort; in Mexico, municipal reliance on
+self-generated revenue fell from 75 percent of spending in 1980 to 40
+percent in 1984 [12]. Rodden summarizes research, including his own, finding
+that decentralization funded by transfers is associated with larger
+government, while decentralization funded by local taxation has a neutral or
+even negative effect [8].
 
 ## Implications
 
 ### For Institutional Design and Constitutional Engineering
 
-The federalism literature yields concrete guidance for constitutional
-design. The first lesson is that the division of powers must be paired with
-an enforcement mechanism -- typically a constitutional court with the
-authority to adjudicate jurisdictional disputes. Without enforcement, the
-constitutional division becomes a parchment barrier that the stronger level
-can override. The American Supreme Court's role in policing the Commerce
-Clause and the German Federal Constitutional Court's role in adjudicating
-federal-state disputes illustrate this function. The second lesson is that
-the assignment of functions should follow the logic of externalities and
-economies of scale: functions with significant inter-jurisdictional
-spillovers (defense, macroeconomic stabilization, environmental regulation
-of cross-border pollutants) belong at the central level; functions with
-heterogeneous local preferences and low spillovers (primary education,
-local infrastructure, zoning) belong at the subnational level. Oates's
-decentralization theorem formalizes this logic, and the subsidiarity
-principle operationalizes it as a constitutional default (Oates, 1972;
-Forum of Federations). The third lesson is that the design of
-intergovernmental transfers matters as much as the constitutional division
-of powers: transfers that lack transparent criteria or that are used as
-instruments of central control undermine the autonomy that federalism is
-meant to protect (Shah, IMF).
+Three design lessons follow from the evidence; their combination is this
+topic's synthesis. First, a constitutional division of powers needs an
+enforcement mechanism. The credibility of constitutional protections for the
+units often hinges on a strong, independent constitutional court [8], yet
+some centralization often occurs through a federal-level court's
+constitutional interpretations [4]. Second, the assignment of functions can
+follow the logic of externalities and heterogeneity -- stabilization,
+redistribution, and national public goods at the center; goods with
+localized benefits below [6] -- but this is a guideline, not a rule.
+Rodden's data show that central and regional governments are often involved
+even in elementary-school curricula, teacher hiring, and local road
+construction, and he finds that fiscal and policy decentralization usually
+adds layers or resources within overlapping spheres of authority rather than
+shifting a fixed amount of authority [8]. Third, the revenue side matters as
+much as the spending side. Decentralized spending financed by transfers is
+associated with weaker fiscal balances and larger government than spending
+financed by own taxes [9][8], and transfers allocated without objective
+criteria create perverse incentives [12]. The 2022 OECD/UCLG report reaches
+a parallel practical conclusion: unfunded or underfunded mandates should be
+avoided by balancing devolved responsibilities with resources [13].
 
 ### For Democratic Accountability and Representation
 
-Federalism's contribution to democratic accountability operates through
-two mechanisms. First, by dividing power across levels, federalism creates
-multiple points of access for citizens to influence policy. A citizen
-dissatisfied with the national government can seek change at the state or
-local level, and vice versa. This vertical redundancy -- Madison's "double
-security" -- means that the failure of one level does not extinguish
-citizen voice. Second, by bringing government closer to citizens,
-decentralization can improve information flows: subnational officials are
-more likely to know local conditions, and citizens are better positioned
-to monitor officials who are geographically and electorally proximate
-(Mookherjee, Political Decentralization, Boston University). The cost is
-that fragmentation can weaken national democratic accountability: when
-responsibility for a policy area is shared across levels, citizens may not
-know which level to hold accountable, and officials at each level can
-blame the other for failures. The German system's gridlock problem -- when
-opposition control of the Bundesrat blocks federal legislation --
-illustrates how cooperative federalism can diffuse accountability to the
-point of paralysis (Forum of Federations).
+Madison's "double security" describes the protective logic of divided
+government [2], and shared programs give citizens and interest groups many
+access points [18]. Decentralization can also improve information, since
+local governments know local preferences and costs better than central
+agencies [6]. The costs are equally documented. When authority is
+intertwined, decentralization may facilitate blame shifting and credit
+claiming and so reduce accountability; studies show that U.S. voters
+independently reward and punish state politicians for fiscal and
+macroeconomic outcomes while voters in the German states do not [8].
+Interlocking arrangements trade responsiveness against transparency [4], and
+divided party control of the German chambers creates "an in-built tension"
+that can degenerate into gridlock [15]. Territorial representation also
+departs from equal voting weight: in Brazil, senators representing 13
+percent of the electorate can block ordinary legislation [5]. The design
+choice is therefore a trade-off between protecting territorial minorities
+and enabling national majorities, which Stepan frames as a continuum from
+demos-constraining to demos-enabling federations [5].
 
 ### For Policy Innovation and the Laboratory Function
 
-Federalism enables policy experimentation. Subnational governments can
-serve as "laboratories of democracy," testing policies that, if successful,
-can be adopted nationally; if unsuccessful, the failure is contained. The
-comparative federalism literature finds evidence that effective federal
-systems foster policy innovation and economic adaptability in heterogeneous
-societies. India's accommodation of linguistic diversity through state
-reorganization, the American states' experimentation with welfare reform
-before the 1996 federal overhaul, and the Swiss cantons' varied approaches
-to direct democracy all illustrate this function. The risk is that
-innovation can become a race to the bottom when the competition is for the
-lowest regulatory or fiscal standard, or when states free-ride on the
-innovations of others without bearing the development cost (Grokipedia,
-Comparative Federalism; Center for the Study of Federalism).
+The laboratory argument dates to Bryce (1888) and to Justice Louis Brandeis,
+who wrote in 1932 that a single courageous state "may, if its citizens
+choose, serve as a laboratory; and try novel social and economic experiments
+without risk to the rest of the country" [6]. Oates cites unemployment
+insurance, a state-level policy before the federal government made it
+effectively mandatory in the 1930s, and state emissions trading before the
+1990 national trading program for sulfur dioxide [6]. The evidence also
+shows limits. An information externality lets states free-ride on others'
+experiments, so decentralized systems may produce too little
+experimentation; Strumpf finds it unclear whether centralized or
+decentralized systems innovate more; and one study of health policy judges
+laboratory adoptions "probably more the exception than the rule" [6].
+Funding design matters: Oates notes that the 1996 welfare reform's
+replacement of matching aid by block grants "in itself serves to reduce
+incentives for experimentation" [6]. India's creation of new northeastern
+states shows a different kind of flexibility, institutional rather than
+policy: boundaries can be redrawn by simple majority, which allowed new
+states to be created for regions where some groups were demanding
+independence by violent means [5].
 
 ### For Fiscal Capacity and Economic Performance
 
-The evidence on federalism's economic effects is mixed, and the
-implications for policy depend on which institutional features are present.
-Blume and Voigt found that federal features associated with subnational
-participation in federal legislation (veto power, legislative competence)
-were connected with larger budget deficits and lower government efficiency,
-while labor and total factor productivity were higher in federally
-constituted states. This suggests that federalism's economic benefits come
-through productivity channels -- perhaps through better factor allocation
-or more competitive pressure -- while its costs come through fiscal
-channels, particularly when subnational veto power enables common-pool
-spending. The implication is that fiscal rules (balanced-budget
-requirements, debt brakes, transparent transfer formulas) are necessary
-complements to federal structure; without them, the fiscal indiscipline
-that federalism can enable offsets the productivity gains it generates
-(Blume and Voigt, 2011). The Bayesian model averaging evidence reinforces
-this: no robust single-sign effect of federalism on growth means that the
-outcome depends on the specific institutional configuration, the quality
-of fiscal institutions, and the nature of the political economy
-environment (Journal of Comparative Economics, 2014).
+For economic policy the evidence argues against treating "federalism" as a
+single variable [10][8]. Voigt and Blume find costs associated with specific
+features -- local election of municipal governments, subnational vetoes,
+and fragmented parliaments -- alongside higher productivity in federal
+states [10]. Rodden and Wibbels find better fiscal outcomes where
+subnational spending is matched by own revenue and worse outcomes with
+high vertical fiscal imbalance [9]. The growth literature is inconclusive
+and sensitive to measurement [11]. The author's assessment is that hard
+budget constraints, own-source revenue, and transparent transfer formulas
+are the practical complements to decentralized spending; this is a
+synthesis of these studies rather than a tested result. The debt data show
+the stakes: in 2020 subnational debt amounted to 20.3 percent of GDP in
+federal countries and 4.6 percent in unitary countries, and 75.8 percent
+of GDP in Canada [13].
 
-### For the Management of Heterogeneity and Conflict
+### For the Management of Heterogeneity, Conflict, and Crisis
 
-Federalism's deepest political function is the accommodation of
-heterogeneity. Multiethnic, multilingual, and multinational states face a
-fundamental tension: the desire for national unity versus the demand for
-group autonomy. Federalism addresses this by granting constituent units
-self-rule in areas central to their identity (language, education, culture)
-while reserving shared rule for matters requiring collective action
-(defense, common market, macroeconomic policy). India's linguistic
-reorganization of states, Canada's asymmetric treatment of Quebec,
-Belgium's transformation from a unitary to a federal state organized around
-language communities, and the United Kingdom's devolution to Scotland and
-Wales all represent federal or quasi-federal responses to heterogeneity
-(Springer, Handbook of Federal Countries 2020; PolSci Institute). The
-evidence indicates that federalism correlates with stable democratic
-performance in multinational contexts, though it faces critiques for
-enabling fiscal imbalances and centralizing tendencies under crisis
-conditions (Grokipedia). The EU's multi-level governance represents the
-most ambitious extension of this logic: a supranational authority layered
-above national states, with subnational regions empowered below, creating
-a three-tier structure that no single nation controls. Whether this
-structure can be sustained as the EU expands eastward and becomes more
-diverse is an open question, and Hooghe and Marks identify the tension
-between Type I and Type II governance as the central design challenge
-(Hooghe and Marks, 2001).
+The strongest political claim made for federalism concerns multinational
+states [5].
+Stepan observes that every longstanding democracy in a territorially based
+multilingual and multinational polity is federal, and that the six
+longstanding democracies scoring highest on linguistic and ethnic diversity
+are all federal, but cautions that their choice of federalism "does not
+prove anything" [5]. He also identifies the main risk: of nine
+communist European states, the three federal ones -- Yugoslavia, the USSR,
+and Czechoslovakia -- became 22 independent states, and most of the
+region's ethnic bloodshed occurred within these post-federal states [5].
+The SEP adds that sampling bias makes it difficult to assess claims that
+autonomy fuels secession [4]. Asymmetric arrangements are a common tool:
+the OECD/UCLG report finds countries increasingly granting different powers
+to units at the same level, a pattern that is growing in unitary countries
+[13]. Regime type conditions the outcome: the association between language
+regions and regional authority depends heavily on whether the regime is
+democratic [14].
+
+Crises test both designs. During the COVID-19 pandemic, according to the
+OECD/UCLG report, "highly decentralised systems were stressed by
+significant co-ordination challenges, while highly centralised systems
+experienced a lack of flexibility and room for manoeuvre to experiment at
+the local level" [13]. This topic's synthesis for practitioners is that
+the distribution of power should be judged by how specific institutions --
+upper chambers, revenue rules, transfer formulas, courts, and
+intergovernmental forums -- perform, not by the federal label alone.
 
 ## Sources
 
-1. Hamilton, A., Madison, J., and Jay, J. (1788). "The Federalist
-   Papers." Library of Congress, Federalist Papers: Primary Documents in
-   American History.
-   https://guides.loc.gov/federalist-papers/full-text [high]
+1. Library of Congress. "Full Text of The Federalist Papers." Research
+   guide (introductory overview). https://guides.loc.gov/federalist-papers/full-text [high]
 
-2. Madison, J. (1788). "Federalist No. 51: The Structure of the
-   Government Must Furnish the Proper Checks and Balances Between the
-   Different Departments." Avalon Project, Yale Law School.
+2. Publius (Hamilton or Madison, as listed by the Avalon Project) (1788).
+   "Federalist No. 51: The Structure of the Government Must Furnish the
+   Proper Checks and Balances Between the Different Departments." Avalon
+   Project, Yale Law School.
    https://avalon.law.yale.edu/18th_century/fed51.asp [high]
 
 3. Madison, J. (1787). "Federalist No. 10: The Union as a Safeguard
    Against Domestic Faction and Insurrection." Avalon Project, Yale Law
    School. https://avalon.law.yale.edu/18th_century/fed10.asp [high]
 
-4. Oates, W. E. (1972). "Fiscal Federalism." New York: Harcourt Brace
-   Jovanovich. Internet Archive.
-   https://archive.org/details/fiscalfederalism0000oate [high]
+4. Follesdal, A. "Federalism." Stanford Encyclopedia of Philosophy (first
+   published 2003; substantive revision November 2, 2022).
+   https://plato.stanford.edu/entries/federalism/ [high]
 
-5. Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." Journal
-   of Political Economy, 64(5), 416-424. University of Chicago Press.
-   https://www.journals.uchicago.edu/doi/10.1086/257839 [high]
+5. Stepan, A. (1999). "Federalism and Democracy: Beyond the U.S. Model."
+   Journal of Democracy, 10(4), 19-34.
+   https://doi.org/10.1353/jod.1999.0072 (text read from a reproduction
+   including Tables 1-3 at
+   https://unpabimodal.unpa.edu.ar/bibliografia/00-A0189/00-A0189.pdf) [high]
 
-6. Riker, W. H. (1964). "Federalism: Origin, Operation, Significance."
-   Discussed in: Benz, A. and Benz, U. "Riker and Federalism." Publius:
-   The Journal of Federalism. Springer.
-   https://doi.org/10.1007/s10602-005-2230-x [high]
+6. Oates, W. E. (1999). "An Essay on Fiscal Federalism." Journal of
+   Economic Literature, 37(3), 1120-1149.
+   https://doi.org/10.1257/jel.37.3.1120 [high]
 
 7. Hooghe, L. and Marks, G. (2001). "Types of Multi-Level Governance."
-   European Integration online Papers (EIoP), Vol. 5, No. 11.
+   European Integration online Papers (EIoP), 5(11).
    http://eiop.or.at/eiop/texte/2001-011.htm [high]
 
-8. Hooghe, L. and Marks, G. (2003). "Unraveling the Central State, but
-   How? Types of Multi-level Governance." American Political Science
-   Review, 97(2), 233-243. Cambridge University Press.
-   https://www.cambridge.org/core/journals/american-political-science-review/article/abs/unraveling-the-central-state-but-how-types-of-multilevel-governance/8A5A618038BDE546E5C582096F0B201F [high]
+8. Rodden, J. (2004). "Comparative Federalism and Decentralization: On
+   Meaning and Measurement." Comparative Politics, 36(4), 481-500.
+   https://doi.org/10.2307/4150172 [high]
 
-9. Elazar, D. J. (1962). "The American Partnership: Intergovernmental
-   Cooperation in the Nineteenth-Century United States." University of
-   Chicago Press. Reviewed in American Political Science Review.
-   https://doi.org/10.1017/s0003055400293064 [high]
+9. Rodden, J. and Wibbels, E. (2002). "Beyond the Fiction of Federalism:
+   Macroeconomic Management in Multitiered Systems." World Politics,
+   54(4), 494-531. https://doi.org/10.1353/wp.2002.0016 (published
+   version read via https://web.stanford.edu/~jrodden/fiction.worldpolitics.pdf)
+   [high]
 
-10. Blume, L. and Voigt, S. (2011). "The Economic Effects of Federalism
-    and Decentralization -- A Cross-Country Assessment." Public Choice.
-    Springer. https://doi.org/10.1007/s11127-010-9745-z [high]
+10. Voigt, S. and Blume, L. (2009). "The Economic Effects of Federalism
+    and Decentralization -- A Cross-Country Assessment." CESifo Working
+    Paper No. 2766 (version read). Published in Public Choice, 151(1-2),
+    229-254 (online 2010, issue 2012),
+    https://doi.org/10.1007/s11127-010-9745-z.
+    https://www.ifo.de/DocDL/cesifo1_wp2766.pdf [high]
 
-11. Shah, A. "Theory and Practice of Intergovernmental Transfers."
+11. Baskaran, T., Feld, L. P. and Schnellenbach, J. (2015). "Fiscal
+    Federalism, Decentralization and Economic Growth: A Meta-Analysis."
+    Freiburg Discussion Papers on Constitutional Economics 16/02, version of
+    December 22, 2015 (version read),
+    https://www.eucken.de/app/uploads/Discussionpaper_1602.pdf. Published in
+    Economic Inquiry, 54(3), 1445-1463 (2016).
+    https://doi.org/10.1111/ecin.12331 [high]
+
+12. Shah, A. (1995). "Theory and Practice of Intergovernmental Transfers."
+    Chapter 14 (read in full) in Reforming China's Public Finances. Washington, DC:
     International Monetary Fund.
-    https://www.elibrary.imf.org/downloadpdf/display/book/9781557755117/ch014.pdf [high]
+    https://doi.org/10.5089/9781557755117.071.ch014 [high]
 
-12. Besley, T. and Coate, S. (2003). "Distributive Politics and the
-    Costs of Centralization." Review of Economic Studies.
-    https://doi.org/10.1111/1467-937x.00207 [high]
+13. OECD/UCLG (2022). 2022 Synthesis Report: World Observatory on
+    Subnational Government Finance and Investment (Key findings,
+    Introduction, and Chapter 1 sections 1.1-1.2 used). OECD Publishing.
+    https://doi.org/10.1787/b80a8cdb-en [high]
 
-13. Kincaid, J. "Competitive Federalism." Center for the Study of
-    Federalism. https://federalism.org/encyclopedia/no-topic/competitive-federalism [medium]
+14. Shair-Rosenfield, S., Schakel, A. H., Niedzwiecki, S., Marks, G.,
+    Hooghe, L. and Chapman-Osterkatz, S. (2021). "Language Difference and
+    Regional Authority." Regional and Federal Studies, 31(1), 73-97.
+    https://doi.org/10.1080/13597566.2020.1831476 (published version read
+    via https://www.arjanschakel.nl/images/pub_articles/RFS_2021_RAI.pdf)
+    [high]
 
-14. Forum of Federations. "German Federalism; the Subsidiarity Principle;
-    and the European Union."
+15. Lehmbruch, G. (2000). "German Federalism, the Subsidiarity Principle,
+    and the European Union." Paper presented at the Conference on
+    Cooperative Federalism, Globalization and Democracy, Brasilia, May 9-11,
+    2000. Hosted by the Forum of Federations.
     https://www.forumfed.org/document/german-federalism-the-subsidiarity-principle-and-the-european-union/ [medium]
 
-15. Kincaid, J. and Chattopadhyay, R., eds. (2020). "The Forum of
-    Federations Handbook of Federal Countries 2020." Springer.
-    https://link.springer.com/article/10.1007/978-3-030-42088-8 [high]
+16. Kincaid, J. "Competitive Federalism." Encyclopedia entry, Center for
+    the Study of Federalism.
+    https://federalism.org/encyclopedia/no-topic/competitive-federalism/ [medium]
 
-16. OpenStax. "American Government 4e, Appendix C: Federalist Papers #10
-    and #51." Rice University.
-    https://openstax.org/books/american-government-4e/pages/c-federalist-papers-10-and-51 [medium]
+17. Smith, T. E. "Dual Federalism." Encyclopedia entry, Center for the
+    Study of Federalism.
+    https://federalism.org/encyclopedia/no-topic/dual-federalism/ [medium]
 
-17. PolSci Institute. "Exploring Different Patterns of Federalism: Unions,
-    Consociations, and More."
-    https://polsci.institute/comparative-politics/exploring-patterns-of-federalism [medium]
+18. Morris, M. H. "Cooperative Federalism." Encyclopedia entry, Center for
+    the Study of Federalism.
+    https://federalism.org/encyclopedia/no-topic/cooperative-federalism/ [medium]
 
-18. Grokipedia. "Comparative Federalism."
-    https://grokipedia.com/page/comparative_federalism [low]
+19. Centre for Law and Policy Research. "Article 1: Name and Territory of
+    the Union." Constitution of India (text, draft versions, and
+    Constituent Assembly debate summary).
+    https://www.constitutionofindia.net/articles/article-1-name-and-territory-of-the-union/ [medium]
 
 ## See Also
 
-- `library/political-science-public-policy/state-capacity.md` -- state capacity is the outcome that federalism's distribution of power is designed to produce; the institutional architecture and the administrative capability are complementary.
-- `library/political-science-public-policy/electoral-systems-voting-mechanics.md` -- electoral systems and federalism are the two principal institutional variables in constitutional design; both determine how citizen preferences are aggregated into governance.
+- `library/political-science-public-policy/state-capacity.md` -- covers governments' ability to implement policy, deliver services, and enforce rules across their territory; federal design determines which level must hold that capacity.
+- `library/political-science-public-policy/electoral-systems-voting-mechanics.md` -- covers how electoral rules translate votes into seats and notes that federal structure and party organization condition their effects; complements this topic's discussion of party systems and territorial chambers.
 - `library/political-science-public-policy/index-political-science-public-policy.md` -- the domain index linking all topics in political science and public policy.
