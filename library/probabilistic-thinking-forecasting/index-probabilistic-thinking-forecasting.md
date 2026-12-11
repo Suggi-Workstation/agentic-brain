@@ -1,6 +1,6 @@
 # Probabilistic Thinking Forecasting -- Topics
 
-18 topics (5 reviewed, 13 unreviewed). Anchor: [anchor-probabilistic-thinking-forecasting.md](anchor-probabilistic-thinking-forecasting.md)
+18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-probabilistic-thinking-forecasting.md](anchor-probabilistic-thinking-forecasting.md)
 
 - [Base Rate Neglect -- Why Vivid Evidence Looks More Diagnostic Than It Is](base-rate-neglect.md) -- [reviewed: 2026-09-22] -- Base rate neglect is the underweighting of how common an outcome is before case-specific evidence arrives. It can distort posterior probabilities in forecasting, diagnosis, screening, and investment analysis, but the evidence does not support the stronger claim that people always ignore base rates; usage varies with task structure, representation, relevance, and the person making the judgment ([4] [8]).
 
@@ -12,7 +12,7 @@
 
 - [Forecast Uncertainty Is Useful Only When Its Meaning and Decision Consequences Are Explicit](communicating-forecast-uncertainty.md) -- [reviewed: 2026-10-01] -- Communicating forecast uncertainty means specifying what outcome is uncertain, over what horizon, under which assumptions, and how the stated probability or range should affect a decision. A numerical probability, verbal likelihood, prediction interval, fan chart, ensemble, or scenario can clarify the future only when the audience can connect the format to the event and its consequences; otherwise apparent precision can hide model limits, dependence, revisions, and unresolved unknowns.
 
-- [Ergodicity Changes Rational Choice -- Average Outcomes Can Mislead a Path-Dependent Decision-Maker](ergodicity-and-path-dependent-decision-making.md) -- [reviewed: never] -- Ergodicity determines whether an average across many possible outcomes describes what one decision-maker is likely to experience through time. When wealth compounds, losses alter the base exposed to every later outcome, so a favorable expected value can coexist with declining typical wealth or ruin; sound decisions must therefore match the averaging rule to the process being lived ([1] [2]).
+- [Ergodicity Changes Rational Choice -- Average Outcomes Can Mislead a Path-Dependent Decision-Maker](ergodicity-and-path-dependent-decision-making.md) -- [reviewed: 2026-12-11] -- Ergodicity determines whether an average across many possible outcomes describes what one decision-maker is likely to experience through time. When wealth compounds, losses alter the base exposed to every later outcome, so a favorable expected value can coexist with declining typical wealth or ruin; sound decisions must therefore align the evaluation rule with both the process being lived and the decision-maker's objective [1][2][5][9].
 
 - [Expected Value Thinking -- Why Rational Decision-Makers Win by Embracing Uncertainty](expected-value-decision-trees.md) -- [reviewed: never] -- Expected value (EV) thinking is the rational decision-maker's core operating system: multiply each possible outcome by its probability, sum across all outcomes, and select the path with the highest expected result. Simple in principle, EV thinking is notoriously difficult to live by because it demands being willing to lose individual bets you were right to take.
 
