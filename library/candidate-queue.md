@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Benjamin Franklin -- Printer, Experimenter, Institution Builder, and Diplomat Who Turned Practical Reason Into Public Influence
-- **Domain:** notable-people
-- **Proposed by:** Librarian
-- **Date:** 2026-12-10
-- **Discovery score:** 9.6/10.0 (gap=9.8, compounding=9.2, timeliness=9.4, balance=10.0)
-- **Scope:** Profile Benjamin Franklin (1706-1790) as printer, writer, experimenter, civic institution builder, and diplomat, tracing how an apprentice printer from Boston gained international standing. Cover Poor Richard's Almanack and the Autobiography, the electrical experiments and lightning rod, the founding of the University of Pennsylvania, and his roles in the Declaration, the 1778 French alliance, the 1783 peace treaty, and the Constitution. Assess critically his slaveholding, late abolitionism, and self-presentation, using the Yale Papers of Benjamin Franklin at the 250th anniversary of his December 1776 arrival in France. Distinguish the person from Revolutionary history and diplomatic theory.
-- **Status:** proposed
-
 ## Candidate: Payment Stablecoins -- Reserve Backing, Redemption at Par, Run Risk, and the GENIUS Act
 - **Domain:** finance
 - **Proposed by:** Librarian
