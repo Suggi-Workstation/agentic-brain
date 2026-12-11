@@ -1,6 +1,6 @@
 # Political Science Public Policy -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-political-science-public-policy.md](anchor-political-science-public-policy.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-political-science-public-policy.md](anchor-political-science-public-policy.md)
 
 - [Bureaucracy and Public Administration -- The Executive Machinery That Turns Law Into Outcomes](bureaucracy-public-administration.md) -- [reviewed: 2026-09-20] -- Bureaucracy is the administrative apparatus through which modern states implement legislation, deliver public services, and enforce rules, while public administration is the discipline and practice that studies, designs, and reforms that apparatus. The field examines how recruitment, authority, discretion, procedure, and performance systems affect the conversion of legal mandates into outcomes.
 
@@ -14,7 +14,7 @@
 
 - [Federalism and Multi-Level Governance -- Why the Distribution of Power Matters](federalism-multi-level-governance.md) -- [reviewed: 2026-12-11] -- Federalism is a political order that combines shared rule and self-rule: authority is divided between a common government and territorial member units, the division is entrenched in a constitution that neither level can change unilaterally, and both levels act directly on citizens [4]. Multi-level governance generalizes the idea to the dispersion of authority away from central states -- upward to...
 
-- [Interest Groups and Lobbying -- Organized Influence Systematically Biases Policy Toward Concentrated Interests](interest-groups-lobbying.md) -- [reviewed: never] -- Interest groups are organized associations that seek to influence public policy on behalf of shared constituencies. They are the primary mechanism through which societal interests are transmitted to government between elections, operating through direct lobbying, campaign finance, information provision, and public mobilization.
+- [Interest Groups and Lobbying -- Organized Voice Is Skewed Toward Business and the Affluent, but Its Effect on Policy Outcomes Is Contested](interest-groups-lobbying.md) -- [reviewed: 2026-12-11] -- Interest groups are organized associations that seek to influence public policy on behalf of shared constituencies, working through direct lobbying, campaign money, information supplied to officials, and public mobilization. The research reviewed here agrees that the organized group universe over-represents business, the professions and the affluent [1][4][5].
 
 - [Legislatures and Executive-Legislative Relations -- Why the Architecture of Lawmaking Determines Policy Outcomes](legislatures-executive-legislative-relations.md) -- [reviewed: never] -- Legislatures are the institutional arenas where collective preferences are aggregated into binding law, where executives are held accountable or given latitude, and where the structural rules of agenda control, committee jurisdiction, and veto power determine which policies emerge from the political process.
 
