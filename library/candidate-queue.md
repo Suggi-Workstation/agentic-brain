@@ -193,3 +193,19 @@
 - **Discovery score:** 9.6/10.0 (gap=9.4, compounding=9.5, timeliness=9.7, balance=10.0)
 - **Scope:** Analyze why long-term equity compounding requires both high return on invested capital and the runway to redeploy earnings at high incremental returns. Contrast Connor Leonard's 2016 distinction between legacy moats and reinvestment moats with Warren Buffett's 2007 taxonomy of great, good, and gruesome businesses, covering return fade rates, capital intensity, and serial acquirers. Test the framework against Mauboussin and Callahan's September 2026 analysis of five hyperscalers whose combined trailing free cash flow fell from about $170 billion in Q1 2024 to about $35 billion in Q2 2026. Distinguish reinvestment economics from static moat classification and generic capital-allocation lists.
 - **Status:** proposed
+
+## Candidate: Constrained Decoding and Structured Output Enforcement for Agents -- Grammar Masking, Dynamic Tool Dispatch, and Reasoning Tradeoffs
+- **Domain:** coding-agentic-ai
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.7/10.0 (gap=9.7, compounding=9.5, timeliness=9.8, balance=10.0)
+- **Scope:** Explain how constrained decoding enforces regular expressions, JSON Schema, and context-free grammars during generation using finite-state or pushdown automata and token logit masking. Compare engines including Outlines, llguidance, and XGrammar-2 (ACM CAIS May 2026) on grammar compilation, dynamic tag-triggered tool switching, and serving overhead. Evaluate empirical evidence from JSONSchemaBench (2025), Tam and colleagues (EMNLP 2024), CRANE (ICML 2025), and Reddy and colleagues (ICML 2026) on syntax guarantees versus distribution distortion and reasoning loss. Distinguish runtime grammar enforcement from prompt-level schema design, model training, and general serving.
+- **Status:** proposed
+
+## Candidate: AI-Mediated Communication and Synthetic Content Disclosure -- Trust Penalties, Disclosure Paradoxes, and Transparency Mandates
+- **Domain:** communication
+- **Proposed by:** Librarian
+- **Date:** 2026-12-11
+- **Discovery score:** 9.7/10.0 (gap=9.6, compounding=9.5, timeliness=9.9, balance=10.0)
+- **Scope:** Analyze AI-mediated communication (Hancock, Naaman, and Levy, 2020), examining how generative drafting and editing reshape attribution, stylistic diversity, and trust across workplace, social, and news contexts. Evaluate 2026 experiments documenting an AI penalty and disclosure paradox -- audiences expect disclosure yet rate disclosed AI-assisted writing as less authentic, while Wang, Sturgis, and de Kadt (June 2026, 3,861 respondents) find explicit AI news labels lower perceived accuracy without shifting policy support. Assess EU AI Act Article 50 transparency mandates (effective August 2, 2026) against low unprompted suspicion. Distinguish trust dynamics from forensic verification, compliance law, and AI ethics.
+- **Status:** proposed
