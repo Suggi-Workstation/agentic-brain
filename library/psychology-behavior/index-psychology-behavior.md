@@ -1,6 +1,6 @@
 # Psychology Behavior -- Topics
 
-19 topics (5 reviewed, 14 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
 
 - [Attention, Salience, and Cognitive Control -- What Enters Awareness Shapes What We Decide](attention-salience-and-cognitive-control.md) -- [reviewed: 2026-09-28] -- Attention is not a neutral window onto the world; it is a selective system that gives some external stimuli and internal representations priority over competing alternatives. Visual processing, working memory, and cognitive control are capacity-limited under the conditions studied, so selected information is processed more deeply and is more likely to guide responses and later memory [4][6][7].
 
@@ -12,7 +12,7 @@
 
 - [Decision Fatigue and Ego Depletion -- Fatigue Is Real, but a Universal Depletable Resource Is Not Established](decision-fatigue-and-ego-depletion.md) -- [reviewed: 2026-09-29] -- Decision fatigue and ego depletion describe plausible changes after sustained choice or self-control, but they do not identify one proven, domain-general resource that predictably runs down with use. The post-replication evidence is conditional: effort and subjective fatigue can change, several large protocols produced near-zero or small performance effects, one intensive multisample protocol...
 
-- [Emotion and Decision-Making -- Affect Guides Risk, Attention, and Judgment](emotion-and-decision-making.md) -- [reviewed: never] -- Emotion is not an interruption of otherwise rational choice; it is part of the machinery that assigns value, directs attention, anticipates consequences, and prepares action. Affect can improve a decision when it carries relevant information, but it can bias judgment when an incidental feeling is mistaken for evidence, when arousal overwhelms probability information, or when a discrete emotion imports the wrong appraisal into a new problem [1][2][4].
+- [Emotion and Decision-Making -- Affect Guides Risk, Attention, and Judgment](emotion-and-decision-making.md) -- [reviewed: 2026-12-11] -- Emotion is not an interruption of otherwise rational choice; it is part of the machinery that assigns value, directs attention, anticipates consequences, and prepares action. Affect can improve a decision when it carries relevant information, but it can bias judgment when an incidental feeling is mistaken for evidence, when arousal overwhelms probability information, or when a discrete emotion imports the wrong appraisal into a new problem [1][2][4].
 
 - [Framing Effects -- Why the Same Information Produces Radically Different Decisions](framing-effects.md) -- [reviewed: never] -- Framing effects are the systematic influence that the presentation of information -- rather than its objective content -- exerts on human decisions. When logically identical options are described differently, people reliably reverse their preferences: they become risk-averse when outcomes are framed as gains and risk-seeking when the same outcomes are framed as losses.
 
