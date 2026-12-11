@@ -1,6 +1,6 @@
 # Portfolio Risk Management -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-portfolio-risk-management.md](anchor-portfolio-risk-management.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-portfolio-risk-management.md](anchor-portfolio-risk-management.md)
 
 - [Behavioral Aspects of Risk Tolerance -- Why Investor Psychology Determines Portfolio Success](behavioral-aspects-of-risk-tolerance.md) -- [reviewed: 2026-09-21] -- A portfolio is successful only if its investor can keep holding and managing it through the conditions for which it was designed. Financial capacity, stated willingness, perceived risk, recent experience, loss aversion, and overconfidence jointly shape that behavior, so an allocation that is mathematically efficient but behaviorally intolerable is not an effective allocation ([1] [9] [10]).
 
@@ -14,7 +14,7 @@
 
 - [Hedge Fund Risk Management -- Survival Depends on Governing Leverage, Liquidity, and Concentrated Exposures Together](hedge-fund-risk-management.md) -- [reviewed: 2026-09-30] -- Hedge fund risk management is the integrated control of market exposure, leverage, liquidity, counterparties, concentration, and operations so that a fund can survive adverse conditions without forced liquidation. The central claim is that no risk metric is sufficient by itself: resilience comes from connecting portfolio losses to margin calls, financing withdrawals, investor redemptions, and the time required to exit positions [1][2][4][12].
 
-- [The Kelly Criterion -- Why Maximizing Geometric Growth Beats Maximizing Expected Value](kelly-criterion.md) -- [reviewed: never] -- The Kelly criterion is a mathematical formula that determines the optimal fraction of capital to allocate to a favorable bet or investment in order to maximize the long-run compound growth rate of wealth. Published by John L. Kelly Jr. at Bell Labs in 1956 as a result in information theory, it has become a foundational concept in quantitative trading, sports betting, and institutional portfolio management.
+- [The Kelly Criterion -- Maximizing Compound Growth Trades Short-Term Security for Asymptotic Wealth Dominance](kelly-criterion.md) -- [reviewed: 2026-12-11] -- The Kelly criterion is a capital-allocation rule that selects portfolio weights or bet fractions to maximize the expected logarithm of wealth, equivalently maximizing the asymptotic compound growth rate of reinvested capital [1][2][6]. Originating in J. L. Kelly Jr.'s 1956 information-theoretic analysis of sequential gambling and generalized to multi-asset markets by Leo Breiman, Paul H.
 
 - [Liability-Driven Investing Makes Obligations the Portfolio Benchmark, but Leverage Turns Hedging Into Liquidity Risk](liability-driven-investing.md) -- [reviewed: never] -- Liability-driven investing, or LDI, constructs a portfolio around the timing, sensitivity, and uncertainty of future obligations rather than judging assets against an asset-only benchmark. This change can make pension and insurance funding more stable, but derivatives and borrowing can convert an effective long-horizon hedge into an immediate collateral and liquidity problem unless leverage, cash, and governance are designed as one system [1][3][6][7].
 
