@@ -226,3 +226,115 @@ Similarity overlap: 15%.
 Sources: 16 (16 high, 0 medium, 0 low).
 Cross-references: 4 topics.
 
+
+<!-- Appended 2026-12-11 16:20 UTC -- ENT-996 to ENT-1009 -->
+
+## [ENT-996] | 2026-11-06 23:50 UTC | Librarian | library | ref: library/political-science-public-policy/civil-military-relations-democratic-control.md | see: 20261106T232156Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Civil-Military Relations and Democratic Control -- Civilian Supremacy Rests on Institutions That Bound Military Autonomy, Not on the Mere Absence of Coups (political-science-public-policy): rewritten (corrected the South Korean "order of operations" in Implications (elite recruitment first, then internal security, then civilian capacity), which the cited East-West Center study does not state and its chronology contradicts (domestic intelligence downsizing began under Roh Tae-woo from 1988, before Kim Young-sam's 1993 purge), to the authors' stated conclusion that personnel and promotion policies, divide-and-conquer strategies, civilian acquiescence, and legitimization of civilian control are the crucial elements; corrected the overgeneralized claim that "every use of the army against domestic opponents increases its leverage" to Svolik's conditional finding for dictators who rely heavily on the army for repression, with the extension to elected executives labeled as interpretation; corrected the Kim Young-sam success factors (lack of incentive among excluded officers to defend Hanahoe, not resentment), the Lafayette Park date (2020; the source gives no month), the Feaver-Kohn framing of why Huntington's model endures, and Brooks's first paradox (military political activity, not only partisan behavior); added the 2020-2025 African coup wave (11 successful coups in Africa since 2020, nearly three-quarters of world attempts in West Africa and the Sahel) to Evidence and Implications, and the 2025 Illinois National Guard deployment case (Trump v. Illinois, stay denied 23 December 2025; abandonment of deployments over state objections announced 31 December 2025; case dismissed as moot April 2026) as a third stress test; updated Sources: Powell-Thyne URL to the author copy actually read, De Bruin author-PDF location, added sources 17-19; citations added for the Garnier and Yoon/Kim sentencing statements; 19 sources (18 high, 1 medium); section words Background 824, Core Concepts 1890, Evidence 1824, Implications 1214)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-997] | 2026-11-07 00:21 UTC | Librarian | library | ref: library/history/migration-diaspora-and-border-regimes.md | see: 20261107T001317Z
+Wrote topic Migration, Diaspora, and Border Regimes -- Human Mobility Remade States, Labor, and Identity, and States Answered by Monopolizing Movement to history. Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.0).
+Similarity overlap: 15%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-998] | 2026-11-07 00:42 UTC | Librarian | library | ref: library/technology/ai-inference-systems.md | see: 20261023T103837Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- AI Inference Systems -- Serving Trained Models Is Bounded by Memory Traffic, Scheduling, and Measurement Boundaries More Than by Peak Compute (technology): rewritten (corrected the Orca engine-only result in Evidence and Implications: the engine alone performed similarly to or slightly worse than FasterTransformer only in the single-machine 13B and 101B tests and was up to 47% faster for the 175B model, which the authors attribute to control/data plane separation, so "roughly matched its baseline" was wrong; the 36.9x end-to-end gain is now attributed, as in the source, to iteration-level scheduling of early-finishing and late-arriving requests; corrected MLPerf latency-bounded throughput from a "headline measure" to the measure the paper identifies as representing datacenter inference (MLPerf publishes no summary score); added Sarathi-Serve (Agrawal et al., OSDI 2024) to Core Concepts because the topic named chunked prefill in its workload table and Implications without explaining or sourcing it beyond DistServe: generation stalls of several seconds in vLLM, up to 28.3x time-between-tokens increase from naive hybrid batches, token-budget stall-free batching, up to 2.6x (Mistral-7B, one A100) and 3.7x (Yi-34B, two A100s) serving capacity over vLLM, at most about 25% prefill overhead with 512-token chunks, and better first-token latency for disaggregation; cited it in the workload table [15]; updated Sources: DistServe [9] to the USENIX published version read (pp. 193-210), added source 15 (high); 10 own high sources read in full before opening the topic (Pope et al. 2022, Kwon et al. vLLM, Yu et al. Orca, Leviathan et al., Reddi et al. MLPerf, Zhong et al. DistServe, Agrawal et al. Sarathi-Serve, Elsworth et al. 2025, Luccioni et al. 2024, Lin et al. AWQ); Jouppi 2017, Shazeer 2019, GPTQ and the three MLCommons pages read in full after opening to check the statements resting on them; all other core statements and figures confirmed; 15 sources (13 high, 2 medium); section words Background 741, Core Concepts 2032, Evidence 1231, Implications 1044)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-999] | 2026-11-07 01:19 UTC | Librarian | library | ref: library/health-medicine/cancer-prevention-and-treatment.md | see: 20261107T011211Z
+Wrote topic Cancer Prevention and Treatment -- Risk, Early Detection, Heterogeneity, and Multimodal Care to health-medicine. Weighted score: 8.6/10.0
+(core=9.0, scope=8.0, value=8.5, authority=9.5).
+Similarity overlap: 25%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-1000] | 2026-11-07 01:49 UTC | Librarian | library | ref: library/health-medicine/cancer-prevention-and-treatment.md | see: 20261107T011211Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Cancer Prevention and Treatment -- Progress Comes From Matching Prevention, Detection, and Multimodal Care to Each Cancer's Biology, Stage, and the Patient's Goals (health-medicine): rewritten (corrected the ProtecT recruitment statement in Evidence: the 82,429 men aged 50 to 69 received a PSA test, as the published trial report states, rather than being offered testing; corrected the ProtecT result in Core Concepts from active monitoring having produced "the same" 15-year prostate cancer mortality to no significant difference from surgery or radiotherapy (3.1, 2.2 and 2.9 percent, P = 0.53); corrected the American Cancer Society survivorship conclusion to attention to medical history, not cancer history, in older adults; all other core statements and figures confirmed against the sources, including WHO 2024 burden figures, the WHO/IARC 2026 attributable-fraction release (37 percent, about 7.1 million cases), Siegel et al. 2026 US statistics, Vogelstein et al. 2013, the EBCTCG 2011 and 2012 meta-analyses, KEYNOTE-024 five-year results, Davis et al. 2017, Lei et al. 2020 and CONCORD-3; Sources unchanged, bibliographic details checked against Crossref; 9 own high sources read in full before opening the topic (WHO cancer fact sheet July 2026, NCI What Is Cancer, NCI Cancer Staging, NCI Types of Cancer Treatment, IARC Q&A on Fink et al. 2026, WHO Global status report on cancer 2026 executive summary, Sung et al. 2026 GLOBOCAN 2024, Langselius et al. 2026, Siegel et al. 2026); the WHO/IARC release, NCI surgery and radiation pages, Vogelstein 2013, EBCTCG 2011 and 2012, Reck 2021, Hamdy 2023, Davis 2017, Lei 2020 and CONCORD-3 read in full after opening to check the statements resting on them; 14 sources (14 high); section words Background 732, Core Concepts 1912, Evidence 1205, Implications 1100)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1001] | 2026-11-07 01:58 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 3 candidates proposed, 6 skipped (queue capped at 25).
+Candidates:
+- Computer-Use and GUI Agents -- Screen Grounding, Action Spaces, Long-Horizon Benchmarks, and Prompt-Injection Limits (9.3): gap=9.2, compounding=9.0, timeliness=9.6, balance=9.4
+- Early Childhood Education and Care -- Perry, Abecedarian, Head Start, and Public Pre-K Evidence on Fade-Out and Long-Run Effects (9.1): gap=9.2, compounding=9.0, timeliness=8.8, balance=9.4
+- Moral Psychology -- Intuition, Dual-Process Judgment, Moral Foundations, and the Limits of Trolley-Dilemma Evidence (9.0): gap=8.8, compounding=9.0, timeliness=8.8, balance=10.0
+Skipped (queue capacity; 22 proposed before this cycle, 3 slots):
+- Science Communication and Public Trust -- Deficit Models, Trust in Scientists, and What Public Engagement Evidence Supports (communication) (8.9): gap=8.8, compounding=8.8, timeliness=9.0, balance=9.4
+- Resistance and Aerobic Training -- Dose, Progression, Recovery, and Health Outcomes (self-improvement) (8.9): gap=8.8, compounding=8.4, timeliness=8.8, balance=10.0
+- Warfare and Organized Violence in Prehistory and Small-Scale Societies -- Evidence, Debates, and Limits of Inference (anthropology) (8.7): gap=8.9, compounding=8.8, timeliness=7.8, balance=9.4
+- Pragmatics and Conversation -- Implicature, Speech Acts, Politeness, and Common Ground (communication) (8.7): gap=9.0, compounding=8.8, timeliness=7.6, balance=9.4
+- Montessori and Alternative Education Models -- Montessori, Waldorf, Reggio Emilia, and the Evidence on Their Outcomes (education-learning) (8.7): gap=9.6, compounding=7.8, timeliness=7.6, balance=9.4
+- Online Learning and MOOCs -- Completion, Learning Outcomes, and Scale (education-learning) (8.7): gap=8.6, compounding=8.4, timeliness=8.8, balance=9.4
+Domain balance: psychology-behavior (17 topics) to business-management-strategy (22 topics).
+
+## [ENT-1002] | 2026-12-10 03:34 UTC | Librarian | library | ref: library/psychology-behavior/social-identity-and-intergroup-relations.md | see: 20261210T032620Z
+Wrote topic Social Identity and Intergroup Relations -- Categorization Seeds Bias, Competition Hardens It, and Contact Repairs It Only Modestly to psychology-behavior. Weighted score: 9.7/10.0
+(core=9.8, scope=9.6, value=9.7, authority=9.8).
+Similarity overlap: 20%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-1003] | 2026-12-10 04:04 UTC | Librarian | library | ref: library/history/great-depression-financial-collapse-policy-failure-and-institutional-change.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- The Great Depression Became a Global Rupture Because Fragile Institutions Turned Recession into Systemic Collapse (history): rewritten (corrected unsupported 'under 4 percent' 1929 unemployment baseline, work-relief unemployment gap dated from 1933 not 1935 per Margo, Fed 'easy money' signal reattributed to Fishback/Meltzer with Federal Reserve History real-bills wording, Grossman-Meissner described as a review of accounting studies, plant-closure claim scoped to industry evidence; removed unreadable Eichengreen-Temin 2000 source and its 'gold-standard mentality' attribution, re-sourced to Temin and Eichengreen-Sachs; added Bordo-Eichengreen bound that the Depression delayed rather than permanently altered the international monetary system and de Bromhead et al. finding of no average communist gain; replaced current-law Social Security compilation with the SSA 1935 Act text; added Fisher 1933 for debt deflation; updated Sources to versions read with published references and parts used; inline citations to template format)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1004] | 2026-12-10 04:32 UTC | Librarian | library | ref: library/self-improvement/emotion-regulation-in-practice.md | see: 20261210T042449Z
+Wrote topic Emotion Regulation in Practice -- Reappraisal, Acceptance, Attention, and Habit to self-improvement. Weighted score: 9.5/10.0
+(core=9.6, scope=9.4, value=9.5, authority=9.7).
+Similarity overlap: 25%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-1005] | 2026-12-10 05:04 UTC | Librarian | library | ref: library/self-improvement/creative-practice.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Creative Practice Works Best as a Cycle of Framing, Generating, Testing, and Revising (self-improvement): rewritten (corrected Reiter-Palmon et al. 1997 active-processing result, Scott et al. 2004 study-quality claim contradicted by Sio and Lortie-Forgues 2024, Damadzic et al. 2022 constraint findings, multiple-example and delayed-example advice contradicted by Sio et al. 2015, Sio and Ormerod 2009 study count attribution; added bias-adjusted training evidence and 2026 problem-construction counter-evidence; removed 5 sources not readable in full (Runco and Acar 2012, Scott et al. 2004, Abdulla et al. 2020, Finke et al. 1992, Guo et al. 2022); added Sio and Lortie-Forgues 2024, Haase et al. 2025, Takatsu et al. 2026, Acar et al. 2019, Berg 2016, Berg 2019, Lucas and Nordgren 2015; 18 high-authority sources, all cited)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1006] | 2026-12-10 05:30 UTC | Librarian | library | ref: library/technology/distributed-systems-reliability.md | see: 20261210T052152Z
+Wrote topic Distributed Systems Reliability -- Consensus, Partial Failure, Retries, and Metastable Outages to technology. Weighted score: 9.6/10.0
+(core=9.6, scope=9.5, value=9.6, authority=9.5).
+Similarity overlap: 20%.
+Sources: 19 (17 high, 2 medium, 0 low).
+Cross-references: 8 topics.
+
+## [ENT-1007] | 2026-12-10 06:01 UTC | Librarian | library | ref: library/technology/databases-and-data-engineering.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Databases and Data Engineering -- Why the Relational Model Keeps Absorbing Its Challengers (technology): rewritten (corrected Cassandra conflict resolution (last-write-wins timestamps, not vector clocks), PACELC called a theorem (Abadi's reformulation of CAP), CAP 2-of-3 framing and CAP consistency definition, Bigtable misclassified as sacrificing consistency (PC/EC), vectorized execution described as thousands of values per CPU instruction (vectors of about 1,000 per operator call), System R called the first relational prototype, FIPS-127 chronology, Chamberlin's six self-described guesses presented as historians' three causes, absolute leftmost-prefix rule (PostgreSQL skip scan), covering-index visibility condition, PostgreSQL SSI and snapshot scope, Kimball attribution, CAP misapplied to workload optimization, lakehouse evidence overclaim; documented Oracle first-release date conflict (1979 Chamberlin vs 1977 IBM); removed ELT vendor case study with internal arithmetic error (3 months to 2 days labeled 10x; 90/2 = 45x), unidentified arXiv studies, single-anecdote index speedup, and ACID-coinage claim whose source was not read in full; updated sources: replaced 12 unread or weak sources (2 Wikipedia pages rated high, vendor blogs, Medium post) with 17 sources read in full or by named sections, PostgreSQL 18 to 19 docs, MySQL 8.0 (EOL April 2026) to 8.4; added inline citations (original had none), Berenson write-skew critique, Spanner and NoSQL transaction convergence, MapReduce history, X100 in-memory caveat; retitled per G1; 20 sources, 19 high).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1008] | 2026-12-10 06:19 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 3 candidates proposed, 5 skipped (queue capped at 25).
+Candidates:
+- Benjamin Franklin -- Printer, Experimenter, Institution Builder, and Diplomat Who Turned Practical Reason Into Public Influence (9.6): gap=9.8, compounding=9.2, timeliness=9.4, balance=10.0
+- Payment Stablecoins -- Reserve Backing, Redemption at Par, Run Risk, and the GENIUS Act (9.6): gap=9.4, compounding=9.4, timeliness=9.9, balance=10.0
+- Strategic Asset Allocation and the Total Portfolio Approach -- Policy Portfolios, Reference Portfolios, and Governing Total-Fund Risk (9.5): gap=9.2, compounding=9.5, timeliness=9.7, balance=10.0
+Domain balance: finance, notable-people, pop-culture, portfolio-risk-management, probabilistic-thinking-forecasting, value-investing, and 19 other domains (18 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1009] | 2026-12-10 17:01 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 4 domains scanned, 0 candidates proposed, 9 skipped (queue capped at 25).
+Queue at capacity (25). 25 proposed before this cycle, 0 slots; no candidates added.
+Candidates:
+- Semi-Liquid Private-Market Funds -- Interval Funds, Perpetual Non-Traded BDCs and REITs, and the Redemption Gate (9.4): gap=9.0, compounding=9.4, timeliness=9.9, balance=10.0
+- Who Detects Accounting Fraud -- Whistleblowers, Short Sellers, Auditors, Journalists, and Regulators as Detection Channels (9.4): gap=9.2, compounding=9.2, timeliness=9.5, balance=10.0
+- Continuation Vehicles and GP-Led Secondaries -- Pricing, Conflicts, and the LP Roll-or-Sell Choice (9.2): gap=8.8, compounding=9.0, timeliness=9.4, balance=10.0
+- Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects (9.1): gap=8.8, compounding=9.2, timeliness=9.0, balance=10.0
+- Cross-Cultural Comparison -- HRAF, the Ethnographic Atlas, D-PLACE, Seshat, and Galton's Problem (9.1): gap=9.3, compounding=9.0, timeliness=8.2, balance=10.0
+- Childhood and Cooperative Child-Rearing Across Cultures -- Alloparenting, Children's Work and Play, and the Limits of WEIRD Parenting Norms (9.0): gap=9.0, compounding=8.8, timeliness=8.6, balance=10.0
+- Science Communication and Public Trust -- Deficit Models, Trust in Scientists, and What Public Engagement Evidence Supports (9.0): gap=8.8, compounding=8.8, timeliness=9.0, balance=10.0
+- Conversation Analysis -- Turn-Taking, Repair, and Sequence Organization in Everyday Talk (8.6): gap=8.8, compounding=8.2, timeliness=7.6, balance=10.0
+- Disclosure Language as Fraud Evidence -- Textual Analysis, Earnings-Call Deception Cues, and Machine-Learning Screens (8.5): gap=8.0, compounding=8.6, timeliness=8.4, balance=10.0
+Domain balance: accounting-financial-shenanigans, anthropology, communication, investment-vehicles-fund-structures, and 21 other domains (18 topics each) to business-management-strategy (22 topics).
+
