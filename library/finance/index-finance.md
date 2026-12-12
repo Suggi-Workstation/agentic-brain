@@ -1,8 +1,8 @@
 # Finance -- Topics
 
-20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
+20 topics (8 reviewed, 12 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
 
-- [Accounting Standards (US GAAP and IFRS) -- Why Institutional Design and Enforcement Matter as Much as Rules for Cross-Border Comparability](accounting-standards-us-gaap-and-ifrs.md) -- [reviewed: never] -- United States Generally Accepted Accounting Principles (US GAAP) and International Financial Reporting Standards (IFRS) govern corporate financial reporting through distinct statutory authorities, conceptual frameworks, and measurement trade-offs [1][2][3][4][5]. Two decades of joint convergence after the 2002 Norwalk Agreement narrowed several technical discrepancies while leaving durable...
+- [Accounting Standards (US GAAP and IFRS) -- Why Institutional Design and Enforcement Matter as Much as Rules for Cross-Border Comparability](accounting-standards-us-gaap-and-ifrs.md) -- [reviewed: 2026-12-12] -- United States Generally Accepted Accounting Principles (US GAAP) and International Financial Reporting Standards (IFRS) govern corporate financial reporting through distinct statutory authorities, conceptual frameworks, and measurement trade-offs [1][2][3][4][5]. Two decades of joint convergence after the 2002 Norwalk Agreement narrowed several technical discrepancies while leaving durable...
 
 - [Asset Management Economics -- Scale Expands Fee Revenue Faster Than Investment Capacity](asset-management-economics-incentives-scale-and-financial-intermediation.md) -- [reviewed: 2026-09-21] -- Asset managers are financial intermediaries that convert client mandates into portfolios while charging for selection, implementation, risk control, administration, and access. Their central economic tension is that revenue usually rises with assets under management, while investment capacity, client outcomes, and the ability to outperform do not necessarily scale at the same rate; incentives...
 
