@@ -450,3 +450,11 @@ Candidates:
 - Conversation Analysis, Turn-Taking, and Conversational Repair -- How Interactive Timing, Adjacency Pairs, and Repair Keep Human and AI Dialogue Coherent (9.8): gap=9.9, compounding=9.6, timeliness=9.8, balance=10.0
 - Analysis of Competing Hypotheses and Structured Analytic Techniques -- Testing Whether Matrix-Based Debiasing Improves Judgment Under Uncertainty (9.8): gap=9.9, compounding=9.5, timeliness=9.7, balance=10.0
 Domain balance: communication, probabilistic-thinking-forecasting, and value-investing (18 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1088] | 2026-12-12 02:19 UTC | Librarian | library | ref: library/finance/accounting-standards-us-gaap-and-ifrs.md | see: 20261212T021254Z
+Wrote topic Accounting Standards (US GAAP and IFRS) -- Conceptual Frameworks, Principles Versus Rules, and Cross-Border Comparability to finance.
+Weighted score: 9.2/10.0
+(core=9.5, scope=9.0, value=9.0, authority=9.5).
+Similarity overlap: 10%.
+Sources: 26 (26 high, 0 medium, 0 low).
+Cross-references: 9 topics.

@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Accounting Standards (US GAAP and IFRS) -- Conceptual Frameworks, Principles Versus Rules, and Cross-Border Comparability
-- **Domain:** finance
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.6/10.0 (gap=9.5, compounding=9.5, timeliness=9.8, balance=10.0)
-- **Scope:** Explain how US GAAP and IFRS govern financial reporting through FASB and IASB conceptual frameworks, standard-setting due process, and recognition and measurement rules. Compare principles-based and rules-based design, examine the limits of Norwalk convergence, and contrast key divergences in leases, inventory, impairment reversals, and statement presentation. Assess how IFRS 18 (effective January 1, 2027) and FASB ASU 2024-03 on expense disaggregation (effective for annual periods beginning after December 15, 2026) reshape comparability. Distinguish normal reporting architecture from forensic fraud detection, ratio analysis, and tax accounting.
-- **Status:** proposed
-
 ## Candidate: Climate Intervention Science -- Carbon Dioxide Removal and Solar Radiation Modification Mechanisms, Limits, and Earth-System Risks
 - **Domain:** earth-climate
 - **Proposed by:** Librarian
