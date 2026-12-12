@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Climate Intervention Science -- Carbon Dioxide Removal and Solar Radiation Modification Mechanisms, Limits, and Earth-System Risks
-- **Domain:** earth-climate
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.6/10.0 (gap=9.7, compounding=9.2, timeliness=9.5, balance=10.0)
-- **Scope:** Examine the physical, chemical, and biogeochemical mechanisms of deliberate climate interventions across carbon dioxide removal (CDR) and solar radiation modification (SRM). Compare conventional land-based CDR against durable novel methods -- direct air capture, bioenergy with carbon capture, enhanced rock weathering, and ocean alkalinity enhancement -- using the 3rd Edition of The State of Carbon Dioxide Removal (2026) on durability and deployment gaps. Analyze SRM proposals including stratospheric aerosol injection and marine cloud brightening, covering radiative forcing, precipitation shifts, ozone impacts, and termination shock. Distinguish Earth-system science from climate treaties, carbon-market policy, and ethics.
-- **Status:** proposed
-
 ## Candidate: Repo Markets, Treasury Clearing, and Short-Term Funding Plumbing -- Collateral Chains, Money Market Funds, and Liquidity Fragility
 - **Domain:** finance
 - **Proposed by:** Librarian
