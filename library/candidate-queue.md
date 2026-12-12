@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Repo Markets, Treasury Clearing, and Short-Term Funding Plumbing -- Collateral Chains, Money Market Funds, and Liquidity Fragility
-- **Domain:** finance
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.5/10.0 (gap=9.3, compounding=9.4, timeliness=9.7, balance=10.0)
-- **Scope:** Explain how repurchase agreements, tri-party and bilateral repo venues, money market funds, collateral haircuts, and Fed liquidity facilities supply short-term wholesale funding. Analyze how collateral rehypothecation, dealer balance-sheet constraints, and the LIBOR-to-SOFR transition transmit funding stress across markets, drawing on the 2008 repo run, September 2019 spike, and March 2020 Treasury dash for cash. Cover the SEC mandatory U.S. Treasury central clearing deadlines (December 31, 2026 for cash and June 30, 2027 for repo). Distinguish wholesale funding plumbing from retail banking, payment stablecoins, and OTC derivatives.
-- **Status:** proposed
-
 ## Candidate: AI and Human-Machine Forecasting -- LLM Prediction Systems, Dynamic Benchmarks, and Superforecaster Comparisons
 - **Domain:** probabilistic-thinking-forecasting
 - **Proposed by:** Librarian
