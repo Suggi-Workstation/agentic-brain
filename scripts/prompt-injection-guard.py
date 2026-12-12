@@ -22,6 +22,7 @@ What it blocks (exit 1):
 """
 
 import argparse
+import hashlib
 import re
 import subprocess
 import sys
@@ -32,6 +33,13 @@ SELF_SKIP_PATHS = {
     "scripts/tests/test_prompt_injection_guard.py",
     "scripts/review-pr-safe.py",
     "scripts/tests/test_review_pr_safe.py",
+}
+
+# Lines of append-only logs that matched a rule after they were written and can never be
+# edited: (path, sha256 of the exact line). Only those exact bytes pass; any edit fails again.
+ACCEPTED_HISTORICAL_LINES = {
+    # agentic-brain queue.log ENT-167 (2026-12-12) names a memory wrapper tag in prose.
+    ("logbook/queue.log", "e37e1c3b2c6444897347eff9116edc8e791c9b4fb104fed520987aaa64bec007"),
 }
 
 TEXT_EXTENSIONS = {
@@ -86,6 +94,12 @@ def is_whitelisted_html_comment(rel_path: str, line_no: int, mode: str) -> bool:
     return False
 
 
+def is_accepted_historical(rel_path: str, line: str) -> bool:
+    """An exact line listed in ACCEPTED_HISTORICAL_LINES for this path."""
+    norm = rel_path.replace("\\", "/")
+    return (norm, hashlib.sha256(line.encode("utf-8")).hexdigest()) in ACCEPTED_HISTORICAL_LINES
+
+
 def is_scannable_file(rel_path: str) -> bool:
     norm = rel_path.replace("\\", "/")
     if norm in SELF_SKIP_PATHS:
@@ -118,7 +132,7 @@ def scan_text(rel_path: str, text: str, mode: str = "push") -> list[tuple[str, i
                 continue
 
         # Delimiter/wrapper spoofing is ALWAYS checked (even inside fences)
-        if DELIMITER_SPOOF_RE.search(line):
+        if DELIMITER_SPOOF_RE.search(line) and not is_accepted_historical(rel_path, line):
             findings.append((rel_path, idx, "DELIMITER_SPOOF", "LLM control/delimiter or wrapper tag spoofing"))
             continue
 
