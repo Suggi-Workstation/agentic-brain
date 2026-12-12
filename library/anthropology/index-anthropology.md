@@ -1,6 +1,6 @@
 # Anthropology -- Topics
 
-18 topics (6 reviewed, 12 unreviewed). Anchor: [anchor-anthropology.md](anchor-anthropology.md)
+19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-anthropology.md](anchor-anthropology.md)
 
 - [Cultural Transmission Persists Through Diverse Learning Networks, Not Copying Alone](cultural-transmission-and-social-learning.md) -- [reviewed: 2026-09-28] -- Cultural continuity does not depend on a single channel or a passive transfer of complete traditions. Knowledge, norms, and skills persist because learners observe, participate, imitate, practice, receive feedback, and selectively attend to different models across the life course [2][7][17]. Distributed learning networks also create opportunities for retention, recombination, innovation, and cultural change [11][12].
 
@@ -37,4 +37,6 @@
 - [Ritual and Religion -- How Every Human Society Constructs the Sacred](ritual-religion-cultural-phenomena.md) -- [reviewed: never] -- Religion is not a cultural luxury or an optional accessory to human social life; it is a human universal. Every known society, past and present, has developed systems of shared belief, ritual practice, and sacred meaning that structure community life, provide frameworks for understanding existence, and bind individuals into moral communities.
 
 - [Urban Anthropology Shows That Cities Are Made Through Everyday Negotiation, Not Formal Plans Alone](urban-anthropology-informal-institutions-space-and-everyday-power.md) -- [reviewed: never] -- Urban anthropology studies cities as lived cultural worlds in which residents, officials, objects, and institutions continually negotiate space, livelihood, recognition, and belonging. Its central finding is that a city is produced not only through demographic growth, markets, plans, and engineered systems, but also through everyday practices that connect formal rules with informal arrangements and make urban life possible or exclusionary [1][3][5][11].
+
+- [Witchcraft Beliefs and Accusations -- Why Moralized Theories of Misfortune Erode Trust and Target Vulnerable Kin](witchcraft-beliefs-and-accusations.md) -- [reviewed: never] -- Witchcraft beliefs explain illness, death, crop failure, and personal loss as the deliberate or innate work of hidden human malice operating through supernatural means, turning arbitrary misfortune into a moral accusation against a specific neighbor or relative [1][4][5]. Across Pew Research Center surveys of more than 140,000 adults in 95 countries and territories, over 40 percent of respondents...
 
