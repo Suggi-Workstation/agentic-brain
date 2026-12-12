@@ -50,12 +50,14 @@ Hub directly with no browser chrome (tabs, address bar, or bookmarks).
 
 ## The Screen
 
-A collapsible left sidebar organizes navigation into four clean groups
-without horizontal clutter: Command (`Overview`, `Chat`, `Jobs`, `Workspaces`),
-Desks (`Logbook`, `Library`, `Reflections`), Volumes (`Brain`, `Forge`,
-`Investing`), and System (`Files`, `Studio`, `Memory`, `Database`, `Investing Hub`).
-A minimal glass top bar holds the current section label, `Ctrl K` search
-palette trigger, and dark/light appearance switch.
+One uniform left sidebar organizes navigation into five groups:
+Workstation (`Overview`, `Chat`, `Jobs`, `Workspaces`), Knowledge
+(`Logbook`, `Library`, `Reflections`), Volumes (`Brain`, `Forge`,
+`Investing`), Desks (`Studio`, `Investing Hub`, `The Collective`), and
+System (`Files`, `Memory`, `Database`); an open section's items expand
+inside the sidebar. One shared top bar, built once for every page, holds
+the location on the left, live agent status in the middle, and the
+`Ctrl K` search and dark/light switch on the right.
 
 | Page | Path | Shows |
 |:--|:--|:--|
@@ -70,7 +72,7 @@ palette trigger, and dark/light appearance switch.
 | Reflections | `/reflections` | Agent reflections as a chronological journal. |
 | Memory | `/memory` | The VPS core server and the external PC/laptop server as two columns of banks; each bank opens the official Hindsight Control Plane console inside the Hub (kept official, never reimplemented). |
 | Database | `/database` | Five-tile status strip, aligned Google Antigravity quota cards with proportional meters, MCP connector tool reference, 24h call log, agent writes, workspace catalog, sources, and table schemas; sub-tabs for Data (`/database/data`), Tools (`/database/tools`), and Runs (`/database/runs`). |
-| Investing Hub | `/investing-desk` | Co-owned by Neo and Trinity: private tailnet-only Investing Dashboard rendered from the shared `/srv/investing/runtime/hud/` (`PORTFOLIO.md` & `DASHBOARD.md`, outside git, with adjacent `db/` and `mcp/` dirs for the shared investing database and MCP). Keeps Main Portfolio (EUR vs MSCI World) and Indo Portfolio (IDR vs IHSG) strictly separate, with valuation notes, catalysts, and links to company valuations. |
+| Investing Hub | `/investing-desk` | Co-owned by Neo and Trinity: private tailnet-only Investing Dashboard rendered from the shared runtime outside git (`/srv/investing/runtime/hud/` `PORTFOLIO.md` and `DASHBOARD.md`; `db/investing.db` with its engines). Tabs: Portfolios (Main EUR vs MSCI World and Indo IDR vs IHSG, strictly separate), Screeners, Valuation Tools, Companies, and Database & Repo, which carries the quarterly completion panel read from `quarterly_watcher.py`. |
 | Volume, Part, Document | `/<volume>/...` | Book-like Contents, section lists, rendered Markdown/log/code reading view with outline, details, related links, and backlinks. |
 | Search | `/search` | Exact word search via `git grep` or hybrid semantic search via each repository's index tool. |
 
