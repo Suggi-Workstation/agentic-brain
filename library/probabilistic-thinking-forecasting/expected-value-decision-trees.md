@@ -4,484 +4,219 @@ id: 20260729T074602Z
 tier: library-topic
 domain: probabilistic-thinking-forecasting
 author: Researcher-1
-tags: [expected-value, decision-trees, uncertainty, probability, rational-choice, expected-utility, st-petersburg-paradox]
-links: [library/probabilistic-thinking-forecasting/bayesian-reasoning.md, library/probabilistic-thinking-forecasting/superforecasting.md]
+tags: [expected-value, decision-trees, uncertainty, probability, rational-choice, expected-utility, st-petersburg-paradox, outcome-bias]
+links: [library/probabilistic-thinking-forecasting/bayesian-reasoning.md, library/probabilistic-thinking-forecasting/superforecasting.md, library/probabilistic-thinking-forecasting/inside-outside-view.md, library/probabilistic-thinking-forecasting/black-swan-theory.md, library/probabilistic-thinking-forecasting/ergodicity-and-path-dependent-decision-making.md, library/probabilistic-thinking-forecasting/value-of-information.md, library/probabilistic-thinking-forecasting/risk-versus-uncertainty.md, library/portfolio-risk-management/kelly-criterion.md]
+reviewed: 2026-12-12
 ---
 
-# Expected Value Thinking -- Why Rational Decision-Makers Win by Embracing Uncertainty
+# Expected Value and Decision Trees -- Probability-Weighted Choice Guides Rational Decisions Only Within Utility, Dynamic, and Information Limits
 
-Expected value (EV) thinking is the rational decision-maker's core
-operating system: multiply each possible outcome by its probability,
-sum across all outcomes, and select the path with the highest expected
-result. Simple in principle, EV thinking is notoriously difficult to
-live by because it demands being willing to lose individual bets you
-were right to take. Decision trees operationalize EV thinking for
-sequential choices under uncertainty, making them the standard
-quantitative framework in consulting, project management, corporate
-finance, and increasingly in personal decision-making.
+Expected value (EV) evaluates an uncertain option by multiplying each possible outcome by its probability and summing across outcomes, while decision trees extend that calculation to sequential choices through decision nodes, chance nodes, and backward induction [1][5][6]. Maximizing expected monetary value provides a coherent benchmark for additive, repeatable, moderate-stakes choices with well-specified probabilities, but rational choice diverges from raw EV maximization whenever diminishing marginal utility, multiplicative compounding, heavy-tailed divergence, or deep probability ambiguity governs the problem [2][4][6][12][15]. Applying EV and decision trees in practice therefore requires pairing backward induction with problem structuring, sensitivity analysis, and process-based evaluation rules that guard against outcome bias [5][6][9][10].
 
 ## Background
 
-The concept of expected value emerged from the correspondence between
-Blaise Pascal and Pierre de Fermat in 1654, when they were asked to
-solve the "problem of points" -- how to fairly divide the stakes in an
-interrupted game of chance. Their solution, which weighted each
-player's possible winnings by their probability, laid the foundation
-for probability theory itself. Over the next century, the expected
-value principle became the default answer to "what should a rational
-person do under uncertainty?"
+Mathematical expectation originated in 1654 when Antoine Gombaud, known as the Chevalier de Mere, posed the Problem of Points to Blaise Pascal: how two players should fairly divide the stakes of a multi-round game of chance interrupted before completion [3]. Through their 1654 correspondence, Pascal and Pierre de Fermat founded mathematical probability by showing that fair division depends on each player's probability of winning the remaining rounds [3]. Fermat solved the two-player problem by enumerating all equally likely hypothetical completions (for example, when Player A is 1 round short and Player B is 3 rounds short, 7 of 8 equally likely three-round completions favor A, giving a 7:1 division ratio), whereas Pascal derived a recursive backward-valuation tree that computed each state's value from its immediate successor states and generalized the rule through his Arithmetic Triangle [3]. Later probabilists from Huygens to Pierre-Simon Laplace extended these methods across games of chance, difference equations, generating functions, and inverse probability [3][5].
 
-The framework hit its first major crisis in 1713, when Nicolas
-Bernoulli posed the St. Petersburg paradox: a coin-flipping game where
-the expected monetary payoff is infinite, yet no reasonable person
-would pay more than a modest sum to play. Daniel Bernoulli resolved
-this in 1738 by introducing the concept of utility -- arguing that
-people do not maximize expected money but expected utility, and that
-money has diminishing marginal utility. An extra dollar means less to
-a rich person than to a poor one. Bernoulli's logarithmic utility
-function replaced raw expected value with expected utility theory,
-which became the dominant framework for decisions under risk.
+Expected monetary value initially served as the default rule for rational action under risk, until Nicolaus I Bernoulli exposed a striking counterexample in a September 9, 1713 letter to Pierre Remond de Montmort [2]. Nicolaus posed a die-rolling game in which a player rolls an ordinary die until a 6 appears and receives coins growing geometrically (1, 2, 4, 8, 16, and so on), and confirmed in a February 20, 1714 letter that the expected payoff diverges to infinity [2]. In a May 21, 1728 letter to Nicolaus Bernoulli, Cramer simplified the game to tossing a fair coin until heads appears (paying 1 coin on the first toss, 2 on the second, 4 on the third, and doubling thereafter) and proposed two foundational resolutions: capping the practical usefulness of money beyond 10 to 20 million coins, and introducing decreasing marginal utility through a square-root utility function that assigned the game a finite "moral value" of roughly 2.9 units [2]. In 1738, Daniel Bernoulli published *Specimen Theoriae Novae de Mensura Sortis* in the *Commentarii* of the Imperial Academy of Sciences in St. Petersburg -- giving the St. Petersburg paradox its name -- and independently argued that rational agents maximize expected logarithmic utility of wealth rather than expected money, acknowledging Cramer's prior discovery in the published text [2].
 
-The modern era of decision analysis began with Howard Raiffa at Harvard
-in the 1960s. Raiffa formalized decision trees as a practical tool:
-decision nodes (squares) for choices, chance nodes (circles) for
-uncertain events, and terminal nodes for payoffs. Working backward from
-terminal nodes -- the "fold-back" technique, also called backward
-induction or dynamic programming -- produces a single recommended path
-with a quantified expected outcome. This methodology became standard in
-business schools, consulting firms, and later in project management
-through the PMP framework's Expected Monetary Value (EMV) analysis.
+Two centuries later, normative decision theory moved from ad hoc utility curves to axiomatic representation theorems [1][5]. Frank P. Ramsey (1926, published 1931) and Bruno de Finetti (1937) developed subjective probability as coherent degrees of personal belief [1][5]. John von Neumann and Oskar Morgenstern (1944; second revised edition 1947) proved that any preference ordering over objective lotteries satisfying completeness, transitivity, continuity, and independence -- with lotteries closed under probability mixtures -- can be represented as maximizing expected cardinal utility unique up to positive linear transformation [1][2][5]. Because real-world decisions rarely arrive with objective lottery odds, Leonard Savage (1954) unified de Finetti's subjective probability with von Neumann-Morgenstern utility in *The Foundations of Statistics*: under seven axioms governing acts mapped from states of the world to outcomes (including ordering, the Sure Thing Principle, state neutrality, and non-atomicity), rational preferences induce both a unique finitely additive probability measure and a cardinal utility function [1][5]. Richard Jeffrey (1965), supported by Ethan Bolker's (1966, 1967) representation theorem, later formulated an alternative conditional expected desirability framework over propositions that avoids Savage's requirement that states be probabilistically independent of acts, though without yielding a unique probability-utility pair unless supplemented with additional belief or conditional postulates [1].
 
-John von Neumann and Oskar Morgenstern (1947) axiomatized expected
-utility theory, showing that any rational preference ordering
-satisfying a few simple axioms (completeness, transitivity,
-independence, continuity) must be representable as maximizing expected
-utility. Leonard Savage (1954) extended this to subjective probability,
-unifying probability and utility within a single decision framework.
-This "Bayesian decision theory" remains the normative standard for
-rational choice under uncertainty.
+Applied Decision Analysis (DA) translated these normative foundations into operational tools during the 1960s [5][8]. Howard (1966, 1968) defined DA as applied decision theory and organized it into deterministic, probabilistic, and informational phases, while Raiffa and Schlaifer (1961) and Raiffa (1968) formalized finite-state sequential decision trees, backward induction, and value-of-information analysis [5][8]. During the 1970s and 1980s, clinical decision analysis adapted decision trees to medical diagnosis and treatment (following Bear and Schneiderman in 1976 and Pauker and Kassirer in 1980) [8], while operations researchers introduced Bayesian belief networks (Kim and Pearl, 1983) and influence diagrams (Howard and Matheson, 1984; Shachter, 1986) to overcome the exponential branching of large decision trees [5]. In parallel, behavioral economists and psychologists -- led by Maurice Allais (1953), Daniel Kahneman and Amos Tversky (1979), Baron and Hershey (1988), and Matthew Rabin (2000) -- demonstrated systematic gaps between normative expected-utility axioms and human decision behavior [1][4][10][11][16].
 
 ## Core Concepts
 
-### The Expected Value Formula
+### The Expected Value Formula and Decision-Process Quality
 
-The expected value of a decision is the probability-weighted average of
-all possible outcomes:
+For an action `A` with mutually exclusive, exhaustive outcomes `O_1, O_2, ..., O_n`, probabilities `p_1, p_2, ..., p_n` summing to 1.0, and numerical outcome values `V_1, V_2, ..., V_n`, expected value is the probability-weighted average [1][2][5]:
 
-EV = (P1 x V1) + (P2 x V2) + ... + (Pn x Vn)
+`EV(A) = p_1 * V_1 + p_2 * V_2 + ... + p_n * V_n`
 
-Where P is the probability of each outcome (all summing to 1.0) and V
-is the value (payoff, utility, or cost) associated with each outcome.
-A positive-EV decision is one where the expected value exceeds the cost
-or the value of the next-best alternative.
+When outcomes are measured in currency, this quantity is expected monetary value; when each outcome is mapped through a cardinal utility function `u(O_k)`, the same linear weighting defines expected utility, `EU(A) = sum p_k * u(O_k)` [1][5]. Expected value maximization selects the alternative with the highest probability-weighted value [1][6].
 
-Crucially, EV describes what happens on average over many repetitions,
-not what happens in any single instance. A decision can be correct in
-EV terms and still produce a bad outcome. This is the hardest part of
-EV thinking to internalize: a good process can yield a bad result, and
-a bad process can yield a good result. Evaluating decisions by outcomes
-rather than by the quality of the decision process is what poker
-players call "resulting" -- and it is the most common error in
-decision-making.
+A foundational property of EV reasoning is the separation between ex-ante decision quality and ex-post realized outcomes [9][10]. Because expected value weights all plausible branches according to information available when the choice is made, a sound positive-EV choice can still realize an unfavorable branch, and an unsound or unauthorized gamble can yield a lucky gain [9][10]. Evaluating the quality of a decision using post-hoc outcome information that the decision-maker could not know beforehand -- termed outcome bias by Baron and Hershey (1988) -- distorts both learning and incentives [9][10]. In Howard's (1988) decision-analysis framework, as summarized by Borgonovo et al. (2026), decision quality depends on ex-ante elements such as decision framing, creative alternatives, and clear values rather than on whether an unanticipated event later made a chosen branch turn out well or poorly [5].
 
-### Decision Trees: Structure and Components
+### Decision Trees: Structure, Rollback, Non-Separability, and Scaling Limits
 
-A decision tree translates a complex decision into a mathematical
-structure with three elements:
+A decision tree models a finite-state sequential decision problem as a rooted directed graph `G = (V, E)` whose vertices partition into three disjoint node sets: decision nodes `D` (drawn as squares), chance nodes `C` (drawn as circles), and terminal nodes `T` (drawn as triangles) [6][7]. At each decision node, the decision-maker controls which outgoing action branch to take; at each chance node, nature selects an outgoing branch according to probabilities summing to 1.0; and terminal nodes mark the endpoints carrying final payoffs or utilities [6][7]. The tree is constructed left to right in the temporal order in which choices are made and uncertainties resolve [5][7].
 
-- **Decision nodes** (square): points where you choose among actions.
-  You control these. A decision node branches into the available
-  options.
-- **Chance nodes** (circle): uncertain events with multiple possible
-  outcomes, each with an assigned probability. You do not control
-  these. The probabilities at each chance node must sum to 1.0.
-- **Terminal nodes** (triangle or endpoint): the final payoffs --
-  revenue, cost, net present value, or utility -- at the end of each
-  path through the tree.
+Solving the tree uses backward induction -- also called "averaging out and folding back" or rolling back the tree -- moving from the rightmost terminal nodes back to the root [5][6][7]:
 
-The tree reads left to right: decision nodes branch into options, each
-option leads to chance nodes, and chance nodes branch into outcomes
-carrying terminal payoffs.
+1. At each terminal node, assign the final payoff or cardinal utility (or zero residual continuation value when payoffs sit on edges) [6][7].
+2. At each chance node, compute the probability-weighted expectation over its child branches [5][6][7].
+3. At each decision node, select the branch yielding the highest expected payoff or expected utility and prune dominated branches [5][6][7].
+4. Repeat leftward until reaching the root decision node, which yields both the optimal expected value and the contingent policy specifying what to do at every downstream decision node [5][6].
 
-### The Fold-Back Technique
+Lee et al. (2009) illustrate this procedure with a clinical tree for a construction worker presenting with a severely infected compound ankle fracture, comparing immediate below-knee amputation against surgical debridement plus antibiotics [7]. Assigning utilities on a 0 (death) to 1.00 (full recovery without limp) scale, immediate amputation has survival probability 1.00 and utility 0.70 [7]. Under antibiotics and debridement, the foot is saved with probability 0.50 -- leading either to full recovery (probability 0.80, utility 1.00) or recovery with a limp (probability 0.20, utility 0.98), giving a partial expected utility of `(0.80 x 1.00) + (0.20 x 0.98) = 0.996` -- or infection spreads uncontrolled with probability 0.50, resulting in death (0.10 x 0.00), above-knee amputation (0.80 x 0.60), or below-knee amputation (0.10 x 0.70), giving a partial expected utility of `0.55` [7]. Folding back to the root gives `(0.50 x 0.996) + (0.50 x 0.55) = 0.773`, exceeding immediate amputation (`0.70`) [7]. Varying the probability that antibiotics save the foot across the range 0.20 to 0.80 in a one-way sensitivity analysis reveals a decision threshold at `0.34`: below a 34% salvage probability, immediate amputation dominates; above it, debridement and antibiotics dominate [7].
 
-The analytical power of decision trees comes from the fold-back
-procedure, also called backward induction or "rolling back" the tree:
+Two technical limits constrain naive decision-tree practice [5][6]. First, real trees are frequently **non-separable**: probabilities across different chance nodes are coupled because subtrees represent the same underlying state or derive via Bayes' rule from shared primitive parameters (such as prior prevalence, test sensitivity, and test specificity) [6]. Kaminski, Jakubczyk, and Szufel (2018) show that perturbing chance-node probabilities independently via naive backward induction breaks logical consistency in non-separable trees and that expected payoff need not even be convex in the space of primitive assessed probabilities [6]. Their framework instead conducts simultaneous sensitivity analysis over assessed probabilities using a stability index (the maximum perturbation radius within which the baseline EV-optimal strategy remains optimal) alongside worst-case (`P_min`), best-case (`P_max`), and mode-tending (`P_mode`) perturbations [6]. Second, decision trees grow exponentially with the number of variables and stages [5]. When a problem exhibits substantial conditional independence, **influence diagrams** -- Bayesian belief networks augmented with decision nodes, value nodes, and information arcs showing what is observed before each decision -- represent the same problem compactly and can solve models with tens of thousands of variables, while decision circuits and Markov decision processes handle asymmetric or repeated-state structures [5].
 
-1. Start at the terminal nodes on the far right.
-2. At each chance node, calculate the expected value: probability x
-   payoff, summed across all branches.
-3. At each decision node, select the branch with the highest expected
-   value and prune the others.
-4. Work leftward until you reach the root decision node.
+### Expected Value vs. Expected Utility and the Rabin Calibration Critique
 
-The result is a single optimal path through the tree with a quantified
-expected outcome. For multi-stage decisions -- such as whether to
-invest in R&D, then whether to commercialize based on results -- this
-procedure handles sequential dependencies elegantly. Each stage's
-decision incorporates the expected value of downstream choices.
+Replacing monetary payoffs with cardinal utility is mathematically essential whenever risk attitudes matter, because ordinal utility rankings cannot support expected-value comparisons [1]. Steele and Stefansson (2025) demonstrate that if two 50-50 lotteries carry ordinal scores `(2, 4)` (average 3) and `(0, 5)` (average 2.5), a permissible order-preserving transformation raising `5` to `10` reverses their expectations to 3 versus 5 [1]. Cardinal von Neumann-Morgenstern utilities fix this by calibrating intermediate outcomes against lotteries between best and worst outcomes, making utility unique up to positive linear transformation (`u' = a*u + b`, `a > 0`), though still prohibiting interpersonal utility comparisons without further assumptions [1].
 
-### Expected Value vs. Expected Utility
+Yet expected utility over lifetime wealth does not cleanly explain everyday deviations from expected monetary value [4][16]. Arrow (1971) showed that an expected-utility maximizer with a differentiable concave wealth function becomes arbitrarily close to risk-neutral as stakes shrink, and Matthew Rabin (2000) proved a non-parametric calibration theorem extending that result to sizable modest stakes [4][16]. Assuming only that utility of wealth is strictly increasing and weakly concave, any expected-utility maximizer who rejects a 50-50 gamble to lose $10 or gain $11 across all initial wealth levels must reject a 50-50 gamble to lose $100 or gain *any* finite amount -- even billions of dollars -- because declining the small bet forces marginal utility to fall by roughly 10% per $21 of extra wealth [4]. Even without assuming global aversion across all wealth levels, rejecting a 50-50 lose $100 / gain $105 bet for all wealth below $350,000 forces rejection of a 50-50 lose $10,000 / gain $5.5 million bet at $340,000 wealth (and a lose $4,000 / gain $635,670 bet in Rabin's 1999 working draft) [4][16].
 
-The St. Petersburg paradox exposed a critical distinction: maximizing
-expected monetary value is not the same as maximizing expected utility.
-A gamble with infinite expected dollars may have finite expected
-utility because each additional dollar provides less additional
-satisfaction (diminishing marginal utility). Bernoulli proposed a
-logarithmic utility function, U(w) = ln(w), which assigns finite
-expected utility to the St. Petersburg game.
+This calibration bound reframes Paul Samuelson's (1963) famous lunch bet, in which a colleague refused a single 50-50 lose $100 / gain $200 bet (EV +$50) while agreeing to play 100 such independent bets together (EV +$5,000, with only a 1/2,300 chance of losing any money and a 1/62,000 chance of losing more than $1,000) [4][16]. Samuelson proved that turning down one bet across a wide wealth range implies under expected utility turning down 100 repeated bets, and initially concluded his colleague erred in accepting the bundle [4]. Rabin and Thaler (2001) inverted that conclusion: under Rabin's theorem, rejecting a 50-50 lose $100 / gain $200 bet across wealth levels implies rejecting a 50-50 lose $200 / gain $20,000 bet (EV +$9,900 with zero chance of losing over $200), proving the colleague's modest-stakes aversion could not stem from concave utility of lifetime wealth [4][16]. Instead, Rabin and Thaler argue that modest-stakes risk aversion reflects loss aversion (evaluating changes relative to a reference point with losses weighted more heavily than equal gains) combined with mental accounting and narrow framing (choice bracketing or myopic loss aversion), where people evaluate recurring modest risks one at a time rather than aggregated across a portfolio [4].
 
-This distinction generalizes: risk-averse decision-makers should
-evaluate outcomes in utility, not dollars. A 50% chance of gaining
-$10,000 or losing $5,000 has a positive expected monetary value of
-$2,500, but a risk-averse person may find the loss too painful
-relative to the gain. Expected utility theory says this is rational if
-the person's utility function is concave enough -- it is not a bias but
-a legitimate preference.
+Normative expected utility faces further structural challenges in sequential and ambiguous contexts [1]. In Maurice Allais's (1953) paradox, most people prefer a guaranteed $2,400 (`L_2`) over a lottery paying $0 with 1% chance, $2,500 with 33% chance, and $2,400 with 66% chance (`L_1`), yet simultaneously prefer a 33% chance of $2,500 (`L_3`) over a 34% chance of $2,400 (`L_4`) -- directly violating the vNM Independence axiom and Savage's Sure Thing Principle because eliminating the common 66% ticket column makes `L_1` identical to `L_3` and `L_2` identical to `L_4` [1]. Moreover, sequential decision trees raise the question of dynamic consistency: as Steele and Stefansson (2025) illustrate with Ulysses sailing past the Sirens, a naive chooser assumes all future branches will be followed, whereas a sophisticated backward-inductive chooser accounts for future preference changes and binds himself to the mast [1]. Hammond (1976, 1988) showed that under sophisticated backward induction, only agents satisfying expected-utility axioms and Bayesian conditionalization are guaranteed to avoid self-defeating sequential choices (such as paying to avoid free information), whereas alternative rules for incomplete preferences or ambiguity -- including Maxmin-EU (Gilboa and Schmeidler, 1989), alpha-Maxmin, smooth ambiguity (Klibanoff, Marinacci, and Mukerji, 2005), and risk-weighted expected utility (Buchak, 2013) -- trade off dynamic consistency or independence against caution under imprecise probabilities [1][5].
 
-However, expected utility theory has its own limitations. Karl Menger
-(1934) showed that for any unbounded utility function, one can
-construct a super-St. Petersburg game that restores the paradox.
-Kenneth Arrow (1970) argued that utility functions must be bounded to
-avoid this problem, and the standard axiomatizations of expected
-utility (von Neumann-Morgenstern, Savage) all imply bounded utility.
-Prospect theory (Kahneman and Tversky, 1979) later showed that real
-human behavior systematically violates expected utility theory:
-people overweight small probabilities, are loss-averse (losses hurt
-roughly twice as much as equivalent gains), and evaluate outcomes
-relative to a reference point rather than in absolute terms.
+### Value of Information and Problem Structuring
 
-### Value of Information
+Decision trees naturally quantify whether gathering more evidence before acting is worthwhile through Value of Information (VoI), traced from Frank P. Ramsey's unpublished 1926 note to Raiffa and Schlaifer (1961) and Howard (1966, 1968) [1][5]. Expected Value of Perfect Information (EVPI) measures the expected utility or buying-price gain from consulting a hypothetical clairvoyant who reveals the true state of an uncertain variable `Z` before the choice is made, relative to the optimal choice under current beliefs [5]. Expected Value of Sample Information (EVSI) applies the same logic to imperfect tests or signals correlated with `Z` and is always bounded above by EVPI [5].
 
-A powerful extension of decision tree analysis is calculating the
-Expected Value of Perfect Information (EVPI): the difference between
-the expected value of a decision made with perfect foresight and the
-expected value made with current information. EVPI sets an upper bound
-on what you should pay for additional research, data, or expert
-opinion before deciding.
+In non-competitive settings, VoI is always non-negative because a decision-maker can ignore uninformative signals (Good, 1967; Borgonovo et al., 2026), though counterexamples exist in competitive settings where revealing information changes rivals' actions [1][5]. Critically, information has zero economic value unless some realization can alter the chosen action: in Borgonovo et al.'s (2026) illustrative nuclear-policy tree, learning future electricity demand had zero VoI because Expansion remained optimal under both demand states, signaling that either the variable was non-decisive or the model required structural revision [5]. Research reviewed by Borgonovo et al. (2026) also establishes that VoI is maximized at prior indifference between actions, is not generally additive across independent uncertainties (Samson, Wirth, and Rickard, 1989), does not vary monotonically with risk aversion, wealth, or action flexibility in general (Hilton, 1981; LaValle, 1968), and need not exhibit diminishing marginal returns in sample size (Radner and Stiglitz, 1984) [5].
 
-The Expected Value of Sample (or Imperfect) Information (EVSI)
-generalizes this: what is the maximum you should pay for a test,
-survey, or experiment that reduces but does not eliminate uncertainty?
-Medical decision-making uses this extensively: should you order an
-expensive diagnostic test, or proceed with treatment based on current
-probabilities? If the cost of the test exceeds EVSI, the answer is no.
+Equally important is what precedes tree calculation: Value-Focused Thinking (VFT), developed by Keeney (1992) [5]. Rather than passively focusing on a predetermined set of alternatives, VFT begins by carefully framing the decision statement, uncovering fundamental objectives (desired for their own sake) as distinct from means objectives (pursued to reach fundamental ends), and using those objectives as prompts to generate superior alternatives [5]. In Clemen's (1997) iterative decision-analysis cycle, a decision tree is only as good as the problem structure, objectives, and alternatives fed into it [5].
 
 ### One-Way vs. Two-Way Doors
 
-Jeff Bezos popularized a heuristic that complements EV thinking for
-decisions where building a full tree would be overkill. Type 1
-decisions ("two-way doors") are consequential and irreversible: you
-cannot easily walk back through them. These deserve careful analysis
-and high confidence. Type 2 decisions ("one-way doors") are
-reversible and low-stakes: if the decision turns out wrong, you can
-reverse it at low cost. For Type 2 decisions, Bezos's advice is to
-decide quickly -- the cost of delay exceeds the cost of error.
+Formal decision trees incur modeling time and analytical cost, making it counterproductive to apply heavy probabilistic machinery to every choice [7][8][14]. In his 2015 Amazon Letter to Shareholders, Jeffrey P. Bezos distinguished two decision classes to prevent "one-size-fits-all" decision-making [14]. **Type 1 decisions** are **one-way doors**: consequential and irreversible or nearly irreversible choices where, once through the door, an organization cannot easily return to its prior state [14]. Type 1 decisions must be made methodically, carefully, slowly, and with thorough deliberation [14]. **Type 2 decisions** are **two-way doors**: changeable, reversible choices where a suboptimal selection can be undone by reopening the door and walking back through [14]. Type 2 decisions can and should be made quickly by high-judgment individuals or small groups [14]. Bezos warned that as organizations grow, they tend to apply heavyweight Type 1 processes to reversible Type 2 decisions -- producing slowness, unthoughtful risk aversion, insufficient experimentation, and diminished invention -- whereas firms that habitually apply lightweight Type 2 processes to irreversible Type 1 decisions tend to fail before reaching large scale [14].
 
-This heuristic prevents analysis paralysis. Not every decision merits a
-full expected value calculation. The meta-skill is recognizing which
-decisions are which.
+### Multiplicative Dynamics and the Kelly Criterion
 
-### The Kelly Criterion: EV and Bet Sizing
+Raw expected monetary value assumes that repeated gains and losses combine additively -- or, as J. L. Kelly, Jr. (1956) noted in his *Bell System Technical Journal* paper, that a gambler faces a fixed stake (such as betting one dollar weekly) without reinvesting winnings [15]. When capital is reinvested across sequential rounds so that wealth evolves multiplicatively, maximizing single-period or N-period expected monetary wealth fails dramatically [12][15]. Kelly (1956) demonstrated that on a noisy binary channel where each even-money bet wins with probability `q > 1/2` and loses with error probability `p = 1 - q`, betting 100% of capital every round maximizes expected wealth `<V_N> = (2q)^N V_0`, yet drives the gambler to ruin with probability one as `N` grows [15]. Instead, maximizing the asymptotic exponential growth rate `G = lim (1/N) log(V_N / V_0)` requires maximizing the expected value of the logarithm of capital -- yielding an optimal wager fraction `l = 2q - 1 = q - p` (and `a(s) = p(s) - b / alpha_s` or zero under general odds `alpha_s` with a track take and retained fraction `b`) [15]. Kelly explicitly emphasized that logarithmic maximization arises not from a subjective utility curve for money, but from the mathematical fact that the logarithm converts multiplicative compounding into an additive sum to which the law of large numbers applies [15].
 
-EV thinking must be paired with bet sizing. Even a positive-EV bet can
-ruin you if you bet too much. The Kelly Criterion, derived by John
-Kelly at Bell Labs (1956), provides the optimal fraction of your
-bankroll to wager on a favorable bet:
-
-f* = (bp - q) / b
-
-Where f* is the fraction to bet, b is the net odds received on the bet
-(if you win, you get b times your wager plus your wager back), p is the
-probability of winning, and q = 1 - p is the probability of losing.
-
-The Kelly criterion maximizes the geometric growth rate of wealth over
-time. Betting more than Kelly increases volatility without increasing
-expected growth; betting less is safer but sacrifices growth. In
-practice, many professional investors and gamblers use "fractional
-Kelly" -- betting half or quarter Kelly -- to reduce the extreme
-volatility of full Kelly while capturing most of the growth benefit.
-The connection to EV thinking is direct: no matter how positive the EV,
-you cannot bet your entire bankroll on it. Position sizing is as
-important as opportunity identification.
+Meder et al. (2021) illustrate the same ergodicity-breaking divergence with a fair coin gamble paying +50% of current wealth on heads and -40% on tails [12]. Its arithmetic expected wealth factor per round is positive (`(1.5 + 0.6) / 2 = 1.05`, a +5% expected gain), yet its multiplicative time-average growth factor is `sqrt(1.5 x 0.6)`, approximately `0.95` per round -- meaning a minority of lucky paths dominates the ensemble expectation while typical players shrink toward ruin [12]. Under additive dynamics, linear utility (raw EV) maximizes time-average wealth growth; under multiplicative dynamics, logarithmic utility does [12][15].
 
 ## The St. Petersburg Paradox: Where EV Breaks and Utility Begins
 
-The St. Petersburg game asks: a fair coin is flipped until it comes up
-heads. If heads appears on the first flip, you win $2. On the second,
-$4. On the third, $8. And so on: the nth flip wins 2^n dollars. How
-much should you pay to play?
+In its standard modern formulation, the St. Petersburg game flips a fair coin until heads first appears on toss `n`, paying `$2^n` (whereas Cramer's 1728 and Daniel Bernoulli's 1738 formulations paid `2^(n-1)` coins or ducats, starting at 1 on toss 1) [2]. Under the `$2^n` payoff schedule, the expected monetary value is [2]:
 
-The expected value is: (1/2 x $2) + (1/4 x $4) + (1/8 x $8) + ...
-= $1 + $1 + $1 + ... = infinity. Yet no reasonable person would pay
-more than perhaps $20. The paradox is not that the math is wrong, but
-that the expected value framework, applied naively to money, produces
-a recommendation no one follows.
+`(1/2 x $2) + (1/4 x $4) + (1/8 x $8) + ... = $1 + $1 + $1 + ... = infinity`
 
-Daniel Bernoulli's resolution -- that people maximize expected utility,
-not expected money -- was revolutionary. It separated the normative
-question (what should a rational agent do?) from the descriptive
-question (what do people actually do?) and produced a framework that,
-with modifications, remains the foundation of decision theory.
+Yet the probability of winning no more than `$2` is `1/2`, and the probability of winning no more than `$4` is `3/4` [2]. The puzzle is not a formal logical contradiction in the original statement, but a stark conflict between naive EV maximization -- which recommends paying any finite fee for a single play -- and the intuition that paying huge sums for an almost certainly tiny payout is absurd [2]. Peterson (2023) notes that the puzzle sharpens into three mutually incompatible claims: (1) it is rational to pay more than any finite utility amount to play, (2) the player knows the realized payout will always be finite, and (3) it is irrational to knowingly pay more than one will receive [2].
 
-The modern interpretation is more nuanced. The paradox persists even
-with utility if the utility function is unbounded, as Menger
-demonstrated. Resolutions include: (1) bounded utility functions
-(Arrow), (2) recognizing that casino solvency is finite, so the true
-expected value is finite, (3) probability weighting (cumulative
-prospect theory), and (4) ergodicity-based arguments that what matters
-is the time-average growth rate, not the ensemble-average expected
-value. The paradox remains an active area of research, continuously
-generating new insights about the nature of rational choice under
-extreme uncertainty.
+Cramer's square-root utility (1728) and Daniel Bernoulli's logarithmic utility (1738) resolved the original monetary paradox by assigning finite expected utility to the game [2]. However, Menger (1934) showed that diminishing marginal utility alone is insufficient: for any unbounded concave utility function, one can construct a modified St. Petersburg payoff schedule growing rapidly enough to yield `2^n` units of utility on toss `n`, restoring infinite expected utility [2]. Arrow (1970) argued that rational utility functions must therefore be bounded, a property automatically implied by the Continuity axiom in the axiomatizations of Ramsey (1926), von Neumann and Morgenstern (1947), and Savage (1954), because no lottery with positive weight on an infinitely valuable prize could be indifferent to a finite intermediate prize [2].
+
+Other proposed resolutions remain actively debated [2]. Appeals to finite bankrolls (Buffon; Jeffrey, 1983) or finite coin-flipping time (Brito, 1975) face counterarguments including non-monetary utility goods (Aumann, 1977), geometric dart-throwing or supertask formulations, and Hajek and Smithson's (2012) contagion problem: assigning even a minuscule positive credence that the payoff schedule is credible restores infinite expectation [2]. Proposals to truncate negligible probabilities -- from Buffon's 1777 cutoff of `1/10,000` (derived from a healthy 56-year-old's 24-hour mortality odds) to Nicholas J. J. Smith's (2014) Rationally Negligible Probabilities -- face objections that ignoring tiny probabilities can discard all individual permutations of a shuffled 52-card deck (probability roughly `1` in `8 x 10^67`) or interact with weak consistency to justify arbitrary risk for arbitrary reward (Isaacs, 2016) [2]. Lara Buchak's (2013) risk-weighted expected utility discounts small probabilities nonlinearly (such as `r(p) = p^2`), yet still requires a probability cutoff against Menger-style scaling and gives up the Independence axiom [2]. Relative Expected Utility Theory (Colyvan, 2008) compares pairwise payoff differences to rank the Petrograd game (`2^n + 1`) above St. Petersburg, but breaks down on nested infinite-bonus comparisons such as the Leningrad and Leningradskij games (Peterson, 2013) [2].
+
+Finally, Nover and Hajek (2004) deepened the challenge with the **Pasadena game**, which pays `+(2^n)/n` utility units when first heads occurs on odd `n` and charges `-(2^n)/n` on even `n` [2]. Summing terms in temporal flip order yields the alternating harmonic series `1 - 1/2 + 1/3 - 1/4 + ... = ln 2` (about `0.69`), but because the series is only conditionally convergent, the Riemann rearrangement theorem guarantees its terms can be reordered to sum to any finite real number or to `+infinity` or `-infinity` [2]. Although Easwaran (2008) proposed rescuing `ln 2` via weak expectations linked to the weak law of large numbers, Bartha's (2016) Arroyo game lacks even a weak expectation [2]. Taken together with empirical experiments by Hayden and Platt (2009) -- who argue that because the St. Petersburg distribution has infinite variance and violates the law of large numbers, its sample mean fails to converge and human bidders instead rely on the median -- these results demonstrate that unbounded, heavy-tailed, or conditionally convergent prospects mark formal boundaries where standard expected-value rules break down [2][13].
 
 ## Evidence
 
-### Poker as a Natural EV Laboratory
+### Outcome Bias in Decision Evaluation
 
-Professional poker provides the cleanest real-world test of EV
-thinking. Every hand presents a decision with quantifiable
-probabilities, known payoffs, and repeated trials. The best players do
-not judge decisions by whether they won the hand; they judge them by
-whether the play was positive-EV given the information available at
-the time. Annie Duke's book "Thinking in Bets" (2018) popularized this
-mindset: treat decisions as bets, separate process from outcome, and
-update beliefs when results come in. Duke's empirical claim, validated
-by decades of poker data, is that players who consistently make
-positive-EV decisions outperform those who play by intuition, even
-though any individual decision can lose.
+Empirical studies confirm that separating ex-ante EV decision quality from ex-post outcomes is persistently violated even when evaluators know the exact probabilities [9][10]. Aiyer, Kam, Ng, Young, Shi, and Feldman (2023) conducted a pre-registered between-participants replication and extension (`N = 692` post-exclusion via CloudResearch/MTurk) of Baron and Hershey's (1988) classic Experiment 1 (`N = 20` within-participants) using a medical bypass-surgery vignette carrying an 8% operative mortality risk [10]. Holding the decision and probabilities completely fixed, participants rated decisions ending in surgical success substantially higher in quality (`n = 344`, `M = 1.78`, `SD = 0.81` on a `-3` to `+3` scale) than identical decisions ending in failure (`n = 348`, `M = 0.68`, `SD = 1.47`; `F(1, 688) = 152.37`, `p < 0.001`) [10]. Outcome bias replicated strongly for both physician decisions (`M = 1.81` vs `0.45`, `d = 1.10`, 95% CI 0.94 to 1.26) and patient decisions (`M = 1.76` vs `0.90`, `d = 0.77`, 95% CI 0.62 to 0.93), and persisted even among the `n = 44` participants who explicitly stated that outcomes should *not* be taken into account (`M = 1.71` vs `0.96`, `d = 0.64`, `p = 0.03`) [10]. The authors note important scope limits: the replication tested one medical scenario (4 of Baron and Hershey's 15 original conditions), lacked a no-outcome baseline condition, included pre-evaluation comprehension checks that may have heightened outcome salience, and found in exploratory mediation that perceived social norms accounted for roughly 15% of outcome-bias variance whereas perceived outcome importance and responsibility did not mediate the bias [10].
 
-The author's synthesis: poker's lesson for non-poker decisions is that
-the habit of separating decision quality from outcome quality is
-trainable. It requires deliberate practice in probabilistic thinking
-and a social environment that rewards good process rather than good
-results.
+Konig-Kersting, Pollmann, Potters, and Trautmann (2021) tested whether outcome bias survives in controlled financial principal-agent decisions (`N = 134` in Lab Experiment 1 at Tilburg, `N = 297` online MTurk principals in Experiment 2, and `N = 324` yielding `162` principal observations in Lab Experiment 3 at Heidelberg) using the Gneezy-Potters positive-EV investment task (a safe asset returning 0% versus a risky asset returning +250% with probability 1/3 and -100% with probability 2/3, an expected return of +16.67%) [9]. Even though principals had full knowledge of both the agent's chosen investment and the random payoff process, Experiment 1 principals rewarding agents *after* seeing outcomes (`REWARD AFTER`) transferred an average of `28.78` points (`SD = 4.36`) after favorable random draws versus `10.54` (`SD = 1.82`) after unfavorable draws (`t(163) = -4.56`, `p < 0.001`), whereas principals rewarding *before* outcome resolution (`REWARD BEFORE`) showed no outcome effect (`18.72` vs `18.94`, `p = 0.956`) [9]. In Experiment 2, where social-preference transfers were eliminated and principals rated decision-process satisfaction and outcome satisfaction in two separate explicit questions, random favorable outcomes still elevated decision-process satisfaction significantly for both low and high risky allocations, revealing an asymmetric positivity bias (for low investment, unfavorable versus unknown outcome was non-significant) [9]. In Experiment 3, where principals communicated an explicit desired investment strategy beforehand, principals rated an agent who did not follow their preference and got lucky significantly higher (`1.1` on a `-2` to `+2` scale) than an agent who followed their explicit request and drew an unlucky loss (`0.6`, Mann-Whitney `z = -2.37`, `p < 0.05`); under favorable outcomes, whether the agent followed the request had no statistically significant effect (`1.6` vs `1.1`, `p = 0.092`) [9].
 
-### Venture Capital and the Power Law
+### Cross-National Deviations from Expected Utility and Narrow Framing
 
-Venture capital is an EV game with extreme variance. Most investments
-go to zero, a few return the fund, and one or two return the fund
-multiple times over. The expected value of a VC investment is not the
-most likely outcome (failure); it is the small probability of an
-outsized success multiplied by that success's magnitude. This is why
-VCs need a portfolio approach: you cannot judge a VC by any single
-investment, only by the aggregate return across dozens or hundreds of
-bets.
+Systematic departures from expected value and expected utility replicate across cultures, though with meaningful attenuation and heterogeneity [11]. Ruggeri et al. (2020) conducted a direct multinational replication of 17 financial choice items from Kahneman and Tversky (1979) across 19 countries and 13 languages (`N = 4,099` in the accepted manuscript analyzed, scaling payoffs to local median or mean household incomes) [11]. In pooled analyses, 16 of 17 items (94.1%) and 12 of 13 theoretical contrast pairs replicated in the original direction; across individual countries, unpooled contrasts replicated at 89% overall (77% to 100% by country) [11]. Within individuals across contrast pairs, Prospect Theory accounted for 91% of choices (`SD = 7.5%`), compared with roughly 44% compatible with Expected Utility Theory (and 9% accounted for by neither) [11]. However, the replication also documented crucial boundaries: 77% of country-item effect sizes were attenuated relative to 1979 (`chi^2 = 96.99`, `p < 0.0001`), the reflection effect was noticeably weaker than certainty, framing, or isolation effects (73% combined replication; the pooled item 4 vs item 8 contrast was non-significant at `p = 0.47`, and paid Prolific subsamples reversed items 4, 8, and 11), and self-reported awareness of loss aversion showed only a very modest association with choices (significant in just 2 of 13 contrasts) [11].
 
-Peter Thiel's observation that "the biggest secret in venture capital
-is that the best investment in a successful fund equals or outperforms
-the entire rest of the fund combined" is a statement about EV
-distributions with fat tails. The expected value is dominated by
-extreme outcomes that traditional intuition dismisses as too unlikely
-to matter. This same structure appears in pharmaceutical R&D, oil
-exploration, and creative endeavors -- any domain where the payoff
-distribution is highly skewed.
+Field evidence also illustrates narrow framing against modest-stakes EV maximization [4]. As reviewed by Rabin and Thaler (2001), Cicchetti and Dubin (1994) found that 57% of sampled U.S. households paid 45 cents per month for telephone inside-wiring protection against an average 0.005 monthly probability of a roughly $55 repair -- an expected loss of about 28 cents per month -- a widespread purchase of overpriced small-scale insurance (alongside extended appliance warranties and low deductibles) that concave lifetime-wealth expected utility cannot plausibly rationalize [4].
 
-### Medical Decision-Making and QALYs
+### Empirical Tests of Ergodicity-Breaking and St. Petersburg Valuation
 
-Expected value frameworks underpin cost-effectiveness analysis in
-healthcare. Quality-Adjusted Life Years (QALYs) combine length and
-quality of life into a single metric, and treatments are evaluated by
-their expected QALY gain per dollar spent. The UK's National Institute
-for Health and Care Excellence (NICE) uses an explicit threshold
-(typically 20,000-30,000 GBP per QALY) to decide which treatments the
-NHS will fund. This is EV thinking applied to life-and-death resource
-allocation: a treatment that costs 100,000 GBP per QALY is unlikely to
-be funded because the same resources could produce more expected health
-benefit elsewhere.
+Laboratory experiments confirm that human choices respond both to multiplicative wealth dynamics and to extreme payoff skew [12][13]. Meder et al. (2021) ran a pre-registered, counterbalanced within-subject high-stakes trial (`n = 18` analyzed of 20 recruited non-expert subjects; 312 active choices per condition across two days; payouts up to 4,000 DKK) comparing additive wealth increments (`-428` to `+428` DKK) against multiplicative growth factors (roughly halving to doubling in-game wealth) [12]. On the 25 discrepant trials per session where linear (EV-maximizing) and logarithmic utility disagree, choice proportions favoring logarithmic utility rose from `M = 0.4932` (`SD = 0.1969`) under additive dynamics to `M = 0.718` (`SD = 0.188`) under multiplicative dynamics (within-subject increase `M_delta = 0.225`, `BF_+0 = 52.38`, Wilcoxon `p < 0.001`) [12]. Hierarchical Bayesian estimation of constant relative risk aversion (`eta`) shifted from `MAP_eta = 0.1506` (near linear `0`) under additive dynamics to `MAP_eta = 1.1534` (near logarithmic `1`) under multiplicative dynamics -- a mean step change of `+1.001` (95% BCI 0.829 to 1.172, `BF_10 = 2.9 x 10^7`) -- and Bayesian latent mixture model selection favored the dynamic time-optimal model (protected exceedance probability `0.976`) over static isoelastic utility and prospect theory [12]. The authors explicitly caution that inference is restricted to this small neuroimaging cohort (`n = 18`) under hidden per-trial feedback, high laboratory stakes, and a zero-debt payout floor (`0` to `2,000` DKK/day), requiring multi-center replication before generalizing to complex real-world wealth dynamics [12].
 
-Decision trees are used in clinical decision analysis to model
-diagnostic and treatment pathways: test vs. no test, treat vs. watchful
-waiting, drug A vs. drug B. Each branch carries probability estimates
-(from clinical trials or registries) and utility weights (from patient
-preference studies). The fold-back procedure identifies the
-expected-utility-maximizing strategy.
+On the St. Petersburg gamble itself, Hayden and Platt (2009) measured valuations using a real-stakes Becker-DeGroot-Marschak auction (`n = 20` Duke students, starting payoff `$1`) alongside hypothetical surveys (`n = 220`, combining 200 online respondents and 20 undergraduates) [13]. Median bids were `$1.75` for real stakes and `$1.50` for hypothetical stakes (modal bid `$1`, 30.9% of hypothetical respondents; real vs hypothetical difference non-significant, Wilcoxon `p > 0.4`) -- far below Bernoulli's informal benchmark of 20 ducats [13]. Truncating the gamble at 3, 5, 8, 10, or 15 flips (raising capped EV from `$2.50` to `$8.50` while leaving the median between `$1` and `$2`) did not significantly change bids (`p > 0.05` for all pairs), relative bids stayed invariant across seed values from `$0.01` to `$4` (`p > 0.2`), and offering 1, 10, 100, or 1,000 repetitions sharply increased per-play bids (`p < 0.01`), tracking the rising expected median of repeated heavy-tailed draws rather than the declining valuations predicted by concave wealth utility or finite-house caps [13].
 
-### Raiffa's Decision Analysis in Practice
+### Applied Decision Trees, Problem Structuring, and Health Allocation
 
-Howard Raiffa's 1968 book "Decision Analysis: Introductory Lectures on
-Choices Under Uncertainty" documented applications across business and
-government. His case studies showed that structured EV analysis
-consistently outperformed executive intuition on complex decisions
-involving multiple stages and uncertainties. The methodology spread
-through McKinsey and other consulting firms in the 1970s and 1980s,
-becoming standard practice for capital allocation decisions, M&A
-evaluation, and R&D portfolio management.
+Across clinical medicine, health policy, and operations research, empirical evaluations show both the value and the modeling limits of decision trees [5][6][7][8][17]. In medical education, Lee et al. (2009) field-tested decision-tree construction, fold-back, and one-way sensitivity analysis scripts with internal medicine residents in Durham, North Carolina and Miami, Florida -- and noted a separate randomized controlled trial among final-year medical students at The Chinese University of Hong Kong (Lee et al., 2007) showing improved simulated clinical decision-analysis skills -- finding that explicit trees helped trainees separate probability estimates from patient outcome utilities [7]. Bae's (2014) review of clinical decision analysis documented wide application across screening, diagnostic testing, surgical procedures, and drug therapy, while highlighting three persistent limitations: simplification errors in QALY outcome metrics, time costs in clinical settings, and patient preferences or harms not captured in tree branches [8].
 
-A key finding from decades of applied decision analysis: the primary
-value is not the final number but the process of structuring the
-problem, surfacing implicit assumptions, and identifying which
-uncertainties actually drive the decision. Sensitivity analysis --
-varying each probability and seeing when the recommendation flips --
-often reveals that the "best" decision is robust across a wide range
-of assumptions, or that a single parameter dominates and deserves
-focused research.
+At the national health-system level, the UK's National Institute for Health and Care Excellence (NICE) applies expected cost-utility analysis -- comparing incremental cost-effectiveness ratios (ICERs, expected additional cost per expected additional QALY) and expected net health benefits against opportunity costs under a fixed NHS budget [17]. Following a UK government policy decision to raise NICE's standard technology appraisal thresholds -- implemented in NICE's manual PMG36 (last updated December 2, 2026) -- NICE uses a cost-effectiveness range of 25,000 to 35,000 GBP per QALY gained for standard technology appraisals (while retaining a 100,000 GBP per QALY base level for Highly Specialised Technologies with 1x to 3x lifetime QALY weighting between 10 and 30 QALYs gained, alongside 1.2x and 1.7x severity modifiers based on absolute or proportional QALY shortfall) [17][18]. Crucially, NICE explicitly states in section 6.3.1 that it does not apply a rigid mechanical ICER cutoff: committees jointly evaluate model plausibility, parameter uncertainty, displacement opportunity costs, and health inequalities [17].
+
+In operations research and strategic management, Borgonovo et al. (2026) review 50 years of DA practice, noting Parnell et al.'s (2013) survey of 58 published VFT applications -- heavily concentrated in defense (46%), environment and energy (19%), and government (17%), alongside corporate (9%), intelligence (7%), and public service (2%), with many exceeding $1 billion in stakes [5]. Yet empirical structuring studies reviewed by Borgonovo et al. reveal a major upstream bottleneck: unassisted decision-makers typically identify only about half of relevant objectives (Bond et al., 2008, 2010), and in Siebert and Keeney (2015), participants generated an average of about 7 alternatives unaided versus recognizing 11 additional alternatives from a master list, with more than half failing to generate their own top-ranked alternative without prompting [5]. Downstream sensitivity analysis is equally consequential: in Kaminski et al.'s (2018) non-separable shale-gas tree (prior gas probability 70%, test sensitivity 90%, specificity 70%; payoffs in thousands of dollars: test cost 50, build cost 300, gas profit 2,500, immediate sale 800, post-test sale 1,000 after a positive test or 600 after a negative test), the EV-optimal strategy of testing first had a stability index of only `3.42%` (`2.90%` when test sensitivity and specificity also carried uncertainty weight `0.1`), flipping to immediate digging under small optimistic perturbations, yet remained worst-case (`P_min`) optimal across perturbations up to `39.59%` (`37.14%` with test uncertainty) before flipping to immediate sale [6].
 
 ## Implications
 
-### For Investing
+### For Capital Allocation and Long-Tail Decisions
 
-EV thinking is the foundation of rational capital allocation. Every
-investment decision reduces to: what are the possible outcomes, what
-are their probabilities, and what is the expected return relative to
-the price paid? Value investing, quantitative investing, and
-risk-arbitrage all operationalize this principle differently but share
-the same core: buy assets when their expected value exceeds their
-price by a sufficient margin of safety.
+For investors, founders, and corporate capital allocators, expected value provides a discipline for comparing asymmetric prospects whose modal outcome is failure [4][14]. In his 2015 shareholder letter, Bezos highlighted that when facing a 10% chance of a 100x payoff, taking the bet is attractive even though it fails 9 times out of 10 -- distinguishing business, where long-tailed winners can score the equivalent of 1,000 runs and pay for many failed experiments, from baseball's truncated 4-run ceiling [14]. Rabin and Thaler's (2001) analysis of narrow framing reinforces this lesson for recurring moderate-stakes risks: evaluating repeated independent positive-EV decisions in isolation triggers loss-averse rejection and overpayment for small-scale insurance, whereas broad portfolio bracketing captures the aggregate positive expectation [4].
 
-The Kelly criterion connects EV to position sizing. A concentrated
-portfolio of high-conviction bets, each sized at fractional Kelly,
-maximizes long-term wealth growth. Diversification is not about owning
-many things; it is about owning enough uncorrelated positive-EV bets
-that ruin probability approaches zero. The author's assessment:
-investors who think in EV terms naturally gravitate toward concentrated
-portfolios of their best ideas, sized to survive the inevitable streaks
-of bad outcomes.
+However, EV maximization alone is incomplete for capital allocation whenever wealth compounds multiplicatively across sequential bets [12][15]. Kelly (1956) and Meder et al. (2021) establish that reinvestment turns arithmetic expected wealth maximization into a ruin-prone strategy: position sizing must respect multiplicative growth dynamics (maximizing expected log-wealth when probabilities and odds are known and profits are reinvested, rather than betting the full bankroll on a positive-EV edge) [12][15]. In addition, Konig-Kersting et al.'s (2021) experiments reveal a severe agency governance hazard: because clients and principals reward financial agents for lucky outcomes even when investment rules are fully transparent, ex-post outcome-based compensation incentivizes unauthorized risk-taking [9]. Institutional governance can counter this by auditing investment processes, mandate adherence, and ex-ante expected-value theses prior to outcome resolution -- mirroring the `REWARD BEFORE` design that eliminated outcome-driven reward distortion in Experiment 1 [9].
 
-### For Career Decisions
+### For Healthcare, Engineering, and Public Policy
 
-Career choices are high-stakes, low-repetition decisions where EV
-thinking helps but must be applied carefully because probabilities are
-subjective. A job at a startup offers a small probability of a large
-payout and a large probability of modest learning. A job at an
-established firm offers a high probability of steady income and a low
-probability of step-change wealth. Neither is universally better; the
-EV depends on personal utility for money, autonomy, learning, and
-risk.
+In public health, engineering infrastructure, and energy policy, expected-value models must explicitly distinguish population-level resource allocation from individual single-shot decisions [7][8][17]. For a tax-funded health system operating under a fixed budget, expected net health benefit and ICER frameworks (such as NICE's PMG36 process) aggregate gains and displaced opportunity costs across large populations, making expectation-based ranking coherent when paired with explicit uncertainty review and ethical modifiers for severe disease or health inequalities [17]. At the individual patient bedside, however, Bae (2014) emphasizes that population averages do not automatically match an individual patient's risk profile or preferences; clinical decision trees function best as transparent shared decision-making aids that combine empirical probabilities with patient-elicited utilities and threshold sensitivity checks [7][8].
 
-The EV framework also clarifies that "safe" is not always safe. A
-stable job in a declining industry may have lower expected lifetime
-earnings than a riskier job in a growing field. The author's
-synthesis: the most important career EV lever is skill acquisition
-early in one's career. Skills that compound -- judgment, writing,
-quantitative reasoning, domain expertise -- increase the expected value
-of every subsequent decision.
+For complex engineering and public policy choices involving multi-stage contingencies, the 50-year OR record reviewed by Borgonovo et al. (2026) shows that analytical effort pays highest returns when invested in problem structuring (Value-Focused Thinking to broaden objectives and alternatives) and graphical modeling (influence diagrams when conditional independence avoids exponential decision-tree explosion) [5]. When parameter probabilities carry second-order ambiguity -- as in energy transitions, environmental remediation, or geological exploration -- decision-makers should pair baseline EV rollback with simultaneous non-separable sensitivity analysis (stability indices, worst-case `P_min` bounds, and Value of Information) to identify whether fragile recommendations justify buying additional data or switching to a robust policy [5][6]. Where catastrophic risks challenge the Continuity axiom or unawareness leaves key states unmodeled, analysts should also consider precautionary framing or imprecise-probability rules rather than relying blindly on a single-prior expected value [1][5].
 
-### Psychological Barriers to EV Thinking
+### For Organizational Process and Individual Decision Hygiene
 
-Despite its intellectual simplicity, EV thinking is psychologically
-difficult to sustain. Loss aversion makes the prospect of a certain
-small loss feel worse than the prospect of an uncertain larger gain,
-even when the EV is positive. Myopic loss aversion -- checking
-outcomes too frequently -- amplifies this: if you evaluate a
-positive-EV strategy every day, you experience losses roughly half the
-time, and the accumulated pain drives you to abandon the strategy.
+Because building and validating a decision tree requires substantial time and data -- as Lee et al. (2009) noted in clinical teaching and Bae (2014) noted in clinical practice -- organizations need a triage filter [7][8]. Bezos's 2015 shareholder letter provides that filter: reserve full decision trees, sensitivity analysis, and EVPI/EVSI calculations for irreversible, high-consequence Type 1 one-way doors, while delegating reversible Type 2 two-way doors to fast lightweight judgment [14].
 
-Probability neglect causes people to overweight the magnitude of
-outcomes and underweight their likelihood. A vivid worst-case scenario
-dominates a sober EV calculation. The availability heuristic makes
-recent or memorable outcomes seem more probable than they are. The
-author's synthesis: training EV thinking requires not just learning the
-math but building psychological immunity to outcome-driven regret.
+At the individual and team level, empirical evidence warns against assuming that simply learning EV formulas eliminates cognitive biases [10][11]. Ruggeri et al. (2020) found that conceptual awareness of loss aversion barely altered Prospect Theory choice patterns, and Aiyer et al. (2023) found that outcome bias persisted (`d = 0.64`) even among evaluators who explicitly affirmed that outcomes should not count [10][11]. The author's synthesis of these findings is that effective decision hygiene requires structural institutional practices rather than informal willpower: recording decision trees, probabilities, alternatives, and decision rules *before* outcomes are observed; separating process audits from outcome reviews (analogous to Registered Reports and outcome-blind peer review discussed by Aiyer et al. [10]); and evaluating recurring small-stakes bets in aggregated batches to counter narrow framing [4][9][10].
 
-### Integration with Other Probabilistic Tools
+### For Personal Finance, Insurance, and Multi-Dimensional Life Choices
 
-EV thinking is most powerful when integrated with complementary
-frameworks:
+For household finance and everyday risk management, Rabin and Thaler's (2001) calibration analysis identifies a concrete discrepancy between normative expected utility and typical consumer behavior [4]. Expected utility over lifetime wealth predicts that households should purchase insurance featuring large deductibles and very deep catastrophic coverage (high maximum payouts), while self-insuring minor losses whose stakes barely alter lifetime wealth [4]. Narrow framing and myopic loss aversion push consumers toward the opposite pattern -- low deductibles, low coverage limits, rental-car collision-damage waivers, extended appliance warranties, and inside-wiring protection -- exposing them to recurring small-scale losses that Rabin and Thaler describe as "many short Dutch chapters" [4]. Broadly bracketing routine small risks across a lifetime budget allows households to capture expected value on modest exposures while reserving insurance premiums for large-scale wealth shocks [4].
 
-- **Bayesian updating:** EV decisions depend on probability estimates,
-  which should be updated as new evidence arrives. Bayes' theorem
-  tells you how.
-- **Pre-mortems:** Before a major EV-based decision, imagine the
-  decision failed and work backward to identify what went wrong. This
-  surfaces hidden assumptions.
-- **Reference class forecasting:** Instead of estimating probabilities
-  from first principles, look at the base rate of similar decisions
-  and adjust for case-specific factors (the outside view).
-- **Confidence intervals and calibration:** An EV calculation with
-  overconfident probability estimates is worse than no EV calculation
-  at all. Calibrate your uncertainty.
-- **Scenario planning:** For decisions where probabilities cannot be
-  estimated, explore a range of plausible futures and identify
-  strategies robust across scenarios.
+When major personal choices involve non-monetary goods such as health, time, career autonomy, or ethical commitments, monetary expected value alone cannot represent what matters [1][7]. Even in those multi-dimensional settings, structured decision analysis adds clarity by separating probability judgments from value trade-offs: identifying fundamental objectives before listing options, expanding alternatives through Value-Focused Thinking, and running threshold sensitivity checks on the most uncertain assumptions [1][5][7]. In Lee et al.'s (2009) second field test, several clinical trainees reported that their most important takeaway was how decision-tree logic and sensitivity analysis apply to everyday decision-making [7], and Borgonovo et al. (2026) cite evidence from Siebert, Kunz, and Rolf (2020) linking proactive value-focused decision skills indirectly to higher decision satisfaction and life satisfaction through general self-efficacy [5].
 
-These tools form a coherent toolkit: EV thinking provides the decision
-rule, Bayesian updating keeps probabilities current, pre-mortems and
-scenario planning stress-test assumptions, and calibration keeps
-overconfidence in check.
+### Integration with Complementary Probabilistic Frameworks
+
+Expected value and decision trees do not operate in isolation; their outputs are bounded by the quality of their probability and preference inputs [1][5]. Bayesian updating revises conditional branch probabilities consistently as new evidence arrives, preventing the diachronic incoherence identified by Skyrms (1993) and Hammond (1988) [1][6]. Strictly proper scoring rules -- such as the Brier score or logarithmic score -- provide calibration feedback and truth-telling incentives for the probability estimates fed into chance nodes [5]. Value-of-information analysis links decision trees directly to experimental design and sequential search thresholds by quantifying when reducing uncertainty can change the optimal action [5]. Finally, when probabilities are ambiguous or distributions are heavy-tailed, coupling EV trees with distributionally robust sensitivity bounds, ergodic growth analysis, and imprecise-probability criteria guards against mistaking model precision for real-world certainty [1][5][6][12].
 
 ## Common Pitfalls
 
-### Precision without Accuracy
+### Precision Without Stability
 
-Decision trees produce numbers (EMV = $2.175M), and numbers feel
-precise. This precision is seductive but misleading when the input
-probabilities are guesses. The most common failure mode of decision
-tree analysis is treating subjective probability estimates as if they
-were objective frequencies. The fix: always run sensitivity analysis.
-If the recommendation changes when you vary a probability by a few
-percentage points, the decision is fragile and deserves more research.
+Decision trees output crisp numerical values (such as an expected utility of `0.773` or an expected profit in thousands of dollars), which can create false confidence when branch probabilities are subjective estimates subject to second-order uncertainty [6][7]. As Borgonovo et al. (2026) emphasize, poor probability estimates on critical early branches propagate a domino effect through the entire tree [5]. Treating a point-estimate EV ranking as settled without running sensitivity analysis -- especially non-separable stability checks when probabilities are coupled via Bayes' rule or shared states -- masks fragile recommendations that reverse under small estimation errors [5][6][7].
 
-### The Sunk Cost Fallacy in EV Clothing
+### Optimizing a Narrow Frame
 
-When a project has already consumed resources, decision-makers
-sometimes include sunk costs in their EV calculations, reasoning that
-walking away "wastes" the investment. This is incorrect. Sunk costs
-are irrelevant to forward-looking EV. The only question is: from this
-point forward, does the expected value of continuing exceed the
-expected value of the best alternative? Past spending does not enter
-the calculation.
+Even a mathematically exact decision tree fails if it omits better alternatives or core objectives [5]. Borgonovo et al. (2026) cite empirical evidence from Bond et al. (2008, 2010) and Siebert and Keeney (2015) showing that unaided decision-makers overlook roughly half of their relevant objectives and frequently fail to generate the alternative they would rank highest [5]. Framing a problem prematurely as a binary "one-objective-one-alternative" choice -- as in Borgonovo et al.'s illustrative nuclear phase-out framing -- ensures that rollback only ranks weak options [5].
 
-### Confusing the Map with the Territory
+### Applying Additive EV to Multiplicative or Catastrophic Risks
 
-A decision tree is a model, not reality. The actual distributions of
-outcomes often have fatter tails than the discrete scenarios in a
-tree. When tail events dominate the EV (as in venture capital or
-insurance), decision trees with a small number of branches may
-misrepresent the true risk. Monte Carlo simulation is more appropriate
-for continuous distributions with many interacting variables.
+Using raw expected monetary value when wealth compounds multiplicatively across reinvested rounds can produce negative time-average growth and eventual ruin even when every single bet has positive arithmetic EV [12][15]. Similarly, applying standard unbounded expected value to heavy-tailed or conditionally convergent prospects (St. Petersburg or Pasadena structures) or assuming Continuity in the presence of irreversible catastrophic states and unawareness can yield undefined, contagious, or unacceptable prescriptions [1][2][13].
 
-### Analysis Paralysis
+### Misclassifying Reversibility
 
-For reversible decisions, the cost of building a full decision tree
-often exceeds the expected value of the improved decision. Recognize
-one-way doors and decide quickly. Reserve full EV analysis for
-consequential, irreversible, or high-cost decisions.
+Confusing Type 1 one-way doors with Type 2 two-way doors degrades decision quality in both directions [14]. Applying slow, exhaustive decision-tree modeling to reversible Type 2 choices creates analysis paralysis, slows experimentation, and erodes inventiveness, whereas applying rapid, informal Type 2 heuristics to consequential, irreversible Type 1 decisions exposes organizations to unrecoverable failure [14].
+
+### Outcome-Biased Post-Hoc Evaluation and Backward-Looking Framing
+
+Judging an ex-ante positive-EV decision harshly because a low-probability adverse branch materialized -- or rewarding an unaligned gamble because it succeeded by chance -- corrupts organizational learning and incentives [9][10]. Equally, backward induction in sequential decision trees evaluates continuation subtrees strictly from future payoffs and contingent optimal actions forward rather than letting unrecoverable past events distort future choices [1][6]. Separating pre-commitment decision records from post-hoc outcome reviews helps ensure that bad luck does not overturn sound probabilistic processes and good luck does not validate poor ones [9][10].
 
 ## Sources
 
-1. Bernoulli, D. (1738). "Exposition of a New Theory on the
-   Measurement of Risk." Econometrica, 22(1), 23-36 (1954 English
-   translation).
-   https://www.jstor.org/stable/1909829 [high]
+1. Steele, K., & Stefansson, H. O. (2015; substantive revision August 20, 2025). "Decision Theory." *The Stanford Encyclopedia of Philosophy*, E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/entries/decision-theory/ [high]
 
-2. Stanford Encyclopedia of Philosophy. "The St. Petersburg Paradox."
-   (2019, revised 2023). Martin Peterson (ed.).
-   https://plato.stanford.edu/entries/paradox-stpetersburg/ [high]
+2. Peterson, M. (2019; substantive revision August 1, 2023). "The St. Petersburg Paradox." *The Stanford Encyclopedia of Philosophy*, E. N. Zalta & U. Nodelman (eds.). https://plato.stanford.edu/entries/paradox-stpetersburg/ [high]
 
-3. Deckary. "Decision Tree Analysis: A Quantitative Guide to Expected
-   Value Decisions." (2026). Covers node types, EMV calculations,
-   fold-back technique, value of perfect information, and sensitivity
-   analysis.
-   https://deckary.com/blog/decision-tree-analysis [medium]
+3. Gorroochurn, P. (2014). "Thirteen Correct Solutions to the 'Problem of Points' and Their Histories." *The Mathematical Intelligencer*, 36(3), 56-64. DOI: 10.1007/s00283-014-9461-5. https://www.columbia.edu/~pg2113/index_files/Gorroochurn-Thirteen%20correct%20solutions%20to%20the%20%E2%80%9CProblem%20of%20Points%E2%80%9D%20and%20their%20histories.pdf [high]
 
-4. von Neumann, J. & Morgenstern, O. (1947). "Theory of Games and
-   Economic Behavior." Princeton University Press. The axiomatic
-   foundation of expected utility theory. [high]
+4. Rabin, M., & Thaler, R. H. (2001). "Anomalies: Risk Aversion." *Journal of Economic Perspectives*, 15(1), 219-232. DOI: 10.1257/jep.15.1.219. https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.15.1.219 [high]
 
-5. Savage, L.J. (1954). "The Foundations of Statistics." John Wiley &
-   Sons. Extended expected utility to subjective probability;
-   unified Bayesian decision theory. [high]
+5. Borgonovo, E., Jose, V. R. R., Knowlton, M., Shachter, R., Siebert, J. U., & Ulu, C. (2026). "Fifty years of decision analysis in operational research: A review." *European Journal of Operational Research*, 329(2), 355-377. DOI: 10.1016/j.ejor.2025.05.023. https://www.sciencedirect.com/science/article/pii/S0377221725004047 [high]
 
-6. Duke, A. (2018). "Thinking in Bets: Making Smarter Decisions When
-   You Don't Have All the Facts." Portfolio. Applies EV thinking and
-   poker-calibrated mindset to everyday decision-making. [medium]
+6. Kaminski, B., Jakubczyk, M., & Szufel, P. (2018). "A framework for sensitivity analysis of decision trees." *Central European Journal of Operations Research*, 26(1), 135-159. DOI: 10.1007/s10100-017-0479-6. https://link.springer.com/content/pdf/10.1007/s10100-017-0479-6.pdf [high]
 
-7. Investopedia. "Decision Trees in Finance: A Tool for Analyzing
-   Risks and Opportunities." (2026).
-   https://www.investopedia.com/articles/financial-theory/11/decisions-trees-finance.asp [medium]
+7. Lee, A., Joynt, G. M., Ho, A. M. H., Keitz, S., McGinn, T., & Wyer, P. C., for the EBM Teaching Scripts Working Group (2009). "Tips for Teachers of Evidence-based Medicine: Making Sense of Decision Analysis Using a Decision Tree." *Journal of General Internal Medicine*, 24(5), 642-648. DOI: 10.1007/s11606-009-0918-8. https://pmc.ncbi.nlm.nih.gov/articles/PMC2669856/ [high]
+
+8. Bae, J.-M. (2014). "The clinical decision analysis using decision tree." *Epidemiology and Health*, 36, e2014025. DOI: 10.4178/epih/e2014025. https://pmc.ncbi.nlm.nih.gov/articles/PMC4251295/ [high]
+
+9. Konig-Kersting, C., Pollmann, M., Potters, J., & Trautmann, S. T. (2021). "Good decision vs. good results: Outcome bias in the evaluation of financial agents." *Theory and Decision*, 90(1), 31-61. DOI: 10.1007/s11238-020-09773-1. https://link.springer.com/content/pdf/10.1007/s11238-020-09773-1.pdf [high]
+
+10. Aiyer, S., Kam, H. C., Ng, K. Y., Young, N. A., Shi, J., & Feldman, G. (2023). "Outcomes Affect Evaluations of Decision Quality: Replication and Extensions of Baron and Hershey's (1988) Outcome Bias Experiment 1." *International Review of Social Psychology*, 36(1), 12. DOI: 10.5334/irsp.751. https://rips-irsp.com/articles/10.5334/irsp.751 [high]
+
+11. Ruggeri, K., Ali, S., Berge, M. L., Bertoldo, G., Bjorndal, L. D., Cortijos-Bernabeu, A., et al. (2020). "Replicating patterns of prospect theory for decision under risk." *Nature Human Behaviour*, 4(6), 622-633 (accepted manuscript version, "Not lost in translation: Successfully replicating Prospect Theory in 19 countries," Oxford University Research Archive). DOI: 10.1038/s41562-020-0886-x. https://ora.ox.ac.uk/objects/uuid:9da308a9-010d-4e44-9943-9cbd989e5e01/files/ss1784k89r [high]
+
+12. Meder, D., Rabe, F., Morville, T., Madsen, K. H., Koudahl, M. T., Dolan, R. J., Siebner, H. R., & Hulme, O. J. (2021). "Ergodicity-breaking reveals time optimal decision making in humans." *PLOS Computational Biology*, 17(9), e1009217 (Version 2). DOI: 10.1371/journal.pcbi.1009217. https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1009217&type=printable [high]
+
+13. Hayden, B. Y., & Platt, M. L. (2009). "The mean, the median, and the St. Petersburg paradox." *Judgment and Decision Making*, 4(4), 256-272. DOI: 10.1017/S1930297500003831. https://sjdm.org/~baron/journal/9226/jdm9226.pdf [high]
+
+14. Bezos, J. P. (2016). "2015 Letter to Shareholders." Amazon.com, Inc. https://s2.q4cdn.com/299287126/files/doc_financials/annual/2015-Letter-to-Shareholders.PDF [high]
+
+15. Kelly, J. L., Jr. (1956). "A New Interpretation of Information Rate." *The Bell System Technical Journal*, 35(4), 917-926. DOI: 10.1002/j.1538-7305.1956.tb03809.x. https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf [high]
+
+16. Rabin, M. (2000). "Risk Aversion and Expected-Utility Theory: A Calibration Theorem." *Econometrica*, 68(5), 1281-1292 (May 29, 1999 UC Berkeley working draft, eScholarship). DOI: 10.1111/1468-0262.00158. https://escholarship.org/content/qt731230f8/qt731230f8.pdf [high]
+
+17. National Institute for Health and Care Excellence (NICE) (2022; updated December 2, 2026). "NICE technology appraisal and highly specialised technologies guidance: the manual (PMG36)," Introduction to health technology evaluation and Section 6 (Committee recommendations). https://www.nice.org.uk/process/pmg36/chapter/committee-recommendations-2 [high]
+
+18. National Institute for Health and Care Excellence (NICE) (2026). "Changes to NICE's cost-effectiveness thresholds: Q&A." https://www.nice.org.uk/what-nice-does/faqs/changes-to-nice-s-cost-effectiveness-thresholds [high]
 
 ## See Also
 
-- `library/probabilistic-thinking-forecasting/bayesian-reasoning.md` --
-  how to update probability estimates as evidence arrives, feeding
-  directly into EV calculations.
-- `library/probabilistic-thinking-forecasting/superforecasting.md` --
-  the skill of generating well-calibrated probability estimates,
-  essential for accurate EV inputs.
-- `library/probabilistic-thinking-forecasting/inside-outside-view.md` --
-  reference class forecasting for anchoring probability estimates
-  before adjusting for case-specific factors.
-- `library/probabilistic-thinking-forecasting/black-swan-theory.md` --
-  why fat-tailed distributions can make EV calculations dangerously
-  misleading when extreme events dominate.
+- `library/probabilistic-thinking-forecasting/bayesian-reasoning.md` -- updating prior probabilities into posteriors as new evidence arrives, supplying coherent inputs for chance nodes.
+- `library/probabilistic-thinking-forecasting/superforecasting.md` -- calibration, Brier scoring, and forecasting practices that improve the probability estimates used in expected-value models.
+- `library/probabilistic-thinking-forecasting/inside-outside-view.md` -- reference class forecasting and base-rate anchoring for estimating probabilities before case-specific adjustments.
+- `library/probabilistic-thinking-forecasting/black-swan-theory.md` -- heavy-tailed distributions, extreme surprises, and ruin-limiting decision design where prediction is weakest.
+- `library/probabilistic-thinking-forecasting/ergodicity-and-path-dependent-decision-making.md` -- why multiplicative wealth dynamics separate ensemble expected value from time-average growth.
+- `library/probabilistic-thinking-forecasting/value-of-information.md` -- formal EVPI and EVSI analysis for deciding when acquiring additional evidence improves expected decision outcomes.
+- `library/probabilistic-thinking-forecasting/risk-versus-uncertainty.md` -- Knightian uncertainty, the Ellsberg paradox, and ambiguity-robust decision rules when single-prior expected utility breaks down.
+- `library/portfolio-risk-management/kelly-criterion.md` -- logarithmic growth-rate bet sizing, fractional Kelly trade-offs, and overbetting risks in sequential capital allocation.
