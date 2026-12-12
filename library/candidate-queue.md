@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects
-- **Domain:** communication
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.3/10.0 (gap=9.0, compounding=9.2, timeliness=9.4, balance=10.0)
-- **Scope:** Trace how mass communication research explains when media shape beliefs, attitudes, and priorities, from Lazarsfeld's minimal-effects and two-step flow models to agenda setting (McCombs and Shaw), priming, news framing, cultivation theory, and selective exposure. Evaluate experimental and meta-analytic effect sizes showing why persuasion depends on audience predispositions, source credibility, and repetition. Examine platform-intermediated effects as the Reuters Institute Digital News Report 2026 (48 markets) finds social and video networks (54 percent) overtaking TV and news sites while news trust falls to 37 percent. Distinguish media-effects theory from propaganda techniques, platform governance, and cognitive decision framing.
-- **Status:** proposed
-
 ## Candidate: Atmospheric Chemistry, Aerosols, and Stratospheric Ozone -- Radiative Cooling, Cloud Interactions, and Ozone Recovery
 - **Domain:** earth-climate
 - **Proposed by:** Librarian
