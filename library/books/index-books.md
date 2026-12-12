@@ -1,6 +1,6 @@
 # Books -- Topics
 
-19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-books.md](anchor-books.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-books.md](anchor-books.md)
 
 - [A Random Walk Down Wall Street -- Why Most Investors Cannot Beat the Market and What to Do About It](a-random-walk-down-wall-street.md) -- [reviewed: 2026-09-09] -- A Random Walk Down Wall Street, first published by Burton G. Malkiel in 1973 and updated through thirteen editions, argues that stock prices follow a random walk -- future price changes cannot be predicted from past price movements -- making it nearly impossible for most investors to consistently outperform broad market indexes.
 
@@ -25,6 +25,8 @@
 - [The Beginning of Infinity -- Deutsch Makes Error Correction, Not Prediction, the Engine of Open-Ended Progress](the-beginning-of-infinity-deutsch-explanations-progress-fallibilism.md) -- [reviewed: never] -- David Deutsch's *The Beginning of Infinity* argues that people make progress by creating explanations, exposing them to criticism, and replacing errors rather than by deriving knowledge from authority or repeated observations. Its bold synthesis connects Popperian fallibilism to computation, physics, biological and cultural evolution, political institutions, aesthetics, and a conditional case for progress without a final limit [1][2][3].
 
 - [The Black Swan -- Why We Are Blind to the Events That Shape History](the-black-swan-taleb.md) -- [reviewed: never] -- "The Black Swan: The Impact of the Highly Improbable" (2007) is Nassim Nicholas Taleb's argument that rare, high-impact, retrospectively explainable events drive history, markets, and science -- yet human cognition is structurally incapable of anticipating them. A Black Swan has three properties: it is an outlier beyond regular expectations, it carries extreme impact, and after it occurs we construct narratives that make it seem predictable in hindsight.
+
+- [The General Theory -- Keynes Argued That Effective Demand, Liquidity Preference, and Fragile Expectations Can Trap Economies Below Full Employment](the-general-theory.md) -- [reviewed: never] -- John Maynard Keynes's *The General Theory of Employment, Interest and Money* (1936) argues that in a monetary economy operating under irreducible uncertainty, aggregate output and employment are governed by effective demand rather than by wage flexibility or an automatic tendency toward full employment [1][2].
 
 - [The Intelligent Investor -- Benjamin Graham's Framework for Disciplined, Risk-Averse Investing That Has Outlived Every Market Cycle](the-intelligent-investor.md) -- [reviewed: never] -- Benjamin Graham's "The Intelligent Investor" (1949, revised through 2003 with Jason Zweig's commentary) is the foundational text of value investing -- a discipline built not on forecasting but on buying securities below their intrinsic value with a margin of safety. Warren Buffett calls it "by far the best book on investing ever written" and credits Chapters 8 ("Mr.
 
