@@ -1,6 +1,6 @@
 # Investment Vehicles Fund Structures -- Topics
 
-20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-investment-vehicles-fund-structures.md](anchor-investment-vehicles-fund-structures.md)
+20 topics (8 reviewed, 12 unreviewed). Anchor: [anchor-investment-vehicles-fund-structures.md](anchor-investment-vehicles-fund-structures.md)
 
 - [Berkshire Hathaway as a Permanent-Capital Conglomerate -- Why a Public Holding Company Compounds Differently Than Any Fund](berkshire-hathaway-permanent-capital-conglomerate.md) -- [reviewed: 2026-09-24] -- Berkshire Hathaway is a publicly traded holding company that owns decentralized operating businesses and a concentrated equity portfolio; its chief executive controls major capital-allocation decisions, while shareholders normally exit by trading their shares rather than redeeming capital from Berkshire [1].
 
@@ -8,7 +8,7 @@
 
 - [Closed-End Funds and Investment Trusts -- Permanent Capital Creates Both Investment Freedom and Discount Risk](closed-end-funds-investment-trusts.md) -- [reviewed: 2026-09-24] -- A traditional listed closed-end fund pools a portfolio behind shares that investors normally buy and sell in a secondary market rather than redeem from the fund at net asset value (NAV). That structure gives the manager relatively permanent capital and room to hold less-liquid assets or use leverage, but it also separates the trading price from NAV and creates discount, distribution, and governance risks that do not arise in the same form in a redeemable fund [4][5].
 
-- [Continuation Vehicles and GP-Led Secondaries -- Sponsor-Controlled Asset Transfers Resolve Closed-End Duration Mismatch Only When Process Neutralizes Dual-Side Conflicts](continuation-vehicles-and-gp-led-secondaries.md) -- [reviewed: never] -- A continuation vehicle (CV) is a newly formed closed-end private fund organized by an existing general partner (GP) to acquire one or more portfolio assets from an older, maturing fund managed by the same sponsor, funded by third-party secondary buyers alongside legacy limited partners (LPs) who elect to roll rather than cash out [1][2][5].
+- [Continuation Vehicles and GP-Led Secondaries -- Sponsor-Controlled Asset Transfers Resolve Closed-End Duration Mismatch Only When Process Neutralizes Dual-Side Conflicts](continuation-vehicles-and-gp-led-secondaries.md) -- [reviewed: 2026-12-12] -- A continuation vehicle (CV) is a newly formed closed-end private fund organized by an existing general partner (GP) to acquire one or more portfolio assets from an older, maturing fund managed by the same sponsor, funded by third-party secondary buyers alongside legacy limited partners (LPs) who elect to roll rather than cash out [1][2][5].
 
 - [Family Offices -- Patient Capital Helps Only When Governance and Liquidity Discipline Endure](family-offices-structure-governance-capital-allocation.md) -- [reviewed: 2026-09-30] -- A family office is an organization through which a wealthy family coordinates investments and other financial or administrative services; it is not one universal legal form. A single-family office can avoid an outside investor's redemption clock, but family spending, taxes, ownership transfers, and succession can still shorten its effective horizon.
 
