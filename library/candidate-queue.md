@@ -193,3 +193,19 @@
 - **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.5, timeliness=9.8, balance=10.0)
 - **Scope:** Analyze whether organized intergroup violence has deep evolutionary roots or emerged with sedentism and agriculture, alongside cross-cultural peace systems. Evaluate bioarchaeological evidence from Fibiger and colleagues on Neolithic Europe (2023) and the Gomolava mass grave of 77 individuals (2026), plus Basava's 73-society study (2025) showing no strong link between complexity and indiscriminate killing. Assess McCoy and colleagues (2025, 770 sites) on warfare and wealth disparity and McCool and colleagues (2025, 7,893 Andean skeletons) linking climate stability to peace. Distinguish archaeological and ethnographic conflict analysis from modern military history, geopolitics, and just-war ethics.
 - **Status:** proposed
+
+## Candidate: Conversation Analysis, Turn-Taking, and Conversational Repair -- How Interactive Timing, Adjacency Pairs, and Repair Keep Human and AI Dialogue Coherent
+- **Domain:** communication
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.6, timeliness=9.8, balance=10.0)
+- **Scope:** Examine how spoken and written interaction stays coordinated through turn-taking rules (Sacks, Schegloff, and Jefferson, 1974), adjacency pairs, preference organization, and self- or other-initiated repair. Evaluate cross-linguistic evidence from Stivers and colleagues (2009, 10 languages; transitions peaking within 0 to 200 ms) and Dingemanse and colleagues (2015, 12 languages; repair roughly once per 1.4 minutes). Assess 2026 human-AI breakdown studies from Martijn and colleagues (chatbot handovers), Ngo and colleagues (LREC 2026), and Gosai and colleagues (ACL 2026, 54.65 percent top pass rate). Distinguish interactional mechanics from negotiation scripts, philosophy of language, and speech-model architecture.
+- **Status:** proposed
+
+## Candidate: Analysis of Competing Hypotheses and Structured Analytic Techniques -- Testing Whether Matrix-Based Debiasing Improves Judgment Under Uncertainty
+- **Domain:** probabilistic-thinking-forecasting
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.5, timeliness=9.7, balance=10.0)
+- **Scope:** Explain how Analysis of Competing Hypotheses (Heuer, 1999) and related structured analytic techniques seek to counter satisficing and confirmation bias by testing diagnostic evidence against rival hypotheses in a matrix. Weigh empirical evaluations from Dhami, Belton, and Mandel (2019), Wilcox and Mandel (2024, six experiments finding little overall judgment benefit), and Otzipka and Volbert (2026, N=159, null effect on adversarial allegiance). Contrast Rothstein, Patel, and Pedersen's (2026) critique of simplified experiments with Lee, Kang, and Shin's (ACL 2026) gains from structured hypothesis framing in LLMs. Distinguish structured debiasing protocols from Bayesian math, scenario narratives, and cognitive-bias psychology.
+- **Status:** proposed
