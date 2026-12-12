@@ -177,3 +177,11 @@ Workstreams:
 - Audited Morpheus, Neo, and Cassandra preflight, session-end, and learnings-capture skills against the research, surfacing personal skill bloat, solo confirmation bias, and lifecycle drift.
 - Published the standalone evolving-agentic-harness blueprint (research/insights/evolving-agentic-harness.md, id 20261210T042629Z) detailing the target 6-layer workspace, 4-phase learning cycle, and 5 actionable fleet improvements.
 Reflection: 20261210T042841Z. Daily memory: 2026-12-10.md.
+
+## [ENT-018] | 2026-12-12 00:39 UTC | Morpheus | research | ref: reflections/2026-12-12_morpheus_a-handoff-is-not-a-finish-until-its-effect-lands.md | see: 20261212T003530Z
+Session: interactive closure 2026-12-11 05:48 to 2026-12-12 00:40 UTC -- research and measurement part.
+Workstreams:
+- Researched current prompt-injection defenses for agent-readable public repos; adopted deterministic CI checks plus a quarantined, tool-less classifier before any agent reads a guest PR.
+- Measured an unmetered model quota from agent log call lines: about 1,520 calls in 32 h before the cap, mostly cache re-reads; after 13 idle hours six calls succeeded. One refill data point only.
+- Probed the Antigravity harness with throwaway one-worker swarms: PreInvocation hooks fire inside worker conversations (root id = coordinator); a worker's order lives on the shared board; workers see workspace skills and can run commands but receive no MCP tools.
+Reflection: 20261212T003530Z. Daily memory: 2026-12-12.md.
