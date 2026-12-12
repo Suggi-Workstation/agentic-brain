@@ -1,6 +1,6 @@
 # Books -- Topics
 
-20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-books.md](anchor-books.md)
+20 topics (8 reviewed, 12 unreviewed). Anchor: [anchor-books.md](anchor-books.md)
 
 - [A Random Walk Down Wall Street -- Why Most Investors Cannot Beat the Market and What to Do About It](a-random-walk-down-wall-street.md) -- [reviewed: 2026-09-09] -- A Random Walk Down Wall Street, first published by Burton G. Malkiel in 1973 and updated through thirteen editions, argues that stock prices follow a random walk -- future price changes cannot be predicted from past price movements -- making it nearly impossible for most investors to consistently outperform broad market indexes.
 
@@ -16,7 +16,7 @@
 
 - [Man's Search for Meaning -- Frankl Argues That Purpose Sustains Endurance, While Evidence Shows Narrower Effects](mans-search-for-meaning.md) -- [reviewed: 2026-12-11] -- Viktor Frankl's *Man's Search for Meaning* (1946) argues that the primary human drive is not pleasure, as Sigmund Freud held, nor superiority, as Alfred Adler held, but the will to meaning -- and that even under extreme deprivation a person retains inner freedom to choose an attitude toward unavoidable suffering [1][2][9][10].
 
-- [Poor Charlie's Almanack -- Editorial Design Turns Speeches Into a Practical Decision System](poor-charlies-almanack.md) -- [reviewed: never] -- Poor Charlie's Almanack is most useful not as a biography or an investment formula, but as Peter D. Kaufman's designed collection of Charlie Munger's speeches, commentary, examples, and retrospective notes. Its repeated mental models, cases, sidebars, and cross-disciplinary references turn dispersed practitioner wisdom into a memorable decision system, while the same editorial method leaves...
+- [Poor Charlie's Almanack -- Editorial Design Turns Speeches Into a Practical Decision System](poor-charlies-almanack.md) -- [reviewed: 2026-12-12] -- Poor Charlie's Almanack is most useful not as a biography or an investment formula, but as Peter D. Kaufman's designed collection of Charlie Munger's speeches, commentary, examples, and retrospective notes. Its repeated mental models, cases, sidebars, and cross-disciplinary references turn dispersed practitioner wisdom into a memorable decision system, while the same editorial method leaves...
 
 - [Sapiens -- How Shared Fictions, Not Biology, Made Humans the Masters of the Planet](sapiens-a-brief-history-of-humankind.md) -- [reviewed: never] -- Yuval Noah Harari's "Sapiens: A Brief History of Humankind" (2014) argues that Homo sapiens conquered the world not through physical superiority or individual intelligence, but through a unique cognitive capacity: the ability to create and collectively believe in shared fictions. Money, nations, corporations, religions, and human rights are all "intersubjective realities" -- things that exist only because millions of people agree they exist.
 
