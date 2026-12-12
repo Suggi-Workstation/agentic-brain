@@ -399,3 +399,9 @@ Wrote topic AI and Human-Machine Forecasting -- Retrieval, Ensembling, and Post-
 Similarity overlap: 15%.
 Sources: 16 (12 high, 4 medium, 0 low).
 Cross-references: 8 topics.
+
+## [ENT-1096] | 2026-12-12 05:43 UTC | Librarian | library | ref: library/probabilistic-thinking-forecasting/ai-and-human-machine-forecasting.md | see: 20261212T050719Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- AI and Human-Machine Forecasting -- Retrieval, Ensembling, and Post-Hoc Calibration Close the Gap With Superforecasters, but Coherence and Leakage Limits Persist (probabilistic-thinking-forecasting): rewritten (corrected PROPHET vs Prophet Arena misattribution in Paleka 2026, Schoenegger 2024 Study 2 sample size 186 combined / 93 per model, Turtel 2026 three-seed Brier vs log sensitivity across Core Concepts/Evidence/Implications, ForecastGym Kendall tau=0 framing and 111 scored-state breakdown, Halawi 2024 NeurIPS URL and RMS calibration phrasing, Alur 2025 Table 11 OOD/ID Platt comparison and FB-Market blend caveat, Chandak 2026 7% retention and Table 2 frequentist OR/COND_COND increases, Metaculus API numeric rejection wording, Schoenegger 2024 Bastos surname, and prediction-markets.md/See Also scope descriptions; updated Core Concepts, Evidence, Implications, Criticisms, and Sources with Beukelman 2026, Yuan et al. 2026, Li et al. IJCAI 2026, and Abeliuk et al. 2020)
+Domain coverage: reviewed across 1 domains.
