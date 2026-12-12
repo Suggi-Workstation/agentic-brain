@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Witchcraft Beliefs and Accusations -- Misfortune, Blame, Social Control, and Violence Against the Accused
-- **Domain:** anthropology
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.5/10.0 (gap=9.6, compounding=9.1, timeliness=9.4, balance=10.0)
-- **Scope:** Explain witchcraft beliefs as theories of misfortune that blame illness, death, and loss on hidden human malice, from Evans-Pritchard's 1937 Azande ethnography to quantitative comparison. Use Gershman's 2022 analysis of Pew surveys of more than 140,000 people in 95 countries and territories, where over 40 percent believed in the evil eye or curses, and examine who is accused, family and inheritance disputes, and links to weak institutions. Assess responses to accusation violence, including UN Human Rights Council resolution 47/8 (2021) and Ghana's Anti-Witchcraft Accusations Bill, reintroduced in July 2026. Distinguish this from theology, European witch-trial history, and medical anthropology.
-- **Status:** proposed
-
 ## Candidate: The General Theory -- Keynes on Effective Demand, Liquidity Preference, Expectations, and Involuntary Unemployment
 - **Domain:** books
 - **Proposed by:** Librarian
