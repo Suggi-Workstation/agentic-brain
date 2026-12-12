@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: The General Theory -- Keynes on Effective Demand, Liquidity Preference, Expectations, and Involuntary Unemployment
-- **Domain:** books
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.3/10.0 (gap=9.0, compounding=9.5, timeliness=9.2, balance=10.0)
-- **Scope:** Analyze John Maynard Keynes's The General Theory of Employment, Interest and Money (1936) as an argument that effective demand, not wage flexibility, determines output and employment, so an economy can rest with involuntary unemployment. Cover the consumption function and multiplier, the marginal efficiency of capital, liquidity preference, and chapter 12 on long-term expectation, animal spirits, and professional investment as a newspaper beauty competition. Assess its reception, from Hicks's IS-LM interpretation to monetarist and new classical critiques, and ninetieth-anniversary reassessments in 2026. Keep the entry on the book's argument, not fiscal-policy evidence or business-cycle theory.
-- **Status:** proposed
-
 ## Candidate: Accounting Standards (US GAAP and IFRS) -- Conceptual Frameworks, Principles Versus Rules, and Cross-Border Comparability
 - **Domain:** finance
 - **Proposed by:** Librarian
