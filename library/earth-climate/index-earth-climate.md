@@ -1,8 +1,8 @@
 # Earth Climate -- Topics
 
-21 topics (8 reviewed, 13 unreviewed). Anchor: [anchor-earth-climate.md](anchor-earth-climate.md)
+21 topics (9 reviewed, 12 unreviewed). Anchor: [anchor-earth-climate.md](anchor-earth-climate.md)
 
-- [Atmospheric Chemistry, Aerosols, and Stratospheric Ozone -- Reactive Oxidants, Cloud Microphysics, and Halogen Controls Govern Short-Lived Cooling and Ozone Recovery](atmospheric-chemistry-aerosols-and-stratospheric-ozone.md) -- [reviewed: never] -- Trace reactive gases and airborne particulate aerosols govern Earth's atmospheric oxidation capacity, shortwave and longwave energy balance, cloud reflectivity, and ultraviolet shielding on timescales from seconds to decades, forming a chemical-radiative system distinct from synoptic weather circulation, long-term carbon-cycle budgets, and deliberate geoengineering [1][2][3][5].
+- [Atmospheric Chemistry, Aerosols, and Stratospheric Ozone -- Reactive Oxidants, Cloud Microphysics, and Halogen Controls Govern Short-Lived Cooling and Ozone Recovery](atmospheric-chemistry-aerosols-and-stratospheric-ozone.md) -- [reviewed: 2026-12-12] -- Trace reactive gases and airborne particulate aerosols govern Earth's atmospheric oxidation capacity, shortwave and longwave energy balance, cloud reflectivity, and ultraviolet shielding on timescales from seconds to decades, forming a chemical-radiative system distinct from synoptic weather circulation, long-term carbon-cycle budgets, and deliberate geoengineering [1][2][3][5].
 
 - [Atmospheric Science and Weather Systems -- How Circulation Organizes Earth's Weather and Climate](atmospheric-science-weather-systems.md) -- [reviewed: 2026-09-21] -- Earth's atmosphere is a rotating, stratified fluid that redistributes energy and moisture while producing weather from local storms to planetary circulation. Its zonal-mean circulation includes thermally direct Hadley cells, an eddy-driven midlatitude circulation, polar cells, and jet streams, but the real atmosphere is less regular than the familiar three-cell diagram ([1] [2] [21]).
 
