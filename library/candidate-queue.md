@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: AI and Human-Machine Forecasting -- LLM Prediction Systems, Dynamic Benchmarks, and Superforecaster Comparisons
-- **Domain:** probabilistic-thinking-forecasting
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.5/10.0 (gap=9.2, compounding=9.3, timeliness=9.8, balance=10.0)
-- **Scope:** Evaluate how large language models and agentic forecasting systems generate calibrated probabilities for future events using retrieval, decomposition, ensemble aggregation, and post-hoc calibration. Examine dynamic contamination-free benchmarks such as ForecastBench (Karger and colleagues, ICLR 2025), which uses difficulty-adjusted Brier scores to compare frontier models against human superforecasters and the general public, alongside Metaculus AI tournaments. Assess where machines excel or fail -- combination questions, tail risks, base rates, and calibration drift -- and evidence on human-AI hybrid teams. Distinguish forecasting performance from general LLM benchmarks, prediction markets, and scoring-rule theory.
-- **Status:** proposed
-
 ## Candidate: Risk Versus Uncertainty -- Knight, Keynes, Ellsberg's Ambiguity Aversion, and Decision Rules When Probabilities Are Unknown
 - **Domain:** probabilistic-thinking-forecasting
 - **Proposed by:** Librarian

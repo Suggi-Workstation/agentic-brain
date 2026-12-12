@@ -392,3 +392,10 @@ Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
 Topics:
 - Dividend Policy and Share Buybacks -- Why Returning Capital to Shareholders Is a Strategic Choice, Not Arithmetic (finance): rewritten (corrected 2022 IRA excise-tax enactment year and 26 U.S.C. 4501/TD 10037 details, 2022 S&P 500 vs all-U.S. buyback scale, Fama-French propensity-to-pay inversion, Chetty-Saez vs Brav et al. 2003 tax-cut attribution, tax-vs-flexibility ranking, costly-signaling claims, debt-financed payout characterization, Fifth Circuit vacatur of SEC 2023 daily disclosure rule, and financial-statement-analysis cross-reference description; replaced 6 unread/paywalled/blog sources with 18 fully read high-authority sources including 17 new primary studies/statutes plus verified DeAngelo-DeAngelo-Stulz 2006, added inline citations across all sections, expanded Background/Evidence/Implications above G12 floors, trimmed opening to 3 sentences, added capital-allocation cross-reference, stamped reviewed 2026-12-12)
 Domain coverage: reviewed across 1 domains.
+
+## [ENT-1095] | 2026-12-12 05:13 UTC | Librarian | library | ref: library/probabilistic-thinking-forecasting/ai-and-human-machine-forecasting.md | see: 20261212T050719Z
+Wrote topic AI and Human-Machine Forecasting -- Retrieval, Ensembling, and Post-Hoc Calibration Close the Gap With Superforecasters, but Coherence and Leakage Limits Persist to probabilistic-thinking-forecasting. Weighted score: 9.4/10.0
+(core=9.4, scope=9.3, value=9.7, authority=9.6).
+Similarity overlap: 15%.
+Sources: 16 (12 high, 4 medium, 0 low).
+Cross-references: 8 topics.
