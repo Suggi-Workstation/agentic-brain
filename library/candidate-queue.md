@@ -193,3 +193,19 @@
 - **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.6, timeliness=9.9, balance=10.0)
 - **Scope:** Explain how companies inflate earnings under ASC 250-10-45-17 and IAS 8 by prospectively stretching depreciable lives or salvage values without restating prior periods. Examine Waste Management's $1.7 billion restatement (SEC v. Buntrock) alongside Keating and Zimmerman (1999) and Beaulieu and colleagues (2023) on opportunistic estimate revisions. Contrast FY2025 10-K server disclosures: Meta extended most server lives to 5.5 years (-$2.92 billion depreciation), whereas Amazon shortened an AI-exposed subset from six to five years (+$1.4 billion depreciation). Distinguish forensic depreciation testing from initial capitalization, honest amortization adjustments, and standard asset accounting.
 - **Status:** proposed
+
+## Candidate: Judgmental Adjustments to Statistical Forecasts -- When Human Overrides Help, Hurt, and Shift Operational Profits
+- **Domain:** probabilistic-thinking-forecasting
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.6, timeliness=9.9, balance=10.0)
+- **Scope:** Examine when human overrides of statistical baseline forecasts improve or degrade judgment, covering optimism bias, small-adjustment noise, algorithm aversion, and contextual cues. Evaluate Fildes, Goodwin, and De Baets (2025) across roughly 147,000 forecasts (improvements on just over half of SKUs; upward overrides typically harmful) alongside van der Staak and colleagues (2025) across over 3.5 million decisions. Assess Kesavan, Kushwaha, and Steele's Management Science field experiment (online 2025) showing input overrides lifted retail profit by 4.92 percent despite accuracy-profit divergence, plus debiasing safeguards. Distinguish forecast overrides from mathematical aggregation, LLM benchmarks, and structured expert elicitation.
+- **Status:** proposed
+
+## Candidate: Warfare, Peace, and Organized Violence in Prehistory and Small-Scale Societies -- Bioarchaeological Evidence, Coalitions, and the Variability of Intergroup Conflict
+- **Domain:** anthropology
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.5, timeliness=9.8, balance=10.0)
+- **Scope:** Analyze whether organized intergroup violence has deep evolutionary roots or emerged with sedentism and agriculture, alongside cross-cultural peace systems. Evaluate bioarchaeological evidence from Fibiger and colleagues on Neolithic Europe (2023) and the Gomolava mass grave of 77 individuals (2026), plus Basava's 73-society study (2025) showing no strong link between complexity and indiscriminate killing. Assess McCoy and colleagues (2025, 770 sites) on warfare and wealth disparity and McCool and colleagues (2025, 7,893 Andean skeletons) linking climate stability to peace. Distinguish archaeological and ethnographic conflict analysis from modern military history, geopolitics, and just-war ethics.
+- **Status:** proposed
