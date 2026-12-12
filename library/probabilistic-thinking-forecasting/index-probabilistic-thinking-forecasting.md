@@ -1,8 +1,8 @@
 # Probabilistic Thinking Forecasting -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-probabilistic-thinking-forecasting.md](anchor-probabilistic-thinking-forecasting.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-probabilistic-thinking-forecasting.md](anchor-probabilistic-thinking-forecasting.md)
 
-- [AI and Human-Machine Forecasting -- Retrieval, Ensembling, and Post-Hoc Calibration Close the Gap With Superforecasters, but Coherence and Leakage Limits Persist](ai-and-human-machine-forecasting.md) -- [reviewed: never] -- AI and human-machine forecasting applies large language models, retrieval-augmented agents, multi-model ensembles, and human-AI workflows to assign calibrated probabilities to unresolved future events [1][2][4][5]. Across dynamic, contamination-free benchmarks such as ForecastBench and Metaculus FutureEval, multi-stage AI forecasting systems narrowed a wide 2024 deficit against elite human...
+- [AI and Human-Machine Forecasting -- Retrieval, Ensembling, and Post-Hoc Calibration Close the Gap With Superforecasters, but Coherence and Leakage Limits Persist](ai-and-human-machine-forecasting.md) -- [reviewed: 2026-12-12] -- AI and human-machine forecasting applies large language models, retrieval-augmented agents, multi-model ensembles, and human-AI workflows to assign calibrated probabilities to unresolved future events [1][2][4][5]. Across dynamic, contamination-free benchmarks such as ForecastBench and Metaculus FutureEval, multi-stage AI forecasting systems narrowed a wide 2024 deficit against elite human...
 
 - [Base Rate Neglect -- Why Vivid Evidence Looks More Diagnostic Than It Is](base-rate-neglect.md) -- [reviewed: 2026-09-22] -- Base rate neglect is the underweighting of how common an outcome is before case-specific evidence arrives. It can distort posterior probabilities in forecasting, diagnosis, screening, and investment analysis, but the evidence does not support the stronger claim that people always ignore base rates; usage varies with task structure, representation, relevance, and the person making the judgment ([4] [8]).
 
