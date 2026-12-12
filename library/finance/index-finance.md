@@ -1,6 +1,6 @@
 # Finance -- Topics
 
-21 topics (8 reviewed, 13 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
+21 topics (9 reviewed, 12 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
 
 - [Accounting Standards (US GAAP and IFRS) -- Why Institutional Design and Enforcement Matter as Much as Rules for Cross-Border Comparability](accounting-standards-us-gaap-and-ifrs.md) -- [reviewed: 2026-12-12] -- United States Generally Accepted Accounting Principles (US GAAP) and International Financial Reporting Standards (IFRS) govern corporate financial reporting through distinct statutory authorities, conceptual frameworks, and measurement trade-offs [1][2][3][4][5]. Two decades of joint convergence after the 2002 Norwalk Agreement narrowed several technical discrepancies while leaving durable...
 
@@ -18,7 +18,7 @@
 
 - [Derivatives and Risk Transfer -- Contracts Reshape Exposure but Do Not Make Risk Disappear](derivatives-and-risk-transfer.md) -- [reviewed: 2026-12-11] -- A derivative is a contract whose value depends on an underlying price, rate, index, credit event, or other specified variable. It separates that exposure from ownership of the underlying asset and assigns it to parties with different objectives, information, and risk-bearing capacity. The central claim is that derivatives reshape the amount, timing, and location of risk; they do not erase the economic loss that occurs when the underlying state moves adversely [1][4].
 
-- [Dividend Policy and Share Buybacks -- Why Returning Capital to Shareholders Is a Strategic Choice, Not Arithmetic](dividend-policy-and-share-buybacks.md) -- [reviewed: never] -- Dividend policy and share buybacks are the two primary mechanisms by which companies return capital to shareholders, and the choice between them -- and the decision to return capital at all -- is among the most consequential and debated in corporate finance. In a frictionless world, the Modigliani-Miller dividend irrelevance theorem proves that payout policy does not affect firm value.
+- [Dividend Policy and Share Buybacks -- Why Returning Capital to Shareholders Is a Strategic Choice, Not Arithmetic](dividend-policy-and-share-buybacks.md) -- [reviewed: 2026-12-12] -- Dividend policy and share buybacks are the two primary mechanisms through which corporations distribute cash to equity holders, and although Miller and Modigliani (1961, as reviewed in Brav et al. [1] and Fenn and Liang [4]) demonstrated that payout form is irrelevant to firm value in frictionless capital markets, real-world taxes, managerial incentives, agency conflicts, and financing constraints turn payout policy into a consequential strategic decision [1][4][10][14].
 
 - [Financial Market Microstructure -- Trading Rules Shape Liquidity, Costs, and Prices](financial-market-microstructure.md) -- [reviewed: never] -- Financial market microstructure explains how orders become trades and how the rules, intermediaries, and technologies of trading shape transaction costs, liquidity, and price discovery. Its central claim is that an observed market price is not produced by information alone: it is also produced by an institutional mechanism that determines who may trade, what they may submit, which orders receive priority, what information is displayed, and how trades are cleared and settled ([1] [2]).
 
