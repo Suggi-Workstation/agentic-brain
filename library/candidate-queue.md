@@ -193,3 +193,19 @@
 - **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.8, timeliness=9.9, balance=9.5)
 - **Scope:** Explain how conformal prediction (Vovk, Gammerman, and Shafer, 2005) turns any point predictor into finite-sample prediction sets with distribution-free marginal coverage under exchangeability, comparing full, split, and conformalized quantile regression methods (Angelopoulos and Bates, 2023). Analyze conditional-coverage limits in Gibbs, Cherian, and Candes (2025, JRSS Series B) alongside non-exchangeable bounds from Barber, Candes, Ramdas, and Tibshirani (2023), Oliveira and colleagues (2024, JMLR), and Correia and Louizos (2025). Evaluate empirical uncertainty tradeoffs synthesized by Ashby, Nguyen, and Luo (2026, over 106 LLM studies). Distinguish mathematical conformal inference from applied ML systems, parametric confidence intervals, and Bayesian credible intervals.
 - **Status:** proposed
+
+## Candidate: Forced Selling and Institutional Fire Sales -- Non-Fundamental Liquidation, Limits of Arbitrage, and Structural Mispricing
+- **Domain:** value-investing
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.9/10.0 (gap=9.9, compounding=9.8, timeliness=9.8, balance=10.0)
+- **Scope:** Analyze how mechanical forced liquidation creates price-value dislocations for patient value investors, covering mutual fund outflow fire sales (Coval and Stafford, 2007), fallen-angel downgrade selling (Ellul, Jotikasthira, and Lundblad, 2011), and fire-sale dynamics (Shleifer and Vishny, 2011). Evaluate central-bank studies by Pinter, Siriwardane, and Walker (BIS WP 1233; UK gilt LDI discounts near 10 percent), Bidder and colleagues (BoE SWP 1,088), and Comerton-Forde and colleagues (BoE SWP 1,126). Contrast bond fire sales with Greenwood and Sammon (2025), who find S&P 500 deletion discounts largely vanished after 2010. Distinguish forced liquidation from career-risk herding, macroprudential policy, and liquidity modeling.
+- **Status:** proposed
+
+## Candidate: Hospital and Healthcare-Delivery Industry Economics -- Payer Mix, Prospective Payment, Provider Consolidation, and Ownership Trade-Offs
+- **Domain:** industries-sectors
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.8, timeliness=9.9, balance=9.5)
+- **Scope:** Explain the structural economics of hospital and healthcare-delivery systems, covering high fixed capacity, DRG prospective payment, commercial-versus-public payer mix, and outpatient unbundling. Evaluate MedPAC's March 2026 report documenting FY 2024 all-payer operating margins of 6.5 percent alongside -12.1 percent fee-for-service Medicare margins and expanding site-neutral outpatient cuts. Weigh provider-consolidation pricing power (Cooper and colleagues, 2019; Pathak and Muhlestein, 2024; Arnold and colleagues, 2025 on 12.9 percent cross-market merger price gains) against private-equity ownership outcomes (Kannan and colleagues, 2025; Hornstein and colleagues, 2026). Distinguish hospital industry economics from national insurance archetypes, clinical efficacy, and health law.
+- **Status:** proposed
