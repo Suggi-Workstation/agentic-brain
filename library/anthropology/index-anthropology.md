@@ -1,6 +1,6 @@
 # Anthropology -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-anthropology.md](anchor-anthropology.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-anthropology.md](anchor-anthropology.md)
 
 - [Cultural Transmission Persists Through Diverse Learning Networks, Not Copying Alone](cultural-transmission-and-social-learning.md) -- [reviewed: 2026-09-28] -- Cultural continuity does not depend on a single channel or a passive transfer of complete traditions. Knowledge, norms, and skills persist because learners observe, participate, imitate, practice, receive feedback, and selectively attend to different models across the life course [2][7][17]. Distributed learning networks also create opportunities for retention, recombination, innovation, and cultural change [11][12].
 
@@ -14,7 +14,7 @@
 
 - [Human Biological Variation Records Population History and Adaptation, Not Discrete Racial Types](human-biological-variation.md) -- [reviewed: 2026-09-30] -- Human biological variation consists of overlapping differences among individuals and populations produced by shared ancestry, migration, gene flow, drift, selection, development, and environment. Geographic structure is real and can support carefully bounded ancestry inference, but neither genetic nor phenotypic variation divides living humans into internally uniform, sharply separated racial types [1][2][3].
 
-- [Human Evolution and Prehistory -- How a Bipedal Ape Became the Planet's Dominant Species](human-evolution-and-prehistory.md) -- [reviewed: never] -- Human evolution is the ~7-million-year story of how a lineage of bipedal apes in Africa gave rise to Homo sapiens, a species whose unique capacity for cumulative culture, abstract language, and large-scale cooperation enabled it to colonize every continent and reshape the biosphere. The fossil and archaeological records reveal that this was not a linear march of progress but a branching bush of...
+- [Human Evolution and Prehistory -- How a Bipedal Ape Became the Planet's Dominant Species](human-evolution-and-prehistory.md) -- [reviewed: 2026-12-12] -- Human evolution traces the roughly 6.5-to-9.3-million-year divergence of the hominin lineage from the chimpanzee-human last common ancestor in Africa to the emergence of Homo sapiens, whose reliance on cumulative culture, social learning, and ecological flexibility enabled global expansion across terrestrial habitats [7][15][21].
 
 - [Indigenous Knowledge Systems -- What Traditional Societies Know That Modern Science Is Rediscovering](indigenous-knowledge-systems.md) -- [reviewed: never] -- Indigenous knowledge systems are the cumulative bodies of knowledge, practice, and belief developed by traditional societies through long observation of and interaction with their environments. Far from being static folklore, these systems encode ecological management, medicinal pharmacology, astronomical observation, and oral transmission methods that have sustained human communities for millennia.
 
