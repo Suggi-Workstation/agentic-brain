@@ -68,7 +68,7 @@ palette trigger, and dark/light appearance switch.
 | Logbook | `/logbook` | Unified append-only feed across all repositories, newest first, grouped by day in CET/CEST with log/month facets and full-text search. |
 | Library | `/library` | Library topics by domain and review state. |
 | Reflections | `/reflections` | Agent reflections as a chronological journal. |
-| Memory | `/memory` | Official Hindsight Control Plane consoles for the VPS core server and external PC/laptop server (kept official, never reimplemented). |
+| Memory | `/memory` | The VPS core server and the external PC/laptop server as two columns of banks; each bank opens the official Hindsight Control Plane console inside the Hub (kept official, never reimplemented). |
 | Database | `/database` | Five-tile status strip, aligned Google Antigravity quota cards with proportional meters, MCP connector tool reference, 24h call log, agent writes, workspace catalog, sources, and table schemas; sub-tabs for Data (`/database/data`), Tools (`/database/tools`), and Runs (`/database/runs`). |
 | Investing Hub | `/investing-desk` | Co-owned by Neo and Trinity: private tailnet-only Investing Dashboard rendered from the shared `/srv/investing/runtime/hud/` (`PORTFOLIO.md` & `DASHBOARD.md`, outside git, with adjacent `db/` and `mcp/` dirs for the shared investing database and MCP). Keeps Main Portfolio (EUR vs MSCI World) and Indo Portfolio (IDR vs IHSG) strictly separate, with valuation notes, catalysts, and links to company valuations. |
 | Volume, Part, Document | `/<volume>/...` | Book-like Contents, section lists, rendered Markdown/log/code reading view with outline, details, related links, and backlinks. |
@@ -152,8 +152,10 @@ Memory links to Hindsight's own console (the Control Plane that ships in
 the Hindsight image), which runs inside each Hindsight server's API
 container. The console reads, edits and deletes memories, shows documents,
 entities, mental models and pages, and runs recall, reflect and page
-refreshes by hand; its actions are real and permanent. The Hub keeps no
-memory key and links out to the console instead of embedding it. The
+refreshes by hand; its actions are real and permanent. The Memory desk
+lists both servers side by side with each bank's figures, read from the
+console's own loopback routes, and opens a bank's console page inside
+the Hub frame; the Hub keeps no memory key and runs no model. The
 memory system itself is described in `research/insights/hindsight-system.md`.
 
 Database shows the fleet database and the MCP connector through which
@@ -297,7 +299,7 @@ client is a thin native WebView2 shell rather than an Electron bundle:
 - `research/insights/brain-search-system.md` -- the index and query tool
   behind search by meaning.
 - `research/insights/hindsight-system.md` -- the memory servers whose
-  consoles the Memory desk links.
+  consoles the Memory desk embeds.
 - `logbook/protocol.md` -- the logs the Logbook desk shows.
 - `governance/system-blueprint.md` -- the org and repositories the
   volumes mirror.
