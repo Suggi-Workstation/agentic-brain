@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Portfolio Insurance, CPPI, and Defined-Outcome Buffer Strategies -- Dynamic Replication, Option Caps, and the Cost of Downside Floors
-- **Domain:** portfolio-risk-management
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.7/10.0 (gap=9.8, compounding=9.4, timeliness=9.8, balance=10.0)
-- **Scope:** Explain how portfolio insurance limits downside loss while preserving partial upside through synthetic put replication (Rubinstein and Leland, 1981) and Constant Proportion Portfolio Insurance (Black and Jones, 1987). Analyze path dependency, gap risk, cash lock, and procyclical selling feedback loops examined in the January 1988 Brady Commission report on the October 1987 crash. Evaluate defined-outcome buffer ETFs, which reached $77.87 billion across 420 ETFs at year-end 2025 (Morningstar), against Asness, Cao, Ilmanen, and Villalon's September 2025 empirical critique. Distinguish floor-and-collar structures from tail-risk hedging, volatility targeting, and option pricing theory.
-- **Status:** proposed
-
 ## Candidate: Reinvestment Moats and Compounding Economics -- Incremental Return on Capital, Runway Durability, and the Legacy-Moat Trap
 - **Domain:** value-investing
 - **Proposed by:** Librarian
