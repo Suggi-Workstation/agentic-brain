@@ -97,7 +97,7 @@ All standing and topic pages follow the same engine discipline:
 
 Each core agent's private bank (`private-morpheus`, `private-neo`,
 `private-cassandra`, `private-trinity`, `private-cato`) organizes its
-living delta pages into three folders. The Hermes core profiles follow
+living delta pages into folders. The Hermes core profiles follow
 this standing briefing layout:
 
 | Folder | Role | Refresh policy | Prompt delivery |
@@ -109,9 +109,16 @@ this standing briefing layout:
 Domain-specialized peers and subagents mirror the same delta-page
 discipline on their own private banks:
 
-- `private-trinity` (Antigravity value-investing peer): 3 folders / 3
-  pages (`01-Operating-Context/`, `02-Investing-Research/`,
-  `03-Learnings-and-Principles/`).
+- `private-neo` and `private-trinity` (the two value-investing peers) carry
+  the same 15 pages with the same questions, each naming its own agent:
+  `01-Working-State/` (the three standing pages plus *Collaboration,
+  Ownership and Handoffs*), `02-Portfolios-and-Companies/` [4],
+  `03-Process-and-Lessons/` [5] and `04-Systems-and-Setup/` (*Runtime,
+  Database and Hub Build Work*; *Agent Setup, Skills and Routines*), so
+  build and self-maintenance memories get their own pages instead of
+  crowding the investing ones. Trinity's hook injects her three standing
+  pages in full on turn 1 (`--briefing`, `--briefing-max-chars 20000`), the
+  same as Neo's `session_context`.
 - `private-cato` (Antigravity Collective Fleet Commander): 3 folders /
   19 pages (`01-Command-and-Strategy/` [3], `02-The-14-Divisions/` [14],
   `03-Infrastructure-and-Tooling/` [2]).
@@ -159,6 +166,13 @@ intelligence automatically):
   facts, mandates, tooling findings, and completed attributed comparisons
   (`[author: Neo|Trinity]`, date) flow into `investing-shared`, with superseded
   facts retired via `invalidate_memory`.
+- **Scoped page questions:** every shared page's question names what it
+  leaves out (unfinished theses, price targets and one agent's working
+  valuations, Hub build history, subjects another page covers) and ends "if
+  the memories hold nothing on this, say so in one sentence and stop". A page
+  whose subject has no admitted facts then stays a one-line stub instead of
+  filling 20,000 characters with process and build material (seen
+  2026-12-12: the earnings page went from 24,109 characters to one sentence).
 
 ### Shared Bank (`core-shared`, Two-Folder Tree)
 
