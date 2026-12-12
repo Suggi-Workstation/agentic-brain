@@ -1,6 +1,6 @@
 # Probabilistic Thinking Forecasting -- Topics
 
-19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-probabilistic-thinking-forecasting.md](anchor-probabilistic-thinking-forecasting.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-probabilistic-thinking-forecasting.md](anchor-probabilistic-thinking-forecasting.md)
 
 - [AI and Human-Machine Forecasting -- Retrieval, Ensembling, and Post-Hoc Calibration Close the Gap With Superforecasters, but Coherence and Leakage Limits Persist](ai-and-human-machine-forecasting.md) -- [reviewed: 2026-12-12] -- AI and human-machine forecasting applies large language models, retrieval-augmented agents, multi-model ensembles, and human-AI workflows to assign calibrated probabilities to unresolved future events [1][2][4][5]. Across dynamic, contamination-free benchmarks such as ForecastBench and Metaculus FutureEval, multi-stage AI forecasting systems narrowed a wide 2024 deficit against elite human...
 
@@ -33,6 +33,8 @@
 - [Pre-Mortems and Post-Mortems Turn Uncertain Decisions Into Testable Learning Cycles](pre-mortems-and-post-mortems.md) -- [reviewed: never] -- A pre-mortem imagines that a proposed decision has failed and searches backward for plausible causes before commitment, while a post-mortem reconstructs what happened after execution and converts the comparison into revised rules. Used together, they make assumptions, probabilities, warning signals, and causal claims explicit enough to test rather than allowing the observed outcome to rewrite the original forecast ([1] [2] [3]).
 
 - [Prediction Markets -- How Betting on the Future Aggregates Dispersed Knowledge into Probabilistic Forecasts](prediction-markets.md) -- [reviewed: never] -- Prediction markets are exchange-traded markets where participants buy and sell contracts whose payoffs depend on the outcomes of future events. By putting real money behind their beliefs, traders aggregate fragments of information dispersed across thousands of individuals into a single continuously updating probability -- a price.
+
+- [Risk Versus Uncertainty -- When Probabilities Are Unknown, Rational Decision-Making Shifts From Expected-Utility Optimization to Robustness](risk-versus-uncertainty.md) -- [reviewed: never] -- Classical decision theory assumes that uncertain futures can be reduced to known or coherent numerical probabilities, allowing decision-makers to rank choices by expected utility [4][6]. Since Frank Knight and John Maynard Keynes separated measurable risk from unmeasurable uncertainty in 1921, and Daniel Ellsberg showed in 1961 that reasonable people systematically reject single-prior probability...
 
 - [Scenario Planning -- Why Imagining Multiple Futures Beats Predicting One](scenario-planning-and-analysis.md) -- [reviewed: never] -- Scenario planning is a structured method for reasoning about multiple plausible futures under conditions of irreducible uncertainty. Pioneered by Pierre Wack at Royal Dutch/Shell in the early 1970s and codified by Peter Schwartz in the 1990s, it rejects the single-forecast habit in favor of constructing a small set of internally consistent narrative worlds, then stress-testing strategy against each.
 
