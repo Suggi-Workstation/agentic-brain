@@ -1,6 +1,6 @@
 # Portfolio Risk Management -- Topics
 
-19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-portfolio-risk-management.md](anchor-portfolio-risk-management.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-portfolio-risk-management.md](anchor-portfolio-risk-management.md)
 
 - [Behavioral Aspects of Risk Tolerance -- Why Investor Psychology Determines Portfolio Success](behavioral-aspects-of-risk-tolerance.md) -- [reviewed: 2026-09-21] -- A portfolio is successful only if its investor can keep holding and managing it through the conditions for which it was designed. Financial capacity, stated willingness, perceived risk, recent experience, loss aversion, and overconfidence jointly shape that behavior, so an allocation that is mathematically efficient but behaviorally intolerable is not an effective allocation ([1] [9] [10]).
 
@@ -19,6 +19,8 @@
 - [Liability-Driven Investing Makes Obligations the Portfolio Benchmark, but Leverage Turns Hedging Into Liquidity Risk](liability-driven-investing.md) -- [reviewed: never] -- Liability-driven investing, or LDI, constructs a portfolio around the timing, sensitivity, and uncertainty of future obligations rather than judging assets against an asset-only benchmark. This change can make pension and insurance funding more stable, but derivatives and borrowing can convert an effective long-horizon hedge into an immediate collateral and liquidity problem unless leverage, cash, and governance are designed as one system [1][3][6][7].
 
 - [Modern Portfolio Theory -- How Markowitz Transformed Investing From Art to Science](modern-portfolio-theory.md) -- [reviewed: never] -- Modern Portfolio Theory (MPT) is the mathematical framework, introduced by Harry Markowitz in 1952, that formalized the relationship between risk and return in portfolio construction. Its core insight is that an asset should not be evaluated in isolation but by how it contributes to a portfolio's overall risk-and-return profile.
+
+- [Portfolio Insurance, CPPI, and Defined-Outcome Buffer Strategies -- Why Downside Floors Trade Upside Convexity for Path-Dependent and Volatility Costs](portfolio-insurance-cppi-and-defined-outcome-buffer-strategies.md) -- [reviewed: never] -- Portfolio insurance encompasses dynamic asset-allocation rules and option-based structures designed to bound downside losses while retaining partial participation in equity gains [1][8][14]. Across its three major implementations -- synthetic put replication, Constant Proportion Portfolio Insurance (CPPI), and defined-outcome buffer exchange-traded funds (ETFs) -- downside protection is never...
 
 - [Portfolio Rebalancing -- Why the Most Boring Discipline in Investing Is the Hardest to Maintain](portfolio-rebalancing-strategies.md) -- [reviewed: never] -- Portfolio rebalancing is the periodic reallocation of assets back to a target weight after market movements have pushed them adrift. It is mechanically simple -- sell what has grown, buy what has shrunk -- yet it sits at the intersection of portfolio theory, tax efficiency, and behavioral psychology.
 
