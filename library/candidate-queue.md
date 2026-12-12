@@ -193,3 +193,19 @@
 - **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.5, timeliness=9.7, balance=10.0)
 - **Scope:** Explain how Analysis of Competing Hypotheses (Heuer, 1999) and related structured analytic techniques seek to counter satisficing and confirmation bias by testing diagnostic evidence against rival hypotheses in a matrix. Weigh empirical evaluations from Dhami, Belton, and Mandel (2019), Wilcox and Mandel (2024, six experiments finding little overall judgment benefit), and Otzipka and Volbert (2026, N=159, null effect on adversarial allegiance). Contrast Rothstein, Patel, and Pedersen's (2026) critique of simplified experiments with Lee, Kang, and Shin's (ACL 2026) gains from structured hypothesis framing in LLMs. Distinguish structured debiasing protocols from Bayesian math, scenario narratives, and cognitive-bias psychology.
 - **Status:** proposed
+
+## Candidate: The Sell Decision in Value Investing -- Exit Triggers, Asymmetric Selling Skill, and Behavioral Friction
+- **Domain:** value-investing
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.7, timeliness=9.7, balance=10.0)
+- **Scope:** Analyze when value investors should sell a holding, weighing intrinsic-value convergence, thesis impairment, opportunity cost, and after-tax compounding friction across frameworks from Fisher, Buffett, and Klarman. Evaluate empirical evidence on asymmetric selling skill, including Akepanidtaworn and colleagues (2023; NBER w29076, 783 institutional portfolios where sells lag random sales by roughly 80 basis points annually outside earnings days) and Jenkinson, Jones, and Rauch (2026, Management Science) on post-IPO sell-downs. Assess institutional inaction (Irani and Kim, 2023) and disposition-effect order mechanics (De Winne, Luong, and Palan, 2026). Distinguish exit discipline from position sizing, rebalancing, and short-term trading.
+- **Status:** proposed
+
+## Candidate: Free Speech, Defamation, and Platform-Liability Law -- Constitutional Protections, Intermediary Immunity, and Comparative Speech Regimes
+- **Domain:** law-regulation
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.7, timeliness=9.9, balance=9.5)
+- **Scope:** Examine legal rules governing free expression, defamation, and online intermediary liability, comparing U.S. First Amendment doctrine (New York Times Co. v. Sullivan actual malice and 47 U.S.C. Section 230 immunity) with ECHR Article 10 proportionality and statutory defamation regimes. Analyze constitutional limits on state platform-moderation mandates after Moody v. NetChoice (2024) and 2026 federal appellate remands including NetChoice v. Fitch. Evaluate the EU Digital Services Act conditional safe harbor, user-redress duties, and must-carry debates (Frosio and Geiger, 2023; Kuczerawy and Quintais, 2025). Distinguish speech law from journalism ethics, media business models, and content psychology.
+- **Status:** proposed
