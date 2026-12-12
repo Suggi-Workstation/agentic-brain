@@ -193,3 +193,19 @@
 - **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.8, timeliness=9.9, balance=9.5)
 - **Scope:** Explain the structural economics of hospital and healthcare-delivery systems, covering high fixed capacity, DRG prospective payment, commercial-versus-public payer mix, and outpatient unbundling. Evaluate MedPAC's March 2026 report documenting FY 2024 all-payer operating margins of 6.5 percent alongside -12.1 percent fee-for-service Medicare margins and expanding site-neutral outpatient cuts. Weigh provider-consolidation pricing power (Cooper and colleagues, 2019; Pathak and Muhlestein, 2024; Arnold and colleagues, 2025 on 12.9 percent cross-market merger price gains) against private-equity ownership outcomes (Kannan and colleagues, 2025; Hornstein and colleagues, 2026). Distinguish hospital industry economics from national insurance archetypes, clinical efficacy, and health law.
 - **Status:** proposed
+
+## Candidate: Distressed Debt and Restructuring Investing -- Fulcrum Securities, Coercive Liability Management, and Control-Oriented Value Extraction
+- **Domain:** value-investing
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.9/10.0 (gap=9.9, compounding=9.8, timeliness=9.9, balance=10.0)
+- **Scope:** Analyze how value investors buy impaired debt below recovery value by mapping enterprise value onto priority waterfalls to identify the fulcrum security. Evaluate Chapter 11 hedge-fund control and claim trading (Jiang, Li, and Wang, 2012; Ivashina, Iverson, and Smith, 2016) alongside creditor-on-creditor violence (Antill, Wang, and Jiang, 2024). Weigh Roe and Rotaru's November 2026 Yale Law Journal study of 89 coercive liability management exercises (71.4 percent bankruptcy rate in three-year cohorts) against the Fifth Circuit's Serta reversal and July 2026 damages ruling. Distinguish distressed investing from insolvency doctrine, fire sales, and credit ratings.
+- **Status:** proposed
+
+## Candidate: Housing Economics, Land-Use Regulation, and Urban Agglomeration -- Supply Elasticity, Filtering, Zoning Wedges, and Spatial Misallocation
+- **Domain:** macro-micro
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.8, timeliness=9.9, balance=9.5)
+- **Scope:** Explain how urban spatial equilibrium, agglomeration economies, and supply constraints govern housing prices, rents, and labor allocation (Saiz, 2010; Hsieh and Moretti, 2019). Evaluate moving-chain filtering evidence from Mast (2023) and Bratu, Harjunen, and Saarimaa (2023) on how new market-rate supply affects lower-income submarkets. Weigh Ho, Hsieh, Hsu, and Luo's July 2026 NBER study of U.S. zoning wedges versus Taipei against Greenaway-McGrevy and So's October 2026 Economic Inquiry finding that Auckland upzoning cut rents 23 percent after eight years. Distinguish housing economics from urban sociology, real estate investing, and crisis history.
+- **Status:** proposed
