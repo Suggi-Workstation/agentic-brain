@@ -1,6 +1,6 @@
 # Communication -- Topics
 
-19 topics (6 reviewed, 13 unreviewed). Anchor: [anchor-communication.md](anchor-communication.md)
+19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-communication.md](anchor-communication.md)
 
 - [Data Visualizations Communicate Evidence Only When Encoding, Context, and Access Remain Verifiable](data-visualization-and-statistical-graphics.md) -- [reviewed: 2026-09-30] -- Data visualization turns values and relationships into spatial, visual, and interactive forms so an audience can compare evidence, detect structure, and make a decision. A chart is not truthful merely because its plotted numbers are correct: its encodings, scales, transformations, labels, uncertainty, narrative emphasis, accessibility, and provenance must preserve the meaning and limits of the underlying evidence [2][3][5][6].
 
@@ -14,7 +14,7 @@
 
 - [Logical Fallacies -- Error Labels Help Only When Reasons, Context, and Dialogue Are Tested](logical-fallacies.md) -- [reviewed: 2026-10-01] -- A logical fallacy is a defect in reasoning, but no single taxonomy captures every kind of defect and many informal fallacies cannot be diagnosed from form alone. Fallacy labels are useful shorthand only when a critic reconstructs the argument, identifies the failed standard, and explains why the premises, inference, evidence, language, or dialogue do not adequately support the conclusion [2][3].
 
-- [Media Ecosystem and Platform Dynamics -- How Digital Platforms Structure Information Production and Distribution](media-ecosystem-and-platform-dynamics.md) -- [reviewed: never] -- Digital platforms do not merely carry information; they set the interfaces, ranking rules, metrics, and moderation systems through which information becomes visible. This platformized media ecosystem expands who can publish while concentrating control over distribution in a small number of private infrastructures.
+- [Media Ecosystem and Platform Dynamics -- How Digital Platforms Structure Information Production and Distribution](media-ecosystem-and-platform-dynamics.md) -- [reviewed: 2026-12-12] -- Digital platforms do not merely carry information; they set the interfaces, ranking rules, metrics, and moderation systems through which information becomes visible. This platformized media ecosystem expands who can publish while concentrating control over distribution in a small number of private infrastructures.
 
 - [Media Effects -- Media Rarely Convert Strong Attitudes, but Shape Priorities, Framing, and Trust Through Conditional Mechanisms](media-effects.md) -- [reviewed: never] -- Mass communication research examines how exposure to news, entertainment, advertising, and platform-curated feeds produces short- and long-term changes in cognitions, beliefs, emotions, attitudes, and behavior [16]. Across eight decades of survey, laboratory, meta-analytic, and field-experimental evidence, mass media rarely convert entrenched political or social attitudes directly, yet exert...
 
