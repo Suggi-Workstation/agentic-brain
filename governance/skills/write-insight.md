@@ -36,7 +36,7 @@ Confirm ALL items before committing.
 - [ ] Procedure completed (read template, write, transfer, commit) (PASS / HALT)
 - [ ] Template read before writing: `template-insights.md` opened in step 3 and followed (PASS / HALT)
 - [ ] `research/README.md` read with the template before writing (PASS / HALT)
-- [ ] Prior work queried via `query-brain-vps`; superseded / implemented / resolved artifacts got their `status:` updated (PASS / HALT)
+- [ ] Prior work searched in the brain (`query-brain-vps` or `suggi_vps_db`); superseded / implemented / resolved artifacts got their `status:` updated (PASS / HALT)
 - [ ] File written to the agentic-brain clone (`research/insights/`): directly by VPS agents, via SSH transfer by VPS-connected agents (PASS / HALT)
 - [ ] Template validator gate: `template-insights.md` Insight Checklist -- all items confirmed PASS (PASS / HALT)
 - [ ] Only intended files committed; Git author and committer match your name/email; natural watcher publication verified (PASS / HALT)
@@ -47,8 +47,8 @@ Confirm ALL items before committing.
 
 Before any research or writing, invoke the `loop-feynman` skill.
 Complete every step. The blank page (Step 1) MUST precede any
-source consultation (Step 3). See `skills/loop-feynman/SKILL.md`
-for the full procedure and self-check.
+source consultation (Step 3). An agent without that skill follows
+`agentic-brain:governance/skills/loop-feynman.md` as written.
 
 ### 2. Determine if an insight is warranted
 
@@ -57,16 +57,12 @@ any agent can follow without other context. If an insight on the
 subject already exists, update it in place and keep its `id`; never
 write a second one.
 
-As the chain-closer: when the insight draws on research artifacts,
-sweep every proposal, report, and evaluation connected to it; artifacts still at an
-interim `status:` with an evident outcome are closed in the same
-commit (never invented decisions -- see `research/README.md`).
-
-Before writing, query prior work with the `query-brain-vps`
-skill: existing proposals, reports, evaluations, and insights on
-the topic. If this artifact supersedes, implements, or resolves an
-earlier one, that artifact's `status:` field is updated in the same
-session (see `research/README.md`).
+Before writing, search the brain for prior work (`query-brain-vps` or
+`suggi_vps_db` `repo_search`, scope `brain`): proposals, reports,
+evaluations, and insights on the topic. As the chain-closer, sweep every
+artifact the insight draws on, supersedes, implements, or resolves:
+those still at an interim `status:` with an evident outcome are closed
+in the same commit (never invented decisions -- see `research/README.md`).
 
 ### 3. Read the format specification and the pipeline map
 
@@ -106,6 +102,7 @@ cat "<local-scratch>" | ssh -i "$VPS_SSH_KEY" -p 22 <vps-user>@<vps-tailnet-ip> 
 ```
 
 `<short-slug>`: kebab-case, max 60 chars, unique.
+
 ### 6. Commit on the agentic-brain clone -- NO push
 
 Run on the VPS as the clone owner, directly or through your approved connection.

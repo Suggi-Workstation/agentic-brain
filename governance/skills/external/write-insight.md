@@ -63,16 +63,13 @@ any agent can follow without other context. If an insight on the
 subject already exists, update it in place and keep its `id`; never
 write a second one.
 
-As the chain-closer: when the insight draws on research artifacts,
-sweep every proposal, report, and evaluation connected to it; artifacts still at an
-interim `status:` with an evident outcome are closed in the same
-commit (never invented decisions -- see `research/README.md`).
-
-Before writing, query prior work with the `query-brain`
-skill (`agentic-brain:governance/skills/external/query-brain.md`): existing proposals, reports, evaluations, and insights on
-the topic. If this artifact supersedes, implements, or resolves an
-earlier one, that artifact's `status:` field is updated in the same
-session (see `research/README.md`).
+Before writing, query prior work with the `query-brain` skill
+(`agentic-brain:governance/skills/external/query-brain.md`): proposals,
+reports, evaluations, and insights on the topic. As the chain-closer,
+sweep every artifact the insight draws on, supersedes, implements, or
+resolves: those still at an interim `status:` with an evident outcome
+are closed in the same commit (never invented decisions -- see
+`research/README.md`).
 
 ### 3. Read the format specification and the pipeline map
 
