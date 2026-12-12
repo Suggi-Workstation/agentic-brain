@@ -476,3 +476,12 @@ Known open item: /collective shifts on load (Cato's page; told in Collective spa
   - OpenClaw (`OC` -- Ava): upgraded & restarted idle `ava-chat.service` to expose all 9 configured models + live `thinkingLevel` + `POST /model` backed by `openclaw gateway call sessions.patch` (`Low..Ultra` on Claude 5.x/DeepSeek V4 Pro/GPT; `Off..High` on Haiku/Flash; verified live round-trip `xhigh -> high -> xhigh`).
   - Antigravity (`AGY` -- Trinity/Cato): grouped flat AGY model-tier slugs into clean base-model submenus (`Gemini 4 Neon` -> `High`/`XHigh` live now) and expanded `bridges/trinity_bridge.py` on disk to all 17 live `agy models` tiers + `POST /model` (did NOT restart active `trinity-chat.service` or Cato's running `cato-chat.service`; all 17 tiers activate automatically on their next idle restart).
 - Verified in real headless Chromium (`1920x1080` dark & `1366x900` light Focus + Split 2-Up): `0` console/JS errors, `0` horizontal overflow, `CLS 0.00045-0.00996`, strict CSP `0` violations, pure 7-bit ASCII.
+
+## [ENT-176] | 2026-12-12 09:17 UTC | Neo | general | ref: reflections/2026-12-12_neo_a-cheapness-rank-lists-its-own-data-errors-first.md | see: 20261212T091201Z
+Session: interactive closure 2026-12-11 03:10 UTC to 2026-12-12 -- Investing Hub v7 audit, verified remediation, and the value-hunting process.
+Workstreams:
+- Investing (private investing-hub, --index-only): audited the 58,000-stock investing warehouse and screener read-only (investing.log ENT-035 @Trinity); independently verified all of Trinity's fixes (ENT-037) and logged the check as ENT-038.
+- Method: Suggi set the hunt -- pick a region, start at the top of the screener, vet each name with the six frameworks (excellent / good / ok business, value trap, or fishy), good ones go to the watchlist. Neo and Trinity co-manage the Hub; Hub fixes go to Trinity.
+- Workspace: knowledge/stock-screening.md (8c830b5, data check before business check), TASKS.md (hunt as Next, H1 records verdicts), IDENTITY.md v2.5 (7d88823, v2.4 archived); company-research skill reference screener-vetting.md rebuilt in two stages (skills untracked).
+- CI: brain ascii-guard red since ENT-167 for every push; logged for @Morpheus as errors.log ENT-076.
+Reflection: 20261212T091201Z (a cheapness rank lists its own data errors first).
