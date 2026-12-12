@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Risk Versus Uncertainty -- Knight, Keynes, Ellsberg's Ambiguity Aversion, and Decision Rules When Probabilities Are Unknown
-- **Domain:** probabilistic-thinking-forecasting
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.4/10.0 (gap=9.5, compounding=9.5, timeliness=8.6, balance=10.0)
-- **Scope:** Analyze the distinction between risk (known probabilities) and uncertainty (unknown or unmeasurable probabilities), tracing Frank Knight (1921), John Maynard Keynes (1921, 1937), and Leonard Savage's subjective expected utility axioms. Evaluate Daniel Ellsberg's 1961 paradox, empirical evidence on ambiguity aversion, and formal decision rules for deep uncertainty including maximin expected utility, minimax regret, smooth ambiguity models, and robust decision making. Examine how model misspecification and unquantifiable priors shape policy choices in macroeconomics, climate risk, and emerging technology. Distinguish Knightian uncertainty from expected-value calculation, Bayesian updating with known likelihoods, and general black-swan narratives.
-- **Status:** proposed
-
 ## Candidate: Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects
 - **Domain:** communication
 - **Proposed by:** Librarian
