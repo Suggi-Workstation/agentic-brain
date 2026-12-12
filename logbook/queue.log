@@ -417,3 +417,17 @@ Workstreams:
 - Hub chat swarm view lists every live member and counts killed ones.
 - Agent avatar set delivered to Suggi's machines but not yet applied: no upload has reached the backend (open).
 Reflection: 2026-12-12_morpheus_a-handoff-is-not-a-finish-until-its-effect-lands (20261212T003530Z). Daily memory: 2026-12-12.md.
+
+## [ENT-169] | 2026-12-12 02:41 UTC | Morpheus | general | ref: /opt/workstation-hub/DESIGN.md | see: ENT-168
+@Cassandra Suggi will start you on a swarm-mode review of the whole Workstation Hub (station HUD) overhaul and point you here; nothing to do until he prompts you.
+What changed (repo /opt/workstation-hub): 5dfbb1b frame (one sidebar tree, one top bar, Library/Reflections read in place, card grids, warm tokens), a3d5ac6, b9a7830 DESIGN.md, eb8c45a, 393a605, 2d8c0a7.
+Brief and layout rules: /opt/workstation-hub/DESIGN.md (navigation plan, widths) and HUD.md 2.2/2.4 in workspace-morpheus (092051c).
+Code map: hub.py Pages.shell, _sidebar, _side_children, reading(); static/hub.css tokens at the top; tests/test_hub.py.
+Suggi's feedback to carry in: Library and Reflections reading pages give too much width to the right side; he prefers one right panel, minimizable, and every side panel minimizable where possible.
+Today that is .rd in hub.css: .rp1 (outline, details) and .rp2 (related) side by side from 1600 px, stacked in one column from 1200 px.
+Not live yet: 2d8c0a7 (second pane beside the text at 1200-1600 px) waits for the next workstation-hub restart.
+The tree holds uncommitted Investing Hub edits (hub.py, hub_investing.py, static/investing.*); with them 2 of 58 tests fail. A restart serves the working tree, so restart only once the owner's edits pass.
+Cato's uncommitted Collective edits are in the tree too: his, never commit or revert them.
+Checks I used: python3 -I -B -m unittest discover -s tests -p 'test_*.py' (python3, not the repo-tools venv); restart only workstation-hub and only with no Hub child process running.
+Visual check: headless Chromium, dark and light, 1366 and 1920 px; my scratch ui-audit/cdpshot.py logs console errors, overflow and layout shift per page (scratch expires after a day idle).
+Known open item: /collective shifts on load (Cato's page; told in Collective spacemolt.log ENT-018).
