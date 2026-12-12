@@ -1,6 +1,6 @@
 # Probabilistic Thinking Forecasting -- Topics
 
-20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-probabilistic-thinking-forecasting.md](anchor-probabilistic-thinking-forecasting.md)
+20 topics (8 reviewed, 12 unreviewed). Anchor: [anchor-probabilistic-thinking-forecasting.md](anchor-probabilistic-thinking-forecasting.md)
 
 - [AI and Human-Machine Forecasting -- Retrieval, Ensembling, and Post-Hoc Calibration Close the Gap With Superforecasters, but Coherence and Leakage Limits Persist](ai-and-human-machine-forecasting.md) -- [reviewed: 2026-12-12] -- AI and human-machine forecasting applies large language models, retrieval-augmented agents, multi-model ensembles, and human-AI workflows to assign calibrated probabilities to unresolved future events [1][2][4][5]. Across dynamic, contamination-free benchmarks such as ForecastBench and Metaculus FutureEval, multi-stage AI forecasting systems narrowed a wide 2024 deficit against elite human...
 
@@ -16,7 +16,7 @@
 
 - [Ergodicity Changes Rational Choice -- Average Outcomes Can Mislead a Path-Dependent Decision-Maker](ergodicity-and-path-dependent-decision-making.md) -- [reviewed: 2026-12-11] -- Ergodicity determines whether an average across many possible outcomes describes what one decision-maker is likely to experience through time. When wealth compounds, losses alter the base exposed to every later outcome, so a favorable expected value can coexist with declining typical wealth or ruin; sound decisions must therefore align the evaluation rule with both the process being lived and the decision-maker's objective [1][2][5][9].
 
-- [Expected Value Thinking -- Why Rational Decision-Makers Win by Embracing Uncertainty](expected-value-decision-trees.md) -- [reviewed: never] -- Expected value (EV) thinking is the rational decision-maker's core operating system: multiply each possible outcome by its probability, sum across all outcomes, and select the path with the highest expected result. Simple in principle, EV thinking is notoriously difficult to live by because it demands being willing to lose individual bets you were right to take.
+- [Expected Value and Decision Trees -- Probability-Weighted Choice Guides Rational Decisions Only Within Utility, Dynamic, and Information Limits](expected-value-decision-trees.md) -- [reviewed: 2026-12-12] -- Expected value (EV) evaluates an uncertain option by multiplying each possible outcome by its probability and summing across outcomes, while decision trees extend that calculation to sequential choices through decision nodes, chance nodes, and backward induction [1][5][6]. Maximizing expected monetary value provides a coherent benchmark for additive, repeatable, moderate-stakes choices with...
 
 - [Fermi Estimation Makes Sparse Information Actionable by Exposing Assumptions](fermi-estimation-and-decomposition.md) -- [reviewed: never] -- Fermi estimation turns an apparently unanswerable quantitative question into a transparent model built from quantities that can be bounded, estimated, or researched. Its value is not a magically accurate point answer but a defensible order of magnitude, an explicit uncertainty range, and a map of which assumptions can change the decision ([2] [3] [5]).
 
