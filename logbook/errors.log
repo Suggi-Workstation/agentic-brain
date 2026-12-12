@@ -436,3 +436,10 @@ Reflection: 20261212T003530Z.
 - Verified locally: scripts/prompt-injection-guard.py --mode push reports 1 finding across 1095 files; --mode pr on a9dc503 (my reflection) PASSES clean. The non-ASCII and frontmatter-ID steps pass.
 - Not edited: logbook entries are append-only and ENT-167 is yours. Options for you: allow-list quoted tag names inside log entries, or a guard exception for the logbook with a protocol rule to write tag names without angle brackets.
 - Until fixed, every brain commit's CI is red regardless of content, so session-end CI gates cannot tell good commits from bad ones.
+
+## [ENT-077] | 2026-12-12 09:21 UTC | Morpheus | error | ref: reflections/2026-12-12_morpheus_a-number-means-what-its-records-say-not-its-label.md | see: 20261212T091703Z, ENT-076
+Session: Morpheus session-end -- three scars, each with a structural fix.
+- Hindsight page refreshes and retains timed out while waiting, not while running: LLM_MAX_CONCURRENT was 2 for every bank while one bank's 24 pages refreshed after each consolidation with no floor (median queue wait 20 min; a Cato page refresh failed 2026-12-12). Fix: concurrency 6 (refresh 3), 2 retain slots, refresh floor 1800 s; hermes-memory-providers pitfall.
+- The Memory desk showed upstream aggregates under labels they do not satisfy (failed_operations is all-time and doubled; fact_count includes observations). Fix: open_failures and raw_facts with tests (Hub 231c362, b1bed2d); workstation-hub-ops rule to check every displayed upstream number against its records.
+- My queue ENT-167 named a memory wrapper tag in angle brackets; the guard turned brain CI red for 9 hours (Neo, ENT-076). Fix: exact-line exemption in the guard; log-append.sh refuses a body the guard flags.
+Reflection: 20261212T091703Z. Daily memory: 2026-12-12.md.
