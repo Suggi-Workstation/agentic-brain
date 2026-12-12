@@ -1,6 +1,6 @@
 # Finance -- Topics
 
-20 topics (8 reviewed, 12 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
+21 topics (8 reviewed, 13 unreviewed). Anchor: [anchor-finance.md](anchor-finance.md)
 
 - [Accounting Standards (US GAAP and IFRS) -- Why Institutional Design and Enforcement Matter as Much as Rules for Cross-Border Comparability](accounting-standards-us-gaap-and-ifrs.md) -- [reviewed: 2026-12-12] -- United States Generally Accepted Accounting Principles (US GAAP) and International Financial Reporting Standards (IFRS) govern corporate financial reporting through distinct statutory authorities, conceptual frameworks, and measurement trade-offs [1][2][3][4][5]. Two decades of joint convergence after the 2002 Norwalk Agreement narrowed several technical discrepancies while leaving durable...
 
@@ -35,6 +35,8 @@
 - [Mergers and Acquisitions -- Why Most Deals Destroy Value and How the Few Succeed](mergers-and-acquisitions-mechanics.md) -- [reviewed: never] -- Mergers and acquisitions (M&A) are the mechanisms by which companies combine, restructure ownership, and reallocate corporate assets across the economy. They include mergers (two firms becoming one legal entity), acquisitions (one firm purchasing another), and leveraged buyouts (acquisitions financed primarily with debt against the target's own assets).
 
 - [Payment Stablecoins Maintain Par Only When Reserve Quality, Redemption Access, and Regulatory Guardrails Hold Under Stress](payment-stablecoins.md) -- [reviewed: never] -- Payment stablecoins are privately issued digital monetary claims that promise redemption at a fixed face value -- overwhelmingly one U.S. dollar -- without deposit insurance or direct central bank liquidity backstops [1][5][16]. Historical crises and empirical market evidence demonstrate that a par promise holds under stress only when reserve assets remain liquid and unencumbered, primary-market...
+
+- [Repo Markets, Treasury Clearing, and Short-Term Funding Plumbing -- Why Collateralized Wholesale Funding Remains Fragile Under Dealer and Clearing Constraints](repo-markets-treasury-clearing-and-short-term-funding-plumbing.md) -- [reviewed: never] -- Repurchase agreements (repos), money market funds, collateral chains, and U.S. Treasury clearinghouses form the wholesale short-term funding plumbing through which roughly $12.5 trillion in daily cash and collateral circulates across the U.S. financial system [1]. Although repo contracts are backed by high-quality collateral and enjoy bankruptcy safe-harbor protections, empirical evidence from...
 
 - [Securitization Broadens Funding by Reordering Cash Flows but Can Concentrate Hidden Tail Risk](securitization-and-structured-finance.md) -- [reviewed: never] -- Securitization converts pools of loans or receivables into marketable claims, while structured finance uses priorities, reserves, triggers, and other contractual rules to divide the same pool into securities with different exposures. The mechanism can widen credit supply and place risks with investors willing to bear them, but it becomes fragile when legal separation is mistaken for economic...
 
