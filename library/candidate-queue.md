@@ -193,3 +193,19 @@
 - **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.7, timeliness=9.9, balance=9.5)
 - **Scope:** Examine legal rules governing free expression, defamation, and online intermediary liability, comparing U.S. First Amendment doctrine (New York Times Co. v. Sullivan actual malice and 47 U.S.C. Section 230 immunity) with ECHR Article 10 proportionality and statutory defamation regimes. Analyze constitutional limits on state platform-moderation mandates after Moody v. NetChoice (2024) and 2026 federal appellate remands including NetChoice v. Fitch. Evaluate the EU Digital Services Act conditional safe harbor, user-redress duties, and must-carry debates (Frosio and Geiger, 2023; Kuczerawy and Quintais, 2025). Distinguish speech law from journalism ethics, media business models, and content psychology.
 - **Status:** proposed
+
+## Candidate: Investigative Journalism, Data Journalism, and Accountability Reporting -- Public Records, Cross-Border Leak Consortia, and Empirical Effects on Misconduct
+- **Domain:** communication
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.7, timeliness=9.8, balance=10.0)
+- **Scope:** Examine how investigative and data journalism uncover hidden wrongdoing through public-records requests, document leaks, dataset analysis, and cross-border consortia. Evaluate empirical watchdog evidence, including Gao, Lee, and Murphy (2020) on municipal borrowing costs, Li, Peng, and Zhang (2026, roughly 950,000 advisors) and Han, Pan, and Zhang (2026) on rising financial misconduct after local newspaper closures, and Bambe and colleagues (2026, 134 countries) on spending efficiency. Assess collaborative newsrooms in Schiffrin and colleagues (2025, Pandora Papers) and Mesquita and colleagues (2025) on reporter safety. Distinguish accountability-reporting craft from defamation law, media business models, and routine fact-checking.
+- **Status:** proposed
+
+## Candidate: Conformal Prediction and Distribution-Free Uncertainty Quantification -- Finite-Sample Coverage, Exchangeability, and Distribution-Shift Guarantees
+- **Domain:** mathematics-statistics
+- **Proposed by:** Librarian
+- **Date:** 2026-12-12
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.8, timeliness=9.9, balance=9.5)
+- **Scope:** Explain how conformal prediction (Vovk, Gammerman, and Shafer, 2005) turns any point predictor into finite-sample prediction sets with distribution-free marginal coverage under exchangeability, comparing full, split, and conformalized quantile regression methods (Angelopoulos and Bates, 2023). Analyze conditional-coverage limits in Gibbs, Cherian, and Candes (2025, JRSS Series B) alongside non-exchangeable bounds from Barber, Candes, Ramdas, and Tibshirani (2023), Oliveira and colleagues (2024, JMLR), and Correia and Louizos (2025). Evaluate empirical uncertainty tradeoffs synthesized by Ashby, Nguyen, and Luo (2026, over 106 LLM studies). Distinguish mathematical conformal inference from applied ML systems, parametric confidence intervals, and Bayesian credible intervals.
+- **Status:** proposed

@@ -405,3 +405,10 @@ Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
 Topics:
 - AI and Human-Machine Forecasting -- Retrieval, Ensembling, and Post-Hoc Calibration Close the Gap With Superforecasters, but Coherence and Leakage Limits Persist (probabilistic-thinking-forecasting): rewritten (corrected PROPHET vs Prophet Arena misattribution in Paleka 2026, Schoenegger 2024 Study 2 sample size 186 combined / 93 per model, Turtel 2026 three-seed Brier vs log sensitivity across Core Concepts/Evidence/Implications, ForecastGym Kendall tau=0 framing and 111 scored-state breakdown, Halawi 2024 NeurIPS URL and RMS calibration phrasing, Alur 2025 Table 11 OOD/ID Platt comparison and FB-Market blend caveat, Chandak 2026 7% retention and Table 2 frequentist OR/COND_COND increases, Metaculus API numeric rejection wording, Schoenegger 2024 Bastos surname, and prediction-markets.md/See Also scope descriptions; updated Core Concepts, Evidence, Implications, Criticisms, and Sources with Beukelman 2026, Yuan et al. 2026, Li et al. IJCAI 2026, and Abeliuk et al. 2020)
 Domain coverage: reviewed across 1 domains.
+
+## [ENT-1097] | 2026-12-12 06:04 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 2 candidates proposed, 10 skipped (queue capped at 25).
+Candidates:
+- Investigative Journalism, Data Journalism, and Accountability Reporting -- Public Records, Cross-Border Leak Consortia, and Empirical Effects on Misconduct (9.8): gap=9.9, compounding=9.7, timeliness=9.8, balance=10.0
+- Conformal Prediction and Distribution-Free Uncertainty Quantification -- Finite-Sample Coverage, Exchangeability, and Distribution-Shift Guarantees (9.8): gap=9.9, compounding=9.8, timeliness=9.9, balance=9.5
+Domain balance: communication and value-investing (18 topics each) to business-management-strategy (22 topics).
