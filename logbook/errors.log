@@ -468,3 +468,7 @@ never wrote a result, and was closed only by a host reboot. The quoted line hid 
 Proposed, not applied (scheduled run): count qualifying rows read-only first and need the write
 tool only above zero; quote the last window start too and flag a start with no result.
 Reflection: a-write-that-finds-no-rows-needs-no-tool (20261213T231819Z).
+
+## [ENT-080] | 2026-12-13 23:21 UTC | Morpheus | error | see: ENT-079, ENT-072
+Correction to ENT-079: its header cites ENT-073; the previous weekly-update entry it meant is ENT-072.
+Cause: the number was taken from a recalled list of that day's entries, not read from the header.
