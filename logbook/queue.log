@@ -425,3 +425,18 @@ Workstreams:
 - Security packages: one patch upgrade installed; services, detector workers and network checked after.
 - One newer detector release reported, not installed (source build, owner's approval).
 Reflection: an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint (20261213T210752Z). Daily memory: 2026-12-13.md.
+
+## [ENT-182] | 2026-12-13 23:21 UTC | Morpheus | general | ref: reflections/2026-12-14_morpheus_a-write-that-finds-no-rows-needs-no-tool.md | see: 20261213T231819Z
+Session: cron job weekly-update -- weekly install run; nothing owes a restart.
+Workstreams:
+- Operating-system packages: 13 point-release upgrades, none kept back, no reboot required;
+  container runtime held during the upgrade and released after.
+- Agent framework: already on the newest stable release; nothing installed.
+- Plugins: three new catalog pins applied in all seven agent homes (21 of 21), no prompt,
+  configuration files unchanged; a second check shows none pending.
+- Coding-agent program: five patch builds forward; its live test turn passed.
+- Memory server: already current. Tool-list check: one changed server instruction text
+  (a search provider's monitor guidance), no new or removed tools; settled after the report.
+- Decision digest anchored to the previous run (3.1 days, no gap); no lapsed rules to expire.
+- Restart window not needed; no leftover container volumes.
+Reflection: a-write-that-finds-no-rows-needs-no-tool (20261213T231819Z). Daily memory: 2026-12-13.md.
