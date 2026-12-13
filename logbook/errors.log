@@ -454,3 +454,17 @@ Root cause: cleanup registered at the end instead of at creation. Producer is my
 Proposed, not applied (read-only run): register the removal right after the folder is created,
 through the framework's class-cleanup hook; remove the leftover folder before the next scan.
 Reflection: an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint (20261213T210752Z).
+
+## [ENT-079] | 2026-12-13 23:21 UTC | Morpheus | error | ref: reflections/2026-12-14_morpheus_a-write-that-finds-no-rows-needs-no-tool.md | see: ENT-073
+Session: cron job weekly-update -- a step bound to one tool, missing twice in a row.
+Scar: the scheduled session again had no fleet-database tools, so the decision-expiry write
+could not run through its guarded tool; second consecutive weekly run (R5, R10).
+Effect this run: none; a read-only count showed no live rule past its review date, so the
+write had nothing to change. The previous run recorded the step as skipped.
+Root cause (hypothesis from logs): the connector is shut down after idle minutes and restarts
+lazily; it came up two seconds after the session had built its tool list.
+Second gap (R20): the run quotes the last restart-window result line; a later window had started,
+never wrote a result, and was closed only by a host reboot. The quoted line hid it.
+Proposed, not applied (scheduled run): count qualifying rows read-only first and need the write
+tool only above zero; quote the last window start too and flag a start with no result.
+Reflection: a-write-that-finds-no-rows-needs-no-tool (20261213T231819Z).
