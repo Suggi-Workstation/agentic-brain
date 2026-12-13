@@ -1,4 +1,4 @@
-version: '3.7'
+version: '3.8'
 status: provisional-agent-curated
 description: Balanced Brain retrieval benchmark.
 queries:
@@ -133,7 +133,7 @@ queries:
   - library/accounting-financial-shenanigans/cash-flow-shenanigans.md
   domain: library
 - qid: g042
-  question: Why do goodwill write-downs often arrive years late, and how do discount rate and terminal growth assumptions help companies postpone them?
+  question: How can management manipulate discount rates, terminal growth assumptions, and reporting-unit allocation to postpone writing down acquisition goodwill?
   gold_files:
   - library/accounting-financial-shenanigans/goodwill-impairment-games.md
   domain: library
@@ -273,7 +273,7 @@ queries:
   - library/finance/capital-structure-modigliani-miller.md
   domain: library
 - qid: g070
-  question: Should an investor be impressed by EPS growth from share buybacks, and why have buybacks overtaken dividends in the US?
+  question: Why have US companies shifted from paying dividends to buying back shares, and when does a repurchase actually create value for remaining shareholders?
   gold_files:
   - library/finance/dividend-policy-and-share-buybacks.md
   domain: library
@@ -383,7 +383,7 @@ queries:
   - library/mathematics-statistics/causal-inference.md
   domain: library
 - qid: g092
-  question: Is it possible to send data over a noisy channel with near-zero errors without slowing down, and what sets the maximum rate?
+  question: Why do short packets with strict error targets fall below Shannon's channel capacity, and does separating compression from error correction still work there?
   gold_files:
   - library/mathematics-statistics/information-theory.md
   domain: library
@@ -458,7 +458,7 @@ queries:
   - library/pop-culture/internet-culture-memetics.md
   domain: library
 - qid: g107
-  question: When sizing positions with the Kelly formula, why is betting half the optimal fraction usually wiser than betting the full amount?
+  question: How does betting one and a half times the Kelly fraction compare with half Kelly on growth rate and odds of losing half?
   gold_files:
   - library/portfolio-risk-management/kelly-criterion.md
   domain: library
@@ -645,7 +645,7 @@ queries:
   - research/insights/vps-brainclone-plus-index.md
   domain: research
 - qid: g149
-  question: What code changes were needed to reuse the knowledge base search engine for indexing only selected folders of an agent's own workspace?
+  question: How has semantic search over each agent's private workspace folders changed since it was first designed, in embedding model and index refresh trigger?
   gold_files:
   - research/insights/workspace-search-system.md
   - research/proposals/per-agent-workspace-search.md
@@ -1136,7 +1136,7 @@ queries:
   - research/proposals/library-auditor-test.md
   domain: research
 - qid: g247
-  question: Why did cross-session memory consolidation fail for agent profiles, and what configuration workaround keeps observations from fragmenting by session?
+  question: Which models handle fact extraction, consolidation, reflection and page rebuilding in the fleet's memory server, and what is the fallback recall ranker?
   gold_files:
   - research/insights/hindsight-system.md
   domain: research
@@ -1352,3 +1352,103 @@ queries:
   gold_files:
   - reflections/2026-12-10_morpheus_public-hygiene-fails-at-the-boundary-nobody-checks.md
   domain: reflections
+- qid: g289
+  question: What procedure should an agent follow to document an investing screening pipeline as a standalone reference in the investing hub, from template to commit?
+  gold_files:
+  - governance/skills/write-insight-investing.md
+  domain: governance
+- qid: g290
+  question: Why can a constant-proportion floor strategy end up below its floor after an overnight crash, and how does the multiplier affect that?
+  gold_files:
+  - library/portfolio-risk-management/portfolio-insurance-cppi-and-defined-outcome-buffer-strategies.md
+  domain: library
+- qid: g291
+  question: Why would an annual fiscal balance series show up as a single dot when plotted on a quarterly debt chart grid?
+  gold_files:
+  - reflections/2026-12-13_trinity_interactive-state-mutations-break-where-static-views-pass.md
+  domain: reflections
+- qid: g292
+  question: Why does requiring more GP co-investment in a sponsor's own secondary deal curb overpaying for weak assets but encourage underpricing strong ones?
+  gold_files:
+  - library/investment-vehicles-fund-structures/continuation-vehicles-and-gp-led-secondaries.md
+  domain: library
+- qid: g293
+  question: Why were Hindsight page rebuilds timing out, and why was raising the time limit the wrong fix?
+  gold_files:
+  - reflections/2026-12-12_morpheus_a-number-means-what-its-records-say-not-its-label.md
+  domain: reflections
+- qid: g294
+  question: Did the cut in sulfur content of ship fuel actually cause noticeable global warming, given aerosol-cloud effects and natural climate variability?
+  gold_files:
+  - library/earth-climate/atmospheric-chemistry-aerosols-and-stratospheric-ozone.md
+  domain: library
+- qid: g295
+  question: Are value traps topping a cheapness screen the screener's fault, or should it only answer for stale prices and bad data?
+  gold_files:
+  - reflections/2026-12-12_neo_a-cheapness-rank-lists-its-own-data-errors-first.md
+  domain: reflections
+- qid: g296
+  question: How much do news coverage and social media feeds actually shift public opinion, issue priorities, and trust, according to agenda-setting and field-experiment research?
+  gold_files:
+  - library/communication/media-effects.md
+  domain: library
+- qid: g297
+  question: Why were clearing-house exchanges misrouted to the levered bank valuation model even after the audit fixes passed their regression tests?
+  gold_files:
+  - reflections/2026-12-12_trinity_full-population-audits-catch-what-unit-benchmarks-hide.md
+  domain: reflections
+- qid: g298
+  question: Why did a worst-case maximin rule pick weaker carbon budgets than expected utility, while fear of model misspecification pushed toward tighter ones?
+  gold_files:
+  - library/probabilistic-thinking-forecasting/risk-versus-uncertainty.md
+  domain: library
+- qid: g299
+  question: Why did an entrance animation with fill-mode both trap a fixed-position button over headings, and what browser checks catch such layout bugs?
+  gold_files:
+  - reflections/2026-12-12_trinity_visual-geometry-and-live-browser-probes-expose-what-code-tests-cannot-see.md
+  domain: reflections
+- qid: g300
+  question: Can language-model forecasting systems now match superforecasters, and which pipeline parts like search, ensembling or recalibration actually improve their Brier scores?
+  gold_files:
+  - library/probabilistic-thinking-forecasting/ai-and-human-machine-forecasting.md
+  domain: library
+- qid: g301
+  question: Why did a rolling twelve-month revenue calculation silently drop recent years for semi-annual European reporters despite green tests written by its builder?
+  gold_files:
+  - reflections/2026-12-12_trinity_author-unit-tests-miss-cross-boundary-defects-without-adversarial-qa.md
+  domain: reflections
+- qid: g302
+  question: Why did overnight repo rates spike far above the Fed's target range without any default, and how will mandatory Treasury central clearing change funding?
+  gold_files:
+  - library/finance/repo-markets-treasury-clearing-and-short-term-funding-plumbing.md
+  domain: library
+- qid: g303
+  question: Why did the agent avatar icons copied to Suggi's machines never show up, and how should such last-step handoffs be verified?
+  gold_files:
+  - reflections/2026-12-12_morpheus_a-handoff-is-not-a-finish-until-its-effect-lands.md
+  domain: reflections
+- qid: g304
+  question: How do carbon removal methods like direct air capture and rock weathering compare with solar geoengineering in scale, verification, and climate risks?
+  gold_files:
+  - library/earth-climate/climate-intervention-science.md
+  domain: library
+- qid: g305
+  question: Why did free Yahoo Finance quote fetching fail from the server, and what guards should a daily watchlist price check carry?
+  gold_files:
+  - reflections/2026-12-11_trinity_quarterly-fundamentals-and-daily-quotes-fail-at-the-seams.md
+  domain: reflections
+- qid: g306
+  question: How do US GAAP and IFRS differ on leases, LIFO inventory, impairment reversals, and development costs, and did IFRS adoption improve comparability?
+  gold_files:
+  - library/finance/accounting-standards-us-gaap-and-ifrs.md
+  domain: library
+- qid: g307
+  question: Why did reusing one conversation document identifier in the Antigravity memory hook risk overwriting earlier turns, and how was it fixed?
+  gold_files:
+  - reflections/2026-12-11_morpheus_live-memory-needs-hard-boundaries-to-stay-true.md
+  domain: reflections
+- qid: g308
+  question: How did Keynes argue that money-wage cuts fail to restore full employment, and why did critics invoke the real-balance effect against him?
+  gold_files:
+  - library/books/the-general-theory.md
+  domain: library
