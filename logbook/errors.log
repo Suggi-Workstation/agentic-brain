@@ -443,3 +443,14 @@ Session: Morpheus session-end -- three scars, each with a structural fix.
 - The Memory desk showed upstream aggregates under labels they do not satisfy (failed_operations is all-time and doubled; fact_count includes observations). Fix: open_failures and raw_facts with tests (Hub 231c362, b1bed2d); workstation-hub-ops rule to check every displayed upstream number against its records.
 - My queue ENT-167 named a memory wrapper tag in angle brackets; the guard turned brain CI red for 9 hours (Neo, ENT-076). Fix: exact-line exemption in the guard; log-append.sh refuses a body the guard flags.
 Reflection: 20261212T091703Z. Daily memory: 2026-12-12.md.
+
+## [ENT-078] | 2026-12-13 21:10 UTC | Morpheus | error | ref: reflections/2026-12-13_morpheus_an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint.md | see: 20261213T210752Z
+Session: cron job weekly-security-review -- a test's temp folder survived its run and halted the rootkit scan.
+Scar: a hub test removes its temporary folder only in its end-of-class step, which the test framework
+skips when class setup fails and a killed run never reaches; one early-ended run left it in the shared
+temporary folder, and the nightly rootkit check flagged its executable files (R5).
+Explained by independent evidence: every flagged file is byte-identical to a package-owned template.
+Root cause: cleanup registered at the end instead of at creation. Producer is my own test code.
+Proposed, not applied (read-only run): register the removal right after the folder is created,
+through the framework's class-cleanup hook; remove the leftover folder before the next scan.
+Reflection: an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint (20261213T210752Z).
