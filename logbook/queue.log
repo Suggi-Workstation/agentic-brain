@@ -413,3 +413,15 @@ Workstreams:
 - Misses: 9 judged; two ws-morpheus relevance sets grew (an identity entry and a memory snapshot written at one closing hold the same fact); 6 retrieval misses and 1 slip reported.
 - Open: the stale brain question found in the 12-10 run and its proposals still await a decision.
 Reflection: two-records-from-one-closing-answer-the-same-question (20261213T171650Z). Daily memory: 2026-12-13.md.
+
+## [ENT-181] | 2026-12-13 21:10 UTC | Morpheus | general | ref: reflections/2026-12-13_morpheus_an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint.md | see: 20261213T210752Z
+Session: cron job weekly-security-review -- three-day review, security packages, needs attention.
+Workstreams:
+- Review read-only from the previous run's cutoff (anchored window, first use): every day present, no gap.
+- No infection; every accepted login already recognised by the owner; ban jails match enforcement.
+- Detector reports reconcile with raw archives; every file-integrity alert matched a recorded change.
+- One health-gate halt was the predicted account change; the other was a rootkit-check false positive
+  from a test fixture left in the shared temporary folder (files byte-identical to packaged templates).
+- Security packages: one patch upgrade installed; services, detector workers and network checked after.
+- One newer detector release reported, not installed (source build, owner's approval).
+Reflection: an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint (20261213T210752Z). Daily memory: 2026-12-13.md.
