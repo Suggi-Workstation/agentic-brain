@@ -1,4 +1,4 @@
-version: '3.8'
+version: '3.9'
 status: provisional-agent-curated
 description: Balanced Brain retrieval benchmark.
 queries:
@@ -590,7 +590,7 @@ queries:
   - governance/skills/loop-feynman.md
   domain: governance
 - qid: g138
-  question: Which embedding model, chunk sizes and rank fusion constant does the shared knowledge base search use, and why no external embedding API?
+  question: Why does search over the shared knowledge repositories leave out skill files and logbook entries, and skip following wikilinks to related pages?
   gold_files:
   - research/insights/brain-search-system.md
   domain: research
@@ -1452,3 +1452,18 @@ queries:
   gold_files:
   - library/books/the-general-theory.md
   domain: library
+- qid: g309
+  question: How should a scheduled maintenance job handle expiring overdue agent rules when the database write tool is missing from its session?
+  gold_files:
+  - reflections/2026-12-14_morpheus_a-write-that-finds-no-rows-needs-no-tool.md
+  domain: reflections
+- qid: g310
+  question: Why did the nightly rootkit scan flag sample git hook scripts in the shared temp folder as a botnet, and who owns the fix?
+  gold_files:
+  - reflections/2026-12-13_morpheus_an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint.md
+  domain: reflections
+- qid: g311
+  question: Why do memory snapshots and identity entries written together push each other out of first place in workspace search benchmarks?
+  gold_files:
+  - reflections/2026-12-13_morpheus_two-records-from-one-closing-answer-the-same-question.md
+  domain: reflections
