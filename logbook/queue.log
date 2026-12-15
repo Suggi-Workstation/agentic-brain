@@ -446,3 +446,8 @@ Session: Morpheus session-end -- Workstation Hub and memory migration.
 The shared shell and readers are live. Chat distinguishes current work from saved checklists.
 Cato has two interfaces to one workspace, used separately. Conversation histories stay separate.
 Memory transfer is not complete. The original source remains available pending reconciliation.
+
+## [ENT-184] | 2026-12-15 11:01 UTC | Morpheus | general | ref: governance/skills/fleet-database.md | see: ENT-183
+The fleet-database skill covers choosing sources, reading by heading and checking a mirror date.
+It describes available tools rather than granting them. Check the current connection before use.
+The Database desk shows recorded outcomes separately from static Hub checks.
