@@ -46,12 +46,10 @@ Hub directly with no browser chrome (tabs, address bar, or bookmarks).
 
 ## The Screen
 
-One uniform left sidebar organizes navigation into five groups:
-Workstation (`Overview`, `Chat`, `Jobs`, `Workspaces`), Knowledge
-(`Logbook`, `Library`, `Reflections`), Volumes (`Brain`, `Forge`,
-`Investing`), Desks (`Studio`, `Investing Hub`, `The Collective`), and
-System (`Files`, `Memory`, `Database`); an open section's items expand
-inside the sidebar. One shared top bar, built once for every page, holds
+The sidebar groups Workstation (including Studio, Investing Hub and The
+Collective), Knowledge (Volumes, Logbook, Library, Reflections) and System
+(Files, Memory, Database). A visible top picker switches repositories or
+workspace owners without duplicating them in the sidebar. One shared top bar holds
 the location on the left, live agent status in the middle, and the
 `Ctrl K` search and dark/light switch on the right.
 
@@ -67,7 +65,7 @@ the location on the left, live agent status in the middle, and the
 | Library | `/library` | Compact shelves, optional descriptions, and persistent review indicators. |
 | Reflections | `/reflections` | Monthly journal with author, date, tag and text filters. |
 | Memory | `/memory` | Filter banks, inspect per-source settings and compare Cloud and VPS separately. |
-| Database | `/database` | Linked health strip, rearrangeable quotas, activity, tool runs, changes, workspace catalogs and searchable tables. |
+| Database | `/database` | Health and asset checks, quotas, tool trends and filtered call history, writes, sources and tables. Local workspace copies and sync times are under Sources. |
 | Investing Hub | `/investing-desk` | Separate investing dashboard maintained by Neo and Trinity. |
 | The Collective | `/collective` | Separate operational dashboard maintained by Cato. |
 | Volume, Part, Document | `/<volume>/...` | Scan the contents, expand chapter previews, follow folios or read with a single collapsible panel for context and references. |
@@ -178,25 +176,22 @@ full values. Use the provider's Billing page to settle a charge. An
 import can be included in Retain; page retrieval and refresh are separate.
 A reported balance and an older receipt can have different cutoffs.
 
-Database shows the fleet database and the MCP connector through which
-the agents query it. Each agent's workspace is
-catalogued in a database file of its own (core files, SOUL.md included,
-and the folders its workspace search indexes); the connector attaches an
-agent's own file only, and the admin's connection all of them. The desk
-reads the connector's own code for its tools and limits, so it cannot
-describe a different connector than the agents get, and a call log the
-connector writes (kept 90 days). It follows 2026 guidance on showing
-agent tools to people: what each tool may do, one light per part rather
-than one light for everything, a summary first with the raw input one
-click away, secret-looking values hidden before display, and a lasting
-record of every call and every write.
+The Database desk reads the connector's tool catalog. Workspaces are
+indexed separately, including root Markdown handbooks. Use `schema` and
+`read` by exact path and heading instead of keeping a second manual.
+The indexed copy follows commits, not unsaved edits. The `fleet-database`
+skill explains source selection, verification and correction at the owner.
+A connector's catalog is not proof of a chat's permissions: compare fresh
+discovery with the client's selection. Read-only connections omit `write`
+and the handler still rejects it. A tool name opens filtered call history;
+Info explains the operation and links to the console where available.
 
 Two more views make the desk a working tool, after 2026 practice in data
 browsers (Datasette: table pages with facets and paging, a page per row,
 the SQL always visible) and in tool playgrounds (MCP Inspector, the
 Anthropic Console: a form built from the tool's own input schema, the
 raw answer kept). Data pages through every table; Tools runs the same
-connector the agents run, so Suggi sees exactly what an agent would get.
+connector in read-only mode, with the selected workspace scope.
 A slow run opens on a status page that he re-checks himself or lets
 re-check every few seconds; a page that reloads by itself, unasked,
 fails the accessibility rule on timing (WCAG 2.2.1). Judge answers show
@@ -204,7 +199,7 @@ as whole percents with a word band and a bar, the item marked unsure in
 the middle band, because studies of how people read probabilities
 disagree on numbers versus words, so both are given.
 
-The connector's tools follow the search-then-read pattern: `search` (the
+The connector's tools follow the search-then-read pattern: `repo_search` (the
 query skills' hybrid search over the three repositories and the agent's
 own workspace -- breadcrumb BM25 plus dense vectors with convex score
 fusion and a margin-gated single-call listwise `gemini-decision-1`
@@ -276,10 +271,13 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   assets against the tested files and smoke-test each owned section.
 - The operator's `hub_ops` MCP separates liveness (`health`), fixed static
   asset checks (`regression`) and local aggregates (`telemetry`). The last
-  reports quota file age, catalog coverage and a bounded sample of connector
-  failures and latency, without prompts or results. A catalog rebuilt on
-  change can be old without being wrong. None of these probes exercises
-  an actual client conversation or verifies a current provider balance.
+  reports quota file age, catalog coverage, local mirror ages and bounded
+  tool activity. Database uses the same checks, cached briefly. Read the
+  latest result beside timeouts, denials, errors and successful p95. Each
+  bar represents two hours, scaled by row. Hermes wrapper results are not
+  connector results. Do not equate missing evidence with zero or a green
+  light. An unchanged catalog can be old without being wrong. These checks
+  neither exercise a conversation nor verify a provider balance.
 - Keeper's procedure: Morpheus's skill `workstation-hub-ops`; the full
   private blueprint (addresses, settings, the database's MCP connector,
   the memory servers) is `HUD.md` in Morpheus's workspace.
