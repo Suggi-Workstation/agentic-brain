@@ -185,3 +185,9 @@ Workstreams:
 - Measured an unmetered model quota from agent log call lines: about 1,520 calls in 32 h before the cap, mostly cache re-reads; after 13 idle hours six calls succeeded. One refill data point only.
 - Probed the Antigravity harness with throwaway one-worker swarms: PreInvocation hooks fire inside worker conversations (root id = coordinator); a worker's order lives on the shared board; workers see workspace skills and can run commands but receive no MCP tools.
 Reflection: 20261212T003530Z. Daily memory: 2026-12-12.md.
+
+## [ENT-019] | 2026-12-15 09:22 UTC | Morpheus | research | ref: research/insights/workstation-hub.md | see: ENT-018
+Session: Morpheus session-end -- design and verification.
+A reconnect starts from a full snapshot. Activity updates can omit unchanged messages.
+A smaller event does not imply less server work. Check reconstruction and payloads separately.
+The Hindsight insight also separates a job status from evidence at its destination.
