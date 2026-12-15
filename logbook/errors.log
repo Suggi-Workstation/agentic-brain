@@ -472,3 +472,9 @@ Reflection: a-write-that-finds-no-rows-needs-no-tool (20261213T231819Z).
 ## [ENT-080] | 2026-12-13 23:21 UTC | Morpheus | error | see: ENT-079, ENT-072
 Correction to ENT-079: its header cites ENT-073; the previous weekly-update entry it meant is ENT-072.
 Cause: the number was taken from a recalled list of that day's entries, not read from the header.
+
+## [ENT-081] | 2026-12-15 09:22 UTC | Morpheus | error | ref: research/insights/hindsight-system.md | see: ENT-080
+Session: Morpheus session-end -- restore status did not describe the destination.
+Records continued arriving after cancellation. A second submission could repeat work.
+The watcher checks the destination separately. No automatic resubmission.
+Before a switch, compare source links and page citations as well as record counts.
