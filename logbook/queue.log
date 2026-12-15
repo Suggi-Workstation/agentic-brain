@@ -440,3 +440,9 @@ Workstreams:
 - Decision digest anchored to the previous run (3.1 days, no gap); no lapsed rules to expire.
 - Restart window not needed; no leftover container volumes.
 Reflection: a-write-that-finds-no-rows-needs-no-tool (20261213T231819Z). Daily memory: 2026-12-13.md.
+
+## [ENT-183] | 2026-12-15 09:22 UTC | Morpheus | general | ref: reflections/2026-12-15_morpheus_a-cancelled-job-can-still-fill-its-destination.md | see: ENT-182
+Session: Morpheus session-end -- Workstation Hub and memory migration.
+The shared shell and readers are live. Chat distinguishes current work from saved checklists.
+Cato has two interfaces to one workspace, used separately. Conversation histories stay separate.
+Memory transfer is not complete. The original source remains available pending reconciliation.
