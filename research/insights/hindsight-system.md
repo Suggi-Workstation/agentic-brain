@@ -19,15 +19,40 @@ links:
 
 # Hindsight System: Native Memory, Deliberate Sharing, Traceable Evidence
 
-The Hindsight system is the fleet's durable conversational memory engine on the
-VPS, paired with Hermes Agent profiles and backed by PostgreSQL with pgvector.
-Each enrolled profile automatically retains conversation turns into its own
-private bank (`private-<profile>`) and recalls consolidated observations for
-each new turn; core agents additionally connect through native MCP to a shared
-bank (`core-shared`) for deliberate fleet-wide memory and curated knowledge
-pages. The service lives under `/srv/hindsight/`, while per-profile client
-settings live in each Hermes profile directory. Authored research, governance,
-and repositories remain separate and authoritative.
+Hindsight supplies durable conversational memory through a private bank per
+role and deliberately shared banks for cross-role work. The fleet is moving
+from self-hosted Hindsight to Hindsight Cloud. Each client chooses its
+backend; a second bank of the same name elsewhere is a transfer copy, not a
+synchronized replica. The source deployment and its model settings below
+apply only to clients still using it. Authored research and governance
+remain authoritative in the repositories.
+
+## Transfer and evidence checks
+
+Use the native archive for a whole-bank transfer. Preserve a dated source
+snapshot and track the running operation separately from the destination.
+Do not overwrite a populated target. An accepted cancellation can coexist
+with further writes. Observe progress over separated samples before
+considering any recovery. A watcher exiting is not proof the worker stopped.
+
+Reconcile the source and destination by document, chunk, fact, observation
+and source link, not just totals. Identify documents without extracted facts
+separately. Check page paths, descriptions, queries, bodies and their cited
+evidence after identifier remapping. Record pre-existing gaps separately.
+A summary is a useful index, not a replacement for the cited text. Splitting
+archives by file count can separate observations from their evidence.
+
+Keep page triggers and automatic consolidation off on the restore target.
+Reconcile intervening writes once, then verify the actual client's read and
+save path before retiring the source. Never infer automatic capture from a
+page read. Verify private and shared routes independently; a dashboard label
+is not a client switch. A copy left offline is not a second live writer.
+
+[Cloud billing](https://docs.hindsight.ai/cloud/billing/) separates imports
+from normal saves, even when both appear under Retain. Importing computed
+facts can still involve indexing and a charge. Distinguish source tokens,
+file size, records processed and credit remaining. Do not assume a second
+submission is a free retry.
 
 ## System Map
 
@@ -59,15 +84,13 @@ Inside the Hindsight service (PostgreSQL + pgvector):
                     consolidated observations
                                 |
                                 v
-              folder-organized knowledge pages (delta + weekly full rebuild)
+              folder-organized knowledge pages
 
 Repository search and authored Git artifacts remain separate.
 ```
 
-Personal data is logically separated by bank inside one shared Hindsight
-service. This is a trusted-fleet ownership model, not cryptographic isolation
-between clients holding equivalent service credentials; untrusted tenants
-require a separate access-control design.
+Separate bank ownership from hosting. A name selects data; it is not proof
+that a client may only access that data. Check actual access boundaries.
 
 ## Role Boundaries
 
@@ -76,35 +99,25 @@ require a separate access-control design.
 | Core agent profile | Own `private-<profile>` bank + standing briefing pages in `session_context` | Native retain, recall, reflect, page read; `hindsight_private` curation MCP | Native `hindsight_shared` MCP bound to `core-shared` | Explicit profile configuration |
 | Persistent subagent / task-runner profile | Own `private-<profile>` bank | Native personal tools | Not configured by default | Own profile, bank, and task scope |
 | Temporary delegated worker | Governed by host delegation config | Only tools/context passed in | None inferred from parent | No automatic bank creation |
-| Off-host agent | Own separate Hindsight instance or local setup | Runtime-specific | Requires separate approved connection | Fleet membership alone does not enroll |
+| Off-host agent | Its own configured bank and backend | Runtime-specific | Requires explicit enrollment | Membership alone does not enroll |
 
 ## Knowledge Pages and Folder Architecture
 
-Hindsight knowledge pages use the mental-model engine arranged in a folder tree
-stored inside PostgreSQL (not hand-maintained workspace files). Every bank runs
-with an empty bank mission (neutral extraction and reflection) and
-`default_timezone: Europe/Berlin`.
-
-All standing and topic pages follow the same engine discipline:
+Hindsight pages are service-managed, not workspace files. The source
+layout uses the following settings. Check the individual bank and trigger
+before describing a hosted page as scheduled or current:
 
 - `fact_types: ["observation"]` (synthesizes from consolidated observations)
 - `exclude_mental_models: true` (pages never reflect on sibling pages)
-- `mode: "delta"` (incremental edits preserving unchanged sections) paired with
-  `full_refresh_cron: "0 3 * * 0"` (Sunday 03:00 UTC full rebuild to clear
-  accumulated delta drift)
+- `mode: "delta"` for incremental edits. A separate full refresh is a
+  different operation. Source pages use daily windows and a distinct
+  weekly rebuild schedule. Restored pages can have no automatic schedule.
 
-### Private Banks (Three-Folder Tree)
+### Private banks
 
-Each core agent's private bank (`private-morpheus`, `private-neo`,
-`private-cassandra`, `private-trinity`, `private-cato`) organizes its
-living delta pages into folders. The Hermes core profiles follow
-this standing briefing layout:
-
-| Folder | Role | Refresh policy | Prompt delivery |
-|:--|:--|:--|:--|
-| `01-Session-Briefing/` | Three standing orientation pages: *Suggi's Standing Rules and Preferences*, *Decisions and Open Questions*, *Active Work and Pending Tasks* | `refresh_after_consolidation: true` with `min_refresh_interval_seconds: 7200` (at most once every 2 hours) + Sunday full rebuild | Listed in `session_context` (`hindsight/config.json`); injected at session start and after each compaction |
-| `02-Domain-Knowledge/` | Subject-specific synthesis pages covering the agent's core domains | `refresh_cron: "0 2 * * *"` (nightly 02:00 UTC when stale) + Sunday full rebuild | Read on demand via page tools or Reflect |
-| `03-Operations-and-Archive/` | Operational reference, incidents, lessons, and standing logs | `refresh_cron: "0 2 * * *"` (nightly 02:00 UTC when stale) + Sunday full rebuild | Read on demand via page tools or Reflect |
+Standing rules, decisions and active work provide startup orientation via
+`session_context` on configured Hermes profiles. Domain, operational and
+learning pages are read on demand. Folder names and scope vary by role.
 
 Domain-specialized peers and subagents mirror the same delta-page
 discipline on their own private banks:
@@ -119,9 +132,11 @@ discipline on their own private banks:
   crowding the investing ones. Trinity's hook injects her three standing
   pages in full on turn 1 (`--briefing`, `--briefing-max-chars 20000`), the
   same as Neo's `session_context`.
-- `private-cato` (Antigravity Collective Fleet Commander): 3 folders /
-  19 pages (`01-Command-and-Strategy/` [3], `02-The-14-Divisions/` [14],
-  `03-Infrastructure-and-Tooling/` [2]).
+- `private-cato` belongs to one commander, not one model or one runtime.
+  The two harnesses use the same project files and skills at separate times.
+  Direct chat histories stay separate. Both must address the same active
+  bank. Read-only page access is useful during transition, but does not
+  provide automatic capture or recall.
 - `private-librarian` (shared by both the Hermes `Librarian` and Antigravity
   `Librarian (AGY)` pipeline subagents): 1 folder / 3 learning pages
   (`01-Library-Learnings/`: Writer pitfalls, Reviewer audit patterns,
@@ -139,25 +154,12 @@ preserve citations, while living Hindsight pages synthesize evolving cross-sessi
 intelligence automatically):
 
 - **`investing-shared`** (co-owned by Neo and Trinity via `hindsight_investing`
-  MCP; auto-consolidation on, empty mission) organizes shared investing
+  MCP) organizes shared investing
   knowledge into four folders holding twelve living delta pages
-  (`fact_types: ["observation"]`, `exclude_mental_models: true`, weekly Sunday
-  `03:00 UTC` full rebuild):
-  - `01-Mandates-and-Portfolios/` (3 pages; `refresh_after_consolidation: true`,
-    `min_refresh_interval_seconds: 1800`): *Portfolio Mandates, Benchmarks and
-    Preferences*; *Main EUR and Indo IDR Portfolio Overview*; *Watchlist,
-    Screening Pipeline and Idea Triage*.
-  - `02-Investing-Craft-and-Frameworks/` (4 pages; nightly `02:00 UTC` when
-    stale): *Valuation Craft, DCF and Owner Earnings*; *Business Quality, Moats
-    and Capital Allocation*; *Accounting Red Flags and Analytical Scars*; *Macro
-    Regimes, Markets and Sector Economics*.
-  - `03-Companies-and-Disagreements/` (3 pages; `refresh_after_consolidation:
-    true`, `min_refresh_interval_seconds: 1800`): *Verified Company Facts and
-    Primary Filing Notes*; *Peer Disagreements and Second-Opinion Ledger*;
-    *Earnings Reviews, Catalysts and Thesis Updates*.
-  - `04-Runtime-HUD-and-Data/` (2 pages; `refresh_after_consolidation: true`,
-    `min_refresh_interval_seconds: 1800`): *Investing HUD, Runtime and Database
-    Architecture*; *Data Feeds, Primary Sources and Tooling Playbook*.
+  with observation evidence, independent of other mental models:
+  `01-Mandates-and-Portfolios/`, `02-Investing-Craft-and-Frameworks/`,
+  `03-Companies-and-Disagreements/` and `04-Runtime-HUD-and-Data/`.
+  Inspect the tree for the current questions and schedules.
 - **Epistemic independence (anti-anchoring):** Each investor's personal
   `knowledge/` and `frameworks/` folders and private bank hold independent
   deep-dives and unfinished working theses until primary-filing analysis is
@@ -181,35 +183,31 @@ correctly. Every shared fact carries one scoping tag (`suggi-rule`,
 `fleet-roster`, or `vps-runtime`). Its knowledge is organized into two folders
 holding seven subject pages (replacing flat single-tag mental models):
 
-| Folder | Pages | Refresh policy |
-|:--|:--|:--|
-| `01-Governance-and-Fleet/` | *Suggi's Rules and Standing Preferences*; *Fleet Roster, Roles and Boundaries*; *Shared Repos, Logbooks and Coordination* | First two: `refresh_after_consolidation: true`, `min_refresh_interval_seconds: 7200`; third: nightly `02:00 UTC`; all Sunday full rebuild |
-| `02-Shared-Infrastructure/` | *VPS Runtime, Hermes Gateway and Updates*; *Model Providers, Subscriptions and Delegation*; *Hindsight Memory, Banks and Pages*; *Database, Workstation Hub and Search Tools* | Nightly `02:00 UTC` (skipped automatically when not stale) + Sunday full rebuild |
+The governance folder covers rules, roster and coordination. Infrastructure
+covers runtime, providers, memory, and the Hub and database. Check the page
+metadata for refresh policy; a successful import does not enable a schedule.
 
 Agents never automatically copy private chats into `core-shared`. Shared writes
 are deliberate acts, typically at session end or when a fleet-wide fact changes.
 
 ## Filesystem and Persistence Map
 
-The service root is `/srv/hindsight/`. Profile connection settings remain inside
-each Hermes profile directory (`/home/hermes/.hermes/profiles/<profile>`).
+The source stack holds its own database and model cache. `P` below means
+one Hermes profile directory. Cloud persistence is managed by the provider.
 
 | Path | Responsibility | Handling |
 |:--|:--|:--|
 | `/srv/hindsight/compose.yaml` | Defines PostgreSQL (`pgvector/pgvector:pg18`) and Hindsight API (`ghcr.io/vectorize-io/hindsight:1.3.2`), digest-pinned, mounts, non-secret model settings, resource limits | Deployment source of truth; inspect before changes |
 | `/srv/hindsight/data/postgres/` | PostgreSQL storage for documents, facts, entities, vectors, observations, pages, and operations (mounted to `/var/lib/postgresql/18/docker`) | Authoritative mutable memory store; never treat as cache |
 | `/srv/hindsight/cache/` | Model cache mounted to `/home/hindsight/.cache` | Reusable disk cache |
-| `/srv/hindsight/secrets/` | Local-only env files (`claude.env`, `service.env`, `postgres.env`) | Never print, copy into instructions, or commit |
-| `/srv/hindsight/tools/claude-token-setup.sh` | Creates or renews Hindsight's dedicated Claude subscription token | Run as `hermes`, then recreate the API container |
 | `P/config.yaml` | Selects `memory.provider: hindsight` and defines `mcp_servers.hindsight_private` / `hindsight_shared` | Profile-owned Hermes config |
 | `P/hindsight/config.json` | Personal bank ID, `session_context` briefing page IDs, capture/recall policy, scope tags, budgets | Read at session initialization; not inherited from global YAML |
-| `P/.env` | Profile-local credentials resolved by Hermes | Local-only; never committed |
 | `P/state.db` | Hermes conversation history and FTS store | Separate from Hindsight |
 
 The client integration is the catalog `hindsight` plugin installed per profile
 at `P/plugins/hindsight/`.
 
-## Models and Retrieval Pipeline
+## Source deployment models and retrieval pipeline
 
 | Component | Deployed setting | Purpose |
 |:--|:--|:--|
@@ -221,19 +219,18 @@ at `P/plugins/hindsight/`.
 | Candidate cap | `50` across default, low, and mid budgets | Keeps CPU fallback safely inside Hermes's 8 s memory-wait window |
 | Retain extraction | `claude-code` provider, `claude-sonnet-5-5`, effort `high` | Structured fact and entity extraction |
 | Consolidation | `claude-code` provider, `claude-sonnet-5-5`, effort `high` | Merges related facts into observations (0.97 dedup threshold) |
-| Reflect | `claude-code` provider, `claude-opus-5-5`, effort `high` | Synthesizes reasoned answers across evidence |
-| Page / model refresh | `claude-code` provider, `claude-opus-5-5`, effort `xhigh`, 300 s timeout | Rewrites knowledge pages during delta and full rebuilds |
+| Reflect | Sonnet 5.5 at `xhigh` on the source | Synthesizes answers across evidence |
+| Page / model refresh | Sonnet 5.5 at `xhigh` on the source | Updates knowledge pages |
 
-The `claude-code` provider invokes Claude Code per call inside an isolated
-temporary directory authenticated by `/srv/hindsight/secrets/claude.env`
-(`CLAUDE_CODE_OAUTH_TOKEN`), independent of interactive host logins. Memory
-search (`hs-embed-1`) and repository search (`Yuan-embedding-2.0-en`, see
-`research/insights/brain-search-system.md`) stay intentionally separate.
+Hosted services choose their own internal implementation. Do not infer the
+memory engine from the model selected for chat. Repository search remains
+separate; see `research/insights/brain-search-system.md`.
 
 ## Capture, Recall, and Cross-Session Scope
 
-- **Mode:** `local_external` (connects to the shared Hindsight API container),
-  `memory_mode: hybrid` (automatic injection plus explicit tools).
+- **Mode:** The native plugin uses `local_external` for a self-hosted
+  API or `cloud` for the hosted service. The following capture and recall
+  settings describe the automatic Hermes path, not read-only page clients.
 - **Capture:** `auto_retain: true`, `retain_async: true`, `retain_every_n_turns: 1`.
   Completed turns append deltas to a stable session document ID via a background
   FIFO writer; interrupted turns are skipped.
@@ -250,7 +247,7 @@ search (`hs-embed-1`) and repository search (`Yuan-embedding-2.0-en`, see
 
 ## MCP Connectors and Curation
 
-- **`hindsight_private`** (every core profile): bound to `/mcp/private-<profile>/`
+- **`hindsight_private`** (curation profiles): bound to `/mcp/private-<profile>/`
   with curation tools only -- list/read memories, documents, tags, operations,
   mental models, and pages; edit (`update_memory`) and soft-retire/restore
   (`invalidate_memory`) raw facts; create/update/refresh pages. No bulk delete
@@ -262,8 +259,8 @@ search (`hs-embed-1`) and repository search (`Yuan-embedding-2.0-en`, see
   Cassandra, Trinity, Ava): bound to `/mcp/core-shared/` for deliberate shared
   `retain`/`sync_retain`, `recall`, `reflect`, fact curation, and page
   management.
-- **Database mirror and review:** `suggi-vps.db` mirrors each bank read-only
-  every two minutes (`memory`, `memory_fts`, `mental_model`, `memory_retired`,
+- **Database mirror and review:** `suggi-vps.db` provides a read-only mirror
+  for configured banks (`memory`, `memory_fts`, `mental_model`, `memory_retired`,
   plus `shared_memory*`) for exact SQL queries, date filters, and
   decision-model freshness checks (`review`, `screen`, `overlap`). Corrections
   and invalidations always execute against Hindsight itself, never the mirror,
@@ -291,7 +288,7 @@ search (`hs-embed-1`) and repository search (`Yuan-embedding-2.0-en`, see
 
 - `research/insights/brain-search-system.md` -- separate hybrid search stack for
   the shared repositories
-- `research/insights/workstation-hub.md` -- read-only Hub, `suggi-vps.db`
+- `research/insights/workstation-hub.md` -- Hub, `suggi-vps.db`
   memory mirror, and Control Plane links
 - `reflections/2026-09-11_morpheus_memory-needs-evidence-not-another-owner.md` --
   foundational ownership reflection
