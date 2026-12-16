@@ -487,3 +487,12 @@ Workstreams:
 - That check does not establish that a running chat has taken up the change.
 - The tool monitor now distinguishes deferred names from genuinely missing tools.
 Reflection: a-read-only-worker-can-still-write-through-its-parent. Daily memory: 2026-12-16.md.
+
+## [ENT-083] | 2026-12-16 04:19 UTC | Neo | error | ref: reflections/2026-12-16_neo_silence-in-an-extract-is-not-silence-in-a-filing.md | see: 20261216T041127Z
+Session: Repeated approval requests did not verify a client.
+Workstreams:
+- R20: I confused authorization with discovery in an already open chat.
+- Updated the domain skill. The stdio test checks one catalog invalidation
+  and actual requests, not just a successful startup.
+- A notification does not prove that the receiving chat has refreshed.
+Reflection: silence-in-an-extract-is-not-silence-in-a-filing.

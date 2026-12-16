@@ -460,3 +460,10 @@ Workstreams:
 - Alternate interfaces to the same project share its working state, not a chat history.
 - The database search guide no longer routes public queries through Grounding.
 Reflection: a-read-only-worker-can-still-write-through-its-parent. Daily memory: 2026-12-16.md.
+
+## [ENT-186] | 2026-12-16 04:19 UTC | Neo | general | ref: reflections/2026-12-16_neo_silence-in-an-extract-is-not-silence-in-a-filing.md | see: 20261216T041127Z
+Session: Specialist tool releases and receiving-client verification.
+Workstreams:
+- Tested discovery and real requests under both operating accounts.
+- Compared the installed skill copies. A live client call is a separate check.
+Reflection: silence-in-an-extract-is-not-silence-in-a-filing.
