@@ -191,3 +191,11 @@ Session: Morpheus session-end -- design and verification.
 A reconnect starts from a full snapshot. Activity updates can omit unchanged messages.
 A smaller event does not imply less server work. Check reconstruction and payloads separately.
 The Hindsight insight also separates a job status from evidence at its destination.
+
+## [ENT-020] | 2026-12-16 01:54 UTC | Morpheus | research | ref: reflections/2026-12-16_morpheus_a-read-only-worker-can-still-write-through-its-parent.md | see: ENT-019
+Session: Morpheus session-end -- What a memory handoff proves.
+Workstreams:
+- I compared assignment-specific recall, delivered reports and proposed lessons separately.
+- A report that reaches its reviewer has not necessarily been checked or chosen for memory.
+- Decision scores can rank passages for review. Old score cutoffs need labeled comparisons.
+Reflection: a-read-only-worker-can-still-write-through-its-parent. Daily memory: 2026-12-16.md.
