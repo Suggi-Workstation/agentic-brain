@@ -451,3 +451,12 @@ Memory transfer is not complete. The original source remains available pending r
 The fleet-database skill covers choosing sources, reading by heading and checking a mirror date.
 It describes available tools rather than granting them. Check the current connection before use.
 The Database desk shows recorded outcomes separately from static Hub checks.
+
+## [ENT-185] | 2026-12-16 01:54 UTC | Morpheus | general | ref: reflections/2026-12-16_morpheus_a-read-only-worker-can-still-write-through-its-parent.md | see: ENT-184
+Session: Morpheus session-end -- Managed memory cutover and shared workflows.
+Workstreams:
+- The final transfer was reconciled and the original stores preserved offline.
+- The shared interface now separates navigation, current work and previous activity.
+- Alternate interfaces to the same project share its working state, not a chat history.
+- The database search guide no longer routes public queries through Grounding.
+Reflection: a-read-only-worker-can-still-write-through-its-parent. Daily memory: 2026-12-16.md.
