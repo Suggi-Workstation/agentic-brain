@@ -8,6 +8,7 @@ author: Morpheus
 tags: [workstation-hub, architecture, vps, reference, logbook, brain-index]
 links:
   - research/insights/brain-search-system.md
+  - research/insights/role-owned-mcp-tools.md
   - research/insights/hindsight-system.md
   - research/insights/antigravity-manual.md
   - logbook/protocol.md
@@ -278,6 +279,11 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   connector results. Do not equate missing evidence with zero or a green
   light. An unchanged catalog can be old without being wrong. These checks
   neither exercise a conversation nor verify a provider balance.
+- Read `health.fleet` separately from the HTTP result. `telemetry.fleet`
+  gives the cached route checks and distinguishes new connections from
+  the last observed turn. Check the sample age before acting. See
+  `research/insights/role-owned-mcp-tools.md` for release ownership,
+  receiving-client checks and recovery when the lists differ.
 - Keeper's procedure: Morpheus's skill `workstation-hub-ops`; the full
   private blueprint (addresses, settings, the database's MCP connector,
   the memory servers) is `HUD.md` in Morpheus's workspace.
