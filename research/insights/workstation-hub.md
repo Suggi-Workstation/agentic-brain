@@ -17,26 +17,27 @@ links:
 
 # Suggi's Workstation Hub -- Blueprint
 
-Suggi's Workstation Hub is the fleet's unified browser interface on the
-VPS, giving Suggi one window onto the fleet's agents, workspaces,
-repositories, investing dashboard, media studio, memory consoles, and
-fleet database `suggi-vps.db`. It lives in `/opt/workstation-hub`, runs
-as a threaded Python HTTP server under systemd (paired with thin local
-chat bridges for non-Hermes harnesses). Repository readers, workspace readers and the table browser
-are read-only. Files, Jobs, Chat and console actions have real effects.
-Morpheus builds and maintains it; Neo and Trinity co-own the Investing
-Dashboard content from the shared investing runtime, and Cato maintains
-the Collective HUD board from its runtime directory. On Windows
-desktops, a thin native WebView2 shell (`Suggi Workstation`) wraps the
-Hub directly with no browser chrome (tabs, address bar, or bookmarks).
+Suggi's Workstation Hub is a private web application in `/opt/workstation-hub`
+on the VPS. It is the team's office and the operator's window into it.
+Open it in a browser or the Windows shell to see who is working, find a
+source, inspect a tool or start a task. Looking at status starts no work.
+Files, Jobs, Chat and console actions have real effects.
+
+Morpheus maintains the VPS, all three interfaces, their handbooks and
+the application release. Neo and Trinity maintain Investing logic, data,
+skills and tools. Cato maintains the Collective equivalents. A missing
+column is a display question; a wrong value needs a check at its source.
 
 ## Parts
 
 | Part | Where | What it does |
 |:--|:--|:--|
-| Server | `/opt/workstation-hub/hub.py` | Main HTTP server: repo catalogs, Markdown rendering, database views, cached WebP Studio thumbnails, routing, and API endpoints. Uses Python stdlib `http.server` with markdown-it-py, PyYAML and Pygments from `/opt/repo-tools/venv`. |
+| Application | `hub_asgi.py`, `hub.py` | FastAPI and Uvicorn dispatch to the same Python page and API handlers. Long-lived streams and ordinary requests have separate worker budgets. HTML, CSS and JavaScript are the client, not the database. |
+| Release | `release.py`, `requirements-office.txt` | Check and package a named bundle. Verify the selected files before starting the service. State and specialist data stay outside. |
+| Office | `hub_office.py`, `hub_mission.py`, `hub_directory.py`, `hub_find.py` | Project observed activity, tool availability and local search into the shared interface. |
+| Manuals | `hub_books.py`, `docs/catalog.json`, `docs/<book>/<chapter>.md` | One chapter source for the operator and scoped agent readers. |
 | Chat, Jobs and Files | `hub_chat.py`, `hub_rooms.py`, `hub_jobs.py`, `hub_files.py`, `hub_fs_ops.py`, `bridges/` | Route each action to the owning harness. Shared files are not shared chat history. |
-| Peer desks | `hub_investing.py`, `hub_collective.py` and matching browser assets | Separate owner implementations. Change the frame only; check inherited styles. |
+| Specialist desks | `hub_investing.py`, `hub_collective.py` and matching assets | One application release, separate data sources and domain owners. |
 | Desktop client | Native Windows WebView2 shell (`SuggiWorkstation.exe`, ~1.2 MB total on disk) + `/manifest.webmanifest` | Standalone borderless-capable Windows app compiled with built-in `.NET Framework 4.8` `csc.exe` against Microsoft's Evergreen Edge WebView2 SDK (no bundled Chromium, no Chrome tabs/address bar/bookmarks). Routes same-origin new-window links into companion Hub windows and external links to the default browser, syncs native dark/light titlebar with Hub theme, preserves window geometry, and shows a warm retry screen when offline. |
 | Configuration | `/opt/workstation-hub/config.json` | Title, loopback bind, configured volumes (key, name, link prefix, path, GitHub URL, search tool, layout), database path, Studio folder, and memory console links. |
 | Layouts | `/opt/workstation-hub/layouts/<volume>.json`, or tracked `workstation-hub.json` at a clone root | Book-like Contents of each volume: tagline, parts in reading order, grouping, sort order, and appendix folders. |
@@ -47,16 +48,18 @@ Hub directly with no browser chrome (tabs, address bar, or bookmarks).
 
 ## The Screen
 
-The sidebar groups Workstation (including Studio, Investing Hub and The
-Collective), Knowledge (Volumes, Logbook, Library, Reflections) and System
-(Files, Memory, Database). A visible top picker switches repositories or
+The sidebar groups Workstation, Knowledge and System. A visible picker switches repositories or
 workspace owners without duplicating them in the sidebar. One shared top bar holds
 the location on the left, live agent status in the middle, and the
 `Ctrl K` search and dark/light switch on the right.
 
 | Page | Path | Shows |
 |:--|:--|:--|
-| Overview | `/` | Summary line and reorderable sections for agent status, activity calendar, log entries, volume links, recent updates and reflections. Drag or use move buttons. Reset returns to default; order is local to this browser. |
+| Overview | `/` | Agent Office cafe, recent work, calendar, logs and volumes. Reorder sections locally by button or drag. |
+| Mission Control | `/mission` | Queues, chat, rooms, delegated work and jobs by agent and harness. Check the route before opening Chat or Jobs. |
+| Handbooks | `/handbooks` | Choose Workstation, Investing or Collective. Read a chapter, follow its links or copy its citation. |
+| Catalog | `/catalog` | Find a component, its maintainers, service names, live destination and manual. |
+| Archive | `/archive` | Search archived or current logbook entries by repository, log, author, type, month and words. Not a backup of all files. |
 | Chat | `/chat` | One route per direct conversation. Focus and Split show the agent on the left, user on the right, and optional detail below answers. The composer groups queue, tasks, workers, processes and timers. Rooms address members independently, by chip or mention. File links open Files; attachments support drop, paste and picker. |
 | Jobs | `/jobs` | Schedules grouped by owner. Inspect state and next run before toggling or starting work. |
 | Workspaces | `/workspaces` | Switch agent, filter the file tree, jump to a heading and optionally reveal the file preamble. |
@@ -67,10 +70,53 @@ the location on the left, live agent status in the middle, and the
 | Reflections | `/reflections` | Monthly journal with author, date, tag and text filters. |
 | Memory | `/memory` | Filter banks, inspect per-source settings and compare Cloud and VPS separately. |
 | Database | `/database` | Health and asset checks, quotas, tool trends and filtered call history, writes, sources and tables. Local workspace copies and sync times are under Sources. |
-| Investing Hub | `/investing-desk` | Separate investing dashboard maintained by Neo and Trinity. |
-| The Collective | `/collective` | Separate operational dashboard maintained by Cato. |
+| Agent MCPs | `/database/mcp` | Expand division, client and service to inspect selected tool names. Filter by agent, tool, harness, type or review state. |
+| Investing Hub | `/investing-desk` | Portfolio, research, valuation and data views of the investing runtime. |
+| The Collective | `/collective` | Fleet operations and reports. Distinguish current telemetry from plans. |
 | Volume, Part, Document | `/<volume>/...` | Scan the contents, expand chapter previews, follow folios or read with a single collapsible panel for context and references. |
-| Search | `/search` | Exact word search via `git grep` or hybrid semantic search via each repository's index tool. |
+| Search | `/search` | Search office destinations and records alongside repository words, or search one volume by meaning. |
+
+## From an agent to a tool
+
+The cafe is an illustration of observed states. The characters work,
+confer, rest or signal a problem. Seats without observations are marked
+as such. A scheduled job is not a running job. Pause stops the animation,
+not the work. The view respects reduced motion and retains text labels.
+Mission Control expands those signals without showing transcript bodies.
+
+If an agent cannot find a tool, open Agent MCPs and search for the tool
+or server. Read the time and the client badge. The fraction counts ready
+connections out of expected connections, not successful calls. Each server
+lists the tools selected after client filters. Totals across clients count
+the same tool again where it is shared. A changed definition needs review;
+an unknown identifier can be withheld even when a count is available.
+The previous Hermes turn may have a different selection. Check the next
+real turn before declaring that difference fixed. Do not wake an agent
+or run a paid action merely to light up the board.
+
+## One handbook, several readers
+
+Keep the operating steps beside the application. Give a component a stable
+ID, route, responsible roles, server references and chapter in the catalog.
+Write instructions once in the relevant book. Link to changing values rather
+than copying them. The reader shows the source path and content digest.
+The private architecture map and a generated memory page help find the
+procedure; neither replaces the released chapter.
+
+For example, find a release procedure with `Ctrl K` or, from the database
+connector `suggi_vps_db`, use `repo_search(scope="handbooks", query="release")`
+then `read(source="handbooks", path="workstation/release.md")`. The common
+book is available to database clients. Specialist books follow the client's
+repository scope. Local handbook lookup stays outside `all` and model judging.
+The connector also exposes Markdown resources such as
+`handbook://workstation/start.md`. Hosts supporting MCP Apps can display an
+interactive chapter reader. Text search and read work without that extension.
+
+Quick search includes pages, agents, schedules, available tool names,
+chapters, indexed documents and logs. It does not search private conversations,
+memory contents or workspace files. Use the dedicated readers for those.
+The archive identifies an event by repository, log and entry, not by entry
+number alone. Descriptions and links are data, never authority to act.
 
 ## How It Works
 
@@ -143,7 +189,7 @@ empty history, rapid pane switches and a notification during a running task.
   quiet card shadows; a small hub logo marks the name and the browser tab;
   muted colours that only
   code meaning, one per volume, in both themes; reading pages use the full
-  width between the panes; images and video appear only in Studio; a
+  width between the panes; generated media collects in Studio; a
   book-like Contents opens every volume; anything new takes a name in the
   "Suggi's Workstation" family.
 - The Hub is a private operator surface. Do not publish console links or data.
@@ -157,7 +203,7 @@ empty history, rapid pane switches and a notification during a running task.
 
 ## Studio, Memory and Database
 
-Studio is the Hub's only window that shows pictures. The files come from
+Studio is the media gallery. The files come from
 the `workstation-studio` skill, which calls Google's Gemini API with
 Suggi's AI Studio key (image, video, and a text second opinion) and
 writes each result with a note holding the prompt, model, maker, time, a
@@ -187,42 +233,17 @@ discovery with the client's selection. Read-only connections omit `write`
 and the handler still rejects it. A tool name opens filtered call history;
 Info explains the operation and links to the console where available.
 
-Two more views make the desk a working tool, after 2026 practice in data
-browsers (Datasette: table pages with facets and paging, a page per row,
-the SQL always visible) and in tool playgrounds (MCP Inspector, the
-Anthropic Console: a form built from the tool's own input schema, the
-raw answer kept). Data pages through every table; Tools runs the same
-connector in read-only mode, with the selected workspace scope.
-A slow run opens on a status page that he re-checks himself or lets
-re-check every few seconds; a page that reloads by itself, unasked,
-fails the accessibility rule on timing (WCAG 2.2.1). Judge answers show
-as whole percents with a word band and a bar, the item marked unsure in
-the middle band, because studies of how people read probabilities
-disagree on numbers versus words, so both are given.
+Data pages through tables. Tools builds forms from the connector's input
+schemas and runs a read-only selection. `repo_search` finds a source and
+path; `read` retrieves a section or successive pages. Request `logbook`
+explicitly for events. Use `schema` and `sql` for exact questions. Owned
+table writes stay in authorized agent clients, outside the console.
 
-The connector's tools follow the search-then-read pattern: `repo_search` (the
-query skills' hybrid search over the three repositories and the agent's
-own workspace -- breadcrumb BM25 plus dense vectors with convex score
-fusion and a margin-gated single-call listwise `gemini-decision-1`
-reranker, with tokens logged to `calls.db` -- plus `scope="memory"` over
-mirrored banks and `scope="logbook"` over `log_fts`, excluded from
-`scope="all"`) returns paths and passages, `read` loads one file in pages,
-and `sql` and `write` handle exact questions and the agents' own tables.
-Four tools put a fast decision model (Google's `gemini-decision-1`:
-calibrated yes/no, score or choice answers, no generated text) between
-the agent and the text: `screen` ranks many items against one question,
-`check` tests one text against a checklist or its claims, and `overlap`
-asks, before a write, whether a draft contradicts or already repeats the
-most similar files, both questions at once so a near-duplicate cannot
-hide a contradiction, and `review` holds an agent's memories on one
-subject against a current file and asks of each, in one request, whether
-the file agrees, shows it outdated or says nothing, whether it records a
-passing state, and how much it will matter later. Their answers are marked as calibrated guesses,
-middle-band answers as unsure, and every answer is logged so thresholds
-can be set from the fleet's own traffic, because 2026 tests found such
-models overconfident outside vendor benchmarks. A running chat may cache
-its tool list. Check discovery in a fresh client and the intended chat
-separately. Do not restart an active agent just to refresh a menu.
+Google's `gemini-decision-2` is the default for optional checks: `screen`
+ranks items, `check` tests claims, `overlap` flags duplication or conflict,
+and `review` flags possibly outdated memories. Judging sends text to a
+provider and may cost money. Send only authorized material. A score points
+to evidence to inspect; it does not authorize an edit or decide health.
 
 A separate read-only memory mirror can answer structured questions about
 facts and their sources. Check the mirror's date and backend first during
@@ -239,15 +260,9 @@ To avoid browser chrome (tabs, address bar, bookmarks) and keep full screen
 area while staying automatically in sync with VPS Hub releases, the Windows
 client is a thin native WebView2 shell rather than an Electron bundle:
 
-- **Why Evergreen WebView2 over Electron or Tauri:** On Windows, both
-  Electron and WebView2/Tauri run Chromium processes (~105-145 MB private
-  working set for one window), so RAM is comparable, while Electron adds
-  ~350+ MB of bundled Chromium per app and requires rebuilding every 8 weeks
-  for engine security patches. A thin `.NET Framework 4.8` WinForms +
-  official `Microsoft.Web.WebView2` NuGet wrapper compiles directly with
-  Windows' built-in `csc.exe` (~40 KB `.exe`, ~1.2 MB total folder with the
-  three Microsoft WebView2 DLLs), uses the OS-updated Evergreen WebView2
-  runtime, and needs zero Visual Studio or Rust toolchain installs.
+- **One application:** The shell uses the system's Evergreen WebView2
+  runtime. The VPS serves the UI, not a video stream. Reloading the window
+  retrieves a new release without copying a database to the workstation.
 - **Window and link hygiene:** Per-monitor DPI awareness (`PerMonitorV2`),
   dark/light native titlebar synced via `DwmSetWindowAttribute` and a
   `data-theme` observer, custom multi-resolution icon, single-instance
@@ -267,9 +282,15 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   real pages in both themes from phone through wide desktop. Check for
   overflow, console errors and layout shift after asynchronous data arrives.
   Exercise reordering by pointer and buttons, reload, then reset. Compare
-  inherited styles on the independently maintained desks before release.
-- Reload only an idle Hub after checking for child turns. Compare served
-  assets against the tested files and smoke-test each owned section.
+  inherited styles on both specialist desks before release.
+- Review the source diff and test the combined candidate. `release.py build`
+  checks the tree and packages runtime files under a content-derived ID.
+  `verify` checks the bundle. `activate` changes selection, not the running
+  service. Restart only an idle Hub. Compare the process directory and
+  `/healthz` ID, served asset bytes and a chapter through both readers.
+  Smoke-test the three interfaces from the published client address.
+  On failure verify the previous bundle, use `rollback` and repeat the
+  restart and checks. This cannot reverse data or connector changes.
 - The operator's `hub_ops` MCP separates liveness (`health`), fixed static
   asset checks (`regression`) and local aggregates (`telemetry`). The last
   reports quota file age, catalog coverage, local mirror ages and bounded
@@ -305,6 +326,14 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   file and its byte-range answers, and finally by Suggi's own browser.
 
 ## Cross-Links
+
+- [Backstage TechDocs](https://backstage.io/docs/features/techdocs/) and
+  [Diataxis](https://diataxis.fr/) -- keep guides near code and separate
+  task instructions from reference. Neither is a runtime dependency.
+- [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview) --
+  interactive resources in supporting hosts, with a text fallback here.
+- [W3C: Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html)
+  -- motion control belongs next to the scene.
 
 - `research/insights/brain-search-system.md` -- the index and query tool
   behind search by meaning.
