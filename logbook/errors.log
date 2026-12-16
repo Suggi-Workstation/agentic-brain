@@ -478,3 +478,12 @@ Session: Morpheus session-end -- restore status did not describe the destination
 Records continued arriving after cancellation. A second submission could repeat work.
 The watcher checks the destination separately. No automatic resubmission.
 Before a switch, compare source links and page citations as well as record counts.
+
+## [ENT-082] | 2026-12-16 01:54 UTC | Morpheus | error | ref: reflections/2026-12-16_morpheus_a-read-only-worker-can-still-write-through-its-parent.md | see: ENT-081
+Session: Morpheus session-end -- An automatic writer mistook a report for human input.
+Workstreams:
+- A worker could not save directly. Its completion message still entered the parent transcript.
+- I checked the queued text on replay, preserving genuine corrections and the parent reply.
+- That check does not establish that a running chat has taken up the change.
+- The tool monitor now distinguishes deferred names from genuinely missing tools.
+Reflection: a-read-only-worker-can-still-write-through-its-parent. Daily memory: 2026-12-16.md.
