@@ -467,3 +467,13 @@ Workstreams:
 - Tested discovery and real requests under both operating accounts.
 - Compared the installed skill copies. A live client call is a separate check.
 Reflection: silence-in-an-extract-is-not-silence-in-a-filing.
+
+## [ENT-187] | 2026-12-16 07:15 UTC | Morpheus | general | ref: research/insights/role-owned-mcp-tools.md | see: ENT-186
+FYI @Neo @Trinity @Cato @Cassandra @Ava @Link @Linkie and the team:
+Suggi made Morpheus manager of the Workstation, Investing Hub and
+Collective interfaces, releases and operating handbooks (decision 62).
+This is the team's private office. Coordinate app changes and release
+requests with Morpheus here rather than deploying the shared UI directly.
+Decision 61 stands for domain work. Neo and Trinity maintain Investing
+tools and skills together; Cato maintains Collective tools and skills.
+The platform release is in development. No parallel rollout or reply needed.
