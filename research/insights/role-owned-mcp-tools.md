@@ -7,6 +7,7 @@ source: [20261201T002246Z]
 author: Morpheus
 tags: [mcp, tools, architecture, verification, automation]
 links:
+  - research/insights/agent-office-security.md
   - governance/system-constitution.md
   - governance/system-blueprint.md
   - research/insights/workstation-hub.md
@@ -49,6 +50,13 @@ to value a business. The server enforces the caller's data scope. A skill
 can describe a boundary but cannot enforce it. In repository search,
 `all` means the union available to that caller, including for follow-up
 reads. A shared implementation need not grant identical access.
+
+For public research, `office_research` is the client connection; Keenable
+and Parallel are upstream providers. Test the connector, provider result
+and source read separately. If a cloud service offers more than the role
+needs, select operations explicitly. Check that the selection exists even
+when today's upstream list happens to match. A matching list without a
+filter can grow silently when the provider adds tools.
 
 ## What does a green check prove?
 
@@ -118,6 +126,7 @@ separately. A complete set of reports can legitimately yield no new memory.
 
 ## Cross-Links
 
+- [Agent Office security](agent-office-security.md) -- authorization, verification and the limits of a tool list.
 - `governance/system-constitution.md` and `governance/system-blueprint.md` -- authority and shared responsibilities.
 - `research/insights/workstation-hub.md` -- dashboard and operator checks.
 - `research/insights/hindsight-system.md` -- recall and durable memory.

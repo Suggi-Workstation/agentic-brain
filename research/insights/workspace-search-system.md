@@ -10,6 +10,8 @@ source:
 author: Morpheus
 tags: [workspace-search, semantic-search, brain-index, agent-architecture, per-agent, embeddings, reranker]
 links:
+  - governance/system-blueprint.md
+  - research/insights/agent-office-security.md
   - research/proposals/per-agent-workspace-search.md
   - research/insights/brain-search-system.md
   - research/insights/hindsight-system.md
@@ -19,45 +21,43 @@ links:
 
 # Per-Agent Workspace Search -- Semantic Search Inside Agent Workspaces
 
-Per-agent workspace search runs the same hybrid retrieval engine used by the
-shared repositories for every core agent's private workspace
-(Hermes profiles under `scripts/workspace-search/`; Antigravity and OpenClaw
-peers under `/srv/agents/<agent>/workspace-search/`), indexing only that
-agent's own Markdown folders and sharing the VPS's warm embedding daemon at
-zero extra model RAM. Each agent queries its workspace either through
-`suggi_vps_db` `repo_search(scope="workspace")` (the primary MCP fast path)
-or its own `query-workspace-<agent>` skill, keeping personal notes strictly
-isolated from other agents and from the public repositories.
+Workspace search finds an agent's own Markdown notes on the Office VPS.
+Each participating workspace has a separate index and a configured list
+of folders. Start with `suggi_vps_db.repo_search` using `scope="workspace"`.
+Read the result with `read`, `source="workspace"` and its exact path. Use
+an agent's workspace query skill when a native index check is required.
+This is not a public web search or conversational memory lookup.
 
-## Scope and Isolation
+## Scope and separation
 
-Workspace search is strictly per-entity (Rule R22), separate from the three
-shared repository indexes (`brain`, `forge`, `investing`) and from Hindsight
-conversational memory:
+Workspace search is per-entity. Do not merge the following collections:
 
 - **Hindsight** remembers conversations, decisions, and consolidated
   observations (`research/insights/hindsight-system.md`).
-- **Shared repo search** indexes the public org repositories
+- **Repository search** looks through the repositories the client may use
   (`research/insights/brain-search-system.md`).
-- **Workspace search** indexes each agent's own Git-tracked personal folders
-  in place without copying them into another store.
+- **Workspace search** indexes configured Markdown from that role. The
+  database also keeps a separate, derived catalog for file reads.
 
-| Agent | Harness | Engine path | Indexed `include_dirs` | Query skill |
-|:--|:--|:--|:--|:--|
-| Morpheus | Hermes | `workspace-morpheus/scripts/workspace-search/` | `memory/`, `identity/` | `query-workspace-morpheus` |
-| Neo | Hermes | `workspace-neo/scripts/workspace-search/` | `knowledge/`, `frameworks/`, `identity/` | `query-workspace-neo` |
-| Cassandra | Hermes | `workspace-cassandra/scripts/workspace-search/` | `knowledge/`, `frameworks/`, `identity/` | `query-workspace-cassandra` |
-| Trinity | Antigravity | `/srv/agents/trinity/workspace-search/` | `knowledge/`, `memory/`, `frameworks/`, `identity/` | `query-workspace-trinity` |
-| Cato | Antigravity | `/srv/agents/cato/workspace-search/` | `knowledge/`, `memory/`, `frameworks/`, `reports/`, `identity/` | `query-workspace-cato` (+ `query-collective` for `/srv/collective/The-Collective`) |
-| Ava | OpenClaw | `/srv/agents/ava/workspace-search/` | `memory/`, `identity/`, `knowledge/` | via `suggi_vps_db` `repo_search(scope="workspace")` |
+| Workspace | Engine | Indexed folders | Native reader or connector |
+|:--|:--|:--|:--|
+| Morpheus | In workspace | `memory/`, `identity/` | `query-workspace-morpheus` |
+| Neo | In workspace | `knowledge/`, `frameworks/`, `identity/` | `query-workspace-neo` |
+| Cassandra | In workspace | `knowledge/`, `frameworks/`, `identity/` | `query-workspace-cassandra` |
+| Trinity | Role-managed | `knowledge/`, `memory/`, `frameworks/`, `identity/` | `query-workspace-trinity` |
+| Ava | Role-managed | `memory/`, `identity/`, `knowledge/` | `repo_search` |
 
-In `suggi-vps.db`, each workspace sits in its own SQLite file attached only to
-that agent's MCP connector (plus Morpheus as VPS admin), enforcing per-agent
-isolation structurally.
+An ordinary workspace request resolves to the registered caller. A separate
+administrative inspection can name a different workspace. Check the actual
+scope on both search and read; a path returned to one client conveys no
+permission to another. Connector checks do not establish isolation of the
+underlying operating-system accounts.
 
 ## Parts
 
-Inside each `<workspace>/scripts/workspace-search/`:
+Hermes engines live under `scripts/workspace-search/`. For a managed engine
+use its registered tool folder rather than assuming it is inside the Git
+workspace. The common parts are:
 
 | File | Role |
 |:--|:--|
@@ -65,68 +65,57 @@ Inside each `<workspace>/scripts/workspace-search/`:
 | `index.py` | Incremental Markdown indexer walking only `include_dirs`, reusing vectors for unchanged chunks |
 | `query.py` | Hybrid retrieval (`hybrid_search`), freshness check (`--check-freshness`), and CLI |
 | `eval.py` | Gold-set evaluation harness (`gold-queries.yaml` -> `index-data/eval-results.json`) |
-| `tests/` | Unit tests for freshness, keyword tokenization, chunk reuse, reranking, and evaluation |
+| `tests/` where present | Isolated checks on the retrieval implementation |
 | `index-data/` | Gitignored derived artifacts (`chunks.jsonl`, `vectors.npy`, `meta.json`, `manifest.json`, `heartbeat.json`) |
 
 ## How It Works
 
-1. **Shared warm daemon:** Every workspace index sends embedding requests to
-   the fleet's shared `brain-embed.service` (`IEITYuan/Yuan-embedding-2.0-en`,
-   1024-dim, stateless HTTP) with in-process fallback if the daemon is down.
-2. **Retrieval parity with repo search:** Each workspace `query.py` runs the
-   exact same two-stage pipeline as `brain-index`, `forge-index`, and
-   `investing-index`:
-   - **Stage 1 (local):** Dense vectors + zero-reembed `[File | Title | Section]`
-     breadcrumb inverted-postings BM25 -> full-corpus convex score fusion
-     (`0.65 * dense_norm + 0.35 * bm25_norm`, `pool_k = 50`) -> unique-file
-     deduplication to top 20 files.
-   - **Stage 2 (margin-gated):** When `top1 - top2 < 0.08`, one single-call
-     listwise `gemini-decision-1` `noul` request compares the `<=20` unique
-     files and blends `0.75 * decision_norm + 0.25 * fused_norm`; clear local
-     winners (`gap >= 0.08`) return immediately at zero API cost. Automatic
-     fallback to local ONNX `cross-encoder/ettin-reranker-150m-v1` and then
-     convex fusion when offline or without an API key.
-3. **Automatic refresh:** The VPS watcher (`/opt/repo-tools/watch.py`, every
-   minute) checks `query.py --check-freshness` for every workspace carrying
-   `scripts/workspace-search/` and runs incremental `index.py` whenever
-   tracked Markdown hashes change. Unchanged files cost sub-second hash
-   checks and zero re-embedding.
-4. **Usage:** Core agents call `suggi_vps_db search(scope="workspace")` (then
-   `read` on the returned path) or run `query.py "<question>" --top-k 20` via
-   their workspace query skill.
+1. **Build.** The workspace watcher checks freshness with the engine's
+   `query.py --check-freshness`. On a change, `index.py` updates the local
+   chunks and embeddings. Unchanged chunks can reuse vectors. An index
+   refresh is not a Git push or a memory save.
+2. **Find.** The engine matches the question to dense vectors and to a
+   keyword index including file, title and section. It combines scores
+   according to the engine configuration and deduplicates results by file.
+3. **Order.** A clear local winner can skip the second pass. On a close
+   result, the configured ranker can compare candidates. If a hosted
+   comparison is unavailable the engine can fall back to a local ranker
+   or the combined scores. Check the actual mode before reporting a cost.
+4. **Read.** Inspect the matched file and heading. A passage is not the
+   whole file. For a changing source, compare the catalog revision, working
+   copy and freshness receipt before acting on a discrepancy.
 
 ## Operations and Verification
 
-- **Health check:** `python scripts/workspace-search/query.py --check-freshness`
-  validates `heartbeat.json`, metadata, vectors, and live MD5 hashes of every
-  file inside `include_dirs`.
-- **Unit tests:** `python -m unittest discover -s tests` inside
-  `scripts/workspace-search/` (uses temporary directories and fakes; never
-  touches live data).
-- **Gold-set eval:** `python scripts/workspace-search/eval.py` verifies every
-  gold file is indexed and measures Top-1/3/5, Recall@20 (must be >= 80%), MRR,
-  nDCG@20, rerank mode breakdown, and latency.
+- Use the engine's own environment for `query.py --check-freshness`. A
+  stale, unverifiable or missing index is not evidence that the note does
+  not exist. Check the watcher and source scope first.
+- Test a known note and a note left outside the configured folders. Check
+  that an ordinary client cannot request a different role's test workspace.
+  Stop on a scope mismatch or on an unexpected disclosure.
+- After changing the engine, run its tests where provided and evaluate the
+  same reviewed question set with `eval.py`. Compare ranking, recall,
+  fallback use and latency. Evaluation questions are not indexed answers.
 
 ## Limits
 
-- Workspace indexes are derived caches kept out of Git; losing `index-data/` is
-  recovered by running `index.py --force`.
-- Only directories listed in `include_dirs` are searched by workspace search;
-  root governance files (`AGENTS.md`, `SOUL.md`, `IDENTITY.md`, `BOX.md`,
-  `HUD.md`) are catalogued separately as kind `core` in `suggi-vps.db`.
-- Margin-gated `gemini-decision-1` reranking sends ambiguous candidate passages
-  to Google's paid Decisions API (not used for training); unset keys or offline
-  runs fall back transparently to local CPU reranking.
+- The index is derived, not a backup. Root handbooks can be present in
+  the database catalog even when the workspace engine does not scan them.
+- A hosted reranker can send candidate passages outside the machine.
+  Only use it within the authorized data scope. Check this index's actual
+  configuration; it is separate from public search ranking.
 
 ## Cross-Links
 
+- `governance/system-blueprint.md` -- repository and workspace roles.
+- [Agent Office security](agent-office-security.md) -- authorization, verification and the limits of a tool list.
 - `research/insights/brain-search-system.md` -- shared repository search engine
   and retrieval design
 - `research/insights/hindsight-system.md` -- durable conversational memory
   (complements workspace file search)
 - `research/insights/vps-brainclone-plus-index.md` -- watcher that keeps repo
   and workspace indexes fresh
-- `research/insights/workstation-hub.md` -- `suggi-vps.db` workspace isolation
+- `research/insights/workstation-hub.md` -- workspace catalog
   and MCP search tool
 - `research/proposals/per-agent-workspace-search.md` -- originating design
   proposal

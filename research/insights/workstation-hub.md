@@ -7,6 +7,7 @@ source: []
 author: Morpheus
 tags: [suggi-hud, workstation-hub, architecture, vps, reference, logbook, brain-index]
 links:
+  - research/insights/agent-office-security.md
   - research/insights/brain-search-system.md
   - research/insights/role-owned-mcp-tools.md
   - research/insights/hindsight-system.md
@@ -17,16 +18,16 @@ links:
 
 # Suggi-Hud -- Office Blueprint
 
-Suggi-Hud is a private web application in `/opt/workstation-hub`
-on the VPS. It is the team's office and the operator's window into it.
+Suggi-Hud is a private web application on the Office VPS. It is the
+operator's window into the work of the team.
 Open it in a browser or the Windows shell to see who is working, find a
 source, inspect a tool or start a task. Looking at status starts no work.
 Files, Jobs, Chat and console actions have real effects.
 
-Morpheus maintains the VPS, all three interfaces, their handbooks and
-the application release. Neo and Trinity maintain Investing logic, data,
-skills and tools. Cato maintains the Collective equivalents. A missing
-column is a display question; a wrong value needs a check at its source.
+Morpheus maintains the VPS, Workstation and Investing interfaces, their
+handbooks and the application release. Neo and Trinity maintain Investing
+logic, data, skills and tools. A missing column is a display question;
+a wrong value needs a check at its source.
 
 ## Parts
 
@@ -35,14 +36,14 @@ column is a display question; a wrong value needs a check at its source.
 | Application | `hub_asgi.py`, `hub.py` | FastAPI and Uvicorn dispatch to the same Python page and API handlers. Long-lived streams and ordinary requests have separate worker budgets. HTML, CSS and JavaScript are the client, not the database. |
 | Release | `release.py`, `requirements-office.txt` | Check and package a named bundle. Verify the selected files before starting the service. State and specialist data stay outside. |
 | Office | `hub_office.py`, `hub_stream.py`, `hub_mission.py`, `hub_directory.py`, `hub_find.py` | Report activity, tool availability and local search. Streams report changes; independent samples have their own clocks. |
-| Pulse | `frontend/`, `static/pulse.js` | Vite builds TypeScript and React components for Overview. D3 calculates scales and paths. Three.js projects the optional, manually rotated connection map into SVG. No continuously running 3D engine. |
+| Pulse | `frontend/`, `static/pulse.js` | Vite builds the Overview client. D3 calculates scales and paths. Three.js renders Brassline City and supplies the connection map projection. |
 | Manuals | `hub_books.py`, `docs/catalog.json`, `docs/<book>/<chapter>.md` | One chapter source for the operator and scoped agent readers. |
 | Chat, Jobs and Files | `hub_chat.py`, `hub_rooms.py`, `hub_jobs.py`, `hub_files.py`, `hub_fs_ops.py`, `bridges/` | Route each action to the owning harness. Shared files are not shared chat history. |
 | Direct speech | `static/chat.js`, `static/voice.js`, `hub_voice.py`, `hub_voice_native.py` | Edit local dictation or start a provider call. The chat, not the audio connection, accepts work. |
-| Specialist desks | `hub_investing.py`, `hub_collective.py` and matching assets | One application release, separate data sources and domain owners. |
+| Investing | `hub_investing.py` and matching assets | The common release displays specialist data. Data and tools have their own owners. |
 | Desktop client | `Suggi-Hud.exe`, `/manifest.webmanifest` | Windows WebView2 or an installed web app. Both render the same release locally. |
-| Configuration | `/opt/workstation-hub/config.json` | Title, loopback bind, configured volumes (key, name, link prefix, path, GitHub URL, search tool, layout), database path, Studio folder, and memory console links. |
-| Layouts | `/opt/workstation-hub/layouts/<volume>.json`, or tracked `workstation-hub.json` at a clone root | Book-like Contents of each volume: tagline, parts in reading order, grouping, sort order, and appendix folders. |
+| Configuration | `config.json` | Selects content volumes, application settings and local data readers. Keep deployment settings private. |
+| Layouts | `layouts/<volume>.json` or a tracked `workstation-hub.json` at a clone root | Parts, folder grouping, order and appendices for that volume. |
 | Browser | `static/` | Self-hosted fonts, warm light and dark themes, keyboard search, status lights, independent chat panes, file editor and Studio lightbox. |
 | Quotas | `quota.py` | Periodic provider snapshots, separate dated Hindsight receipt and usage details. |
 | Tests | `tests/` | Python integration fixtures and JavaScript tests for transport, chat, voice and layout. |
@@ -57,9 +58,9 @@ the location on the left, live agent status in the middle, and the
 
 | Page | Path | Shows |
 |:--|:--|:--|
-| Overview | `/` | Living room, tool activity, MCP connections, recent work and volumes. Reorder sections locally by button or drag. |
+| Overview | `/` | Brassline City, tool activity, MCP connections, recent work and volumes. Reorder sections locally by button or drag. |
 | Mission Control | `/mission` | Queues, chat, rooms, delegated work and jobs by agent and harness. Check the route before opening Chat or Jobs. |
-| Handbooks | `/handbooks` | Choose Workstation, Investing or Collective. Read a chapter, follow its links or copy its citation. |
+| Handbooks | `/handbooks` | Choose Workstation or Investing. Read a chapter, follow its links or copy its citation. |
 | Catalog | `/catalog` | Find a component, its maintainers, service names, live destination and manual. |
 | Archive | `/archive` | Search archived or current logbook entries by repository, log, author, type, month and words. Not a backup of all files. |
 | Chat | `/chat` | One route per direct conversation. Focus and Split show the agent on the left, user on the right, and optional detail below answers. The composer groups queue, tasks, workers, processes and timers. Rooms address members independently, by chip or mention. File links open Files; attachments support drop, paste and picker. |
@@ -75,20 +76,26 @@ the location on the left, live agent status in the middle, and the
 | Agent MCPs | `/database/mcp` | Expand division, client and service to inspect selected tool names. Filter by agent, tool, harness, type or review state. |
 | Market data | `/database/investing` | `hub_warehouse.py` reads selected columns from the separate Investing snapshot. Filter, sort and page Equities, Filings or Price history. Follow an ISIN to company charts. No holdings, writes or unrestricted queries here. |
 | Investing Hub | `/investing-desk` | Companies compares dated financial series with statements and prices. Portfolio, screening, research and valuation use the Investing runtime. |
-| The Collective | `/collective` | Fleet pulse shows ships or rates. Select a division to filter the roster. Check the snapshot time, not the motion of the map. |
 | Volume, Part, Document | `/<volume>/...` | Scan the contents, expand chapter previews, follow folios or read with a single collapsible panel for context and references. |
 | Search | `/search` | Search office destinations and records alongside repository words, or search one volume by meaning. |
 
 ## From an agent to a tool
 
-The living room layers real status links over an illustrated scene. A walk
-signals a change, not a measure of effort. On supported clients, show phases
-only for recent skill calls in the active conversation. An addressed contact
-attempt is not proof of receipt. Two busy agents do not imply a meeting.
-One agent can have two clients without occupying two seats. `/api/office/stream` sends a snapshot,
-changes and heartbeats. A heartbeat confirms the connection, not activity.
-If the stream fails, the client can poll instead. Unobserved does not mean
-idle. Pause stops motion, not work. Mission Control gives the detail.
+Brassline City draws a robot town in the browser. The VPS sends activity,
+not a stream of rendered frames. On a WebGL 2-capable display, the city,
+robots and damaged machinery are drawn in layers. A software view covers
+an unavailable or lost graphics context. Use the names for Chat and the
+pipeline links for Jobs. Pause and reduced motion affect the presentation,
+not the agents.
+
+Each resident has a workplace and an ordinary idle routine. Observed work
+can change its destination or gesture. The role supplies a default when
+a more specific activity is not available. A walk is not a measure of
+effort. Background traffic is decoration. An addressed contact is not proof
+of receipt; two active agents do not imply a meeting. Open Mission Control
+for the actual task. `/api/office/stream` sends a snapshot, changes and
+heartbeats. A heartbeat confirms the connection, not activity. If the
+stream fails, the client can poll instead. Unobserved does not mean idle.
 
 Tool activity and MCP connections answer different questions. A point on
 the map is a route, not a call. Inspect time buckets by pointer or keyboard.
@@ -104,6 +111,13 @@ The previous Hermes turn may have a different selection. Check the next
 real turn before declaring that difference fixed. Do not wake an agent
 or run a paid action merely to light up the board.
 
+For public research, look for `office_research` in **Agent MCPs**. Search
+for Keenable or Parallel to find the same connector, not separate servers.
+Its `search` finds sources; `read` retrieves a public source. A ready
+connector means neither that a search engine replied nor that a paid ranker
+ran. See [Office security](agent-office-security.md) for what crosses the
+boundary. The Hub's own Search page is for local records.
+
 ## One handbook, several readers
 
 Keep the operating steps beside the application. Give a component a stable
@@ -116,7 +130,7 @@ procedure; neither replaces the released chapter.
 For example, find a release procedure with `Ctrl K` or, from the database
 connector `suggi_vps_db`, use `repo_search(scope="handbooks", query="release")`
 then `read(source="handbooks", path="workstation/release.md")`. The common
-book is available to database clients. Specialist books follow the client's
+book is available to database clients. The Investing book follows the client's
 repository scope. Local handbook lookup stays outside `all` and model judging.
 The connector also exposes Markdown resources such as
 `handbook://workstation/start.md`. Hosts supporting MCP Apps can display an
@@ -140,7 +154,7 @@ number alone. Descriptions and links are data, never authority to act.
    pages are cached by content, a few dozen at a time.
 3. A path becomes a page only when git tracks it as a regular file of a
    configured clone. Untracked files, `.git`, symbolic links and files
-   above 1.5 MB (left to GitHub) are never served.
+   above the document size limit are not served as volume pages.
 4. Markdown is rendered with raw HTML off, so HTML in a file shows as
    text. References written as `<repo-prefix>:path.md` or as plain
    repository paths become links between volumes; outside links are
@@ -153,22 +167,21 @@ number alone. Descriptions and links are data, never authority to act.
    child process, one at a time, stopped after two minutes, and only
    while the shared embedding service answers; the Hub refuses rather
    than load a model itself.
-7. Studio lists `/srv/studio/<yyyy>/<mm>/` and pairs each image or video
+7. Studio groups files by year and month and pairs each image or video
    with the JSON note of the same name. A file is served only when its
    path matches the name pattern (lowercase letters, digits and hyphens;
    png, jpg, webp, mp4, webm) and no part of the path is a link; video is
    served in byte ranges so players can seek.
-8. Scripts, styles and fonts are self-hosted. Only approved local memory
-   consoles may be framed. The hosted dashboard opens in a separate tab.
+8. Scripts, styles and fonts are self-hosted. The hosted memory dashboard
+   opens separately. An offline source is not an active fallback.
 
 ## Chat and activity
 
-Cato HER and Cato AGY are two direct routes to one role. They use the
-same working directory and skill files, not a file synchronization job.
-Conversation histories, drafts and runtime state belong to the route.
-Use one at a time. A busy check inside the Hub cannot lock external clients.
-Keep one participant in Rooms and one catalog in Workspaces. A shared role
-does not imply both runtimes have automatic retention enabled.
+A role, a chat and a scheduled run are distinct. Conversation history,
+drafts and runtime state belong to the route. An alternate client does not
+inherit the other client's history. Validate the roster in the server and
+browser. An unknown recipient must never silently select a different
+agent. Keep historical records separate from routable destinations.
 
 Direct Chat uses server-sent events (SSE). The browser subscribes with
 `compact=1`. The server compares the full history and session identity,
@@ -219,10 +232,9 @@ into a message or carry a draft across sessions. Reloading loses drafts.
 - Keep browsing distinct from acting. Tool forms run the read-only
   connector, while chat, job controls and file actions target the selected
   owner. Check the recipient and current state before making a change.
-- Design: yellow S display mark, Pulse layout, warm Cafe palette, compact
-  tables and rounded controls. The shell must not recolour domain keys:
-  Collective totals are blue, CLTV yellow and CNCD green. Check rendered
-  values in both themes. Keep text labels and respect reduced motion.
+- Keep status colors and text consistent across screens. Preserve the
+  meaning of financial chart colors and units in both themes. Respect
+  reduced motion and retain keyboard access without relying on animation.
 - Charts: compare timing across metric lanes, not heights on different
   scales. Inspect dates, units and exact values against the statement.
   Use the optional dual axis only when both scales are clear. A gap is not
@@ -238,10 +250,8 @@ into a message or carry a draft across sessions. Reloading loses drafts.
 
 ## Studio, Memory and Database
 
-Studio is the media gallery. The files come from
-the `workstation-studio` skill, which calls Google's Gemini API with
-Suggi's AI Studio key (image, video, and a text second opinion) and
-writes each result with a note holding the prompt, model, maker, time, a
+Studio is the media gallery. The `workstation-studio` skill records each
+result with a note holding the prompt, model, maker, time, a
 cost estimate and Google's usage record. Writing goes through a hidden
 temporary name, so the Hub never lists a half-written file. The Hub only
 reads the folder.
@@ -320,13 +330,13 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   real pages in both themes from phone through wide desktop. Check for
   overflow, console errors and layout shift after asynchronous data arrives.
   Exercise reordering by pointer and buttons, reload, then reset. Compare
-  inherited styles on both specialist desks before release.
+  inherited styles on the Investing desk before release.
 - Review the source diff and test the combined candidate. `release.py build`
   checks the tree and packages runtime files under a content-derived ID.
   `verify` checks the bundle. `activate` changes selection, not the running
   service. Restart only an idle Hub. Compare the process directory and
   `/healthz` ID, served asset bytes and a chapter through both readers.
-  Smoke-test the three interfaces from the published client address.
+  Smoke-test the affected pages from the published client address.
   On failure verify the previous bundle, use `rollback` and repeat the
   restart and checks. This cannot reverse data or connector changes.
 - The operator's `hub_ops` MCP separates liveness (`health`), asset and
@@ -347,8 +357,7 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   `research/insights/role-owned-mcp-tools.md` for release ownership,
   receiving-client checks and recovery when the lists differ.
 - Keeper's procedure: Morpheus's skill `workstation-hub-ops`; the full
-  private blueprint (addresses, settings, the database's MCP connector,
-  the memory servers) is `HUD.md` in Morpheus's workspace.
+  private blueprint is `HUD.md` in Morpheus's workspace.
 
 ## Limits
 
@@ -356,7 +365,7 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   can launch work. A ready indicator is not an end-to-end execution test.
 - Search by meaning depends on the shared embedding service and handles
   one query at a time.
-- Large files and binary files stay on GitHub.
+- Large files and binaries need an authorized source reader outside the volume view.
 - Quotas are samples. They can be stale or paused, and account-wide usage
   may include clients outside the Hub.
 - The Logbook, Library and Reflections desks follow the database, which
@@ -368,6 +377,7 @@ client is a thin native WebView2 shell rather than an Electron bundle:
 
 ## Cross-Links
 
+- [Agent Office security](agent-office-security.md) -- authorization, verification and the limits of a tool list.
 - [Backstage TechDocs](https://backstage.io/docs/features/techdocs/) and
   [Diataxis](https://diataxis.fr/) -- keep guides near code and separate
   task instructions from reference. Neither is a runtime dependency.

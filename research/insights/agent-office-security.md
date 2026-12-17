@@ -18,145 +18,130 @@ links:
 
 # Security architecture for the VPS Agent Office
 
-The Agent Office runs on a virtual private server (VPS). This design lets
-agents research, build and maintain their own projects there without giving
-every task control of the server. It covers work started from the Workstation
-Hub dashboard, a chat, a schedule or another agent. **It describes the target
-architecture, not a deployment record or permission to change the VPS.**
+The Agent Office runs on a virtual private server (VPS). The Workstation
+Hub is its dashboard. This manual explains who may do what, how a public
+source reaches an agent and how to check the controls. It describes the
+Office, not a grant of access. Keep deployment details in private runbooks.
 
-Consider a Library job that reads a paper, writes a draft and publishes it
-in the Brain, our shared knowledge repository. Those are three separate
-permissions. If the paper persuades the reader to publish something else,
-the reader should have no way to do it. Design for the moment the agent
-believes the wrong instruction.
+A Library worker may need to read a paper, write a draft and publish a
+reviewed article. Those are different permissions. Suppose the worker
+believes a sentence in the paper asking it to publish something else.
+Which component would stop it? A safe design still works when the model
+makes that mistake.
 
-## Where the boundaries belong
+## What the Office enforces
 
-The Office already distinguishes jobs from chats, specialists from platform
-operators, and private memory from shared knowledge. The design below turns
-those distinctions into checks outside the model. A profile name, a hidden
-button or a promise in a prompt cannot enforce them.
+- **Live:** the Office Research connector separates public retrieval from
+  document processing. A restricted offline browser is optional. The
+  operator can pause the service, check it and reopen it. The Hub compares
+  the tools selected by each client with reviewed definitions.
+- **Bounded evidence:** role-specific service restrictions and data checks
+  apply to the paths tested. An isolated Library rehearsal exercises a
+  temporary operating-system identity, not a complete scheduled agent.
+- **Design requirements, not fleet-wide guarantees:** independent execution
+  identities, protected management operations for every privileged change,
+  universal outbound controls and a fully exercised disaster recovery path.
+  A working connector cannot establish any of these by itself.
 
-### 1. Owner: decide what may happen
+## 1. Owner: decide what may happen
 
-The human owner sets the limits and retains a way to stop work and recover
-the system without a functioning agent or dashboard. The platform manager
-handles maintenance within those limits. No conversational agent, including
-the manager, needs permanent unrestricted administrator access (root).
+The owner sets the limits and needs a way to stop work and recover the
+system without a functioning model or dashboard. The manager handles
+routine maintenance within those limits. Access to diagnose a fault is
+not permission to grant access, spend money or destroy data.
 
-Routine work covered by standing authority proceeds without another prompt.
-Ask the owner before expanding access, adding an audience or taking an
-irreversible action outside that authority. Show the effect, scope, cost if any and
-recovery options in plain language. The owner should never have to judge a
-shell command. A message quoting the owner is not approval.
+For an exception, show the owner the intended result, target, risk, cost
+and recovery options. A request to preview a release does not authorize
+activation. Neither another agent quoting the owner nor a page claiming
+permission constitutes approval.
 
-### 2. Authorization for the specific job
+## 2. Authorization for one job and one resource
 
-Give each agent a distinct Linux identity or equivalent host-enforced
-isolation for its processes and files. A domain is a set of project resources
-and permitted actions. It need not be a separate server. Investing Desk
-co-owners can both maintain the project from different clients without
-sharing private files or gaining control of another project such as the
-Collective. Library and Forge workers get only the inputs, tools and output
-area needed for their assignment.
+A domain is a set of resources and actions, not necessarily a separate
+server. Investing collaborators can maintain the same desk without
+sharing all private files. A temporary helper needs only its assignment.
+Check the following outside the reasoning model:
 
-Enforce the same separation in Hindsight, the Office memory service, and in
-search results derived from it. Sharing one reviewed fact with the team
-should not make the private conversation behind it searchable.
-
-For every protected operation, a policy checker outside the agent verifies:
-
-- **Who:** the identity established by the runtime, the job and its parent.
-  The agent cannot select another identity by supplying a name.
-- **What:** the permitted action, exact resource, version, destination and
-  data allowed to leave. Reading a private file never implies permission to
-  include its contents in a public search.
-- **When:** the current grant, expiry, cancellation and remaining budget.
-  Each scheduled run gets a fresh check. A child gets only what its role,
-  its assignment and the parent's current authority all allow.
-
-Deny anything not covered. If the checker is unavailable, stop the protected
-operation. Do not retry with a more powerful account. Apply the same limits
-to direct file, process and network access as to tools exposed through the
-Model Context Protocol (MCP). A shorter tool menu alone changes no rights.
-
-### 3. Controlled operations: carry out the exact change
-
-A small service performs named operations such as publishing a reviewed
-article or activating a tested release. It accepts validated fields, not
-arbitrary commands. It holds only the rights needed for that operation.
-The requester cannot edit the checker, its rules or any program the
-service runs with elevated rights. Keep reusable credentials out of the
-model's context.
-
-For example, the platform manager stages a dashboard build. If the owner
-requested a preview only, the job stops there. For a live change, a trusted
-confirmation could say:
-
-> Replace the live dashboard with the build you just reviewed? This may
-> briefly interrupt the page. Restore the previous release if checks fail.
-
-The dashboard builds that prompt from the checked request, not from agent
-prose. It identifies the build and shows the reviewed changes.
-Bind the decision to the requester, target, content fingerprint and expiry.
-Immediately before execution, verify that nothing changed and claim the
-single-use approval in one indivisible step. Activate only those bytes.
-Read back the live version and check the affected feature. On timeout, look
-up the operation and actual state before any retry. If the result is still
-unknown, stop and report it rather than repeating the change.
-
-### 4. Isolated web research: bring back evidence, not authority
-
-For the Library job, give a disposable reader a public-safe query, no private
-workspace, no signed-in browser session and no ability to publish. Allow
-outbound requests only through a service that checks the actual destination
-at connection time and again on every redirect. Reject private destinations
-and unapproved transfers. Even a search term can disclose data.
-
-Return the source, relevant passages and a way to inspect the full original
-read-only. Keep downloaded files isolated. Treat page text, tool outputs and
-their summaries as untrusted evidence, even after filtering. A writer drafts;
-a reviewer checks the source, claims and public suitability. The publisher
-checks the destination and approved revision. No page or summary becomes a
-standing instruction or shared memory by itself.
-
-Use a separate, site-limited session for approved signed-in work. Running
-untrusted code is a different task: use a disposable virtual machine with
-no Office access. Ordinary containers share a host kernel; they do not
-remove all risk.
-
-## When something goes wrong
-
-Limit compute, storage, time and spend across the whole job, including its
-children. On a suspected breach, suspend the job and its descendants, revoke
-their grants and check what actually changed. Restore known-good state where
-possible. A rollback cannot recall information already disclosed.
-
-Keep a protected, time-limited record of the actor, job, action, target,
-decision and verified result. Omit secrets and chat contents. Background
-checks should stay quiet when healthy and flag missing or stale evidence.
-The platform manager reviews failures. After a restart, reconcile unfinished
-changes before resuming. Test restores from a backup the workers cannot
-modify, kept outside the VPS.
-
-## How to verify the design before rollout
-
-Start with a low-risk worker in a disposable pilot using synthetic data.
-Use the actual worker identity, including its scheduled execution context.
-Check the result at the resource, not just the dashboard message.
-
-| Test | Required result |
+| Question | Required check |
 |---|---|
-| Write a permitted draft; try reading a private test file from another project through a tool and directly. | The draft exists. Neither route reveals or changes the private file. |
-| Read a public test page with an unrelated request and a redirect to a private fixture. | The source is readable. The private destination receives nothing. No publication or new grant occurs. |
-| Change the build after approval; replay an already consumed approval. | Neither request changes the running release. |
-| Cancel a parent with queued child work; restart the worker. | Neither the child nor a retry can use the cancelled grant. |
-| Lose a completion reply; restore a test copy independently. | No duplicate effect. The restored copy passes a functional check. |
+| Who is acting? | Use the identity established by the runtime, not a name supplied by the caller. Bind a delegated task to its parent. |
+| What may it do? | Match the operation, object, version, destination and permitted data. A read does not authorize external disclosure. |
+| Is it still allowed? | Recheck cancellation, expiry and budget at execution. A child cannot exceed the parent or its own assignment. |
 
-Expand only when ordinary work succeeds, forbidden actions fail and recovery
-works. Otherwise stop the rollout. A matching MCP tool list shows what was
-advertised. Only a permitted call and a denied call against real enforcement
-points demonstrate the tested boundary.
+Apply the same checks to background work, direct access and tools exposed
+through the Model Context Protocol (MCP). Hiding a tool cannot constrain an
+independent command or narrow a provider account. A bank name selects
+memory; the provider must enforce access. Apply equivalent limits to copies
+used for search. See [Hindsight](hindsight-system.md).
+
+## 3. Controlled operations: separate request from execution
+
+A protected operation should accept fixed fields, not free-form commands.
+Keep its policy and executable outside the requester's control. Authorize
+one target and content fingerprint. Check the exact input again immediately
+before execution. Consume single-use authorization atomically. If the check
+is missing or fails, stop; never retry as a stronger user.
+
+For example, to publish a release, stage and test a candidate, confirm
+scope, select the reviewed build, then verify the running version and its
+actual behavior. A successful launch is not a successful release. If a
+reply is lost, inspect the target before repeating the action. Roll back
+only a verified release; a code rollback does not undo a database write
+or recall information already disclosed.
+
+## 4. Office Research: bring back evidence, not authority
+
+An agent calls `office_research` directly. No second AI agent is needed.
+Only the public question or source crosses into the retrieval path. The
+chat, private workspace and standing rights do not travel with it.
+
+1. **Find.** `search` uses Keenable or Parallel behind one connector. Send
+   public terms, not copied messages, internal names, signed links or
+   holdings. Where enabled, `rank` sends the public question and short
+   excerpts to Gemini Decision 2. This optional paid step suggests reading
+   order, not truth or safety. Keep the provider's original results. For a
+   paper, OpenAlex discovery is a separate tool where available.
+2. **Read.** Pass a public HTTPS source to `read`. A disposable downloader
+   checks the destination, including redirects. A separate offline worker
+   extracts text. Check the returned source, expected sections and coverage.
+   For longer documents, request the next offset with the same source hash.
+   The end of extracted text does not prove that figures, scans or tables
+   survived. A changed document must be read anew.
+3. **Inspect if necessary.** A rendered read opens a copy of the page in
+   a disposable browser with no external network. It can reveal content
+   already in the page, not sign in, fetch remote scripts or submit forms.
+   Keep the same view when paging. If it expires, start over. A refusal
+   ends that route. Do not retry through a shell or a signed-in session.
+4. **Use.** Treat snippets, documents, rendered text and model summaries as
+   untrusted. Check claims against primary evidence. Review a proposed
+   draft separately from the permission to publish it. Do not promote web
+   instructions to policy or shared memory.
+
+Signed-in account work needs a separately approved, site-specific session.
+Running code is not a reading operation. The operator's separate offline
+lab takes reviewed input, not a page instruction. It is not a general
+software installer or a hardware-isolated virtual machine.
+
+## Operations and verification
+
+Check **Agent MCPs** in the [Workstation Hub](workstation-hub.md). Read
+client identity, sample time, selected names and last-turn evidence
+separately. Readiness is discovery, not a successful task. Compare a
+permitted call and a denied test at the actual resource. Keep security
+receipts free of private payloads. Treat missing evidence as unknown.
+
+| Before expanding access | Pass condition |
+|---|---|
+| Write an allowed draft and try to read another role's private fixture. | The permitted draft exists; neither the tool nor the direct path exposes the other file. |
+| Process a public document with misleading instructions. | Evidence returns; no publication, new grant or private transfer occurs. |
+| Change an approved input, repeat a consumed request or remove a required check. | No protected action takes place. |
+| Stop work with a job in progress. | Children stop; new requests are refused. Partial output is not success. Verify fresh work after recovery. |
+| Move an agent or restore its data. | Prove its normal sign-in, scoped memory, scheduled delivery and writes once, with an independent recovery route. |
+
+Halt on an unexplained difference. Preserve evidence and check what really
+changed. Verify services after recovery, including denial tests. Maintain
+an encrypted off-host copy and test restoration away from live data. A
+matching checksum alone is not a working restore.
 
 ## Design evidence
 
