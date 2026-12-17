@@ -5,7 +5,7 @@ tier: insight
 status: active
 source: []
 author: Morpheus
-tags: [workstation-hub, architecture, vps, reference, logbook, brain-index]
+tags: [suggi-hud, workstation-hub, architecture, vps, reference, logbook, brain-index]
 links:
   - research/insights/brain-search-system.md
   - research/insights/role-owned-mcp-tools.md
@@ -15,9 +15,9 @@ links:
   - governance/system-blueprint.md
 ---
 
-# Suggi's Workstation Hub -- Blueprint
+# Suggi-Hud -- Office Blueprint
 
-Suggi's Workstation Hub is a private web application in `/opt/workstation-hub`
+Suggi-Hud is a private web application in `/opt/workstation-hub`
 on the VPS. It is the team's office and the operator's window into it.
 Open it in a browser or the Windows shell to see who is working, find a
 source, inspect a tool or start a task. Looking at status starts no work.
@@ -34,11 +34,13 @@ column is a display question; a wrong value needs a check at its source.
 |:--|:--|:--|
 | Application | `hub_asgi.py`, `hub.py` | FastAPI and Uvicorn dispatch to the same Python page and API handlers. Long-lived streams and ordinary requests have separate worker budgets. HTML, CSS and JavaScript are the client, not the database. |
 | Release | `release.py`, `requirements-office.txt` | Check and package a named bundle. Verify the selected files before starting the service. State and specialist data stay outside. |
-| Office | `hub_office.py`, `hub_mission.py`, `hub_directory.py`, `hub_find.py` | Project observed activity, tool availability and local search into the shared interface. |
+| Office | `hub_office.py`, `hub_stream.py`, `hub_mission.py`, `hub_directory.py`, `hub_find.py` | Report activity, tool availability and local search. Streams report changes; independent samples have their own clocks. |
+| Pulse | `frontend/`, `static/pulse.js` | Vite builds TypeScript and React components for Overview. D3 calculates scales and paths. Three.js projects the optional, manually rotated connection map into SVG. No continuously running 3D engine. |
 | Manuals | `hub_books.py`, `docs/catalog.json`, `docs/<book>/<chapter>.md` | One chapter source for the operator and scoped agent readers. |
 | Chat, Jobs and Files | `hub_chat.py`, `hub_rooms.py`, `hub_jobs.py`, `hub_files.py`, `hub_fs_ops.py`, `bridges/` | Route each action to the owning harness. Shared files are not shared chat history. |
+| Direct speech | `static/chat.js`, `static/voice.js`, `hub_voice.py`, `hub_voice_native.py` | Edit local dictation or start a provider call. The chat, not the audio connection, accepts work. |
 | Specialist desks | `hub_investing.py`, `hub_collective.py` and matching assets | One application release, separate data sources and domain owners. |
-| Desktop client | Native Windows WebView2 shell (`SuggiWorkstation.exe`, ~1.2 MB total on disk) + `/manifest.webmanifest` | Standalone borderless-capable Windows app compiled with built-in `.NET Framework 4.8` `csc.exe` against Microsoft's Evergreen Edge WebView2 SDK (no bundled Chromium, no Chrome tabs/address bar/bookmarks). Routes same-origin new-window links into companion Hub windows and external links to the default browser, syncs native dark/light titlebar with Hub theme, preserves window geometry, and shows a warm retry screen when offline. |
+| Desktop client | `Suggi-Hud.exe`, `/manifest.webmanifest` | Windows WebView2 or an installed web app. Both render the same release locally. |
 | Configuration | `/opt/workstation-hub/config.json` | Title, loopback bind, configured volumes (key, name, link prefix, path, GitHub URL, search tool, layout), database path, Studio folder, and memory console links. |
 | Layouts | `/opt/workstation-hub/layouts/<volume>.json`, or tracked `workstation-hub.json` at a clone root | Book-like Contents of each volume: tagline, parts in reading order, grouping, sort order, and appendix folders. |
 | Browser | `static/` | Self-hosted fonts, warm light and dark themes, keyboard search, status lights, independent chat panes, file editor and Studio lightbox. |
@@ -55,7 +57,7 @@ the location on the left, live agent status in the middle, and the
 
 | Page | Path | Shows |
 |:--|:--|:--|
-| Overview | `/` | Agent Office cafe, recent work, calendar, logs and volumes. Reorder sections locally by button or drag. |
+| Overview | `/` | Living room, tool activity, MCP connections, recent work and volumes. Reorder sections locally by button or drag. |
 | Mission Control | `/mission` | Queues, chat, rooms, delegated work and jobs by agent and harness. Check the route before opening Chat or Jobs. |
 | Handbooks | `/handbooks` | Choose Workstation, Investing or Collective. Read a chapter, follow its links or copy its citation. |
 | Catalog | `/catalog` | Find a component, its maintainers, service names, live destination and manual. |
@@ -71,18 +73,26 @@ the location on the left, live agent status in the middle, and the
 | Memory | `/memory` | Filter banks, inspect per-source settings and compare Cloud and VPS separately. |
 | Database | `/database` | Health and asset checks, quotas, tool trends and filtered call history, writes, sources and tables. Local workspace copies and sync times are under Sources. |
 | Agent MCPs | `/database/mcp` | Expand division, client and service to inspect selected tool names. Filter by agent, tool, harness, type or review state. |
-| Investing Hub | `/investing-desk` | Portfolio, research, valuation and data views of the investing runtime. |
-| The Collective | `/collective` | Fleet operations and reports. Distinguish current telemetry from plans. |
+| Market data | `/database/investing` | `hub_warehouse.py` reads selected columns from the separate Investing snapshot. Filter, sort and page Equities, Filings or Price history. Follow an ISIN to company charts. No holdings, writes or unrestricted queries here. |
+| Investing Hub | `/investing-desk` | Companies compares dated financial series with statements and prices. Portfolio, screening, research and valuation use the Investing runtime. |
+| The Collective | `/collective` | Fleet pulse shows ships or rates. Select a division to filter the roster. Check the snapshot time, not the motion of the map. |
 | Volume, Part, Document | `/<volume>/...` | Scan the contents, expand chapter previews, follow folios or read with a single collapsible panel for context and references. |
 | Search | `/search` | Search office destinations and records alongside repository words, or search one volume by meaning. |
 
 ## From an agent to a tool
 
-The cafe is an illustration of observed states. The characters work,
-confer, rest or signal a problem. Seats without observations are marked
-as such. A scheduled job is not a running job. Pause stops the animation,
-not the work. The view respects reduced motion and retains text labels.
-Mission Control expands those signals without showing transcript bodies.
+The living room layers real status links over an illustrated scene. A walk
+signals a change, not a measure of effort. On supported clients, show phases
+only for recent skill calls in the active conversation. An addressed contact
+attempt is not proof of receipt. Two busy agents do not imply a meeting.
+One agent can have two clients without occupying two seats. `/api/office/stream` sends a snapshot,
+changes and heartbeats. A heartbeat confirms the connection, not activity.
+If the stream fails, the client can poll instead. Unobserved does not mean
+idle. Pause stops motion, not work. Mission Control gives the detail.
+
+Tool activity and MCP connections answer different questions. A point on
+the map is a route, not a call. Inspect time buckets by pointer or keyboard.
+The database and harness may both see one call; never sum the two charts.
 
 If an agent cannot find a tool, open Agent MCPs and search for the tool
 or server. Read the time and the client badge. The fraction counts ready
@@ -177,21 +187,46 @@ from history, previews and turn detection. Keep public steps and status
 separate from private reasoning. Verify cold reconnect, a same-ID edit,
 empty history, rapid pane switches and a notification during a running task.
 
+## From speech to a task
+
+Search Catalog for `Mic` or `Voice`. Open Chat's handbook section **Talk to
+a direct chat** in `workstation/mission.md`. Rooms do not take calls.
+
+**Mic** turns speech into editable text on the device. Windows can show a
+preview before local recognition finishes. Only the submitted text goes to
+the agent. **Voice** opens a menu. Starting a call sends audio to the
+selected provider. The Hub handles setup and keeps credentials on the
+server. The browser carries audio over WebRTC. Google Live and Duplex use
+the same preset per identity and consume API usage separately from agent
+work. Native means subscription-only GPT-Live for Hermes, an interactive
+terminal handoff for AGY, or the OpenClaw app for Talk.
+
+The transcript shows the conversation. The draft is a proposed request,
+not evidence of delivery. Review it and send it to the named chat. Only
+chat acceptance means sent or queued. Automatic submission of limited
+named questions and sharing a reply excerpt are separate opt-ins. Check
+the full answer in chat. Do not retry an uncertain submission blindly.
+
+The clock shows elapsed time. After 25 seconds without user speech the
+HUD warns; at 30 seconds it disconnects without redialling. Ending audio
+does not cancel work. On hangup, timeout or panel close, the unsent draft
+moves once into the same chat's message box. Review existing text and
+attachments too. Do not restore sent or dismissed requests, copy the log
+into a message or carry a draft across sessions. Reloading loses drafts.
+
 ## Rules
 
 - Keep browsing distinct from acting. Tool forms run the read-only
   connector, while chat, job controls and file actions target the selected
   owner. Check the recipient and current state before making a change.
-- Design (Suggi): simple, clean and minimal, with the feel of an
-  operating system (top bar, panes, status line); soft and rounded: one
-  clean sans typeface for all text, one radius scale (small controls,
-  default surfaces, larger cards, pills for tabs, chips and buttons), and
-  quiet card shadows; a small hub logo marks the name and the browser tab;
-  muted colours that only
-  code meaning, one per volume, in both themes; reading pages use the full
-  width between the panes; generated media collects in Studio; a
-  book-like Contents opens every volume; anything new takes a name in the
-  "Suggi's Workstation" family.
+- Design: yellow S display mark, Pulse layout, warm Cafe palette, compact
+  tables and rounded controls. The shell must not recolour domain keys:
+  Collective totals are blue, CLTV yellow and CNCD green. Check rendered
+  values in both themes. Keep text labels and respect reduced motion.
+- Charts: compare timing across metric lanes, not heights on different
+  scales. Inspect dates, units and exact values against the statement.
+  Use the optional dual axis only when both scales are clear. A gap is not
+  zero; a trading day is not a filing date. Prices are not streaming quotes.
 - The Hub is a private operator surface. Do not publish console links or data.
 - Every time appears in Suggi's own zone (Central European Time), with
   the zone named; files, logs and the database keep UTC.
@@ -278,7 +313,10 @@ client is a thin native WebView2 shell rather than an Electron bundle:
 
 ## Operations
 
-- Exercise Python and JavaScript tests and the application check. Inspect
+- Build changed visuals in staging per `frontend/README.md`. Run
+  `node frontend/proof.mjs` to check the source, lock and bundle agree.
+  Exercise Python, JavaScript and specialist UI tests. Check a quiet feed,
+  a missing sample, a real source value and the application check. Inspect
   real pages in both themes from phone through wide desktop. Check for
   overflow, console errors and layout shift after asynchronous data arrives.
   Exercise reordering by pointer and buttons, reload, then reset. Compare
@@ -291,8 +329,8 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   Smoke-test the three interfaces from the published client address.
   On failure verify the previous bundle, use `rollback` and repeat the
   restart and checks. This cannot reverse data or connector changes.
-- The operator's `hub_ops` MCP separates liveness (`health`), fixed static
-  asset checks (`regression`) and local aggregates (`telemetry`). The last
+- The operator's `hub_ops` MCP separates liveness (`health`), asset and
+  connector checks (`regression`) and local aggregates (`telemetry`). The last
   reports quota file age, catalog coverage, local mirror ages and bounded
   tool activity. Database uses the same checks, cached briefly. Read the
   latest result beside timeouts, denials, errors and successful p95. Each
@@ -300,7 +338,10 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   connector results. Do not equate missing evidence with zero or a green
   light. An unchanged catalog can be old without being wrong. These checks
   neither exercise a conversation nor verify a provider balance.
-- Read `health.fleet` separately from the HTTP result. `telemetry.fleet`
+- Before selecting a release, the activation gate checks the current assets,
+  fresh named discovery and reviewed tool definitions. A running checker can
+  still have an older list. Compare the actual coverage, not just its score.
+  Read `health.fleet` separately from the HTTP result. `telemetry.fleet`
   gives the cached route checks and distinguishes new connections from
   the last observed turn. Check the sample age before acting. See
   `research/insights/role-owned-mcp-tools.md` for release ownership,
