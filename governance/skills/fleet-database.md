@@ -28,7 +28,7 @@ if authorized; otherwise report the missing capability.
    | Index or handbook | For root files list `path` where `kind='core'` in your workspace's `document` table. `read` with `source=workspace`, exact path and optional `section` heading. Verify against the file before editing. |
    | Memory | `schema(table=memory)`, then check `synced_at` in your qualified `memory_sync`. Search `scope=memory` for words; use the live bank for meaning, pages, operations and current facts. A mirror is a snapshot. |
    | Many candidates / one draft | `screen` ranks items; `check` checks one text or its claims. `overlap` flags repeats or contradictions; `review` flags possibly stale facts. Read the underlying evidence. |
-   | Public sources | `paper_search` for open papers and DOI lookup. Use Parallel or Keenable for public web research. Read the primary source. |
+   | Public sources | `paper_search` for open papers and DOI lookup. Use `web-search` and `office_research` for public web research. Stop on a safety refusal. Read the primary source. |
 
 3. Decision tools and optional screening send text externally. Confirm
    scope and permission first; keep private material out. Treat returned
