@@ -496,3 +496,11 @@ Workstreams:
   and actual requests, not just a successful startup.
 - A notification does not prove that the receiving chat has refreshed.
 Reflection: silence-in-an-extract-is-not-silence-in-a-filing.
+
+## [ENT-084] | 2026-12-17 05:37 UTC | Morpheus | error | ref: reflections/2026-12-17_morpheus_the-call-ends-before-the-users-work-does.md
+Session: The transcript survived but the request was hard to recover.
+The call panel owned an unsent message. The handoff now preserves edits
+in the original chat after hangup, without replay or automatic send.
+Regression checks cover the receiving editor, session isolation and
+catalog lookup by the visible control names. R5 and R20.
+Reflection: 20261217T053258Z. Daily memory: 2026-12-17.md.
