@@ -35,27 +35,27 @@ executes trades.
 | Area | Verified scope |
 |---|---|
 | Research | Office Research separates retrieval from offline processing. The optional offline browser and the operator's separate code lab serve different purposes. Neither controls every program on the host. |
-| Agent permissions | Selected services run with restricted access. The Hub checks tool definitions. The isolated Library rehearsal covers a temporary role, not a live scheduled job. |
-| Operations | The operator can check, pause and resume Office Research. Background checks report control health separately from host findings. A pass in one does not clear the other. |
-| Recovery | An encrypted off-host snapshot matches its integrity record. Sample decryption and a recovery rehearsal with test data do not establish recurring backups or a full restore. |
+| Delivery | A group message reaches only the recipients chosen for it. An empty selection sends nothing. A changed audience starts without earlier history, and a draft stays with its room. |
+| Agent permissions | Selected services run with restricted access. The Hub checks tool definitions. The scheduled workers that read the public web run under a separate account and installation with no administrator rights and no access to the manager's credentials. Their tools, schedules and repository access are checked there; a first scheduled run under that account still has to be observed. All agents share the working repositories and common tool folders. |
+| Operations | The operator can check, pause and resume Office Research. Background checks report control health separately from host findings. A pass in one does not clear the other. The nightly scan records which process held a flagged port, so that warning is judged from evidence. |
+| Recovery | An encrypted off-host backup recurs weekly when the owner's computer is reachable. A set counts only after its digests, decryption and contents are checked there, and earlier sets are kept. Rebuilding the whole office from one set has not been rehearsed. |
 
 ## Remaining work for a single-owner office
 
 Use these acceptance tests to decide when the rollout is complete. Keep
 authorized research and routine maintenance working throughout.
 
-1. **Delivery and privacy.** With test data, confirm that only intended
-   recipients get a message. An empty selection sends nothing. Changing
-   the audience must not transfer a draft, attachment or private history.
-2. **Recovery.** Confirm that backups recur and preserve older copies.
-   Restore the required data away from production and check that it is
-   usable. Prove the owner can regain control without agents or a dashboard
-   before changing administrative access.
-3. **Authority.** Confirm routine jobs can do their assigned work without
-   being able to administer the host or widen their permissions. Test
-   management and everyday memory access separately at the service, not
-   just in a menu.
-4. **Monitoring.** Check that an alert preserves enough context to assess
+1. **Authority.** Observe a scheduled run of the moved workers from start
+   to publication. The interactive agents still share the manager's
+   account; move them once the workers run cleanly there. Narrow write
+   access to shared tooling so one account cannot change what another
+   runs. Test management and everyday memory access separately at the
+   service, not just in a menu.
+2. **Recovery.** Rebuild the required data from one backup set away from
+   production and check that it is usable. Prove the owner can regain
+   control without agents or a dashboard before changing administrative
+   access.
+3. **Monitoring.** Check that an alert preserves enough context to assess
    the event. Keep unresolved findings visible with an owner and next step;
    do not suppress a warning to obtain a passing report.
 
