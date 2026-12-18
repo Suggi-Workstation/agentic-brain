@@ -1,6 +1,6 @@
 ---
 name: library-reviewer
-description: "Use when asked to review library topics. Verify existing topics, correct every identified mismatch, and record completed reviews."
+description: "Use when reviewing or correcting a Library topic."
 user-invocable: false
 disable-model-invocation: false
 ---
@@ -41,25 +41,11 @@ skill.
   a literal filesystem path under `/srv/brain/agentic-brain/`. Prepare
   drafts in OS temporary storage; publish through `scripts/library-publish.py`
   as yourself (agents group, no su).
-- **VPS-connected agents** (remote machines, e.g. PC or laptop
-  agents): read and write through the key door, commit via su:
-
-```bash
-# read a brain file
-ssh -i "$VPS_SSH_KEY" -p 22 <vps-user>@<vps-tailnet-ip> \
-  'cat /srv/brain/agentic-brain/<path>'
-
-# transfer a prepared draft to VPS temporary storage
-cat "<local-scratch>" | ssh -i "$VPS_SSH_KEY" -p 22 <vps-user>@<vps-tailnet-ip> \
-  'cat > /tmp/<cycle>/<draft>'
-
-# publish the prepared request as the clone owner
-ssh -i "$VPS_SSH_KEY" -p 22 <vps-user>@<vps-tailnet-ip> \
-  'su - hermes -c "python3 /srv/brain/agentic-brain/scripts/library-publish.py publish /tmp/<cycle>/request.json"'
-```
-
-Quoting rule: the remote command sits in double quotes; inner quotes
-sit in single quotes. A broken quote fails the whole command.
+- **VPS-connected agents:** use your approved key door for reads and
+  snapshots. Transfer only prepared drafts and the request to the private
+  VPS cycle directory. Run the same publisher through the authorized
+  clone-owner route, preserving your own authorship. HALT if unavailable;
+  never guess a destination or change permissions.
 
 ## Review Eligibility
 
@@ -72,16 +58,15 @@ permission to invent a replacement date.
 
 ## Final Self-Check -- HARD GATE
 
-Confirm each item at its corresponding step; commit and push checks follow
-publication. One checklist -- no
-sub-checklists, no section summaries. Each item maps to a procedure
-step or a library guide rule. HALT on any failure; fix before
-committing.
+Check each applicable item at its step; verify publication afterward.
+For a no-op or ERROR verify the reason, unchanged topic and log receipt
+instead of a review stamp. HALT on failure; a logged ERROR is not a review.
 
 - [ ] Procedure completed: select one topic in step 2, read template, review and correct in step 4, re-read template and verify checklist, stamp reviewed date, log, publish (PASS / HALT)
 - [ ] Template read in full before reviewing and re-read before final checklist verification (PASS / HALT)
 - [ ] Topic selected per step 2; its frontmatter confirms eligibility (PASS / HALT)
-- [ ] Own research done before reading the topic: 8+ sources read before the topic was opened, at least 6 high (template G4), overlap with the topic's sources allowed; every source read as the template's Reading sources defines; anchor and topic read in full; core statements of every section checked against that research and their cited sources, each settled as step 4 specifies; replaced or orphaned sources removed; new sources without reading notes; every citation resolves (PASS / HALT)
+- [ ] Full anchor read; no topic body, Sources or excerpts exposed before independently reading 8+ distinct sources, at least 6 high, as the template's Reading sources defines (PASS / HALT)
+- [ ] Captured topic read in full; core statements of every section checked against that research and their cited sources as step 4 specifies; replaced or orphaned sources removed; new sources follow the template; every citation resolves (PASS / HALT)
 - [ ] Whole final topic passes the Library Topic Checklist, including measured section word counts; G3 applied as the template scopes it for review; creation-only actions excluded as specified below (PASS / HALT)
 - [ ] `reviewed: <YYYY-MM-DD>` added or updated in frontmatter of each reviewed topic (PASS / HALT)
 - [ ] Changes limited to corrections, rewrites the findings require, additions whose absence left the topic wrong or seriously incomplete, and template compliance; no padding or cosmetic rewrites (PASS / HALT)
@@ -102,8 +87,7 @@ clone synchronized with GitHub. Read the Publication section of
 `agentic-brain:library/guide-library.md`. Do not modify the live clone
 while reviewing or preparing drafts.
 
-VPS-connected agents: no local clone. Every read and write below goes
-through the Path Convention commands above.
+VPS-connected agents: use the same clone through the approved route above.
 
 ### 2. Select one topic
 
@@ -114,11 +98,13 @@ through the Path Convention commands above.
    the first topic from the top tagged `[reviewed: never]`.
 3. Otherwise, select the eligible topic with the oldest `reviewed:` date
    across all domains (tie: topic path).
-4. If no topic is eligible, publish a log-only no-op and exit.
-5. Confirm the selected topic's frontmatter matches the index; if it does
-   not, select again from the topics' frontmatter.
-6. Review only this topic; note its title, domain and index summary. If
-   the review cannot be completed, record ERROR and exit.
+4. Confirm eligibility from frontmatter only. Parse between the opening
+   and closing `---` and show only name, domain and review date, never a
+   fixed line count. If the index is stale or shows no eligible topic,
+   apply the same order to frontmatter, excluding quarantine. Log a no-op
+   only if none is eligible. Invalid or future dates are errors.
+5. Note the title, domain and index summary. Attempt one topic only;
+   if blocked, record ERROR and exit without selecting a replacement.
 
 ### 3. Read the library template
 
@@ -127,29 +113,29 @@ format specification and Library Topic Checklist throughout the review.
 
 ### 4. Review the topic
 
-0. **Check prior audit learnings:** Before researching, call
-   `hindsight_search_pages` (if available) to read your
-   `Reviewer Audit Patterns and Failure Modes` page so known error
-   classes stay top of mind.
-1. Capture the selected topic and its domain anchor with the helper's
-   snapshot command. Read the anchor in full. Do not read the topic body
-   yet.
-2. Research the topic before reading it. Perform web search using the
-   domain name + topic title as query terms, within the scope of its index
-   summary. Collect and read 8+ sources of your own (at least 6 high
-   authority, per template G4). Read them as the template's Reading
-   sources defines; a source not read that way does not count. Only
-   sources read before you open the topic count; a source the topic also
-   cites counts if this research found it. The check below decides which,
-   if any, enter the topic.
-3. Read the captured topic in full only once you have read 8+ sources of
-   your own (at least 6 high); until then, keep searching. If no search
-   reaches that, record ERROR and leave the topic unchanged.
-4. **Prioritized 4-Target Falsification Audit:** Concentrate verification
-   on high-failure-risk claims instead of chasing incidental phrasing or
-   re-reading uncontested background links. Check every section (title,
-   opening, Background, Core Concepts, Evidence, Implications, optional
-   sections) against these four explicit targets in order:
+As Librarian, check `Reviewer Audit Patterns and Failure Modes` via the
+Library Guide's private page route for recurring errors.
+
+1. Capture the topic and anchor with `snapshot`, redirecting the JSON
+   straight to private cycle storage. It includes the full topic. Check
+   status, identity and eligibility without displaying the body. Read the
+   captured anchor in full. Keep the topic's original `expected` hash.
+2. Follow `web-search` for Office Research. Search with public terms from
+   the domain and topic title within the index summary's scope. Open the
+   sources with `read`. Never send private notes or drafts. Do not preview
+   the topic, its Sources or repository excerpts. Independently found
+   sources may overlap the topic's own. Stop on a refusal, stop signal or
+   budget limit; do not bypass it.
+3. Keep researching until you have read 8+ distinct sources of your own
+   (at least 6 high, template G4) as the template's Reading sources defines.
+   Only then open the captured topic and read it in full. Snippets,
+   abstracts, duplicate pages and later citation checks do not count.
+   If blocked, unable to meet the minimum or exposed to the body early,
+   record ERROR and leave the topic unchanged.
+4. **Prioritized 4-Target Falsification Audit:** Check the core statements
+   of every section, not incidental phrasing. For the title, opening,
+   Background, Core Concepts, Evidence, Implications and optional sections,
+   apply these four targets in order:
    - **Target 1 -- Quantitative, Trial, and Date Claims:** Check every
      key figure, percentage, sample size, effect size, p-value, date,
      and named study outcome against your research or its cited source.
@@ -165,10 +151,12 @@ format specification and Library Topic Checklist throughout the review.
      high-risk factual claim actually appears in its cited entry in
      `## Sources` (catch wrong paper, misread version, or uncited
      figures) and that every inline `[n]` resolves cleanly.
-   Open a topic's cited source ONLY when it carries a Target 1-4 claim
-   not already settled by your own 8+ sources; a cited source you cannot
-   read as Reading sources defines does not support the claim. In a
-   temporary draft, settle each audited claim:
+
+   For each core statement and any text added or rewritten, verify what
+   the cited source actually says. If your own reading has not established
+   that, read the cited work as Reading sources defines or replace the
+   citation with one you verified. Agreement elsewhere does not verify a
+   citation. In a temporary draft, settle each audited claim:
    - Your research and its cited source support it: keep the statement
      and its citation.
    - Your research supports it, but it is uncited or its cited source
@@ -191,8 +179,8 @@ format specification and Library Topic Checklist throughout the review.
    replaced it or removed its statement, including a listed but uncited
    source that only backed a statement you rewrote or removed. Keep other
    listed sources the original never cited inline. Write each new source
-   in the template's Sources format, without reading notes, and renumber
-   so every citation resolves.
+   in the template's Sources format, including the parts used for long
+   works but no reading notes. Renumber so every citation resolves.
    Keep the section structure unless new content needs a new section.
    Keep the original ID and author. ASCII only.
 7. If you find a problem you cannot resolve, record ERROR and leave the
@@ -282,11 +270,9 @@ GitHub after releasing the helper's lock.
 
 ### 9. Retain cycle learnings (when warranted)
 
-If this review caught a recurring Writer error class, subtle citation
-pitfall, or source-access issue (and `hindsight_retain` is available),
-retain 1-2 concise, concrete lessons to `private-librarian` naming the
-error class and prevention check. Skip if the review found no new
-transferable lesson.
+As Librarian, retain 1-2 concise, verified lessons in `private-librarian`
+via the Guide's private route when a recurring writing, citation or access
+failure warrants it. Name the error and prevention check. Skip routine runs.
 
 ## Related
 

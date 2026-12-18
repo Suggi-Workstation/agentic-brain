@@ -40,18 +40,8 @@ library/
     quarantine/                # excluded from routine review
 ```
 
-Currently 33 domains: accounting-financial-shenanigans, anthropology,
-books, business-management-strategy, case-studies, coding-agentic-ai,
-communication, earth-climate, education-learning,
-engineering-infrastructure, ethics-philosophy, finance, geopolitics,
-health-medicine, history, industries-sectors,
-investment-vehicles-fund-structures, investors, law-regulation,
-macro-micro, mathematics-statistics, notable-people,
-political-science-public-policy, pop-culture,
-portfolio-risk-management, probabilistic-thinking-forecasting,
-psychology-behavior, science, self-improvement,
-sociology-demography, technology, valuation-screening,
-value-investing.
+Use the master index for the current domains and counts. Check the
+domain directory and its anchor before relying on an index entry.
 
 ## The three-process pipeline
 
@@ -86,12 +76,13 @@ Weighted score: `(core * 0.35) + (scope * 0.35) + (value * 0.20) + (authority * 
 
 **Topic similarity gate:** Before writing, the writer MUST check the
 candidate topic against existing topics in the domain. If >= 80%
-semantic overlap, skip and flag DUPLICATE. If 50-80% overlap, proceed
+semantic overlap, skip and flag DUPLICATE. If >= 50% but < 80%, proceed
 but cross-reference the existing topic and focus on the uncovered
 portion. If < 50%, proceed normally.
 
-**Minimum threshold:** Weighted score >= 7.0 to proceed. 5.0-6.9: flag
-for review, skip. < 5.0: reject or redirect to adjacent domain.
+**Minimum threshold:** Weighted score >= 7.0 to proceed. At >= 5.0 but
+< 7.0, log FLAG. Below 5.0, log REJECT and suggest a better domain;
+do not move a candidate. Incomplete research is ERROR, not a disposition.
 
 ### Review process
 
@@ -145,6 +136,8 @@ Weighted score: `(gap * 0.40) + (compounding * 0.25) + (timeliness * 0.20) + (ba
 No minimum discovery score. After duplicate checks, propose the highest
 scored candidates that fit the remaining capacity of 25 proposed queue
 entries. The writer applies its own >= 7.0 threshold.
+Count only complete candidate blocks with `- **Status:** proposed`
+outside HTML comments.
 
 **Output:** Candidate topic proposals with title, domain, brief scope
 description, and discovery score. Appended to `library/candidate-queue.md`.
@@ -217,29 +210,53 @@ area. They use `scripts/library-publish.py` for local publication; the
 repository watcher (`/opt/repo-tools/watch.py`) owns push/pull. No additional service or cron
 is required. Research and drafting stay outside the shared working tree.
 
-1. Create this run's directory in Hermes's scratch space with
-   `mktemp -d "$TMPDIR/library-cycle.XXXXXX"`.
+For public evidence follow `web-search` (`office_research` `search` and
+`read`; `suggi_vps_db` `paper_search` for paper discovery where available).
+For prior work use `repo-search` without previewing a review topic before
+the independent reading gate. Keep private inputs out of web tools.
+Do not bypass a refusal, stop signal or budget limit. Only the role and
+the template determine which evidence counts.
+
+**Private page route:** Only when acting as Librarian with the assigned
+`private-librarian` bank, read the role's named page by ID. On Hermes use
+`hindsight_search_pages` to find the ID, then `hindsight_read_page`; on
+AGY use `hindsight_private` `search_pages` then `get_page`. A configured
+page ID can be used directly. Retain warranted lessons with Hermes
+`hindsight_retain` or AGY `hindsight_private` `retain`. Never substitute
+another bank or copy private notes into public artifacts. Report unavailable
+tools and respect the caller's required checks.
+
+1. Make a private, unique directory in the assigned scratch space. On
+   Hermes use `mktemp -d "$TMPDIR/library-cycle.XXXXXX"`; on AGY use
+   `mktemp -d /tmp/lib-agy-XXXXXX`. For an approved remote assignment,
+   use the publishing account's scratch space on the VPS.
    Keep all cycle-created snapshots, drafts, downloads, and requests inside it.
    Use the returned path; never invent or reuse a directory. `<cycle-dir>`
    below means that exact path. Capture inputs with the helper's read-only
-   snapshot command. Include the
-   queue when relevant, selected topic paths, anchors/indexes used for the
-   decision, and a prospective new topic path to confirm its absence:
+   snapshot command. Include the queue when relevant, selected topic
+   paths, anchors/indexes used for the
+   decision, and a prospective new topic path to confirm its absence.
+   Save the output in a fresh file under that directory, for example:
 
    ```bash
    python3 /srv/brain/agentic-brain/scripts/library-publish.py snapshot \
-     library/candidate-queue.md 'library/<domain>/<topic-slug>.md'
+     library/candidate-queue.md 'library/<domain>/<topic-slug>.md' \
+     > '<cycle-dir>/snapshot.json'
    ```
 
-   Replace placeholders before execution. The JSON result contains exact
-   `files` text and matching SHA-256 values in `expected`. A queue snapshot
+   Replace placeholders before execution. Require exit zero and `status: PASS`.
+   The JSON result contains exact `files` text and matching SHA-256 values
+   in `expected`. A queue snapshot
    also returns `candidate`: the first proposed candidate's `title`, `domain`,
-   and `sha256`, or null when none exists. Read every captured file in full;
-   a fingerprint is not a substitute for reading. Keep the selected candidate's
-   fingerprint from the snapshot used for research.
+   and `sha256`, or null when none exists. Read each captured input in full
+   at its role step; preserve the original hash or candidate fingerprint.
+   For review, never display the raw snapshot: it includes the article.
+   Extract the full anchor separately. Expose only eligibility metadata
+   from the topic until the independent reading requirement is met, then
+   read the captured topic, not a newer copy.
 
 2. Prepare ASCII topic drafts or new candidate blocks and a JSON request in that directory,
-   readable by the clone owner. Never prepare live queue/topic/log
+   readable by the publishing account. Never prepare live queue/topic/log
    edits or a replacement queue draft. The publisher applies queue operations
    to the current queue under its lock. A writer request has this shape:
 
@@ -331,10 +348,10 @@ is required. Research and drafting stay outside the shared working tree.
    for this run, is not a symlink, and is no longer in use. Preserve required
    evidence and leave the directory before cleanup.
    Substitute the exact absolute path returned by `mktemp`. Use one literal
-   deletion target, without variables, wildcards, or chained commands:
+   path, without variables, wildcards, or chained commands:
 
    ```bash
-   rm -rf -- <cycle-dir>
+   trash-put -- <cycle-dir>
    ```
 
    Then verify in a separate call:
@@ -343,7 +360,7 @@ is required. Research and drafting stay outside the shared working tree.
    test ! -e <cycle-dir> && test ! -L <cycle-dir>
    ```
 
-   PASS: deletion and absence check both exit zero. Otherwise HALT and report
+   PASS: move to Trash and absence check both exit zero. Otherwise HALT and report
    the path and failure; do not retry a refusal through another execution method,
    split it into file-by-file deletion, or weaken cron security settings.
 

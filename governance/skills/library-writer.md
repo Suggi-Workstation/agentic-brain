@@ -1,6 +1,6 @@
 ---
 name: library-writer
-description: "Use when asked to write a library topic. Research, validate, and publish one queued candidate through the VPS library pipeline."
+description: "Use when writing a Library topic from the queue."
 user-invocable: false
 disable-model-invocation: false
 ---
@@ -28,10 +28,8 @@ one candidate topic per cycle.
 Skip for:
 - Topics already covered by an existing file (>= 80% semantic overlap)
 - Topics whose weighted score falls below 7.0 (log FLAG or REJECT)
-- Domains without an anchor file
-- Topics whose sources are too weak to proceed (authority < 3.0 AND
-  core match would still not reach 7.0 after accounting for it)
-- An empty candidate queue (log to library.log and exit)
+- Missing anchor or incomplete research (ERROR; leave the candidate pending)
+- No proposed candidate (log EMPTY and exit)
 
 ## Path Convention -- Dual Platform
 
@@ -44,42 +42,30 @@ skill.
   a literal filesystem path under `/srv/brain/agentic-brain/`. Prepare
   drafts in OS temporary storage; publish through `scripts/library-publish.py`
   as yourself (agents group, no su).
-- **VPS-connected agents** (remote machines, e.g. PC or laptop
-  agents): read and write through the key door, commit via su:
-
-```bash
-# read a brain file
-ssh -i "$VPS_SSH_KEY" -p 22 <vps-user>@<vps-tailnet-ip> \
-  'cat /srv/brain/agentic-brain/<path>'
-
-# transfer a prepared draft to VPS temporary storage
-cat "<local-scratch>" | ssh -i "$VPS_SSH_KEY" -p 22 <vps-user>@<vps-tailnet-ip> \
-  'cat > /tmp/<cycle>/<draft>'
-
-# publish the prepared request as the clone owner
-ssh -i "$VPS_SSH_KEY" -p 22 <vps-user>@<vps-tailnet-ip> \
-  'su - hermes -c "python3 /srv/brain/agentic-brain/scripts/library-publish.py publish /tmp/<cycle>/request.json"'
-```
-
-Quoting rule: the remote command sits in double quotes; inner quotes
-sit in single quotes. A broken quote fails the whole command.
+- **VPS-connected agents:** use your approved key door for reads and
+  snapshots. Transfer only prepared drafts and the request to the private
+  VPS cycle directory. Run the same publisher through the authorized
+  clone-owner route, preserving your own authorship. HALT if unavailable;
+  never guess a destination or change permissions.
 
 ## Final Self-Check -- HARD GATE
 
-Confirm each item at its corresponding step; commit and push checks follow
-publication. HALT on failure.
+Check each applicable item at its step; verify publication afterward.
+For a disposition or log-only outcome verify its reason, queue effect
+and receipt instead of a topic. HALT on failure; logging ERROR does not
+complete a topic.
 
 - [ ] Procedure completed (locate brain, read template, pick candidate, read anchor, research, score all 4 dimensions, check similarity, write, verify cross-references, log, commit) (PASS / HALT)
 - [ ] Template read before writing: `template-library.md` opened in step 2 and followed (PASS / HALT)
 - [ ] Template validator gate: `template-library.md` Library Topic Checklist -- all items confirmed PASS (PASS / HALT)
 - [ ] Candidate selected FIFO: first `proposed` entry from top of queue in order, not score-sorted (PASS / HALT)
-- [ ] Publisher removed only the selected candidate using its captured fingerprint; other queue entries preserved (PASS / HALT)
+- [ ] Only a completed topic or deliberate FLAG, REJECT or DUPLICATE consumed the selected fingerprint; other entries preserved (PASS / HALT)
 - [ ] Domain fidelity: written topic's domain matches the candidate's Domain field exactly (PASS / HALT)
 - [ ] Logbook entry written to the agentic-brain clone's logbook/library.log (PASS / HALT)
-- [ ] Logbook entry format: each data field (score, similarity, sources, cross-references) on its own line, matching the step 10 example exactly (PASS / HALT)
+- [ ] Log matches the actual outcome in step 10; for a topic, score, similarity, sources and cross-references each on their own line (PASS / HALT)
 - [ ] Logbook entry properly separated: exactly one blank line between this entry and the previous. Verify: the line before the new `## [ENT-` header is blank, and the line before that is NOT blank (it is the previous entry's last content line). No double gaps, no merged entries. (PASS / HALT)
 - [ ] Every outcome, including ERROR, recorded in library.log when safe publication was available; otherwise failure surfaced to the caller (PASS / HALT)
-- [ ] Shared publication used the Library Guide's Publication procedure and returned PASS; topic, candidate disposition, and log form one commit (PASS / HALT)
+- [ ] Library Guide publication returned PASS; the log and all changes for that outcome form one commit (PASS / HALT)
 - [ ] Failed or incomplete research did not remove the candidate or publish a partial topic (PASS / HALT)
 - [ ] Every source read and cited as the template's Reading sources defines (PASS / HALT)
 - [ ] Exact committed work verified on the remote mirror; a fresh unrelated watcher log line alone is insufficient (PASS / HALT)
@@ -95,8 +81,7 @@ to capture the queue and research inputs before drafting; read captured
 files in full. Capture the prospective topic path as absent before writing.
 Do not modify the live clone while researching or preparing drafts.
 
-VPS-connected agents: no local clone. Every read and write below goes
-through the Path Convention commands above.
+VPS-connected agents: use the same clone through the approved route above.
 
 ### 2. Read the format specification -- the validator
 
@@ -111,11 +96,11 @@ template is the single source of format truth.
 
 ### 3. Pick a candidate topic from the discovery queue
 
-Read the captured `library/candidate-queue.md`. Select the
-FIRST candidate with status `proposed` (reading top-to-bottom,
-FIFO order). Do NOT skip older candidates to pick higher-scored
-ones further down -- the queue is ordered, respect it. Note the
-candidate title, domain, and proposed scope.
+Read the captured `library/candidate-queue.md` in full. Ignore commented
+examples. Select the FIRST block with `- **Status:** proposed` in FIFO
+order, not by score. Match its title and domain to the snapshot's
+`candidate` and note its scope. If none is proposed and `candidate` is
+null, publish an EMPTY log only and exit. On disagreement, HALT.
 
 The candidate's domain and scope are binding. You MUST write to the
 exact domain specified in the candidate entry. You MUST NOT change
@@ -131,27 +116,27 @@ Do not prepare a replacement queue or remove the live candidate. Submit its
 fingerprint as `queue.remove` with the completed topic, or a deliberate
 FLAG, REJECT, or DUPLICATE outcome. Unexpected failures leave it pending.
 
-If the queue is empty, log to `logbook/library.log` and exit.
-
 ### 4. Read the domain anchor
 
-Read `library/<domain>/anchor-<domain>.md`. This is
+Read the full captured `library/<domain>/anchor-<domain>.md`. This is
 the eternal reference against which all topics are measured. The
 anchor paragraph, scope (In/Out), and adjacent domain boundary rules
 are non-negotiable.
 
 ### 5. Research the topic
 
-First, if `hindsight_search_pages` is available, check your
-`Writer Craft and Recurring Quality Pitfalls` page so you actively avoid
-error classes the Reviewer has previously caught (such as causal
-overgeneralizations, misstated trial/numeric conditions, or uncited
-claims).
+As Librarian, check `Writer Craft and Recurring Quality Pitfalls` via
+the Library Guide's private page route for recurring errors in claims,
+trial conditions and citations.
 
-Perform web search using the domain name + topic title as query terms.
-Collect 8+ sources (at least 6 high authority, per template G4). Read and
-cite them as the template's Reading sources defines. Evaluate source
-quality:
+Follow `web-search` for Office Research. Search with public terms from
+the domain and topic title; never send drafts, private notes or the queue.
+Open the sources with `read`. Count distinct works, not calls, snippets,
+abstracts or repeated pages. Read and cite 8+ sources (at least 6 high
+authority, per template G4) as the template's Reading sources defines.
+Stop on a refusal, stop signal or budget limit. If research is blocked
+or the reading minimum is unmet, record ERROR and keep the candidate.
+Evaluate source quality:
 - **High authority (8-10):** academic papers, reputable publications,
   primary sources, official data.
 - **Medium authority (4-7):** reputable blogs, industry publications,
@@ -159,8 +144,7 @@ quality:
 - **Low authority (1-3):** personal blogs, forums, open wikis such as
   Wikipedia, unattributed content.
 
-Synthesize into a coherent topic file following the body structure
-defined in `governance/template-library.md`.
+Finish scoring and similarity checks before drafting.
 
 ### 6. Score the candidate (4 dimensions; writing weights)
 
@@ -176,17 +160,17 @@ using a 0.0-10.0 scale:
 
 Calculate weighted score: `(core * 0.35) + (scope * 0.35) + (value * 0.20) + (authority * 0.10)`.
 
-- >= 7.0: proceed to write.
-- 5.0-6.9: log to library.log with FLAG and the scores. Skip.
-- < 5.0: log to library.log with REJECT and suggested redirect domain. Skip.
+- >= 7.0: proceed to the similarity check.
+- >= 5.0 and < 7.0: skip drafting; publish FLAG with scores in steps 10-11.
+- < 5.0: skip drafting; publish REJECT with a suggested domain in steps 10-11.
 
 ### 7. Check topic similarity
 
 Scan existing topic files in `library/<domain>/` for semantic overlap
 with the candidate topic. Estimate overlap percentage:
 
-- >= 80% overlap: skip. Log DUPLICATE to library.log.
-- 50-80% overlap: proceed but cross-reference the existing topic and
+- >= 80% overlap: skip drafting; publish DUPLICATE in steps 10-11.
+- >= 50% and < 80% overlap: proceed but cross-reference the existing topic and
   focus on the uncovered portion.
 - < 50% overlap: proceed normally.
 
@@ -231,8 +215,10 @@ for f in <path1> <path2>; do
 done
 ```
 
-If any path fails, remove it from both `links:` frontmatter and
-`## See Also` before committing.
+If any path fails, correct or remove it in both `links:` frontmatter and
+`## See Also`. Verify the complete final draft against the Library Topic
+Checklist, including measured section word counts and at least one valid
+link. If any check remains unresolved, record ERROR and keep the candidate.
 
 ### 10. Write logbook entry
 
@@ -282,10 +268,9 @@ GitHub after releasing the helper's lock.
 
 ### 12. Retain cycle learnings (when warranted)
 
-If this cycle uncovered a durable domain-source pitfall, open-access
-repository tip, or recurring writing check worth remembering (and
-`hindsight_retain` is available), retain 1-2 concise lessons to
-`private-librarian`. Skip on routine clean runs.
+As Librarian, retain 1-2 concise, verified lessons on source access or
+recurring writing errors in `private-librarian` via the Guide's private
+route only when useful beyond this cycle. Skip routine runs.
 
 ## Related
 

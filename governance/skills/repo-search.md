@@ -30,13 +30,18 @@ or portfolio belongs to `investing-hub`.
 
 ## Procedure
 
-1. Load the selected query skill with `skill_view` and follow it fully.
-   With the `suggi_vps_db` tools, its `search` (scope `brain`, `forge`,
-   `investing` or `all`) runs the same search in one call; `read` each hit
-   you use whole. It skips the query skill's freshness check: run that check
-   when the answer depends on the newest files.
-2. For a cross-repository question, load each additional query skill needed;
-   keep repository provenance and cite the actual files.
+1. Load the selected query skill with `skill_view` and follow it fully,
+   or use `suggi_vps_db` `repo_search` where available.
+   Prefer one available scope: `brain`, `forge`, `investing`, `workspace`
+   or `memory`. `all` includes accessible repositories, workspace and memory.
+   Request `logbook` or `handbooks` separately where offered. Check the
+   reported age. For recent changes or `[STALE]`, verify the current source
+   directly. For a repository index, run its `--check-freshness` where
+   available; index freshness alone does not date a cached passage.
+2. Read each file used in full. With the database, pass the returned source
+   and exact path to `read` and follow each continuation offset. Verify log
+   entries in their original log. For a cross-repository question, check
+   each relevant repository separately and cite the actual files.
 3. If the repository is unclear, search the most relevant one first; ask when
    the choice would materially change the answer. Never substitute another
    repository for an empty result.
@@ -47,7 +52,8 @@ or portfolio belongs to `investing-hub`.
 
 ## Verification
 
-PASS: the query skill's checks passed (or `search` answered), relevant files
-were read in full, and citations name the correct repository. HALT: an
+PASS: the query skill's checks passed or `repo_search` answered with
+freshness verified where needed. Relevant files were read in full and
+citations name the correct repository. HALT: an
 unsupported claim of coverage, freshness or absence, or an unavailable
 repository left unreported.
