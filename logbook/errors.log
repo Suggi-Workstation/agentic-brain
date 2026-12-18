@@ -396,3 +396,13 @@ in the original chat after hangup, without replay or automatic send.
 Regression checks cover the receiving editor, session isolation and
 catalog lookup by the visible control names. R5 and R20.
 Reflection: 20261217T053258Z. Daily memory: 2026-12-17.md.
+
+## [ENT-085] | 2026-12-18 13:32 UTC | Morpheus | error | ref: reflections/2026-12-18_morpheus_a-grant-is-real-only-where-the-agent-runs.md | see: ENT-084
+Session: An approved ability was lost during hardening; the checks stayed green.
+A service protection and an account move ended two agents' write access
+to a shared page while their rule files still named it. Role checks
+tested the listed tools, not the work the agents had done. A ranking
+table of three names left the other agents on the default order. Fix:
+test as the actor from where it runs and replay recent real work after a
+change. Report items now say what the thing is in plain words. R5, R20.
+Reflection: 20261218T132743Z. Daily memory: 2026-12-18.md.
