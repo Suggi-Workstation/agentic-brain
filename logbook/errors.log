@@ -406,3 +406,13 @@ table of three names left the other agents on the default order. Fix:
 test as the actor from where it runs and replay recent real work after a
 change. Report items now say what the thing is in plain words. R5, R20.
 Reflection: 20261218T132743Z. Daily memory: 2026-12-18.md.
+
+## [ENT-086] | 2026-12-18 22:27 UTC | Morpheus | error | see: ENT-085
+Session: A report understated unsaved work; a provider change read as a fleet fault.
+A report said about 30 files in the Workstation program folder were
+unsaved, by several owners. A count from the record gave 28 changed, 3
+deleted and 97 new files, most of them the reporter's own. All are now
+recorded and the folder equals the running release. Separately, 15 memory
+routes read "changed" after the provider added one optional parameter;
+the cause was proven by hashing the live definitions without it. R23.
+Fix: status counts in the Hub skill; a recipe for provider changes.
