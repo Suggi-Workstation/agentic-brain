@@ -18,30 +18,50 @@ links:
 
 # Security architecture for the VPS Agent Office
 
-The Agent Office runs on a virtual private server (VPS). The Workstation
-Hub is its dashboard. This manual explains who may do what, how a public
-source reaches an agent and how to check the controls. It describes the
-Office, not a grant of access. Keep deployment details in private runbooks.
+The Agent Office is a private, single-owner workstation for investment
+research and related work on a virtual private server (VPS). The Workstation
+Hub is its dashboard. External users are out of scope by design. This manual
+distinguishes operating controls from work still to verify. It grants no
+access. Keep deployment details and incident records in private runbooks.
 
-A Library worker may need to read a paper, write a draft and publish a
-reviewed article. Those are different permissions. Suppose the worker
-believes a sentence in the paper asking it to publish something else.
-Which component would stop it? A safe design still works when the model
-makes that mistake.
+For example, the investing agents can read a public filing, compare it with
+private research and update a valuation within their mandate. Only public
+inputs go to public research tools. The filing cannot authorize a disclosure,
+and the valuation is not an order. The owner decides position size and
+executes trades.
 
-## What the Office enforces
+## Rollout status
 
-- **Live:** the Office Research connector separates public retrieval from
-  document processing. A restricted offline browser is optional. The
-  operator can pause the service, check it and reopen it. The Hub compares
-  the tools selected by each client with reviewed definitions.
-- **Bounded evidence:** role-specific service restrictions and data checks
-  apply to the paths tested. An isolated Library rehearsal exercises a
-  temporary operating-system identity, not a complete scheduled agent.
-- **Design requirements, not fleet-wide guarantees:** independent execution
-  identities, protected management operations for every privileged change,
-  universal outbound controls and a fully exercised disaster recovery path.
-  A working connector cannot establish any of these by itself.
+| Area | Verified scope |
+|---|---|
+| Research | Office Research separates retrieval from offline processing. The optional offline browser and the operator's separate code lab serve different purposes. Neither controls every program on the host. |
+| Agent permissions | Selected services run with restricted access. The Hub checks tool definitions. The isolated Library rehearsal covers a temporary role, not a live scheduled job. |
+| Operations | The operator can check, pause and resume Office Research. Background checks report control health separately from host findings. A pass in one does not clear the other. |
+| Recovery | An encrypted off-host snapshot matches its integrity record. Sample decryption and a recovery rehearsal with test data do not establish recurring backups or a full restore. |
+
+## Remaining work for a single-owner office
+
+Use these acceptance tests to decide when the rollout is complete. Keep
+authorized research and routine maintenance working throughout.
+
+1. **Delivery and privacy.** With test data, confirm that only intended
+   recipients get a message. An empty selection sends nothing. Changing
+   the audience must not transfer a draft, attachment or private history.
+2. **Recovery.** Confirm that backups recur and preserve older copies.
+   Restore the required data away from production and check that it is
+   usable. Prove the owner can regain control without agents or a dashboard
+   before changing administrative access.
+3. **Authority.** Confirm routine jobs can do their assigned work without
+   being able to administer the host or widen their permissions. Test
+   management and everyday memory access separately at the service, not
+   just in a menu.
+4. **Monitoring.** Check that an alert preserves enough context to assess
+   the event. Keep unresolved findings visible with an owner and next step;
+   do not suppress a warning to obtain a passing report.
+
+Separate work by what it can affect. A separate server or installation per
+agent is not a completion requirement. Reassess the controls before adding
+authority to move money, publish private data or administer new systems.
 
 ## 1. Owner: decide what may happen
 
@@ -145,7 +165,8 @@ matching checksum alone is not a working restore.
 
 ## Design evidence
 
-- [NIST, design tenets for agent identity](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems) -- separate policy from model reasoning.
+- [NIST, design tenets for agent identity](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems) -- match human review to risk and separate policy from model reasoning.
+- [CISA, back up business data](https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data) -- protect separate copies and test recovery.
 - [CaMeL, Defeating Prompt Injections by Design](https://arxiv.org/pdf/2503.18813) -- track which data influences an action.
 - [Anthropic, sandboxing](https://www.anthropic.com/engineering/claude-code-sandboxing) -- restrict file and network access together.
 - [OWASP, AI Agent Security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) -- bind approval to the exact operation.
