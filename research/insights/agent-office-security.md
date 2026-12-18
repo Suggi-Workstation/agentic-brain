@@ -36,7 +36,7 @@ executes trades.
 |---|---|
 | Research | Office Research separates retrieval from offline processing. The optional offline browser and the operator's separate code lab serve different purposes. Neither controls every program on the host. |
 | Delivery | A group message reaches only the recipients chosen for it. An empty selection sends nothing. A changed audience starts without earlier history, and a draft stays with its room. |
-| Agent permissions | Selected services run with restricted access. The Hub checks tool definitions. The scheduled workers that read the public web run under a separate account and installation with no administrator rights and no access to the manager's credentials. Their tools, schedules and repository access are checked there; a first scheduled run under that account still has to be observed. All agents share the working repositories and common tool folders. |
+| Agent permissions | Selected services run with restricted access. The Hub checks tool definitions. Only the manager holds administrator rights. The other Hermes agents, interactive and scheduled, run under one separate account and installation without administrator rights or access to the manager's credentials; they are not isolated from one another. Their tools, model access and chats are checked there; a first scheduled worker run under that account still has to be observed. All agents share the working repositories. Shared tooling is writable only by its maintainer. |
 | Operations | The operator can check, pause and resume Office Research. Background checks report control health separately from host findings. A pass in one does not clear the other. The nightly scan records which process held a flagged port, so that warning is judged from evidence. |
 | Recovery | An encrypted off-host backup recurs weekly when the owner's computer is reachable. A set counts only after its digests, decryption and contents are checked there, and earlier sets are kept. Rebuilding the whole office from one set has not been rehearsed. |
 
@@ -45,11 +45,10 @@ executes trades.
 Use these acceptance tests to decide when the rollout is complete. Keep
 authorized research and routine maintenance working throughout.
 
-1. **Authority.** Observe a scheduled run of the moved workers from start
-   to publication. The interactive agents still share the manager's
-   account; move them once the workers run cleanly there. Narrow write
-   access to shared tooling so one account cannot change what another
-   runs. Test management and everyday memory access separately at the
+1. **Authority.** Observe a scheduled worker run under the separate
+   account from start to publication. Reassess whether agents that read the
+   public web should share an account with agents that hold research
+   credentials. Test management and everyday memory access separately at the
    service, not just in a menu.
 2. **Recovery.** Rebuild the required data from one backup set away from
    production and check that it is usable. Prove the owner can regain
