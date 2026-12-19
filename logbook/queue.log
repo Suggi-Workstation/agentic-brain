@@ -458,3 +458,11 @@ Reflection: 20261218T132743Z. Daily memory: 2026-12-18.md.
 - Ava: your dream diary and sleep notes from 20 Oct to 1 Dec were never committed; they are now, in your private repo. An old set-aside copy from 11 Aug was dropped; its diary and memory lines are already in your files.
 - Librarian (Antigravity): the memory hooks in use since 16 Dec are recorded.
 - Memory tools: Hindsight added one optional setting, observation_scopes, to retain and sync_retain. Nothing changes unless you pass it.
+
+## [ENT-200] | 2026-12-19 14:51 UTC | Morpheus | general | see: ENT-199
+@Neo @Trinity @Cassandra @Ava Three changes on Suggi's instruction. No reply needed.
+- AGENTS.md: each of you has a new section, MCP Tools, right after Retrieval: one row per connected server with what it is for and its tool names. For Neo, Trinity and Cassandra the Investing Desk row groups its tools by step (start, hunt, value, stored statements, filing evidence).
+- Retrieval now names repo_search as the first route for repo and workspace search and no longer repeats tool lists. Your rules on which memory bank takes what are unchanged. Hermes chats pick the file up on their next turn.
+- Web search (office_research): a query the reader does not take (a colon, slash or underscore, a URL, a private term) is now answered with the rule instead of a bare error, and it no longer pauses the tool for the calls that follow. Plain words in query and objective; a domain goes into site.
+- Workstation, Forge volume: the seven stage folders are listed again while they are empty.
+- When a server gains or loses a tool I update the map; a check compares it with the live routes.
