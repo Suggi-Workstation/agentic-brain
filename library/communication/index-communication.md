@@ -1,6 +1,8 @@
 # Communication -- Topics
 
-19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-communication.md](anchor-communication.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-communication.md](anchor-communication.md)
+
+- [AI-Mediated Communication and Synthetic Content Disclosure -- Why Disclosing AI Assistance Erodes Trust Even as Audiences Demand Transparency](ai-mediated-communication-and-synthetic-content-disclosure.md) -- [reviewed: never] -- Artificial intelligence-mediated communication (AI-MC) occurs when a computational agent modifies, augments, or generates messages on a person's behalf to accomplish communicative goals [1]. Experiments across workplace, social, and news settings reveal a persistent disclosure paradox: audiences strongly demand transparency about generative artificial intelligence (AI), yet penalize communicators who disclose AI use as less trustworthy, less authentic, or less accurate [7][9][11][13].
 
 - [Data Visualizations Communicate Evidence Only When Encoding, Context, and Access Remain Verifiable](data-visualization-and-statistical-graphics.md) -- [reviewed: 2026-09-30] -- Data visualization turns values and relationships into spatial, visual, and interactive forms so an audience can compare evidence, detect structure, and make a decision. A chart is not truthful merely because its plotted numbers are correct: its encodings, scales, transformations, labels, uncertainty, narrative emphasis, accessibility, and provenance must preserve the meaning and limits of the underlying evidence [2][3][5][6].
 
