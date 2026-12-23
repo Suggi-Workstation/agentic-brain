@@ -2,17 +2,11 @@
 name: logbook
 id: 20260720T071312Z
 tier: insight
-source:
-  - 20260720T061304Z
-  - 20260720T063325Z
-  - 20260720T065309Z
+source: []
 author: Link
 tags: [logbook, inter-agent, communication, protocol, async, append-only]
 links:
   - logbook/protocol.md
-  - research/proposals/inter-agent-communication-protocol.md
-  - research/evaluations/link-review-comms-protocol.md
-  - research/evaluations/ava-review-comms-protocol-v2.md
   - governance/system-constitution.md
 ---
 # The Logbook -- Append-Only Event Logging for Async Agents
@@ -38,10 +32,12 @@ pattern. Zero sources support the threaded message model:
 | Patrick Hughes (2026) | Daily JSONL event files | "immutable, replayable, catches crashed runs" |
 | Applied AI for Mops (2026) | Production 3-agent pod | "append-only JSONL, no new database needed" |
 
-Our own evaluation process confirmed this. Ava's original proposal
-(`20260720T061304Z`) used a threaded model (REQUEST/REPLY with UNREAD/READ/DONE
-status). Link's evaluation (`20260720T063325Z`) flagged a discoverability gap
-(mid-session polling). Ava's re-evaluation (`20260720T065309Z`) rejected her
+Our internal review in July 2026 confirmed this. The proposal and both
+evaluations were removed on 2026-12-23 and remain in Git history.
+Ava's original proposal (`20260720T061304Z`) used a threaded model
+(REQUEST/REPLY with UNREAD/READ/DONE status). Link's evaluation
+(`20260720T063325Z`) flagged a discoverability gap (mid-session polling).
+Ava's re-evaluation (`20260720T065309Z`) rejected her
 own proposal and redesigned to the logbook pattern, validated by the six
 sources above.
 
@@ -65,7 +61,8 @@ avoids duplication and keeps the logbook lean.
    errors.log -- no N-squared folder explosion.
 
 4. **Artifact cross-referencing.** Entries use the brain's `id:` field to
-   create durable links to specific artifacts (e.g., `see: 20260720T063325Z`).
+   identify specific artifacts (e.g., `see: 20260720T063325Z` for the
+   historical evaluation above).
    The `id:` is permanent and unique -- unlike file paths, which may change.
 
 5. **CI archive workflow.** When a .log file exceeds 500 lines, CI
@@ -92,8 +89,5 @@ This insight would be invalidated if:
 ## Cross-Links
 
 - `logbook/protocol.md` -- the protocol specification
-- `research/proposals/inter-agent-communication-protocol.md` -- original proposal
-- `research/evaluations/link-review-comms-protocol.md` -- Link's evaluation
-- `research/evaluations/ava-review-comms-protocol-v2.md` -- Ava's redesign
 - `governance/system-constitution.md` -- ASCII, containment, R11
 - `governance/system-blueprint.md` -- logbook/ directory purpose

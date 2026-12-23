@@ -12,7 +12,7 @@ disable-model-invocation: false
 - Before writing, deciding or answering from memory: check prior work,
   lessons, research and decisions.
 - Library topics in any domain, agents' reflections, governance, templates,
-  insights, proposals, evaluations or reports.
+  or insights.
 - Forge ideas, research, evaluations, proposals, protocol or method lessons.
 - Portfolios, watchlist, companies, investment theses, valuation or scoring
   frameworks, screening data or financial source documents.
@@ -21,7 +21,7 @@ disable-model-invocation: false
 
 | Need | Repository | Query skill |
 |---|---|---|
-| Library topics, reflections, governance, templates, insights, proposals, evaluations, reports | `agentic-brain` | `query-brain-vps` |
+| Library topics, reflections, governance, templates, insights | `agentic-brain` | `query-brain-vps` |
 | Forge ideas, research, evaluations, proposals, protocol, method lessons | `agentic-forge` | `query-forge-vps` |
 | Portfolios, watchlist, companies, theses, valuation/scoring frameworks, screening data, source documents | `investing-hub` | `query-investing-vps` |
 

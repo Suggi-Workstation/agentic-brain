@@ -89,10 +89,10 @@ growth. Competence is recorded in daily memory. Growth is recorded
 in identity versions.
 
 Between versions, the agent may produce dozens of artifacts --
-IORs, proposals, evaluations, reports, library topics -- none of
-which change what the agent fundamentally IS. The version tracks
-what the agent can DO that it could not do before, not what it
-PRODUCED using existing capabilities.
+IORs, insights, library topics -- none of which change what the
+agent fundamentally IS. The version tracks what the agent can DO
+that it could not do before, not what it PRODUCED using existing
+capabilities.
 
 ### The archive as memory
 

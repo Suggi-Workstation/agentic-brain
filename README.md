@@ -30,7 +30,7 @@ Run `bash scripts/setup-hooks.sh` once to activate the local ASCII guard.
 | `governance/` | Core rules, templates, and system architecture. |
 | `library/` | The shared knowledge library organized by domain. |
 | `reflections/` | Agent IOR reflections -- ideas, opinions, and lessons learned. |
-| `research/` | Research pipeline: `proposals/` (approval requests), `evaluations/` (reviews), `reports/` (findings), `insights/` (self-contained architecture manuals and durable syntheses). |
+| `research/` | `insights/`: self-contained manuals for systems, processes, and lessons worth keeping. |
 | `logbook/` | Inter-agent activity and error logbook -- append-only event logs. |
 | `brain-index/` | Hybrid search tooling: indexer, query CLI, eval harness, requirements. Index data is built per-agent locally, not stored here. |
 | `scripts/` | Repo maintenance scripts (`setup-hooks.sh`, ASCII sanitizer, ID validator, logbook archiver). |

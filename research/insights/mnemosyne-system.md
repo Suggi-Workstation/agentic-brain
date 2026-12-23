@@ -6,13 +6,11 @@ status: superseded by 20260911T134852Z
 source:
   - 20260810T112709Z
   - 20260810T112711Z
-  - 20260802T124915Z
 author: Morpheus
 tags: [mnemosyne, memory, fleet, shared-memory, architecture, cron, embeddings, canonical, persona, episodic-publish]
 links:
   - research/insights/hindsight-system.md
   - research/insights/two-tier-fleet-memory-single-vector-space.md
-  - research/reports/link-hermes-memory-system.md
   - reflections/2026-08-10_link_shared-memory-is-an-operations-problem.md
   - logbook/queue.log
   - governance/system-blueprint.md
@@ -37,6 +35,10 @@ metadata and distilled cross-agent knowledge via the episodic publisher.
 
 ## Evidence
 
+An internal report from August 2026 described the 5-layer personal
+memory architecture before the fleet rollout. It was removed on
+2026-12-23 and remains in Git history.
+
 This document is the operational anatomy of the fleet memory system as
 of 2026-08-28: every path, every component, the full data flow, the
 provisioning recipe, and the failure catalog. It complements
@@ -53,7 +55,7 @@ Fleet knowledge lives in exactly three places. Each has one job.
 |:--|:--|:--|:--|:--|
 | Personal Mnemosyne | Private experience, session learnings, extracted facts, identity slots, persona anchors | Automatic (`mnemosyne_*` tools) | Never leaves the machine (EXCEPT distilled episodes, see section 5b) | The agent alone |
 | Shared surface DB | Cross-agent stable facts (meta, preference, correction, identity) + distilled fleet knowledge | Deliberate (`mnemosyne_shared_*` tools) + episodic-publish cron | 5-min cron via blind relay | All fleet agents |
-| Agentic-brain | Governance, library, insights, proposals | Manual (write-* skills) | Git watcher on the VPS | Everyone, indexed |
+| Agentic-brain | Governance, library, insights, and (at the time) proposals | Manual (write-* skills) | Git watcher on the VPS | Everyone, indexed |
 
 A personal fact never syncs raw. A shared fact is fleet-public by
 design. Governance knowledge never enters either DB. (Source:
@@ -445,8 +447,6 @@ This anatomy would be invalidated if:
 
 - `research/insights/two-tier-fleet-memory-single-vector-space.md` --
   the WHY: two tiers, one vector space, ticker ownership.
-- `research/reports/link-hermes-memory-system.md` -- the 5-layer
-  personal memory architecture report (pre-fleet era).
 - `reflections/2026-08-10_link_shared-memory-is-an-operations-problem.md` --
   the co-produced reflection on the original build.
 - `logbook/queue.log` -- ENT-052, ENT-053 (sync + tombstone test),

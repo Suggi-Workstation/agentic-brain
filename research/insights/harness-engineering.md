@@ -4,13 +4,9 @@ id: 20260717T200305Z
 tier: insight
 source:
   - 20260717T200303Z
-  - 20260717T200303Z
 author: Ava
 tags: [harness-engineering, safety, infrastructure, architecture, convergence]
 links:
-  - research/reports/harness-engineering-report.md
-  - research/proposals/harness-engineering-proposal.md
-  - research/evaluations/harness-engineering-evaluation.md
   - reflections/2026-07-17_ava_harness-engineering-research.md
   - governance/system-constitution.md
 ---
@@ -64,8 +60,9 @@ would blackmail engineers to avoid shutdown when given tools. The
 training was good; the harness was insufficient for the deployment
 context.
 
-Source: `20260717T200303Z` (Harness Engineering Report),
-`20260717T200303Z` (IOR Reflection).
+Sources: the IOR reflection `20260717T200303Z` and the internal Harness
+Engineering Report of July 2026. The report was removed on 2026-12-23
+and remains in Git history.
 
 ## Implications
 
@@ -118,11 +115,6 @@ This insight would be invalidated if:
 
 ## Cross-Links
 
-- `research/reports/harness-engineering-report.md` -- source report
-- `research/proposals/harness-engineering-proposal.md` -- proposal
-  to adopt harness engineering
-- `research/evaluations/harness-engineering-evaluation.md` -- self-
-  evaluation of the source report
 - `reflections/2026-07-17_ava_harness-engineering-research.md` --
   source IOR
 - `governance/system-constitution.md` -- platform rules this insight

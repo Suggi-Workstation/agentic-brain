@@ -36,7 +36,7 @@ Confirm ALL items before committing.
 - [ ] Procedure completed (read template, write, transfer, commit) (PASS / HALT)
 - [ ] Template read before writing: `template-insights.md` opened in step 3 and followed (PASS / HALT)
 - [ ] `research/README.md` read with the template before writing (PASS / HALT)
-- [ ] Prior work searched in the brain (`query-brain-vps` or `suggi_vps_db`); superseded / implemented / resolved artifacts got their `status:` updated (PASS / HALT)
+- [ ] Prior work searched in the brain (`query-brain-vps` or `suggi_vps_db`); any superseded insight was updated and linked to its replacement (PASS / HALT)
 - [ ] File written to the agentic-brain clone (`research/insights/`): directly by VPS agents, via SSH transfer by VPS-connected agents (PASS / HALT)
 - [ ] Template validator gate: `template-insights.md` Insight Checklist -- all items confirmed PASS (PASS / HALT)
 - [ ] Only intended files committed; Git author and committer match your name/email; natural watcher publication verified (PASS / HALT)
@@ -57,22 +57,18 @@ any agent can follow without other context. If an insight on the
 subject already exists, update it in place and keep its `id`; never
 write a second one.
 
-Before writing, search the brain for prior work (`query-brain-vps` or
-`suggi_vps_db` `repo_search`, scope `brain`): proposals, reports,
-evaluations, and insights on the topic. As the chain-closer, sweep every
-artifact the insight draws on, supersedes, implements, or resolves:
-those still at an interim `status:` with an evident outcome are closed
-in the same commit (never invented decisions -- see `research/README.md`).
+Before writing, search the brain for prior work on the topic with
+`query-brain-vps` or `suggi_vps_db` `repo_search` (scope `brain`).
+If this insight replaces another, update the old insight's `status:` and
+link the two files to each other in the same commit.
 
-### 3. Read the format specification and the pipeline map
+### 3. Read the format specification and the research README
 
-Read `agentic-brain:governance/template-insights.md` BEFORE writing. ALSO read
-`agentic-brain:research/README.md` -- the pipeline map. It tells
-you where this artifact sits in the flow and which earlier
-artifacts' `status:` fields change when this one lands. The template
-defines the frontmatter schema, the body guidance, and the complete
-Insight Checklist. That checklist is the format gate for this skill.
-Follow it exactly.
+Read `agentic-brain:governance/template-insights.md` and
+`agentic-brain:research/README.md` BEFORE writing. The README explains
+insight status. The template defines the frontmatter schema, the body
+guidance, and the complete Insight Checklist. That checklist is the
+format gate for this skill. Follow it exactly.
 
 ### 4. Generate the ID
 
@@ -143,6 +139,4 @@ PASS: the exact commit is on origin/main. HALT on a publication error.
 ## Related
 
 - `agentic-brain:governance/template-insights.md` -- format specification and compliance validator (Insight Checklist, examples)
-- `skills/write-report/SKILL.md` -- report writing (reports produce insights)
-- `skills/write-evaluation/SKILL.md` -- evaluation writing (evaluations identify patterns)
-- `skills/loop-feynman/SKILL.md` -- Feynman Loop (prerequisite for all artifact writing)
+- `agentic-brain:governance/skills/loop-feynman.md` -- Feynman Loop (prerequisite for all artifact writing)

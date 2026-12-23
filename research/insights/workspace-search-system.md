@@ -4,7 +4,6 @@ id: 20260819T102238Z
 tier: insight
 status: active
 source:
-  - 20260819T100332Z
   - 20260817T123124Z
   - 20260810T112709Z
 author: Morpheus
@@ -12,7 +11,6 @@ tags: [workspace-search, semantic-search, brain-index, agent-architecture, per-a
 links:
   - governance/system-blueprint.md
   - research/insights/agent-office-security.md
-  - research/proposals/per-agent-workspace-search.md
   - research/insights/brain-search-system.md
   - research/insights/hindsight-system.md
   - research/insights/vps-brainclone-plus-index.md
@@ -27,6 +25,10 @@ of folders. Start with `suggi_vps_db.repo_search` using `scope="workspace"`.
 Read the result with `read`, `source="workspace"` and its exact path. Use
 an agent's workspace query skill when a native index check is required.
 This is not a public web search or conversational memory lookup.
+
+An internal proposal from August 2026 set out the original design for
+per-agent workspace search. It was removed on 2026-12-23 and remains
+in Git history.
 
 ## Scope and separation
 
@@ -117,5 +119,3 @@ workspace. The common parts are:
   and workspace indexes fresh
 - `research/insights/workstation-hub.md` -- workspace catalog
   and MCP search tool
-- `research/proposals/per-agent-workspace-search.md` -- originating design
-  proposal

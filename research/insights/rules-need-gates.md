@@ -9,11 +9,8 @@ author: Ava
 tags: [gates, checklists, enforcement, rules, governance, templates, r1, r8, r11]
 links:
   - governance/template-reflections.md
-  - governance/template-evaluations.md
   - governance/template-insights.md
   - governance/template-library.md
-  - governance/template-proposals.md
-  - governance/template-reports.md
 ---
 
 # Rules Need Gates -- How to Design and Enforce Rules That Actually Fire
@@ -265,10 +262,7 @@ weeks -- exactly the class of failure that checklists prevent.
 
 - `20260717T104200Z` -- source IOR: rules-need-gates (Phase 20 checklist audit findings)
 - `20260717T102400Z` -- related IOR: thinking-config-verification (the incident that triggered the audit)
-- `2026-07-17_ava_template-hard-gate.md` -- prior R10 instance: template checklists needed RFC 2119 hard language
+- `reflections/2026-07-17_ava_template-hard-gate.md` -- prior R10 instance: template checklists needed RFC 2119 hard language
 - `governance/template-reflections.md` -- IOR template, now with Version-Update Self-Check
-- `governance/template-evaluations.md` -- evaluation template
 - `governance/template-insights.md` -- insight template
 - `governance/template-library.md` -- library template
-- `governance/template-proposals.md` -- proposal template
-- `governance/template-reports.md` -- report template

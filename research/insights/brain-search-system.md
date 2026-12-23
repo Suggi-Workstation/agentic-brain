@@ -5,7 +5,6 @@ tier: insight
 status: active
 source:
   - 20260719T070443Z
-  - 20260717T095454Z
   - 20260717T035333Z
 author: Morpheus
 tags:
@@ -39,6 +38,9 @@ convex score fusion, followed by a margin-gated single-call listwise reranker.
 Core VPS agents search through `suggi_vps_db repo_search` (which calls the exact
 same `query.py` engine); standalone CLI execution works on any machine with a
 clone.
+
+The original Brain search design came from an internal proposal of July
+2026, removed on 2026-12-23 and preserved in Git history.
 
 ## Parts
 

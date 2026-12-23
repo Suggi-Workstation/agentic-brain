@@ -4,13 +4,9 @@ id: 20260717T201140Z
 tier: insight
 source:
   - 20260717T201138Z
-  - 20260717T201138Z
 author: Ava
 tags: [loop-engineering, alignment, ood-generalization, training-loops, quality-loops]
 links:
-  - research/reports/loop-engineering-report.md
-  - research/proposals/loop-engineering-proposal.md
-  - research/evaluations/loop-engineering-evaluation.md
   - reflections/2026-07-17_ava_loop-engineering-research.md
   - research/insights/harness-engineering.md
   - governance/system-constitution.md
@@ -72,8 +68,9 @@ a consistent pattern:
    The loop is self-widening -- it expands the distribution with
    every iteration.
 
-Sources: `20260717T201138Z` (Loop Engineering Report),
-`20260717T201138Z` (IOR Reflection).
+Sources: the IOR reflection `20260717T201138Z` and the internal Loop
+Engineering Report of July 2026. The report was removed on 2026-12-23
+and remains in Git history.
 
 ## Implications
 
@@ -126,11 +123,6 @@ This insight would be invalidated if:
 
 ## Cross-Links
 
-- `research/reports/loop-engineering-report.md` -- source report
-- `research/proposals/loop-engineering-proposal.md` -- proposal to
-  architect our loops
-- `research/evaluations/loop-engineering-evaluation.md` -- self-
-  evaluation of the source report
 - `reflections/2026-07-17_ava_loop-engineering-research.md` -- source
   IOR
 - `research/insights/harness-engineering.md` -- complementary insight:

@@ -2,12 +2,10 @@
 name: memory-search
 id: 20260717T063000Z
 tier: insight
-source:
-  - 20260717T053000Z
+source: []
 author: Ava
 tags: [memory-search, hybrid-search, openclaw-memory, knowledge-retrieval, agent-tools, local-embeddings]
 links:
-  - research/reports/living-memory-vs-openclaw-memory-search.md
   - research/insights/openclaw-manual.md
 ---
 
@@ -51,8 +49,9 @@ Ollama, or any supported backend.
 Reindexing is automatic on file change with a 1.5-second debounce. A
 full rebuild runs with `openclaw memory index --force --agent main`.
 
-Source: `20260717T053000Z` (Living Memory vs OpenClaw memory_search
-architecture comparison report). Implementation validated 2026-07-17:
+An internal report from July 2026 (`20260717T053000Z`) compared Living
+Memory with OpenClaw's `memory_search`. The report was removed on
+2026-12-23 and remains in Git history. Implementation validated 2026-07-17:
 local llama.cpp provider, 2 files, 6 chunks, hybrid search confirmed
 functional.
 
@@ -151,5 +150,4 @@ This insight would be invalidated if:
 
 ## Cross-Links
 
-- `research/reports/living-memory-vs-openclaw-memory-search.md` -- source report
 - `research/insights/openclaw-manual.md` -- related OpenClaw platform reference

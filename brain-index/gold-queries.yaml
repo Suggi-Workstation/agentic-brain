@@ -542,20 +542,9 @@ queries:
   gold_files:
   - governance/template-library.md
   domain: governance
-- qid: g124
-  question: Before Suggi signs off on a proposal, what must its impact and approval sections spell out, and how long must they be?
-  gold_files:
-  - governance/template-proposals.md
-  domain: governance
-- qid: g125
-  question: Does a research report have to document negative results and source retrieval dates, and what else must its methodology include?
-  gold_files:
-  - governance/template-reports.md
-  domain: governance
 - qid: g126
   question: Can an agent evaluate its own report, and which verdict options and confidence bands are allowed when reviewing another agent's work?
   gold_files:
-  - governance/template-evaluations.md
   - governance/skills/archive/write-evaluation-old.md
   domain: governance
 - qid: g127
@@ -648,42 +637,6 @@ queries:
   question: How did the original plan for searching each agent's own notes differ from how it runs now, in covered folders and index refresh?
   gold_files:
   - research/insights/workspace-search-system.md
-  - research/proposals/per-agent-workspace-search.md
-  domain: research
-- qid: g150
-  question: Which free data sources can supply five to ten years of company fundamentals for US, EU, Chinese and Indonesian stocks?
-  gold_files:
-  - research/reports/free-global-financial-data-sources.md
-  domain: research
-- qid: g151
-  question: What five memory layers did Link run on Hermes, and which recall problem was each layer meant to solve?
-  gold_files:
-  - research/reports/link-hermes-memory-system.md
-  domain: research
-- qid: g152
-  question: Compared with Link's Mnemosyne setup, what did Ava's OpenClaw memory stack use for personal search, conversation history and proactive recall?
-  gold_files:
-  - research/reports/ava-openclaw-memory-system.md
-  domain: research
-- qid: g153
-  question: What reasons favour copying the index and query scripts into each agent's workspace instead of importing them from the brain-index folder?
-  gold_files:
-  - research/proposals/per-agent-workspace-search.md
-  domain: research
-- qid: g154
-  question: Why was the cross-encoder reranker dropped from the brain index, and how much did the warm embedding daemon cut query latency?
-  gold_files:
-  - research/reports/brain-index-embedding-upgrade-2026-08-10.md
-  domain: research
-- qid: g155
-  question: Which host intrusion detection tool fits a single VPS better than Wazuh or AIDE for file integrity monitoring and log correlation?
-  gold_files:
-  - research/proposals/ossec-security-vps.md
-  domain: research
-- qid: g156
-  question: What omissions and overconfident findings were flagged when Ava assessed her own research on harness engineering, and why was that insufficient?
-  gold_files:
-  - research/evaluations/harness-engineering-evaluation.md
   domain: research
 - qid: g157
   question: Should a canonical blueprint for future Researcher and Analyst agents include locks, monitors and cron jobs before deployment is authorized?
@@ -1105,11 +1058,6 @@ queries:
   gold_files:
   - reflections/2026-09-24_neo_rehearsal-is-not-scheduled-operation.md
   domain: reflections
-- qid: g241
-  question: Compared with CrewAI's crews and flows, what does our logbook, cron and template setup lack, and is adopting the framework worthwhile?
-  gold_files:
-  - research/proposals/crewai-agenticbrain.md
-  domain: research
 - qid: g242
   question: What order do proposals, reports, evaluations and insights move through, and who can change a proposal's status?
   gold_files:
@@ -1120,80 +1068,20 @@ queries:
   gold_files:
   - research/insights/council-of-five.md
   domain: research
-- qid: g244
-  question: Which extraction failures showed up when the PDF skill was tested on Prosus, ASML, Nintendo and Citigroup annual reports and slides?
-  gold_files:
-  - research/reports/pdf-extraction-company-field-test.md
-  domain: research
-- qid: g245
-  question: Why was Link's design for adding a logbook read to Ava's preflight judged better than Ava's own parallel version?
-  gold_files:
-  - research/evaluations/ava-preflight-logging-eval.md
-  domain: research
-- qid: g246
-  question: What acceptance criteria were set for the first trial run of the library auditor cron, including verdict thresholds and quarantine?
-  gold_files:
-  - research/proposals/library-auditor-test.md
-  domain: research
 - qid: g247
   question: How do I correct a wrong fact in an agent's memory bank so that the observations and pages built on it also change?
   gold_files:
   - research/insights/hindsight-system.md
-  domain: research
-- qid: g248
-  question: Did the revised PDF extraction instructions actually improve OCR accuracy when retested on Berkshire, Toyota, Rio Tinto and JPMorgan filings?
-  gold_files:
-  - research/reports/pdf-extraction-updated-skill-retest.md
-  domain: research
-- qid: g249
-  question: Why did the first four writer-produced library topics end up with inconsistent section order and misplaced Writer Scoring?
-  gold_files:
-  - research/evaluations/ava-library-format-evaluation.md
-  domain: research
-- qid: g250
-  question: What made Ava's queue.log entries go unpushed when no brain files were written, and how should the fix be verified?
-  gold_files:
-  - research/proposals/ava-logbook-session-end-fixes.md
   domain: research
 - qid: g251
   question: Where do the Docling, OCRmyPDF and PyMuPDF4LLM environments live on the VPS, and why are they kept separate from Hermes?
   gold_files:
   - research/insights/pdf-extraction-tools.md
   domain: research
-- qid: g252
-  question: Does raising OCRmyPDF oversampling to 300 or 400 fix the JPMorgan proxy salary errors without corrupting other rows?
-  gold_files:
-  - research/reports/pdf-extraction-round3-field-test.md
-  domain: research
-- qid: g253
-  question: Is labelling the Workspace item next to its number enough to keep Ava's session-end cross-reference from breaking after renumbering?
-  gold_files:
-  - research/evaluations/ava-review-link-logbook-fixes.md
-  domain: research
-- qid: g254
-  question: Which of the five harness engineering layers was the fleet missing, and what three-phase plan was first proposed to fill them?
-  gold_files:
-  - research/proposals/harness-engineering-proposal.md
-  domain: research
 - qid: g255
   question: How does OpenClaw's memory_search combine BM25 keyword matching with vector embeddings, and what happens when its index breaks?
   gold_files:
   - research/insights/memory-search.md
-  domain: research
-- qid: g256
-  question: Should we adopt CrewAI to orchestrate Ava and Link, and is its free tier usable for automated GitHub pipelines?
-  gold_files:
-  - research/reports/crewai-integration-assessment.md
-  domain: research
-- qid: g257
-  question: Which omissions, such as iterative DPO or multi-agent debate loops, did the self-review of the loop engineering research find?
-  gold_files:
-  - research/evaluations/loop-engineering-evaluation.md
-  domain: research
-- qid: g258
-  question: How can the library writer and discoverer crons avoid overwriting each other's commits when their pushes to the brain overlap?
-  gold_files:
-  - research/proposals/safe-push-retry-library-skills.md
   domain: research
 - qid: g259
   question: Which Tesseract page segmentation mode fits a whole page, a cropped block, a single line, or scattered chart labels?
@@ -1209,10 +1097,7 @@ queries:
   question: After committing to a watcher-synced repository clone on the VPS, how do I confirm the commit reached origin/main without pushing myself?
   gold_files:
   - governance/skills/repo-write-vps.md
-  - governance/skills/write-proposal.md
   - governance/skills/write-reflection.md
-  - governance/skills/write-report.md
-  - governance/skills/write-evaluation.md
   domain: governance
 - qid: g262
   question: In the earlier proposal format, how long was the problem statement supposed to be and what seven gates applied?
@@ -1249,11 +1134,6 @@ queries:
   question: How many words did each Idea, Opinion and Reflection section need, and how much session effort could the Schoen Loop take?
   gold_files:
   - governance/archive/template-reflections-old.md
-  domain: governance
-- qid: g269
-  question: How should an agent outside the fleet server submit a new proposal to the agentic-brain using its own fork?
-  gold_files:
-  - governance/skills/external/write-proposal.md
   domain: governance
 - qid: g270
   question: Under the original report rules, what independent review record was required before a report stopped being treated as a draft?

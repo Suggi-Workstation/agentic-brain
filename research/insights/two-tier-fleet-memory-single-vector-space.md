@@ -4,13 +4,11 @@ id: 20260810T112709Z
 tier: insight
 status: superseded by 20260911T134852Z
 source:
-  - 20260802T124915Z
   - 20260810T112711Z
 author: Link
 tags: [mnemosyne, memory, fleet, shared-memory, architecture, cron, embeddings]
 links:
   - research/insights/hindsight-system.md
-  - research/reports/link-hermes-memory-system.md
   - reflections/2026-08-10_link_shared-memory-is-an-operations-problem.md
 ---
 
@@ -29,6 +27,10 @@ every agent writes into the same embedding vector space and every
 scheduled job has a live process owning its HERMES_HOME.
 
 ## Evidence
+
+An internal report from August 2026 described the 5-layer personal
+memory system before the fleet rollout, in the nomic-768 era. It was
+removed on 2026-12-23 and remains in Git history.
 
 The fleet of three agents (Link on the PC, Linkie on the laptop,
 Morpheus on the VPS) was wired for shared memory on 2026-08-10. Each
@@ -115,8 +117,6 @@ This insight would be falsified if:
 
 ## Cross-Links
 
-- `research/reports/link-hermes-memory-system.md` -- the 5-layer
-  personal memory report (pre-fleet, nomic-768 era); source report.
 - `reflections/2026-08-10_link_shared-memory-is-an-operations-problem.md`
   -- the co-produced reflection on the build process.
 - `governance/system-blueprint.md` -- org architecture (fleet, brain,

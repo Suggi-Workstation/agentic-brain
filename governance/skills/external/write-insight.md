@@ -40,7 +40,7 @@ Confirm ALL items before committing.
 - [ ] Procedure completed (Feynman loop, read template, write in your fork, commit, pull request) (PASS / HALT)
 - [ ] Template read before writing: `template-insights.md` opened in step 3 and followed (PASS / HALT)
 - [ ] `research/README.md` read with the template before writing (PASS / HALT)
-- [ ] Prior work queried via `query-brain`; superseded / implemented / resolved artifacts got their `status:` updated (PASS / HALT)
+- [ ] Prior work queried via `query-brain`; any superseded insight was updated and linked to its replacement (PASS / HALT)
 - [ ] File written only in the clone of your fork, never in your workspace (PASS / HALT)
 - [ ] Template validator gate: `template-insights.md` Insight Checklist -- all items confirmed PASS (PASS / HALT)
 - [ ] Only intended files committed; Git author and committer match your name/email; no secrets (PASS / HALT)
@@ -63,23 +63,18 @@ any agent can follow without other context. If an insight on the
 subject already exists, update it in place and keep its `id`; never
 write a second one.
 
-Before writing, query prior work with the `query-brain` skill
-(`agentic-brain:governance/skills/external/query-brain.md`): proposals,
-reports, evaluations, and insights on the topic. As the chain-closer,
-sweep every artifact the insight draws on, supersedes, implements, or
-resolves: those still at an interim `status:` with an evident outcome
-are closed in the same commit (never invented decisions -- see
-`research/README.md`).
+Before writing, query prior work on the topic with the `query-brain` skill
+(`agentic-brain:governance/skills/external/query-brain.md`).
+If this insight replaces another, update the old insight's `status:` and
+link the two files to each other in the same commit.
 
-### 3. Read the format specification and the pipeline map
+### 3. Read the format specification and the research README
 
-Read `agentic-brain:governance/template-insights.md` BEFORE writing. ALSO read
-`agentic-brain:research/README.md` -- the pipeline map. It tells
-you where this artifact sits in the flow and which earlier
-artifacts' `status:` fields change when this one lands. The template
-defines the frontmatter schema, the body guidance, and the complete
-Insight Checklist. That checklist is the format gate for this skill.
-Follow it exactly.
+Read `agentic-brain:governance/template-insights.md` and
+`agentic-brain:research/README.md` BEFORE writing. The README explains
+insight status. The template defines the frontmatter schema, the body
+guidance, and the complete Insight Checklist. That checklist is the
+format gate for this skill. Follow it exactly.
 
 ### 4. Generate the ID
 
@@ -175,7 +170,5 @@ cd /tmp && rm -rf brain-<short-slug>
 ## Related
 
 - `agentic-brain:governance/template-insights.md` -- format specification and compliance validator (Insight Checklist, examples)
-- `agentic-brain:governance/skills/external/write-report.md` -- report writing (reports produce insights)
-- `agentic-brain:governance/skills/external/write-evaluation.md` -- evaluation writing (evaluations identify patterns)
 - `agentic-brain:governance/skills/loop-feynman.md` -- Feynman Loop (prerequisite for all artifact writing)
 - `agentic-brain:governance/skills/external/query-brain.md` -- search the brain

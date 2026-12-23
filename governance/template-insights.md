@@ -55,9 +55,8 @@ this checklist in the published file.
 - [ ] name: lowercase kebab-case, matches filename slug  (PASS / HALT)
 - [ ] id: exact output from `date -u +'%Y%m%dT%H%M%SZ'` exec call, pasted directly; does not end in 000000Z (human-rounded = reject); never manually typed  (PASS / HALT)
 - [ ] tier: "insight"  (PASS / HALT)
-- [ ] status: `active`; `superseded by <id>` with mutual link only when another insight replaces it  (PASS / HALT)
+- [ ] status: `active`; `superseded by <id>` with mutual links in the same commit only when another insight replaces it  (PASS / HALT)
 - [ ] source: ids of the artifacts the insight draws on, or `[]` when it describes its subject directly  (PASS / HALT)
-- [ ] Source chain swept: interim statuses of proposals, reports, or evaluations it closes moved in the same commit  (PASS / HALT)
 - [ ] author: capitalized (e.g. Ava, Link, Researcher-1, Investor)  (PASS / HALT)
 - [ ] tags: lowercase, hyphen-delimited, prefer existing brain tags  (PASS / HALT)
 - [ ] links: relative paths from repo root; `repo:` prefix only for cross-repo references, omit for same-repo  (PASS / HALT)
@@ -93,20 +92,14 @@ links: [<path/to/file.md>]   # paths relative to repo root. Cross-repo reference
   `logbook-archiver`.
 - `id` is ISO 8601 UTC (`YYYYMMDDTHHMMSSZ`). Never reuse. Never change after publishing, including when the insight is updated. MUST generate with: `date -u +'%Y%m%dT%H%M%SZ'` at creation. Estimating or rounding = GATE FAILURE.
 - `tier` is always `insight`.
-- Chain closure: when the insight draws on research artifacts, query
-  its `source:` chain with `query-brain-vps`. Any proposal, report, or
-  evaluation still sitting at an interim status whose outcome is now
-  evident (approved, implemented, final) is moved in the SAME commit as
-  the insight. Never invent decisions: close a proposal only on
-  evidence that Suggi decided or the work landed.
 - `status` is `active` at birth and stays `active` while the insight is
   updated in place. When a different insight replaces this one, set
   `superseded by <id>`, link the replacement from here and this file
-  from the replacement, and never delete the file. See
-  `research/README.md`.
-- `source` lists the ids of the reflections, reports, evaluations, or
-  other artifacts the insight draws on. Use `[]` when it describes a
-  system, program, or process directly from its live state.
+  from the replacement in the same commit, and never delete the file.
+  See `research/README.md`.
+- `source` lists the ids of the reflections, insights, or other artifacts
+  the insight draws on. Use `[]` when it describes a system, program, or
+  process directly from its live state.
 - `author` is who wrote the insight (e.g. Link, Ava, Zelda, Suggi, Luffy).
 - `tags` use lowercase, hyphens for spaces. Prefer existing tags from
   the brain's tag registry.

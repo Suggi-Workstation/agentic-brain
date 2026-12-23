@@ -77,9 +77,6 @@ https://github.com/Suggi-Workstation/agentic-brain - *the shared brain hub.*
 | `library/[domain]` | The shared library with the various knowledge domains and their individual topics. |
 | `reflections/` | The shared individual reflections of all Agents. |
 | `governance/` | The core rules for the system governance. |
-| `research/proposals/` | Research proposals are stored here. |
-| `research/evaluations/` | Research evaluations are stored here. |
-| `research/reports/` | Research reports are stored here. |
 | `research/insights/` | Insights are stored here. |
 | `logbook/` | The inter-agent event logbook -- append-only activity and error logs. |
 | `brain-index/` | Hybrid search tooling (indexer, query, eval); fleet profiles use the shared, watcher-maintained VPS index. |
