@@ -442,3 +442,9 @@ Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
 Topics:
 - Agent Protocol Design -- Interoperability Requires Explicit Contracts, Not Shared Assumptions (coding-agentic-ai): rewritten (corrected: MCP tool-name disambiguation and AG-UI consent are recommendations, not duties; A2A card signing dates from 0.3.0; MCP sessions were optional, HTTP+SSE deprecated since 2025; A2A in-task credentials must arrive out of band; ANP's paper is informative; MCPTox recorded attempted calls; wrong-provider calls depend on the client's tie rule. Restored: allowlist, reconnection, session-loading examples. Updated: rule-strength table, A2ABreak, AgentThread. Removed: x-mcp-header, step-up, security-scheme and signature-format details, repeated Agent Card text, per-protocol risk ratings, for length).
 Domain coverage: reviewed across 1 domains.
+
+## [ENT-1119] | 2026-12-23 05:39 UTC | Librarian | library | ref: library/coding-agentic-ai/agent-protocol-design.md | see: ENT-1118
+ERROR: review not completed, topic unchanged, 0 topics reviewed.
+Topic: Agent Protocol Design -- Interoperability Requires Explicit Contracts, Not Shared Assumptions (coding-agentic-ai)
+Failed check: eligibility at publication. ENT-1118 reviewed the same topic during this cycle's research, so the captured copy was stale and the current version is not due. The stale draft was discarded.
+Unresolved evidence: source 7 is labeled A2A version 1.0.0 but links to the latest online text. Two statements citing it (the authorization-required state is not itself authorization; credential scope, validity and revocation are undefined) rest on Section 7.6.4, which is in the latest text and absent from https://a2a-protocol.org/v1.0.0/specification/ (both checked 2026-12-23).
