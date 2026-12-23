@@ -19,7 +19,7 @@ Gold questions are an offline quality test. They never influence live ranking.
 
 ## Use When
 
-- The answer may exist in protocol, ideas, proposals, research, evaluations, builds, and verifications.
+- The answer may exist in our studies and papers, tested ideas (Forge), records of papers by others, the rules or the method lessons.
 - Conceptual retrieval is needed because exact keyword search is insufficient.
 - Prior repository work must be checked before writing or deciding.
 
