@@ -41,8 +41,9 @@ needs a check at its source.
 | Release | `release.py`, `requirements-office.txt` | Check and package a named bundle. Verify the selected files before starting the service. State and specialist data stay outside. |
 | Frame | `hub_frame.py`, `hub_ui.py`, `static/ui.css`, `static/frame.css` | One menu, one top bar and the shared parts every page is built from. |
 | Sections | `hub_home.py`, `hub_agents.py`, `hub_knowledge.py`, `hub_studio.py`, `hub_system.py` and one style sheet each | One module per section. A page is either plain (Python writes the HTML) or live (one component in the browser), never both in one part. |
-| Live state | `hub_office.py`, `hub_stream.py`, `hub_mission.py`, `hub_directory.py`, `hub_find.py` | Report activity, tool availability and local search. Streams report changes; independent samples have their own clocks. |
-| Browser components | `frontend/` | Svelte 5 components for Home, Chat, Jobs and Files, built with Vite. Three.js renders the robot dimension Zero One. |
+| Flow charts | `hub_research.py`, `hub_flow.py`, `hub_map.py`, `hub_pipeline.py`, `static/map.css` | What a pipeline consists of is data in one module; one drawing serves Home and the Research page. |
+| Live state | `hub_stream.py`, `hub_mission.py`, `hub_directory.py`, `hub_find.py` | Report activity, tool availability and local search. Streams report changes; independent samples have their own clocks. |
+| Browser components | `frontend/` | Svelte 5 components for Home, Chat, Jobs and Files, built with Vite. |
 | Manuals | `hub_books.py`, `docs/catalog.json`, `docs/<book>/<chapter>.md` | One chapter source for the operator and scoped agent readers. |
 | Chat, Jobs and Files | `hub_chat.py`, `hub_rooms.py`, `hub_jobs.py`, `hub_files.py`, `hub_fs_ops.py`, `bridges/` | Route each action to the owning harness. Shared files are not shared chat history. |
 | Direct speech | `static/chat.js`, `static/voice.js`, `hub_voice.py`, `hub_voice_native.py` | Edit local dictation or start a provider call. The chat, not the audio connection, accepts work. |
@@ -66,14 +67,14 @@ for research, green for investing.
 
 | Section | Path | Shows |
 |:--|:--|:--|
-| Home | `/` | First what needs the operator, each line with the place to act: a silent or failed agent, a failed job, a tool connection, a usage limit nearly used up, the off-site backup. Then Zero One, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. |
+| Home | `/` | First what needs the operator, each line with the place to act: a silent or failed agent, a failed job, a tool connection, a usage limit nearly used up, the off-site backup. Then the office as one flow chart, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. |
 | Chat | `/chat` | One route per direct conversation. Focus and Split show the agent on the left, user on the right, and the work of a finished turn in one line above its answer. A running turn keeps its own order: notes, steps, current status, newest thinking. The pane beside it holds context, step bars, plan, helpers and processes. Rooms address members independently. Attachments support drop, paste and picker. |
 | Jobs | `/jobs` | All schedules, grouped by agent, each tagged with its harness. Inspect state and next run before switching or starting work. |
 | Chat: files | `/workspaces` | An agent's own files: tree in the menu, text with outline and facts. |
 | Investing | `/investing-desk` | The page of the investing agents: portfolios, screening, companies, valuation and economics from the Investing runtime. |
 | Knowledge | `/knowledge` | Everything written down in one list, newest first: documents, log entries and handbook chapters, filtered by source, kind, author, month, tag and words. One reader opens them all. |
 | Knowledge: volumes | `/<volume>/` | One repository: its parts, then the latest changes. |
-| Knowledge: views | `/library`, `/reflections`, `/logbook`, `/handbooks`, `/pipeline` | Narrower lists of the same index: topics by domain and review state, reflections by month, log entries by day, open to read, with the archive, manuals with the component they explain, Forge ideas with plan, review, test and outcome, a live chart of who does which step of the idea in work, and below them the insights, which open in place. |
+| Knowledge: views | `/library`, `/reflections`, `/logbook`, `/handbooks`, `/pipeline` | Narrower lists of the same index: topics by domain and review state, reflections by month, log entries by day, open to read, with the archive, manuals with the component they explain, and Research on one page: the steps of studies and ideas with what was made at each, the way of the one in work, one table of every question, plan, review, result and paper, and the insights. Texts open in place. |
 | Knowledge: search | `/search` | Words across the repositories, or meaning within one volume. |
 | Studio | `/studio` | Pictures and videos in rows by collection; one opens large with prompt, facts and arrow keys. |
 | System | `/database` | What needs a look, then one line per part, usage limits, spending and call statistics. |
@@ -85,26 +86,18 @@ An address that ever worked keeps working and carries its filters along.
 
 ## From an agent to a tool
 
-Home looks through a torn opening into Zero One, the machine city
-the agents come from. The VPS sends activity, not a stream of rendered
-frames. The city lies behind the page; torn metal and gears lie in front of
-it on a second canvas that is clear wherever the page is whole. Both are
-modelled and lit once offline. The metal's picture goes back on the same
-shapes; the city's near and far pictures carry their depth, so the view can
-shift without computing the light again. The wreck is at rest: a few wheels
-turn in their bearings and nothing flies or shakes. Without WebGL 2 a still
-picture stands in. Use the names
-for Chat and the pipeline links for Jobs. Reduced motion stops the scene,
-not the agents.
+Home draws the office as one flow chart, from top to bottom: the agents that ask
+and decide, the subagents that work, the steps of each pipeline, and what
+remains as knowledge. The server draws it as plain HTML. The browser asks for
+the moving part again when the pipelines report a change, and every 20 seconds.
+A box or a step is lit only while a live record names that worker and that step;
+a waiting step has a ring, everything else stays quiet. Click an agent for its
+chat, a subagent for its jobs, a step for the texts it produced.
 
-Each resident has a workplace and an ordinary idle routine. Observed work
-can change its destination or gesture. The role supplies a default when
-a more specific activity is not available. A walk is not a measure of
-effort. Background traffic is decoration. An addressed contact is not proof
-of receipt; two active agents do not imply a meeting. Open the agent's row
-on Home for the actual task. `/api/office/stream` sends a snapshot, changes and
-heartbeats. A heartbeat confirms the connection, not activity. If the
-stream fails, the client can poll instead. Unobserved does not mean idle.
+`/api/office/stream` sends a snapshot, changes and heartbeats. A heartbeat
+confirms the connection, not activity. If the stream fails, the client can poll
+instead. Unobserved does not mean idle. Open the agent's row on Home for the
+actual task.
 
 Tool activity and connections answer different questions. A connection is a
 route, not a call. Inspect time buckets by pointer or keyboard.
@@ -420,8 +413,6 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   task instructions from reference. Neither is a runtime dependency.
 - [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview) --
   interactive resources in supporting hosts, with a text fallback here.
-- [W3C: Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide.html)
-  -- motion control belongs next to the scene.
 
 - `research/insights/brain-search-system.md` -- the index and query tool
   behind search by meaning.
