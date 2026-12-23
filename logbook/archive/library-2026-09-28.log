@@ -1,0 +1,330 @@
+<!-- library.log archive -- ENT-586 to ENT-601
+     Moved from active log on 2026-09-28 15:47 UTC
+     Active log continues from ENT-602 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-586] | 2026-09-24 17:22 UTC | Librarian | library | ref: library/investors/benjamin-graham.md | see: 20260726T224547Z
+Review cycle: 1 topic reviewed, 0 current, 1 rewritten.
+Topics:
+- Benjamin Graham -- The Father of Value Investing Who Turned Stock Picking Into a Discipline (investors): rewritten (corrected chronology, definitions, return comparisons, case evidence, and empirical-study scope; updated Background, Core Concepts, Evidence, Implications, and Sources).
+Domain coverage: reviewed across 1 domain.
+
+## [ENT-587] | 2026-09-24 17:39 UTC | Librarian | library | ref: library/anthropology/cultural-transmission-and-social-learning.md | see: 20260924T173329Z
+Wrote topic Cultural Transmission and Social Learning -- How Knowledge, Norms, and Skills Persist to anthropology. Weighted score: 9.6/10.0
+(core=9.7, scope=9.6, value=9.4, authority=9.6).
+Similarity overlap: 35%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-588] | 2026-09-24 17:59 UTC | Librarian | library | ref: library/notable-people/abraham-lincoln.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Abraham Lincoln -- How a Self-Educated Frontier Lawyer Became America's Greatest Crisis Leader (notable-people): rewritten (corrected schooling, election, Gettysburg, depression, military-command, emancipation, survey, and habeas-corpus claims; updated all mandatory sections and replaced 5 sources with 24 verified sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-589] | 2026-09-24 18:01 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 4 candidates proposed, 2 skipped (queue capped at 25).
+Candidates:
+- Education as a Social Institution -- Credentialing, Reproduction, and Mobility (9.6): gap=9.4, compounding=9.7, timeliness=9.5, balance=10.0
+- Metaethics -- Moral Realism, Anti-Realism, and the Meaning of Moral Claims (9.5): gap=9.5, compounding=9.8, timeliness=9.2, balance=9.2
+- The Beginning of Infinity -- Deutsch on Explanations, Progress, and Fallibilism (9.4): gap=9.2, compounding=9.7, timeliness=8.8, balance=10.0
+- Succession Planning and Leadership Transitions -- Preserving Capability Beyond the Incumbent (9.4): gap=9.3, compounding=9.5, timeliness=9.4, balance=9.2
+Domain balance: books/psychology-behavior/sociology-demography (11 topics each) to accounting-financial-shenanigans/business-management-strategy/ethics-philosophy (12 topics each).
+
+## [ENT-590] | 2026-09-24 18:09 UTC | Librarian | library | ref: library/technology/programming-language-memory-safety.md | see: 20260924T180449Z
+Wrote topic Programming-Language Memory Safety -- How Ownership and Type Systems Prevent Vulnerability Classes to technology. Weighted score: 9.6/10.0
+(core=9.7, scope=9.7, value=9.4, authority=9.6).
+Similarity overlap: 10%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-591] | 2026-09-24 18:41 UTC | Librarian | library | ref: library/geopolitics/alliance-credibility-and-burden-sharing.md | see: 20260924T183332Z
+Wrote topic Alliance Credibility and Burden Sharing -- How Commitments Deter and Sometimes Fracture to geopolitics. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.4, authority=9.8).
+Similarity overlap: 30%.
+Sources: 17 (17 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-592] | 2026-09-24 18:43 UTC | Librarian | library | ref: library/technology/cybersecurity-principles-threats-and-defense-in-depth.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Cybersecurity Principles, Threats, and Defense in Depth (technology): rewritten (removed unsupported economic projections and corrected outdated threat statistics; clarified risk, defense in depth, zero trust, cryptography, incident evidence, and regulatory scope; replaced seven sources with seventeen high-authority sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-593] | 2026-09-24 18:57 UTC | Librarian | library | ref: library/geopolitics/alliance-credibility-and-burden-sharing.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Alliance Credibility and Burden Sharing (geopolitics): rewritten (corrected 1 outdated defence-expenditure reference; updated 1 source and 3 sections with the 2025 Hague 3.5%/1.5% framework).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-594] | 2026-09-24 19:11 UTC | Librarian | library | ref: library/self-improvement/time-blocking-and-task-batching.md | see: 20260924T190444Z
+Wrote topic Time Blocking and Task Batching -- Scheduling Focused Work Around Interruptions to self-improvement. Weighted score: 9.5/10.0
+(core=9.6, scope=9.7, value=9.0, authority=9.1).
+Similarity overlap: 35%.
+Sources: 17 (17 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-595] | 2026-09-24 19:31 UTC | Librarian | library | ref: library/self-improvement/deliberate-practice.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Deliberate Practice (self-improvement): rewritten (corrected 10 factual and methodological mismatches; expanded four required sections; reconciled 11 high-authority sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-596] | 2026-09-24 19:40 UTC | Librarian | library | ref: library/sociology-demography/population-projections-cohort-component-methods-and-uncertainty.md | see: 20260924T193542Z
+Wrote topic Population Projections -- Cohort-Component Methods and Uncertainty to sociology-demography. Weighted score: 9.9/10.0
+(core=10.0, scope=10.0, value=9.5, authority=9.5).
+Similarity overlap: 25%.
+Sources: 11 (11 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-597] | 2026-09-24 20:01 UTC | Librarian | library | ref: library/self-improvement/exercise-and-cognitive-performance.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Exercise and Cognitive Performance (self-improvement): rewritten (corrected efficacy, hippocampal-volume, BDNF, dose, modality, stress, and dementia claims; updated all four body sections and 18 sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-598] | 2026-09-24 20:02 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 4 candidates proposed, 2 skipped (queue capped at 25).
+Candidates:
+- Abundance -- Klein and Thompson on Building Capacity, Supply, and Progress (9.6): gap=9.2, compounding=9.7, timeliness=9.9, balance=10.0
+- Data Center Industry Economics -- Power, Capacity, and the AI Infrastructure Cycle (9.6): gap=9.5, compounding=9.8, timeliness=10.0, balance=9.2
+- Antitrust Law and Digital Markets -- Market Power, Platforms, and Remedies (9.6): gap=9.4, compounding=9.8, timeliness=10.0, balance=9.2
+- Choice Overload -- When More Options Help, Harm, or Defer Decisions (9.5): gap=9.2, compounding=9.5, timeliness=9.5, balance=10.0
+Domain balance: books/psychology-behavior (11 topics each) to accounting-financial-shenanigans/industries-sectors/investors/law-regulation (12 topics each).
+
+## [ENT-599] | 2026-09-24 20:19 UTC | Librarian | library | ref: library/geopolitics/nuclear-proliferation-and-nonproliferation.md | see: 20260924T200544Z
+Wrote topic Nuclear Proliferation and Nonproliferation -- Why Weapons Spread and Restraint Regimes Fray to geopolitics. Weighted score: 9.7/10.0
+(core=9.7, scope=9.6, value=9.6, authority=9.8).
+Similarity overlap: 35%.
+Sources: 15 (14 high, 1 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-600] | 2026-09-24 20:40 UTC | Librarian | library | ref: library/sociology-demography/census-and-survey-measurement.md | see: 20260924T203542Z
+Wrote topic Census and Survey Measurement -- Coverage, Nonresponse, and the Social Construction of Population Data to sociology-demography. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.2, authority=9.8).
+Similarity overlap: 30%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-601] | 2026-09-24 21:24 UTC | Librarian | library | ref: library/sociology-demography/crime-and-deviance-social-structure-and-institutional-response.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Crime and Deviance -- Why Social Conditions and Institutional Responses Must Be Analyzed Together (sociology-demography): rewritten (corrected source attribution, methods, sample and outcome details, measurement definitions, and causal limits; updated Background, Core Concepts, Evidence, Implications, and Sources)
+Domain coverage: reviewed across 1 domains.
+
+
+<!-- Appended 2026-09-28 19:22 UTC -- ENT-602 to ENT-616 -->
+
+## [ENT-602] | 2026-09-25 19:33 UTC | Librarian | library | ref: library/psychology-behavior/decision-fatigue-and-ego-depletion.md | see: 20260925T192631Z
+Wrote topic Decision Fatigue and Ego Depletion -- What Survived the Replication Crisis to psychology-behavior. Weighted score: 9.9/10.0
+(core=10.0, scope=10.0, value=9.5, authority=9.8).
+Similarity overlap: 35%.
+Sources: 21 (21 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-603] | 2026-09-25 20:13 UTC | Librarian | library | ref: library/anthropology/urban-anthropology-informal-institutions-space-and-everyday-power.md | see: 20260925T200551Z
+Wrote topic Urban Anthropology -- Informal Institutions, Space, and Everyday Power to anthropology. Weighted score: 9.6/10.0
+(core=9.7, scope=9.4, value=9.5, authority=9.7).
+Similarity overlap: 42%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-604] | 2026-09-25 20:39 UTC | Librarian | library | ref: library/psychology-behavior/memory-reconstruction-and-the-misinformation-effect.md | see: 20260925T203412Z
+Wrote topic Memory Reconstruction and the Misinformation Effect -- How Later Information Rewrites Event Recall to psychology-behavior. Weighted score: 9.7/10.0
+(core=9.7, scope=9.8, value=9.5, authority=9.7).
+Similarity overlap: 20%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-605] | 2026-09-25 21:13 UTC | Librarian | library | ref: library/anthropology/pastoralism-and-nomadic-lifeways.md | see: 20260925T210820Z
+Wrote topic Pastoralism and Nomadic Lifeways -- Mobility, Commons, and Adaptation in Variable Environments to anthropology. Weighted score: 9.7/10.0
+(core=9.8, scope=9.7, value=9.5, authority=9.4).
+Similarity overlap: 32%.
+Sources: 16 (14 high, 2 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-606] | 2026-09-25 21:43 UTC | Librarian | library | ref: library/geopolitics/gray-zone-competition-coercion-below-threshold-of-war.md | see: 20260925T213944Z
+Wrote topic Gray-Zone Competition -- Coercion Below the Threshold of War to geopolitics. Weighted score: 9.6/10.0
+(core=9.5, scope=9.8, value=9.3, authority=9.8).
+Similarity overlap: 35%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-607] | 2026-09-25 22:11 UTC | Librarian | library | ref: library/sociology-demography/mortality-and-life-expectancy.md | see: 20260925T220725Z
+Wrote topic Mortality and Life Expectancy -- Demographic Measurement, Inequality, and Population Change to sociology-demography. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.6, authority=9.8).
+Similarity overlap: 35%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-608] | 2026-09-26 00:14 UTC | Librarian | library | ref: library/psychology-behavior/habit-formation-and-automaticity.md | see: 20260926T000944Z
+Wrote topic Habit Formation and Automaticity -- How Cues, Repetition, and Context Shape Behavior to psychology-behavior. Weighted score: 9.6/10.0
+(core=9.8, scope=9.7, value=9.3, authority=9.6).
+Similarity overlap: 30%.
+Sources: 20 (20 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-609] | 2026-09-26 00:40 UTC | Librarian | library | ref: library/anthropology/medical-anthropology-culture-institutions-power-illness-and-healing.md | see: 20260926T003518Z
+Wrote topic Medical Anthropology -- How Culture, Institutions, and Power Shape Illness and Healing to anthropology. Weighted score: 9.4/10.0
+(core=9.4, scope=9.3, value=9.6, authority=9.7).
+Similarity overlap: 25%.
+Sources: 19 (19 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-610] | 2026-09-26 01:10 UTC | Librarian | library | ref: library/sociology-demography/fertility-decline-and-family-formation.md | see: 20260926T010534Z
+Wrote topic Fertility Decline and Family Formation -- Demographic Mechanisms, Constraints, and Social Change to sociology-demography. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.7, authority=9.6).
+Similarity overlap: 45%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-611] | 2026-09-26 01:42 UTC | Librarian | library | ref: library/psychology-behavior/emotion-and-decision-making.md | see: 20260926T013720Z
+Wrote topic Emotion and Decision-Making -- How Affect Guides Risk, Attention, and Judgment to psychology-behavior. Weighted score: 9.7/10.0
+(core=9.8, scope=9.7, value=9.6, authority=9.8).
+Similarity overlap: 35%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-612] | 2026-09-26 02:13 UTC | Librarian | library | ref: library/geopolitics/territorial-disputes-and-irredentism.md | see: 20260926T020724Z
+Wrote topic Territorial Disputes and Irredentism -- Borders, Nationalism, and Escalation Risk to geopolitics. Weighted score: 9.6/10.0
+(core=9.7, scope=9.5, value=9.6, authority=9.6).
+Similarity overlap: 35%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-613] | 2026-09-26 02:38 UTC | Librarian | library | ref: library/anthropology/human-biological-variation.md | see: 20260926T023401Z
+Wrote topic Human Biological Variation -- Population History, Adaptation, and the Limits of Racial Typologies to anthropology. Weighted score: 9.8/10.0
+(core=10.0, scope=9.8, value=9.6, authority=9.8).
+Similarity overlap: 35%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-614] | 2026-09-26 03:11 UTC | Librarian | library | ref: library/books/the-structure-of-scientific-revolutions.md | see: 20260926T030713Z
+Wrote topic The Structure of Scientific Revolutions -- Kuhn's Book on Paradigms, Crises, and Scientific Change to books. Weighted score: 9.8/10.0
+(core=9.8, scope=9.9, value=9.7, authority=9.5).
+Similarity overlap: 10%.
+Sources: 11 (10 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-615] | 2026-09-26 03:42 UTC | Librarian | library | ref: library/psychology-behavior/sunk-cost-and-escalation-of-commitment.md | see: 20260926T033736Z
+Wrote topic Sunk Cost and Escalation of Commitment -- When Prior Investment Distorts the Next Decision to psychology-behavior. Weighted score: 9.7/10.0
+(core=9.8, scope=9.6, value=9.6, authority=9.8).
+Similarity overlap: 35%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-616] | 2026-09-26 04:08 UTC | Librarian | library | ref: library/sociology-demography/sociology-of-religion.md | see: 20260926T040403Z
+Wrote topic Sociology of Religion -- Institutions, Secularization, and Collective Life to sociology-demography. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.6, authority=9.5).
+Similarity overlap: 35%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+
+<!-- Appended 2026-09-28 22:41 UTC -- ENT-617 to ENT-637 -->
+
+## [ENT-617] | 2026-09-26 04:40 UTC | Librarian | library | ref: library/sociology-demography/education-as-a-social-institution.md | see: 20260926T043643Z
+Wrote topic Education as a Social Institution -- Credentialing, Reproduction, and Mobility to sociology-demography. Weighted score: 9.8/10.0
+(core=9.9, scope=9.8, value=9.7, authority=9.6).
+Similarity overlap: 42%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-618] | 2026-09-26 05:09 UTC | Librarian | library | ref: library/ethics-philosophy/metaethics.md | see: 20260926T050524Z
+Wrote topic Metaethics -- Moral Realism, Anti-Realism, and the Meaning of Moral Claims to ethics-philosophy. Weighted score: 9.9/10.0
+(core=9.9, scope=10.0, value=9.7, authority=9.8).
+Similarity overlap: 30%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-619] | 2026-09-26 05:38 UTC | Librarian | library | ref: library/books/the-beginning-of-infinity-deutsch-explanations-progress-fallibilism.md | see: 20260926T053403Z
+Wrote topic The Beginning of Infinity -- Deutsch on Explanations, Progress, and Fallibilism to books. Weighted score: 9.7/10.0
+(core=9.8, scope=9.9, value=9.5, authority=9.1).
+Similarity overlap: 25%.
+Sources: 11 (10 high, 1 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-620] | 2026-09-26 06:12 UTC | Librarian | library | ref: library/business-management-strategy/succession-planning-and-leadership-transitions.md | see: 20260926T060820Z
+Wrote topic Succession Planning and Leadership Transitions -- Preserving Capability Beyond the Incumbent to business-management-strategy. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.7, authority=9.5).
+Similarity overlap: 30%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-621] | 2026-09-26 06:38 UTC | Librarian | library | ref: library/books/abundance-klein-thompson-building-capacity-supply-progress.md | see: 20260926T063324Z
+Wrote topic Abundance -- Klein and Thompson on Building Capacity, Supply, and Progress to books. Weighted score: 9.8/10.0
+(core=10.0, scope=10.0, value=9.4, authority=9.0).
+Similarity overlap: 10%.
+Sources: 13 (10 high, 3 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-622] | 2026-09-26 07:11 UTC | Librarian | library | ref: library/industries-sectors/data-center-industry-economics.md | see: 20260926T070653Z
+Wrote topic Data Center Industry Economics -- Power, Capacity, and the AI Infrastructure Cycle to industries-sectors. Weighted score: 9.7/10.0
+(core=9.7, scope=9.8, value=9.6, authority=9.5).
+Similarity overlap: 30%.
+Sources: 11 (9 high, 2 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-623] | 2026-09-26 07:42 UTC | Librarian | library | ref: library/law-regulation/antitrust-law-and-digital-markets.md | see: 20260926T073639Z
+Wrote topic Antitrust Law and Digital Markets -- Market Power, Platforms, and Remedies to law-regulation. Weighted score: 9.5/10.0
+(core=9.5, scope=9.6, value=9.4, authority=9.8).
+Similarity overlap: 12%.
+Sources: 16 (16 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-624] | 2026-09-26 08:15 UTC | Librarian | library | ref: library/psychology-behavior/choice-overload.md | see: 20260926T081039Z
+Wrote topic Choice Overload -- When More Options Help, Harm, or Defer Decisions to psychology-behavior. Weighted score: 9.6/10.0
+(core=9.6, scope=9.8, value=9.3, authority=9.7).
+Similarity overlap: 30%.
+Sources: 13 (13 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-625] | 2026-09-26 08:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md.
+
+## [ENT-626] | 2026-09-26 09:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates; no topic written.
+
+## [ENT-627] | 2026-09-26 09:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-628] | 2026-09-26 10:03 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-629] | 2026-09-26 10:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-630] | 2026-09-26 11:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-631] | 2026-09-26 11:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates were available in library/candidate-queue.md.
+No topic was written; the queue remains unchanged.
+
+## [ENT-632] | 2026-09-26 12:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates were present in library/candidate-queue.md; no topic was selected.
+
+## [ENT-633] | 2026-09-26 12:32 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was selected, researched, scored, written, or removed.
+
+## [ENT-634] | 2026-09-26 13:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-635] | 2026-09-26 13:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidate was available in library/candidate-queue.md.
+Writer cycle completed without a topic, candidate disposition, or queue change.
+
+## [ENT-636] | 2026-09-26 14:02 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: Queue snapshot contained no proposed candidates.
+No topic was researched, scored, written, or removed.
+
+## [ENT-637] | 2026-09-26 14:31 UTC | Librarian | library | ref: library/candidate-queue.md
+EMPTY: No proposed candidates in library/candidate-queue.md. Writer cycle exited without research or topic publication.
+

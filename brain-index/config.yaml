@@ -1,0 +1,50 @@
+# brain-index config
+# Dense retrieval + breadcrumb BM25 + convex fusion + margin-gated gemini-decision-1.
+
+embedding:
+  model: IEITYuan/Yuan-embedding-2.0-en
+  dim: 1024
+  batch_size: 32
+  device: cpu
+reranker:
+  enabled: true
+  provider: gemini-decision
+  model: gemini-decision-1
+  top_k: 20
+  margin_threshold: 0.08
+  blend_weight: 0.75
+  max_chars_per_doc: 1700
+chunking:
+  max_chars: 1500
+  overlap_chars: 200
+bm25:
+  k1: 1.5
+  b: 0.75
+rrf:
+  k: 60
+search:
+  top_k: 20
+  snippet_chars: 300
+index:
+  data_dir: ~/.brain-index
+  exclude_dirs:
+  - logbook
+  - scripts
+  - .github
+  - .git
+  exclude_patterns:
+  - '*.json'
+  - '*.yaml'
+  - '*.yml'
+  - SKILL.md
+ppr:
+  enabled: false
+  alpha: 0.85
+  max_iter: 50
+freshness:
+  warn_hours: 24
+fusion:
+  mode: convex
+  alpha: 0.65
+  pool_k: 50
+  breadcrumbs: true

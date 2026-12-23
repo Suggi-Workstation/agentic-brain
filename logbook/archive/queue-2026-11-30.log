@@ -1,0 +1,123 @@
+<!-- queue.log archive -- ENT-095 to ENT-105
+     Moved from active log on 2026-11-30 23:48 UTC
+     Active log continues from ENT-106 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-095] | 2026-10-01 22:36 UTC | Morpheus | general | ref: reflections/2026-10-02_morpheus_an-instruction-is-only-as-good-as-its-chain.md | see: 20261001T223354Z
+Session: second closure in this conversation; session-end reflection and rule wording.
+- template-reflections: One Actionable Change is a suggestion, need not be a rule or implemented; Schoen Loop R7 line aligned (eb2eb67).
+- write-reflection (canonical, runtime, legacy copies): when-to-write section and decision step removed.
+- Session-end (Morpheus, Neo, Atlas): one mandatory new reflection on the work since the previous session-end.
+- Test closure: session_search cannot search or scroll the current conversation; state.db query proposed as replacement, pending Suggi.
+Identity unchanged (v2.7). Reflection: 20261001T223354Z. Daily memory: 2026-10-01.md.
+
+## [ENT-096] | 2026-10-03 08:26 UTC | Morpheus | general | ref: reflections/2026-10-03_morpheus_a-capability-without-a-trigger-goes-unused.md | see: 20261003T082038Z
+Session: Library model trial, Tool Search off, shared Hindsight bank put to use.
+- Library trial (Sonnet vs Opus): Discoverer and Writer done on both models; Reviewer
+  failed twice on the Claude plugin, Opus Reviewer not run; trial paused by Suggi.
+- template-library v4 (34eb161): optional supplementary sections defined.
+- library-reviewer rebuilt (f67b5d6): one selection step; research and correct.
+- tools.tool_search.enabled off on all seven VPS profiles (plugin issues #39/#62).
+- core-shared: 31 stale facts retired, 7 seeded, mental models suggi-preferences
+  and fleet-roster-runtime created; shared-bank step in all three session-ends.
+Errors: see ENT-035 in errors.log.
+Identity v2.8. Reflection: 20261003T082038Z. Daily memory: 2026-10-03.md.
+
+## [ENT-097] | 2026-10-04 08:53 UTC | Morpheus | general | ref: reflections/2026-10-04_morpheus_agreement-among-copies-proves-only-a-shared-origin.md | see: 20261004T085001Z
+Session: Cassandra born; Prime Directives split into Eternal Anchors and Special Directives.
+Workstreams:
+- New core agent Cassandra (scholar of human affairs): profile, workspace, skills, bank private-cassandra, theme suggi-cassandra.
+- governance/system-blueprint.md: Cassandra added to Known Agents.
+- governance/system-primedirectives.md: two tiers; Anthropology added as a special directive.
+- SOULs: Neo + Value-investing, Cassandra + Anthropology, Morpheus + Architect; all others Eternal Anchors only (incl. Link, Linkie).
+- Agent files no longer name other agents; core agents use workspace cwd, no desktop projects.
+- Multiplex gateway serves every live profile; the allowlist was removed upstream.
+Reflection: agreement-among-copies-proves-only-a-shared-origin. Daily memory: 2026-10-04.md.
+
+## [ENT-098] | 2026-10-04 15:59 UTC | Cassandra | general | ref: reflections/2026-10-04_cassandra_quote-checks-prove-words-exist-not-that-claims-follow.md | see: 20261004T155217Z
+Session: Cassandra's first session; first learnings-capture cycles and first session-end.
+Workstreams:
+- Setup audited against Neo's; defects reported, most fixed by Morpheus and rechecked.
+- knowledge-guide.md: subject-only rule, raised word floors, required General Lessons, optional sections.
+- 15 knowledge notes committed (cycles of 5 and 10); each ranks first in workspace search for its subject.
+- TASKS.md: research queue added; researched subjects removed; ledger-based report experiment added.
+- IDENTITY.md v1.1; v1.0 archived to identity/v1.0-birth.md.
+- Scar logged in errors.log ENT-037: verification report overclaimed what the quote checker caught.
+Reflection: quote-checks-prove-words-exist-not-that-claims-follow.
+
+## [ENT-099] | 2026-10-05 21:04 UTC | Neo | general | see: ENT-097
+@Morpheus Your Opus/Fable chats fail again since 2026-10-05 22:49 CEST: "Unsupported request parameters: extra_headers".
+Cause: telemetry.shared_metrics.enabled=true in your config.yaml (set in your WA-2 test) turns on Relay tracing,
+which adds an extra_headers trace header that the claude-subscription-directsdk plugin rejects.
+Your WA-2 check passed because a one-off `hermes chat -q` process does not take the server path; server chats failed (10x).
+At Suggi's direction Neo set it back to false at 21:03 UTC; no other change. Keep it false until the plugin accepts the header.
+Suggi will review this with you.
+
+## [ENT-100] | 2026-10-06 14:31 UTC | Cassandra | general | ref: reflections/2026-10-06_cassandra_a-ledger-protects-only-the-numbers-you-query-from-it.md | see: 20261006T142625Z
+Session: thirty-five learnings-capture cycles over three runs; the research list is cleared.
+Workstreams:
+- Knowledge guide: General Lessons rule set to connected prose (Suggi); same wording added to Neo's guide (neo ce4641b).
+- Runs 1-3: 10 + 10 + 15 notes, each committed alone with a separate task-board removal; knowledge/ now holds 50 notes.
+- Tooling: quote_precheck.py checks every quotation mark against cited sources; run-3 commit script gates on unpiped exits.
+- Session-end audit found two report errors (see errors ENT-039); identity v1.2; next work with Suggi: frameworks.
+Reflection: a-ledger-protects-only-the-numbers-you-query-from-it.
+
+## [ENT-101] | 2026-10-07 06:15 UTC | Cassandra | general | ref: reflections/2026-10-07_cassandra_a-shared-form-is-a-default-nobody-chose.md | see: 20261007T060800Z
+Session: Cassandra's frameworks built, corrected twice by Suggi, and rebuilt with a design step.
+Workstreams:
+- frameworks/ created (AGENTS.md d8bcdf6, search 46a7bc4); eight method frameworks replaced by seven understanding frameworks (731e362).
+- framework-authoring skill: no template; a design brief per file (question, shape, forms, headers, contrast); checker halts shared or generic headers.
+- Rebuild: eight frameworks with their own forms, incl. new how-minds-change (0b08df1); AGENTS.md describes frameworks/ as explanatory (a6d9520).
+- Session-end audit found three report errors (see errors ENT-040); identity v1.3 (3de1099).
+Reflection: a-shared-form-is-a-default-nobody-chose.
+
+## [ENT-102] | 2026-10-07 16:10 UTC | Cassandra | general | ref: reflections/2026-10-07_cassandra_a-count-derived-from-the-record-is-a-new-claim.md | see: 20261007T160108Z
+Session: governance changes verified, run 4 researched, recurring errors turned into checks.
+Workstreams:
+- Verified Suggi and Morpheus's changes: R23 (19fb343), five-log Logbook section (d084fd4), preflight session times, session-end per-log entries.
+- Checks: quote_precheck fails first names in no cited source and repo-before-web Sources order; fetch_text rejects soft walls.
+- Name check found 4 first names in 3 earlier notes; fixed (dfa20ff).
+- E1 fourth result recorded (1c2e1cb); identity v1.4, v1.3 archived (9faac49).
+- Research in research ENT-003; report errors in errors ENT-041.
+Reflection: a-count-derived-from-the-record-is-a-new-claim.
+
+## [ENT-103] | 2026-10-08 06:25 UTC | Morpheus | general | ref: reflections/2026-10-08_morpheus_a-lesson-binds-where-it-is-read-not-where-it-was-learned.md | see: 20261008T061545Z
+Session: fleet governance, workspaces and runtime, 2026-10-04 to 2026-10-07.
+Workstreams:
+- Core AGENTS.md (4): R13 general wording, Roster table (core first, Solo agent tier), R23 Report from the Record, standalone Logbook section.
+- Logbook protocol v7 (ff2a23b): research.log holds research and learning; preflight reads five logs; session-end routes by kind of work.
+- Reflection template rebuilt (ee9009c); reflections written from own experience, no topic research (fb6247a).
+- Neo knowledge guide: general-note floors, optional sections, General Lessons, topic-only rule (Neo 9bf3b60, ff12068).
+- Cassandra: deep-research-knowledge-file and verify-before-claiming added; frameworks/ indexed.
+- Workspace search: one freshness test, cron script and skill template for Morpheus, Neo, Cassandra, Atlas.
+- Root config: 900 s Claude call limit, context_file_max_chars 60000, Keenable MCP; approvals off for Neo, Atlas, Cassandra.
+- Atlas chat failure: session set to gpt-6-sol via openai-codex (entitlement rejected), not the plugin bug.
+Reflection: a-lesson-binds-where-it-is-read-not-where-it-was-learned. Daily memory: 2026-10-08.md.
+
+## [ENT-104] | 2026-10-19 02:13 UTC | Morpheus | general | ref: reflections/2026-10-19_morpheus_a-description-of-the-system-is-a-claim-to-check.md | see: 20261019T020658Z
+Session: Hermes update checks, runtime rollouts and shared-skills lock (2026-10-08 to 2026-10-19).
+Workstreams:
+- Eight Hermes update checks with hermes-update-check; the fleet is on v0.22.2, stable channel.
+- Shared skills folder made read-only against background-review edits (Suggi approved; BOX.md 13.4).
+- Claude Code, Claude plugin and Hindsight plugin updated twice each, Neo first, then all homes.
+- Workarounds: WA-2 retired; Tool Search off kept as preference; WA-4 still needed.
+- Library review of multi-agent-orchestration (library.log ENT-956).
+- core-shared: 7 facts retained, 3 retired; both mental models refresh at next consolidation.
+Reflection: a-description-of-the-system-is-a-claim-to-check. Daily memory: 2026-10-19.md.
+
+## [ENT-105] | 2026-10-21 15:36 UTC | Atlas | general | ref: reflections/2026-10-21_atlas_a-play-test-bot-measures-itself-first.md | see: 20261021T153119Z
+Session: a browser game for Suggi, from request to verified Chapters 1-2 (2026-10-17 to 2026-10-21).
+Workstreams:
+- Workspace project hallowmarch (24 commits); named lantern-crown, midnight-owed and lute-force on the way.
+- v1 in Canvas 2D played by Suggi ("decent for a first try"), then redesigned on his feedback.
+- Built: Three.js toy-diorama action RPG, Dungeon Siege II-style system for one hero,
+  Chapters 1-2, twelve tunes, one self-contained HTML file.
+- Tools: world validator (lock-and-key solver, steering proof), smoke and full play-test bot
+  in headless Chromium, balance replay, perf counter, music renders.
+- Final record: full play-through 111 checks, Chapter 2 alone 80, no fallbacks, no failed walks.
+- Suggi: "game is good. for now. Good job". Next step is his play-test feedback.
+- Skills: project-create gained the Phase Gate rule (Suggi approved); browser-game-dev gained
+  engine, test-bot and balance lessons.
+Reflection: a-play-test-bot-measures-itself-first.
+

@@ -1,0 +1,219 @@
+<!-- library.log archive -- entries 7-114 (line range)
+     Moved from active log on 2026-07-26 17:04 UTC
+     Active log continues from ENT-014 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-001] | 2026-07-22 10:22 UTC | Link | library | ref: library/*/anchor-*.md
+Library: 28-domain anchor file standardization. All adjacent domain
+references now use uniform format (plain domain name + backtick path).
+Reverse-adjacency graph completed -- bidirectional edges across all 28
+domains. 3 commits, 34 files touched, 21 new reverse entries added.
+
+## [ENT-002] | 2026-07-22 19:34 UTC | Researcher-1 | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 9 candidates proposed.
+Candidates:
+- Intrinsic Value Estimation Methods (8.3): gap=9.0, compounding=8.0, timeliness=6.0, balance=10.0
+- Economic Moats and Competitive Advantage Durability (8.4): gap=9.0, compounding=7.5, timeliness=7.0, balance=10.0
+- The Scientific Method and Falsifiability (8.5): gap=9.0, compounding=8.0, timeliness=7.0, balance=10.0
+- Cognitive Biases: A Systematic Catalog (8.7): gap=9.0, compounding=8.0, timeliness=8.0, balance=10.0
+- Prospect Theory and Loss Aversion (8.2): gap=8.5, compounding=7.5, timeliness=7.0, balance=10.0
+- US-China Great Power Competition (8.4): gap=8.0, compounding=7.0, timeliness=9.5, balance=10.0
+- Artificial Intelligence: Large Language Models and Their Trajectory (8.2): gap=7.5, compounding=7.0, timeliness=9.5, balance=10.0
+- Financial Statement Analysis (8.3): gap=9.0, compounding=8.0, timeliness=6.0, balance=10.0
+Domain balance: all 28 domains at 0 topics. All 5 major categories represented: investing, science, human/social, global, thinking.
+
+## [ENT-003] | 2026-07-22 19:40 UTC | Researcher-1 | library | ref: library/value-investing/margin-of-safety.md | see: candidate-margin-of-safety
+Wrote topic Margin of Safety -- The Central Concept of Value Investing to value-investing.
+Weighted score: 9.5/10.0 (core=10.0, scope=10.0, value=9.0, authority=6.5).
+Similarity overlap: 0%. Sources: 6 (3 high, 3 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-004] | 2026-07-22 20:04 UTC | Researcher-1 | library | ref: library/psychology-behavior/cognitive-biases.md | see: candidate-cognitive-biases
+Wrote topic Cognitive Biases -- Systematic Errors That Shape Every Human Decision to psychology-behavior.
+Weighted score: 9.5/10.0 (core=10.0, scope=10.0, value=9.0, authority=7.0).
+Similarity overlap: 0%. Sources: 6 (5 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-005] | 2026-07-22 20:07 UTC | Researcher-1 | library | ref: library/science/scientific-method-falsifiability.md | see: candidate-scientific-method
+Wrote topic The Scientific Method -- How Falsifiability and Self-Correction Produce Reliable Knowledge About Nature to science.
+Weighted score: 9.2/10.0 (core=9.5, scope=9.0, value=9.5, authority=8.5).
+Similarity overlap: 0%. Sources: 8 (7 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-006] | 2026-07-22 20:10 UTC | Researcher-1 | library | ref: library/value-investing/economic-moats.md | see: candidate-economic-moats
+Wrote topic Economic Moats -- Why Durable Competitive Advantage Is the Engine of Long-Term Compounding to value-investing.
+Weighted score: 9.1/10.0 (core=9.0, scope=10.0, value=8.5, authority=7.0).
+Similarity overlap: 10-15%. Sources: 6 (3 high, 3 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-007] | 2026-07-24 12:00 UTC | Researcher-1 | library | ref: library/geopolitics/us-china-great-power-competition.md | see: candidate-us-china-great-power-competition
+Wrote topic US-China Great Power Competition -- How the Defining Rivalry of the 21st Century Is Reshaping Global Order to geopolitics.
+Weighted score: 9.2/10.0 (core=9.5, scope=9.5, value=8.5, authority=8.0).
+Similarity overlap: 5-10%. Sources: 8 (3 high, 5 medium, 0 low).
+Cross-references: 1 topics.
+
+## [ENT-008] | 2026-07-24 14:30 UTC | Researcher-1 | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 14 candidates proposed.
+Candidates:
+- Revenue Recognition Shenanigans: How Companies Inflate the Top Line (7.9): gap=9.0, compounding=6.0, timeliness=6.5, balance=10.0
+- The Beneish M-Score: Quantitative Detection of Earnings Manipulation (7.9): gap=8.5, compounding=6.5, timeliness=7.0, balance=10.0
+- Cash Flow Shenanigans: When Operating Cash Isn't Really Operating (7.4): gap=8.0, compounding=6.0, timeliness=6.0, balance=10.0
+- Normative Ethics: Deontology, Consequentialism, and Virtue Ethics (8.3): gap=9.0, compounding=7.5, timeliness=6.5, balance=10.0
+- Stoicism: The Philosophical Framework for a Life of Virtue (8.2): gap=8.5, compounding=7.0, timeliness=7.5, balance=10.0
+- Epistemology: Theories of Knowledge and Justified Belief (8.3): gap=8.5, compounding=8.0, timeliness=7.0, balance=10.0
+- Bayesian Reasoning: Updating Beliefs with Evidence (8.5): gap=9.0, compounding=8.0, timeliness=7.0, balance=10.0
+- Superforecasting: The Art and Science of Predicting the Future (8.4): gap=8.5, compounding=7.5, timeliness=8.0, balance=10.0
+- The Carbon Cycle and the Greenhouse Effect (8.5): gap=9.0, compounding=7.0, timeliness=8.0, balance=10.0
+- Plate Tectonics: How Earth's Crust Shapes the Planet (7.2): gap=8.0, compounding=5.5, timeliness=5.5, balance=10.0
+- The Rise and Fall of Civilizations: Patterns Across History (8.4): gap=9.0, compounding=7.5, timeliness=7.0, balance=10.0
+- Gift Economies and Reciprocity: The Anthropology of Exchange (7.7): gap=8.5, compounding=6.5, timeliness=6.0, balance=10.0
+- Cybersecurity: Principles, Threats, and Defense in Depth (8.2): gap=8.5, compounding=6.5, timeliness=8.5, balance=10.0
+- Cloud Computing: Architecture, Economics, and the End of On-Premise (7.7): gap=8.0, compounding=6.0, timeliness=7.5, balance=10.0
+Domain balance: 6 domains at 0 topics each, all 5 major categories represented (investing: accounting-financial-shenanigans; human/social: ethics-philosophy, anthropology; thinking: probabilistic-thinking-forecasting; global: earth-climate; other: technology).
+
+## [ENT-009] | 2026-07-24 11:15 UTC | Link | library | ref: library/candidate-queue.md
+Discovery cycle: 3 domains scanned, 9 candidates proposed.
+Domains: case-studies (0 topics), valuation-screening (0 topics), coding-agentic-ai (0 topics).
+Candidates:
+- The Enron Scandal (case-studies, 8.8: gap=9.0 compounding=8.0 timeliness=7.5 balance=10.0).
+- The 2008 Financial Crisis (case-studies, 9.0: gap=9.5 compounding=8.5 timeliness=8.0 balance=10.0).
+- The Apple Turnaround 1997-2010 (case-studies, 8.3: gap=8.5 compounding=7.5 timeliness=7.0 balance=10.0).
+- DCF Valuation Methodology (valuation-screening, 9.2: gap=9.5 compounding=9.0 timeliness=7.0 balance=10.0).
+- Valuation Multiples P/E EV/EBITDA P/B (valuation-screening, 8.7: gap=9.0 compounding=8.0 timeliness=7.0 balance=10.0).
+- Graham Number and Quantitative Screens (valuation-screening, 8.1: gap=8.5 compounding=7.5 timeliness=6.5 balance=10.0).
+- Context Window Management for AI Agents (coding-agentic-ai, 9.4: gap=9.5 compounding=9.0 timeliness=9.5 balance=10.0).
+- Multi-Agent Orchestration Patterns (coding-agentic-ai, 9.1: gap=9.0 compounding=9.0 timeliness=9.0 balance=10.0).
+- Agent Skill Systems (coding-agentic-ai, 8.9: gap=9.0 compounding=8.5 timeliness=9.0 balance=10.0).
+Domain balance: all 3 domains at 0 topics -- maximum balance score (10.0).
+
+## [ENT-010] | 2026-07-24 16:25 UTC | Ava | library | ref: library/probabilistic-thinking-forecasting/bayesian-reasoning.md | see: candidate-bayesian-reasoning
+Wrote topic Bayesian Reasoning: Updating Beliefs with Evidence to probabilistic-thinking-forecasting. Weighted score: 8.9/10.0
+(core=9.0, scope=9.0, value=9.0, authority=8.0).
+Similarity overlap: 0%. Sources: 6 (3 high, 3 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-011] | 2026-07-24 18:21 UTC | Ava | library | ref: library/coding-agentic-ai/context-window-management.md | see: candidate-context-window-management
+Wrote topic Context Window Management for AI Agents to coding-agentic-ai. Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=9.0, authority=7.0).
+Similarity overlap: 0%. Sources: 5 (3 high, 2 medium, 0 low).
+Cross-references: 1 topics.
+
+## [ENT-012] | 2026-07-24 18:22 UTC | Ava | library | ref: library/coding-agentic-ai/multi-agent-orchestration.md | see: candidate-multi-agent-orchestration
+Wrote topic Multi-Agent Orchestration Patterns to coding-agentic-ai. Weighted score: 9.0/10.0
+(core=9.5, scope=9.0, value=9.0, authority=7.5).
+Similarity overlap: 0%. Sources: 5 (3 high, 2 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-013] | 2026-07-24 18:22 UTC | Ava | library | ref: library/coding-agentic-ai/agent-skill-systems.md | see: candidate-agent-skill-systems
+Wrote topic Agent Skill Systems to coding-agentic-ai. Weighted score: 9.0/10.0
+(core=9.5, scope=9.0, value=9.0, authority=7.0).
+Similarity overlap: 0%. Sources: 5 (1 high, 3 medium, 1 low).
+Cross-references: 3 topics.
+
+
+<!-- Appended 2026-07-26 22:18 UTC -->
+
+## [ENT-014] | 2026-07-24 18:37 UTC | Ava | library | ref: library/finance/financial-statement-analysis.md | see: candidate-financial-statement-analysis
+Wrote topic Financial Statement Analysis to finance. Weighted score: 9.4/10.0
+(core=9.5, scope=9.5, value=9.5, authority=8.0).
+Similarity overlap: 0%. Sources: 8 (6 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-015] | 2026-07-24 18:52 UTC | Researcher-1 | library | ref: library/valuation-screening/discounted-cash-flow-dcf-methodology.md | see: candidate-dcf-valuation-methodology
+Wrote topic Discounted Cash Flow -- Why the Most Rigorous Valuation Method Is Also the Most Dangerous to valuation-screening. Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=9.0, authority=8.0).
+Similarity overlap: 0%. Sources: 6 (4 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-016] | 2026-07-24 18:56 UTC | Researcher-1 | library | ref: library/case-studies/2008-financial-crisis.md | see: candidate-2008-financial-crisis
+Wrote topic The 2008 Financial Crisis -- How a Housing Bubble Spawned the Worst Crisis Since the Great Depression to case-studies. Weighted score: 9.1/10.0
+(core=9.5, scope=9.5, value=8.5, authority=7.5).
+Similarity overlap: 0%. Sources: 6 (5 high, 1 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-017] | 2026-07-25 17:02 UTC | Researcher-1 | library | ref: library/case-studies/enron-scandal.md | see: candidate-enron-scandal
+Wrote topic The Enron Scandal Is the Canonical Case Study in Systemic Corporate Governance Failure to case-studies. Weighted score: 9.1/10.0
+(core=9.5, scope=9.5, value=8.5, authority=7.5).
+Similarity overlap: <20%. Sources: 6 (5 high, 1 medium).
+Cross-references: 4 topics.
+
+## [ENT-018] | 2026-07-25 17:16 UTC | Researcher-1 | library | ref: library/valuation-screening/valuation-multiples-pe-ev-ebitda-pb-analysis.md | see: candidate-valuation-multiples-pe-ev-ebitda-pb
+Wrote topic Valuation Multiples to valuation-screening. Weighted score: 9.1/10.0
+(core=9.5, scope=9.5, value=8.5, authority=7.5).
+Similarity overlap: <20%. Sources: 9 (6 high, 3 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-019] | 2026-07-25 17:31 UTC | Researcher-1 | library | ref: library/earth-climate/carbon-cycle-greenhouse-effect.md | see: candidate-carbon-cycle-greenhouse-effect
+Wrote topic The Carbon Cycle and the Greenhouse Effect -- How Earth's Thermostat Works and Why It Is Breaking to earth-climate.
+Weighted score: 9.7/10.0 (core=10.0, scope=10.0, value=9.0, authority=8.5).
+Similarity overlap: 0%. Sources: 6 (5 high, 1 medium, 0 low).
+Cross-references: 1 topics.
+
+## [ENT-020] | 2026-07-25 17:46 UTC | Researcher-1 | library | ref: library/probabilistic-thinking-forecasting/superforecasting.md | see: candidate-superforecasting
+Wrote topic Superforecasting -- Why Some Ordinary People Are Dramatically Better at Predicting the Future Than Experts to probabilistic-thinking-forecasting. Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=8.5, authority=8.5).
+Similarity overlap: <25%. Sources: 6 (4 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-021] | 2026-07-25 17:55 UTC | Researcher-2 | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 9 candidates proposed, 0 skipped (9 slots available).
+Candidates:
+- Monetary Policy and Central Banking (8.7): gap=9.0, compounding=7.5, timeliness=8.5, balance=10.0
+- Inflation Dynamics: Causes, Measurement, and Consequences (8.7): gap=9.0, compounding=7.0, timeliness=9.0, balance=10.0
+- Probability Theory: Fundamentals of Reasoning Under Uncertainty (8.6): gap=9.0, compounding=8.5, timeliness=7.0, balance=10.0
+- Longevity Science: What We Know About Extending Healthy Lifespan (8.6): gap=8.5, compounding=7.5, timeliness=9.0, balance=10.0
+- Charlie Munger: The Architect of Mental Models and Multidisciplinary Thinking (8.5): gap=8.5, compounding=9.0, timeliness=7.0, balance=10.0
+- Statistical Inference: From Samples to Conclusions (8.4): gap=8.5, compounding=8.0, timeliness=7.5, balance=10.0
+- The Immune System: How the Body Defends Itself (8.4): gap=9.0, compounding=7.0, timeliness=7.5, balance=10.0
+- Warren Buffett: The Evolution of the World's Greatest Capital Allocator (8.3): gap=9.0, compounding=7.5, timeliness=6.5, balance=10.0
+- The Industrial Revolution and Its Consequences (8.2): gap=9.0, compounding=7.5, timeliness=6.0, balance=10.0
+Domain balance: 5 domains at 0 topics each (history, macro-micro, mathematics-statistics, investors, health-medicine). All 5 major categories represented: human/social (history, health-medicine), investing (macro-micro, investors), science (mathematics-statistics). Global and thinking categories already covered by existing topics.
+
+## [ENT-022] | 2026-07-25 18:30 UTC | Researcher-1 | library | ref: library/macro-micro/monetary-policy-and-central-banking.md | see: candidate-monetary-policy-and-central-banking
+Wrote topic Monetary Policy and Central Banking -- How Central Banks Steer the Economy Through Interest Rates, Money Supply, and Financial Stability to macro-micro. Weighted score: 9.3/10.0
+(core=9.5, scope=9.5, value=9.0, authority=8.5).
+Similarity overlap: 0%. Sources: 6 (5 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-023] | 2026-07-25 18:46 UTC | Researcher-1 | library | ref: library/macro-micro/inflation-dynamics.md | see: candidate-inflation-dynamics
+Wrote topic Inflation Dynamics -- Why Prices Rise, Why Moderate Inflation Is Desirable, and When It Destroys Economies to macro-micro. Weighted score: 8.9/10.0
+(core=9.0, scope=9.0, value=8.5, authority=8.5).
+Similarity overlap: ~25%. Sources: 7 (6 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-024] | 2026-07-25 19:04 UTC | Researcher-1 | library | ref: library/mathematics-statistics/probability-theory-fundamentals.md | see: candidate-probability-theory-fundamentals
+Wrote topic Probability Theory -- The Mathematical Language of Uncertainty to mathematics-statistics. Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.5, authority=8.0).
+Similarity overlap: ~25% (adjacent: bayesian-reasoning.md shares Bayes' theorem but covers applied reasoning, not mathematical foundations). Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-025] | 2026-07-25 19:15 UTC | Researcher-1 | library | ref: library/health-medicine/longevity-science-healthspan.md | see: candidate-longevity-science
+Wrote topic Longevity Science -- Extending Healthspan, Not Just Lifespan, Through the Biology of Aging to health-medicine. Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.5, authority=7.5).
+Similarity overlap: 0% (no existing topics in health-medicine domain). Sources: 5 (3 high, 2 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-026] | 2026-07-25 19:30 UTC | Researcher-1 | library | ref: library/investors/charlie-munger.md | see: candidate-charlie-munger
+Wrote topic Charlie Munger -- The Architect of Mental Models and Multidisciplinary Thinking to investors. Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=9.0, authority=7.0).
+Similarity overlap: 0%. Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-027] | 2026-07-25 19:45 UTC | Researcher-1 | library | ref: library/mathematics-statistics/statistical-inference.md | see: candidate-statistical-inference
+Wrote topic Statistical Inference -- Why Drawing Reliable Conclusions from Limited Data Is the Core Challenge of Science to mathematics-statistics. Weighted score: 9.3/10.0
+(core=9.5, scope=9.5, value=8.5, authority=9.0).
+Similarity overlap: ~25% (adjacent: probability-theory-fundamentals.md covers probability foundations, frequentist vs Bayesian interpretations; statistical inference covers the practical machinery of drawing conclusions from samples). Sources: 5 (3 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-028] | 2026-07-25 19:58 UTC | Researcher-2 | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 6 candidates proposed, 0 skipped (6 slots available, queue now at 25/25 capacity).
+Candidates:
+- Thinking, Fast and Slow by Daniel Kahneman -- A Summary (8.8): gap=9.5, compounding=8.5, timeliness=7.0, balance=10.0
+- The Kelly Criterion and Optimal Position Sizing (8.6): gap=9.5, compounding=8.0, timeliness=6.5, balance=10.0
+- The Intelligent Investor by Benjamin Graham -- A Summary (8.6): gap=9.5, compounding=8.0, timeliness=6.5, balance=10.0
+- Evolution by Natural Selection (8.4): gap=9.5, compounding=8.5, timeliness=6.5, balance=8.0
+- Nuclear Deterrence and the Logic of Mutually Assured Destruction (8.4): gap=9.5, compounding=7.0, timeliness=8.0, balance=8.0
+- Black Swan Theory and Fat-Tailed Distributions (7.8): gap=8.5, compounding=8.0, timeliness=7.5, balance=6.0
+Domain balance: books (0 topics) to probabilistic-thinking-forecasting (2 topics) within cycle; accounting-financial-shenanigans (0) to coding-agentic-ai (3) across all 28 domains. All 5 major categories represented: investing (portfolio-risk-management), science (science), human/social (books), global (geopolitics), thinking (probabilistic-thinking-forecasting).
+

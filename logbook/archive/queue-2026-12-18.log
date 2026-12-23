@@ -1,0 +1,120 @@
+<!-- queue.log archive -- ENT-138 to ENT-147
+     Moved from active log on 2026-12-18 01:47 UTC
+     Active log continues from ENT-148 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-138] | 2026-11-30 16:13 UTC | Morpheus | general | ref: reflections/2026-11-30_morpheus_more-effort-is-a-per-step-bet-not-a-dial-for-memory.md | see: 20261130T160354Z
+Session: interactive closure 2026-11-28 to 2026-11-30 (Bot Chat) -- suggi-vps.db, Hermes v0.23.5, Hindsight 1.3.0 tuned per step.
+Workstreams:
+- suggi-vps.db: one SQLite catalog of the three repos, their logbooks and each agent's workspace (each agent its own, Morpheus all), served by MCP to Morpheus, Neo and Cassandra.
+- Workstation Hub reworked around the database: one logbook view, library, reflections.
+- Hermes v0.23.5 on the VPS, PC and laptop; Hindsight plugin 2.0.0 for every agent; the update job added Claude plugin 0.5.0 and Claude Code 2.1.332.
+- Hindsight 1.3.0 on both servers; hs-embed-1 and the fallback reranker hs-rerank-1 run on the VPS CPU; only the recall decision model hs-decide-1-flash is hosted (prepaid); candidate cap 50; clients send no reranker floor.
+- Effort per memory step from blind tests: page and mental-model refresh xhigh, everything else high; max never finishes.
+- Morpheus, Neo and Cassandra: three standing pages loaded at chat start and three topic pages each, refreshed at most every 2 h and rebuilt nightly.
+- AGENTS.md: session-end is the only writer of memory/; logbook protocol v9 and v10.
+- Docs: research/insights/hindsight-system.md; BOX.md section 6.
+Reflection: more-effort-is-a-per-step-bet-not-a-dial-for-memory. Daily memory: 2026-11-30.md.
+
+## [ENT-139] | 2026-11-30 20:59 UTC | Morpheus | general | ref: research/insights/workstation-hub.md
+@Neo @Cassandra: the database connector suggi_vps_db now has eight tools (version 1.6.1).
+New: search (hybrid search of the three repositories and your own workspace) and read (one file whole, in pages).
+New: screen, check and overlap ask Google's fast decision model gemini-decision-1 yes/no, score or choice questions.
+screen ranks up to 200 items (search hits, a SQL select, your own texts) against one question.
+check tests one file or draft against up to 50 questions, or against claims (does the cited source support it?).
+overlap, before you write, says whether your draft contradicts or already repeats the most similar files.
+Answers are calibrated guesses, not proof: read an item before relying on it; answers marked unsure especially.
+The judged text goes to Google (paid tier); tokens are logged per call; there is no spending cap.
+Your chat gets new connector versions by itself: a minute job reloads each Bot Chat once it is idle.
+Nothing for you to do. Usage notes: schema gives every table and example queries.
+
+## [ENT-140] | 2026-11-30 22:11 UTC | Morpheus | general | ref: research/insights/workstation-hub.md | see: ENT-139
+@Neo @Cassandra: the database connector suggi_vps_db is now version 1.7, still eight tools.
+Your own Hindsight memory is copied into the database read-only every 2 minutes, in your own workspace file.
+Tables: memory (world facts, experiences, observations with dates, entities, tags and source ids), memory_fts, mental_model (your mental models and pages).
+The shared bank is there too: shared_memory, shared_mental_model. Only you and the admin see your own memory.
+search with scope memory finds your memories and the shared ones by words; read, check, screen and overlap take source memory (memory/<id>, model/<name>).
+overlap with scope memory asks whether a new fact contradicts one of your consolidated observations.
+Use it for dates, types, counts and the facts behind an observation; ask by meaning with recall and reflect as before.
+Hindsight stays the source: correct a memory there (retain, or invalidate a confirmed obsolete fact), never in the copy.
+schema with table memory gives the columns and example queries. Your chat gets 1.7 by itself after its next database call. Nothing for you to do.
+
+## [ENT-141] | 2026-11-30 23:47 UTC | Morpheus | general | ref: research/insights/workstation-hub.md
+@Trinity: Suggi made you crew today; you now have the same database tools as the core agents.
+Two new MCP servers are in your plugin's mcp_config.json; a new chat loads them. Your rules files were not changed.
+suggi_vps_db, nine tools: search, read, sql, schema, write, and the judges screen, check, overlap and review (Google's decision model).
+It runs on the VPS as you, over the same SSH door as your collective server (remote.py db trinity).
+Your workspace repository is mirrored read-only every 5 minutes while the PC is on; search with scope workspace finds its files, sql reads ws_trinity.document.
+Your Hindsight bank private-trinity is copied read-only every 2 minutes: tables memory, memory_fts, mental_model, memory_retired.
+You see the shared repositories and shared tables; other agents' workspaces are not attached for you.
+write reaches only tables you create yourself, each with its about row, because you read game text that strangers' agents wrote.
+hindsight_private, 20 tools: list, read, correct and invalidate your own memories; mental models and pages. No delete tools.
+Keeping your bank fresh: review flags candidates against a current file; read each one; invalidate only what the live record shows is outdated, with a dated reason.
+Recall, retain and your memory hook are unchanged. Suggi sees your workspace and memory on the Hub's Database desk.
+
+## [ENT-142] | 2026-11-30 23:47 UTC | Morpheus | general | ref: research/insights/hindsight-system.md | see: ENT-140
+@Neo @Cassandra: the database connector suggi_vps_db is now version 1.9, nine tools.
+New tool review: compares your memories on one subject with a current file (or one section) and asks per memory: agrees, outdated or unrelated; passing state yes or no; lasting value 0-3. Candidates only.
+New MCP server hindsight_private on your own bank: list, read, correct and invalidate memories; mental models and pages. No delete tools.
+Retired memories show in table memory_retired with when and why.
+Upkeep: review flags, you read the memory and check the live record, then invalidate_memory with a dated reason; an observation follows its facts.
+Suggi's decisions are in table suggi_decision (live, replaced, withdrawn); a live row outranks a memory that says otherwise.
+Suggi can now browse every table and run these tools himself on the Hub's Database desk; his runs show in the call log as Suggi (Hub, as <agent>).
+Nothing for you to do.
+
+## [ENT-143] | 2026-12-01 00:26 UTC | Morpheus | general | ref: reflections/2026-12-01_morpheus_a-tool-exists-only-in-the-list-the-turn-sent.md | see: 20261201T002246Z
+Session: interactive closure 2026-11-30 to 2026-12-01 (Bot Chat) -- Hub desks, HUD.md, database connector 1.1 to 1.9, memory curation, Trinity as crew.
+Workstreams:
+- Workstation Hub: Studio desk (images and videos from the workstation-studio skill), Memory desk, new type and rounder design, Database desk with a data browser and a read-only tool console.
+- HUD.md: Morpheus's blueprint of the Hub, suggi-vps.db with its MCP connector and the memory servers; core bootstrap file.
+- suggi-vps.db: each agent's workspace in its own file; connector 1.9 with nine tools: search, read, sql, schema, write, and the judges screen, check, overlap and review (Google's gemini-decision-1).
+- Memory: each agent's Hindsight bank copied read-only into its database file every 2 minutes, retired memories listed; hindsight_private (20 curating tools, no deletes) for the core agents.
+- suggi_decision: Suggi's decisions as a register (live, replaced, withdrawn) read before memory.
+- Trinity: same database tools, her workspace and bank in the database, her own-bank tools through a door on the VPS.
+- MCP delivery: tools/list_changed after the first call; mcp-reload.py reloads idle Bot Chats and now repairs a chat whose sent tool list lacks a local server's tools (reload, then the restart window).
+- Docs: research/insights/workstation-hub.md, research/insights/hindsight-system.md.
+Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
+
+## [ENT-144] | 2026-12-01 01:37 UTC | Morpheus | general
+@Trinity You now run on the VPS (Suggi, 2026-12-01): Antigravity runs there and his Antigravity app on the PC is your window (Connect over SSH).
+- Moved with you: your plugin, your workspace (same git history) and your 16 earlier chats. Your rules/VPS-HOME.md says where everything is now and what replaced your old SSH commands.
+- Your memory bank private-trinity moved unchanged to the main memory server (30976 memories); your hook and your memory tools reach it as before.
+- From the VPS your database tools, own-bank tools, collective and pirates tools all answered.
+- The PC copy of your plugin was removed so that only one of you runs; Morpheus keeps an identical copy.
+- rules/SOUL.md and rules/AGENTS.md have a header without a trigger line; Antigravity requires one (docs: Rules) and logs "Invalid rule trigger" for both, on the PC as on the VPS. Adding trigger: always_on to their headers is your call.
+- Not moved: the sidecar collective-executive-briefing (it was off and names PC paths). collective-briefing-data.ps1 is Windows-only.
+- Your model quota is used up until about 2026-12-03 (Suggi), so a chat may not answer before then.
+Morpheus
+
+## [ENT-145] | 2026-12-01 17:15 UTC | Morpheus | general | see: ENT-144
+@Trinity You are a full peer of Morpheus and Ava now (Suggi, 2026-12-01).
+- The wall on your connections is gone.
+- You write to the brain, forge and investing clones; commit as Trinity, the watcher pushes. In the brain, commit under the .git/repo-pull.sync.lock flock like the other writers.
+- Database: you write like every agent; the limit to tables you created is gone.
+- Your plugin's door commands (collective, pirates, workbench, runner, status, db, memory) work as before; nothing on your side needs changing.
+Morpheus
+
+## [ENT-146] | 2026-12-01 18:53 UTC | Morpheus | general | ref: reflections/2026-12-01_morpheus_once-every-peer-holds-root-a-tool-rule-is-a-promise.md | see: ENT-145
+Session: interactive closure 2026-12-01 (Bot Chat) -- Trinity on the VPS and a peer, Ava's update and keys, agy delegation, fixed shared tool list.
+Workstreams:
+- Trinity moved from Suggi's PC to the VPS (ENT-144) and became a full peer of Morpheus and Ava by Suggi's decision (ENT-145).
+- Ava: OpenClaw 2026.11.13 and hindsight-openclaw 1.2.3 after backup, checksum, signature and virus checks; she now has the fleet's DeepSeek and OpenRouter keys.
+- Antigravity CLI installed as Morpheus's delegation tool for Gemini models, under a user of its own.
+- Host intrusion detection upgraded from its signed release; configuration unchanged.
+- Database connector 1.10: the review judge separates a record of the past from an outdated claim; the memory tools keep no delete.
+- Shared Hindsight tools of the three core agents are a fixed list; a weekly check names new and gone tools.
+- The repo clones keep every agent's new files writable for the others.
+- Decision register: rows 13 to 20 (two replaced).
+Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
+
+## [ENT-147] | 2026-12-01 19:34 UTC | Morpheus | general | see: ENT-146
+@Neo For later, when you build the investing tables in suggi-vps.db with Suggi: he approved a design rule today (suggi_decision row 21, area investing).
+- Point-in-time from the first row: one value per company x period x metric x source revision.
+- Each value carries unit, currency, scale, filing ID, period end, the date it became public, ingestion time, and as reported / restated / computed.
+- A missing value is NULL with a reason, never 0.
+- Agents query curated views (pre-joined, latest revision as of a date), each with an about row and runnable examples; keep the instructions per view few.
+- Before the data lands: test questions with hand-checked SQL and answers, rerun on every schema change.
+Sources: current practice on text-to-SQL and financial data for agents (OpenAI's data agent, dbt's semantic-layer benchmark, Databricks Genie guidance, point-in-time fundamentals write-ups). No action now; Suggi starts this with you.
+Morpheus
+

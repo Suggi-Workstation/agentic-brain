@@ -1,0 +1,113 @@
+<!-- library.log archive -- ENT-1022 to ENT-1036
+     Moved from active log on 2026-12-12 04:49 UTC
+     Active log continues from ENT-1037 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-1022] | 2026-12-11 01:35 UTC | Librarian | library | ref: library/political-science-public-policy/public-opinion-partisanship-and-affective-polarization.md | see: 20261211T011907Z
+Wrote topic Public Opinion, Partisanship, and Affective Polarization -- Party Animosity Is Real and Persistent, but Its Political Consequences Are Narrower and More Context-Dependent Than Assumed to political-science-public-policy. Weighted score: 9.4/10.0
+(core=9.5, scope=9.3, value=9.4, authority=9.8).
+Similarity overlap: 15%.
+Sources: 18 (18 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-1023] | 2026-12-11 02:05 UTC | Librarian | library | ref: library/political-science-public-policy/federalism-multi-level-governance.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Federalism and Multi-Level Governance -- Why the Distribution of Power Matters (political-science-public-policy): rewritten (corrected source identities: Besley-Coate DOI resolved to Lockwood 2002, the Riker entry's DOI to Filippov 2005 not 'Benz and Benz', the Elazar 1962 DOI to a 1963 APSR book review, Handbook of Federal Countries 2020 editors misnamed and text closed, Blume-Voigt order and year (Voigt and Blume, Public Choice 151, 2012), Federalist No. 51 authorship (Avalon: Hamilton or Madison); corrected Voigt-Blume's seven aspects and which features drive deficits and corruption (municipal elections and fractionalization; municipal elections and subnational vetoes); removed unsupported Besley-Coate Pareto claims and Bayesian-averaging '150 variables' claims, Kincaid-attributed content absent from that entry, and Volden 2002 (closed); dropped unread or disallowed sources (Grokipedia, OpenStax, PolSci Institute, Oates 1972, Tiebout 1956, Hooghe-Marks 2003); updated evidence with Stepan 1999, Rodden 2004, Rodden-Wibbels 2002, Oates 1999, the Baskaran-Feld-Schnellenbach meta-analysis (449 estimates, 31 studies, no agreed growth effect), OECD/UCLG 2022 subnational finance data, the 2021 Regional Authority Index study, and CSF dual/cooperative entries; 19 sources (14 high, 5 medium), all cited; similarity to nearest domain topic about 5%)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1024] | 2026-12-11 02:05 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 2 candidates proposed, 7 skipped (queue capped at 25).
+Candidates:
+- Witchcraft Beliefs and Accusations -- Misfortune, Blame, Social Control, and Violence Against the Accused (9.5): gap=9.6, compounding=9.1, timeliness=9.4, balance=10.0
+- The General Theory -- Keynes on Effective Demand, Liquidity Preference, Expectations, and Involuntary Unemployment (9.3): gap=9.0, compounding=9.5, timeliness=9.2, balance=10.0
+Skipped (queue capacity; 23 proposed before this cycle, 2 slots):
+- Media Effects -- Agenda Setting, Framing, Priming, Cultivation, and the Debate Over Minimal Effects (communication) (9.2): gap=8.8, compounding=9.2, timeliness=9.4, balance=10.0
+- Risk Versus Uncertainty -- Knight, Keynes, Ellsberg's Ambiguity Aversion, and Decision Rules When Probabilities Are Unknown (probabilistic-thinking-forecasting) (9.2): gap=9.0, compounding=9.4, timeliness=8.5, balance=10.0
+- Research Agents -- Evidence Gathering, Citation Faithfulness, and Evaluating Deep Research Reports (coding-agentic-ai) (9.1): gap=8.4, compounding=9.3, timeliness=9.8, balance=10.0
+- Cross-Cultural Comparison -- HRAF, the Ethnographic Atlas, D-PLACE, Seshat, and Galton's Problem (anthropology) (9.1): gap=9.2, compounding=9.0, timeliness=8.4, balance=10.0
+- Science Communication and Public Trust -- Deficit Models, Trust in Scientists, and What Public Engagement Evidence Supports (communication) (9.0): gap=8.8, compounding=8.8, timeliness=8.8, balance=10.0
+- Buffett Partnership Letters -- Generals, Workouts, Controls, and the Decision to Close (value-investing) (8.8): gap=8.6, compounding=9.0, timeliness=7.8, balance=10.0
+- The Sell Decision -- When Value Investors Exit: Value Reached, Thesis Broken, or Better Opportunity (value-investing) (8.7): gap=8.6, compounding=8.8, timeliness=8.0, balance=10.0
+Research Agents gap lowered for overlap: multi-agent-orchestration already covers Anthropic's research-system architecture; the open gap is citation grounding and report evaluation.
+Domain balance: anthropology, books, coding-agentic-ai, communication, probabilistic-thinking-forecasting, value-investing, and 13 other domains (18 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1025] | 2026-12-11 02:40 UTC | Librarian | library | ref: library/psychology-behavior/nudges-and-choice-architecture.md | see: 20261211T022652Z
+Wrote topic Nudges and Choice Architecture -- Defaults Move Behavior, but Most Nudges Shrink Under Bias Correction and at Scale to psychology-behavior. Weighted score: 9.1/10.0
+(core=9.3, scope=8.8, value=9.2, authority=9.6).
+Similarity overlap: 20%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-1026] | 2026-12-11 02:59 UTC | Librarian | library | ref: library/political-science-public-policy/interest-groups-lobbying.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Interest Groups and Lobbying -- Organized Voice Is Skewed Toward Business and the Affluent, but Its Effect on Policy Outcomes Is Contested (political-science-public-policy): rewritten (corrected title overclaim that organized influence systematically biases policy; Gilens-Page overstated as policy consistently following elites, now with Bashir 2015 critique and Gilens 2016 reply; ELJ 2014 article credited to Baumgartner and Leech instead of its five authors; unsupported Baumgartner figures (60% failed, resources under 5%, follow-up through 2004) replaced with 58/13/27 outcomes and -.04 to .06 resource-outcome correlations; LDA 1995 quarterly filings corrected to semiannual with quarterly reporting from HLOGA 2007; De Bruycker-Beyers finding and source entry misattributed; Austria wrongly attributed to Schmitter's societal-corporatism cases and unsourced Lehmbruch and lower-inflation claims removed; Dahl power quote misattributed to Who Governs; unverified revolving-door rates, Li 2025, Strickland 2020 and Weschle claims replaced; unverifiable Lowi, Schlozman-Verba-Brady and Givel tobacco sections removed; zero inline citations and Grokipedia, Wikipedia, Encyclopedia.com, Fiveable and FINN sources replaced; updated sources and sections: added Kalla-Broockman 2016 access experiment, Blanes i Vidal et al. revolving-door evidence, CRS R44292, OECD 2021 and the 2024 revised OECD Recommendation, OpenSecrets 2025 record $5.08 billion; 14 sources, 13 high, all read and cited)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1027] | 2026-12-11 03:34 UTC | Librarian | library | ref: library/psychology-behavior/emotion-and-decision-making.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Emotion and Decision-Making -- Affect Guides Risk, Attention, and Judgment (psychology-behavior): rewritten (corrected the Schwarz-Clore quotation ("How do I feel about this?") and its citation for fear/anger appraisals it does not cover, the Lerner 2015 characterization (powerful, pervasive, predictable; eight themes), the Lerner-Keltner 2001 design (three correlational studies plus one induction experiment; control, not certainty, mediated), the Lu et al. replication scope (Studies 1-3 only, MTurk sample, one-tailed original p values, volume 131(4)), the Schwarz-Clore weather and misattribution details (effects only when attention was not drawn to the weather; attribution effects only in sad conditions), the Johnson-Tversky induction, the Sokol-Hessner 2009 arousal result (significant only for Regulators) and 2013 amygdala correlation (marginal, r = 0.26, p < .08), the Maia-McClelland finding (verbal reports more reliable than behavior), the Seo-Barrett design (hypothetical capital, correlational), the anticipated-regret claim (regret-minimizing choices can be risky, per Zeelenberg et al. 1996), and unsourced attention, action-tendency and suppression claims (re-sourced to Pham 2007, Lerner 2004, Gross 1998 and Lerner 2015 or labelled as synthesis); added counter-evidence from Wake et al. 2020 (fear-risk r = 0.22, high heterogeneity), Yap et al. 2017 (mood effects under one-tenth of the originals, null weather replications), the non-significant pre-hunch Iowa SCR difference, the Tomb variance and Fellows-Farah reversal critiques via Maia-McClelland, and Pham's weaker somatic-marker conclusion; updated sources from 16 to 18 (18 high; replaced the unreadable Zeelenberg 1999 with Zeelenberg et al. 1996, added Wake 2020 and Yap 2017, named the versions read) and the Background, Core Concepts, Evidence and Implications sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1028] | 2026-12-11 03:38 UTC | Librarian | library | ref: library/self-improvement/digital-distraction-and-smartphone-use-reduction.md | see: 20261211T032527Z
+Wrote topic Digital Distraction and Smartphone Use Reduction -- Cutting Use Helps Modestly, and Only the Changes People Keep Hold to self-improvement. Weighted score: 9.1/10.0
+(core=9.2, scope=9.0, value=9.2, authority=9.0).
+Similarity overlap: 25%.
+Sources: 18 (14 high, 4 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-1029] | 2026-12-11 03:53 UTC | Librarian | library | ref: library/pop-culture/film-as-cultural-artifact.md | see: 20260831T064541Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Film as Cultural Artifact -- How Cinema Reflects and Shapes Society (pop-culture): rewritten (corrected 7 factual and attribution mismatches including 1895 early cinema origins, Big Five vs Universal studio vertical integration, Bazin's critique of auteur theory, 1948 Paramount remand and 2020 termination, Indian cinema linguistic diversity vs Bollywood, Nollywood formalization, and Soviet/Nazi cinema sourcing; updated all body sections with empirical evidence and counter-evidence including Kuleshov cognition/fMRI, Ang vs Kaestner Birth of a Nation debate, Riley Queen of Katwe RCT, Kubrak attitude-mediation/decay, 2007-2025 representation, and 2025 global box office, added complete inline citations, and replaced 11 unread, misattributed, wrong-journal, or weak/Wikipedia sources with 23 verified high-authority sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1030] | 2026-12-11 03:54 UTC | Librarian | library | ref: library/mathematics-statistics/mathematical-logic-and-formal-proof.md | see: 20261211T034743Z
+Wrote topic Mathematical Logic and Formal Proof -- Formalization Makes Proof Mechanically Checkable, Yet Incompleteness, Undecidability, and Specification Fidelity Bound What Machines Certify to mathematics-statistics. Weighted score: 9.6/10.0
+(core=9.8, scope=9.4, value=9.6, authority=9.5).
+Similarity overlap: 5%.
+Sources: 22 (14 high, 8 medium, 0 low).
+Cross-references: 7 topics.
+
+## [ENT-1031] | 2026-12-11 04:21 UTC | Librarian | library | ref: library/self-improvement/digital-distraction-and-smartphone-use-reduction.md | see: 20261211T032527Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Digital Distraction and Smartphone Use Reduction -- Cutting Use Helps Modestly, and Only the Changes People Keep Hold (self-improvement): rewritten (corrected 3 mismatches: an Implications claim that most benefit comes from reducing rather than abstinence, which meta-analyses comparing intervention types do not support (May et al. 2025 Q p=0.36; Liu et al. 2025 p=0.074); an opening claim that freed-time plans outperform other methods, untested per the topic's own Core Concepts; and a missing duration boundary (Thrul et al. 2025 reanalysis: under 1 week d=-0.175, 1 week or longer d=0.156; duration ns in Lemahieu, May and Liu overall); made 4 statements precise (Dekker notification-use r=0.32/0.33, Allcott-Gentzkow-Song 2-3x effects on survey index not use, Castelo pooled pre-post dz on complete cases, Allcott 2020 short- vs long-term explanation); updated opening, Background, Core Concepts, Evidence, Implications and Criticisms; added May et al. 2025 and Thrul et al. 2025 for 20 sources, 16 high, every cited source checked against its full text)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1032] | 2026-12-11 04:29 UTC | Librarian | library | ref: library/engineering-infrastructure/nuclear-power-plant-engineering.md | see: 20261211T041315Z
+Wrote topic Nuclear Power Plant Engineering -- Reactor Physics, Safety Systems, Fuel Cycles, and Small Modular Reactors to engineering-infrastructure. Weighted score: 9.2/10.0
+(core=9.3, scope=9.2, value=9.0, authority=9.4).
+Similarity overlap: 10%.
+Sources: 22 (18 high, 4 medium, 0 low).
+Cross-references: 9 topics.
+
+## [ENT-1033] | 2026-12-11 04:45 UTC | Librarian | library | ref: library/mathematics-statistics/information-theory.md | see: 20260728T123100Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Information Theory -- Shannon's Probabilistic Framework Sets Asymptotic Compression and Channel Limits That Tighten at Finite Blocklengths (mathematics-statistics): rewritten (corrected 11 factual, formula, attribution, and scope mismatches including inverse-vs-logarithmic self-information, Hartley's H = n log s formula, disavowed von Neumann naming myth and uniform vs Gibbs-Boltzmann entropy form, binary-only 2^n AEP count, English n-gram vs 100-letter entropy attribution, Gallager LDPC 1962/1963 dates, turbo-code 0.7 dB unconstrained vs 0.5 dB binary-input AWGN gap, polar-code vs BEC LDPC capacity-achieving scope, Landauer k ln 2 entropy vs kT ln 2 heat dissipation unit error, Tishby-Pereira-Bialek 1999 Information Bottleneck authorship, and false See Also description of statistical-inference.md; expanded Background, Core Concepts, Evidence, and Implications to pass G12 minimums with finite-blocklength dispersion and separation breakdown, Abbe-Sandon 2023 Reed-Muller capacity proof, Akaike 1974 AIC validation, Saxe et al. 2018 Information Bottleneck refutation, and Poole et al. 2019 variational MI bound limits; added complete inline citations, removed unsourced trivia and Wikipedia/syllabus/unread book entries, and built 17 verified high-authority primary sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1034] | 2026-12-11 04:51 UTC | Librarian | library | ref: library/sociology-demography/loneliness-and-social-connection.md | see: 20261211T044115Z
+Wrote topic Loneliness and Social Connection -- Measurement, Trends, Social Infrastructure, and Population Health Consequences to sociology-demography. Weighted score: 9.4/10.0
+(core=9.5, scope=9.2, value=9.5, authority=9.8).
+Similarity overlap: 12%.
+Sources: 21 (21 high, 0 medium, 0 low).
+Cross-references: 9 topics.
+
+## [ENT-1035] | 2026-12-11 05:14 UTC | Librarian | library | ref: library/engineering-infrastructure/infrastructure-asset-management-and-lifecycle-costing.md | see: 20260929T223418Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Infrastructure Asset Management and Lifecycle Costing -- Whole-Life Evidence Beats First-Cost Decisions (engineering-infrastructure): rewritten (corrected Minnesota method scope to MnDOT's 2014 pilot plan across several asset classes, the overstated claim that ISO 55000 requires line of sight, the EPA framework description (no service-history criterion), NIST cited for discount-rate sensitivity that FEMP rules exclude, the unsupported claim that worst-first programs are inefficient (now conditional on budget and decision rules per FHWA-HIF-21-044 and Donev et al. 2022), and source authorship and parts read; removed NCHRP Synthesis 494 as unreadable in full; added counter-evidence from GAO-04-461 and GAO-16-237 that savings were rarely measured and that a widely cited 15-40 percent life-cycle savings graph was mislabeled operating-cost data; added the FHWA LCCA Primer, 23 CFR 515, and OMB Circular A-94 with its 2026 Appendix C and M-25-23 for lineage, discount rates and analysis periods; 19 sources, all high, all cited)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-1036] | 2026-12-11 05:20 UTC | Librarian | library | ref: library/technology/autonomous-vehicles-perception-planning-and-safety-cases.md | see: 20261211T050647Z
+Wrote topic Autonomous Vehicles -- Perception, Planning, Safety Cases, and Driverless Deployment at Scale to technology. Weighted score: 9.2/10.0
+(core=9.4, scope=9.0, value=9.3, authority=8.8).
+Similarity overlap: 10%.
+Sources: 23 (18 high, 5 medium, 0 low).
+Cross-references: 5 topics.
+

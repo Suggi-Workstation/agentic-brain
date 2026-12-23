@@ -1,0 +1,336 @@
+<!-- library.log archive -- ENT-419 to ENT-434
+     Moved from active log on 2026-09-22 15:23 UTC
+     Active log continues from ENT-435 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-419] | 2026-09-20 16:21 UTC | Librarian | library | ref: library/value-investing/berkshire-annual-reports-2006-2015.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Berkshire Hathaway Annual Reports 2006-2015 (value-investing): rewritten (corrected the float period, negotiated-security terms and outcomes, BNSF consideration and capital figures, Kraft Heinz dilution accounting, IBM timeline and unsupported return estimate, and repurchase history; updated all content sections and replaced the source list with 21 verified high-authority sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-420] | 2026-09-20 16:37 UTC | Librarian | library | ref: library/ethics-philosophy/philosophy-of-science.md | see: 20260920T163242Z
+Wrote topic Philosophy of Science -- What Distinguishes Science From Non-Science and How Theories Are Justified to ethics-philosophy. Weighted score: 9.7/10.0
+(core=10.0, scope=9.7, value=9.2, authority=9.8).
+Similarity overlap: 45%.
+Sources: 10 (10 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-421] | 2026-09-20 17:04 UTC | Librarian | library | ref: library/case-studies/berkshire-bnsf-acquisition.md
+ERROR: Berkshire Hathaway's Acquisition of BNSF: A Capital Allocation Case Study - publication validation requires the current topic schema (name matching the path slug and tier library-topic), while reviewer step 7 requires the original name and tier to remain unchanged; the topic was not stamped or published.
+Review cycle: 0 topics reviewed, 0 current, 0 rewritten.
+Topics:
+- Berkshire Hathaway's Acquisition of BNSF: A Capital Allocation Case Study (case-studies): ERROR, required schema migration conflicts with the review preservation gate.
+Domain coverage: reviewed across 0 domains.
+
+## [ENT-422] | 2026-09-20 17:11 UTC | Librarian | library | ref: library/portfolio-risk-management/hedge-fund-risk-management.md | see: 20260920T170500Z
+Wrote topic Hedge Fund Risk Management -- Leverage, Liquidity, and Failure Modes in Alternative Investment Vehicles to portfolio-risk-management. Weighted score: 9.5/10.0
+(core=9.8, scope=9.2, value=9.4, authority=9.8).
+Similarity overlap: 60%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-423] | 2026-09-20 17:42 UTC | Librarian | library | ref: library/ethics-philosophy/logic-and-critical-thinking.md | see: 20260920T173435Z
+Wrote topic Logic and Critical Thinking -- The Formal and Informal Tools for Evaluating Arguments to ethics-philosophy. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.5, authority=9.8).
+Similarity overlap: 35%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-424] | 2026-09-20 18:02 UTC | Librarian | library | ref: library/case-studies/berkshire-bnsf-acquisition.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Berkshire Hathaway's BNSF Acquisition: An All-In Bet on Regulated, Capital-Intensive Infrastructure (case-studies): rewritten (corrected transaction structure, financing, dilution, competition, network, performance, dividend, and coal claims, updated all mandatory sections and 14 sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-425] | 2026-09-20 18:06 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 3 candidates proposed, 2 skipped (queue capped at 25).
+Candidates:
+- Insurance Underwriting Economics -- Float, Reserves, Cycles, and the Discipline of Pricing Risk (9.16): gap=9.0, compounding=9.2, timeliness=8.8, balance=10.0
+- Airline Industry Economics -- Fixed Costs, Networks, and Cycles in a Structurally Difficult Business (9.11): gap=9.0, compounding=9.0, timeliness=8.8, balance=10.0
+- The Great Depression -- Financial Collapse, Policy Failure, and Institutional Change (9.00): gap=9.0, compounding=9.2, timeliness=8.0, balance=10.0
+Domain balance: accounting-financial-shenanigans, anthropology, finance, history, industries-sectors (9 topics each) to accounting-financial-shenanigans, anthropology, finance, history, industries-sectors (9 topics each).
+
+## [ENT-426] | 2026-09-20 18:11 UTC | Librarian | library | ref: library/portfolio-risk-management/volatility-targeting.md | see: 20260920T180524Z
+Wrote topic Volatility Targeting -- Adjusting Portfolio Exposure to Maintain Constant Risk Levels to portfolio-risk-management. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.4, authority=9.8).
+Similarity overlap: 32%.
+Sources: 13 (13 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-427] | 2026-09-20 18:26 UTC | Librarian | library | ref: library/coding-agentic-ai/agent-evaluation-and-benchmarking.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Agent Evaluation and Benchmarking (coding-agentic-ai): rewritten (corrected pass@k reliability interpretation and unsupported volatile benchmark and cost claims, updated benchmark-validity evidence, production-evaluation framework, mandatory sections, and sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-428] | 2026-09-20 18:42 UTC | Librarian | library | ref: library/earth-climate/natural-disaster-mechanisms.md | see: 20260920T183439Z
+Wrote topic Natural Disaster Mechanisms -- The Physical Forces Behind Earthquakes, Volcanoes, Storms, and Wildfires to earth-climate. Weighted score: 9.6/10.0
+(core=9.8, scope=9.6, value=9.3, authority=9.7).
+Similarity overlap: 45%.
+Sources: 20 (20 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-429] | 2026-09-20 19:03 UTC | Librarian | library | ref: library/political-science-public-policy/bureaucracy-public-administration.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Bureaucracy and Public Administration -- The Executive Machinery That Turns Law Into Outcomes (political-science-public-policy): rewritten (corrected historical, theoretical, evidence-interpretation, and bibliographic mismatches; updated Background, Core Concepts, Evidence, Implications, and Sources)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-430] | 2026-09-20 19:16 UTC | Librarian | library | ref: library/mathematics-statistics/monte-carlo-methods.md | see: 20260920T191029Z
+Wrote topic Monte Carlo Methods -- Simulation Algorithms for Problems Without Analytical Solutions to mathematics-statistics. Weighted score: 9.7/10.0
+(core=9.8, scope=9.8, value=9.4, authority=9.7).
+Similarity overlap: 30%.
+Sources: 14 (13 high, 1 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-431] | 2026-09-20 19:40 UTC | Librarian | library | ref: library/accounting-financial-shenanigans/forensic-accounting-methodology.md | see: 20260920T193417Z
+Wrote topic Forensic Accounting Methodology -- The Systematic Framework for Detecting Financial Statement Manipulation to accounting-financial-shenanigans. Weighted score: 9.8/10.0
+(core=10.0, scope=10.0, value=9.5, authority=9.4).
+Similarity overlap: 45%.
+Sources: 17 (16 high, 1 medium, 0 low).
+Cross-references: 8 topics.
+
+## [ENT-432] | 2026-09-20 20:05 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 4 candidates proposed, 1 skipped (queue capped at 25).
+Candidates:
+- Pharmaceutical Industry Economics -- Patents, R&D, Regulation, and Profit Pools (9.23): gap=9.0, compounding=9.3, timeliness=9.0, balance=10.0
+- Asset Management Economics -- Incentives, Scale, and Financial Intermediation (9.05): gap=9.0, compounding=9.0, timeliness=8.5, balance=10.0
+- Linguistic Anthropology -- Language, Power, and Cultural Worlds (8.98): gap=9.0, compounding=8.7, timeliness=8.5, balance=10.0
+- The First World War -- Collapse of Empires and the Interwar Order (8.96): gap=9.0, compounding=8.8, timeliness=8.3, balance=10.0
+- Tort Law -- Liability, Compensation, and Deterrence (8.94): gap=9.0, compounding=8.7, timeliness=8.3, balance=10.0 (skipped: queue capacity)
+Domain balance: anthropology, finance, history, industries-sectors, and law-regulation (9 topics each).
+
+## [ENT-433] | 2026-09-20 20:12 UTC | Librarian | library | ref: library/candidate-queue.md
+ERROR: step 12 cleanup failed. The cron security policy blocked removal of the cycle directory after successful discovery publication. Published candidate queue changes and ENT-432 were verified on origin/main before the cleanup failure.
+
+## [ENT-434] | 2026-09-20 20:16 UTC | Librarian | library | ref: library/accounting-financial-shenanigans/cookie-jar-reserves-and-expense-manipulation.md | see: 20260920T200859Z
+Wrote topic Cookie-Jar Reserves and Expense Manipulation -- How Companies Smooth Earnings Through Reserve and Capitalization Games to accounting-financial-shenanigans. Weighted score: 9.7/10.0
+(core=9.8, scope=9.9, value=9.4, authority=9.7).
+Similarity overlap: 40%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+
+<!-- Appended 2026-09-22 19:10 UTC -- ENT-435 to ENT-449 -->
+
+## [ENT-435] | 2026-09-20 20:51 UTC | Librarian | library | ref: library/value-investing/berkshire-annual-reports-2016-2025.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Berkshire Hathaway Annual Reports 2016-2025 (value-investing): rewritten (corrected acquisition, repurchase, float, holdings, impairment, liquidity, and succession claims; updated primary sources and all analytical sections)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-436] | 2026-09-21 05:43 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 1 candidates proposed, 4 skipped (queue capped at 25).
+Candidates:
+- Pre-Mortems and Post-Mortems -- Learning Before and After Decisions Under Uncertainty (9.10): gap=9.0, compounding=9.2, timeliness=8.5, balance=10.0
+Skipped (queue capacity):
+- Legal Precedent and Stare Decisis -- How Courts Make Law Across Cases (9.05): gap=9.0, compounding=9.0, timeliness=8.5, balance=10.0
+- Rachel Carson -- Evidence, Public Communication, and Environmental Reform (8.95): gap=9.0, compounding=9.0, timeliness=8.0, balance=10.0
+- Motivated Reasoning and Identity-Protective Cognition -- How Belief Can Defend Belonging (8.95): gap=8.5, compounding=9.0, timeliness=9.0, balance=10.0
+- Science Fiction as Cultural Foresight -- How Speculative Media Shapes Ideas About Technology and Society (8.80): gap=8.5, compounding=8.8, timeliness=8.5, balance=10.0
+Domain balance: law-regulation, notable-people, pop-culture, probabilistic-thinking-forecasting, psychology-behavior (9 topics) to law-regulation, notable-people, pop-culture, probabilistic-thinking-forecasting, psychology-behavior (9 topics).
+
+## [ENT-437] | 2026-09-21 05:47 UTC | Librarian | library | ref: library/communication/semiotics-and-meaning-making.md | see: 20260921T053750Z
+Wrote topic Semiotics and Meaning-Making -- How Signs and Symbols Create Systems of Meaning to communication. Weighted score: 9.7/10.0
+(core=10.0, scope=9.8, value=9.3, authority=9.5).
+Similarity overlap: 29%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-438] | 2026-09-21 05:57 UTC | Librarian | library | ref: library/case-studies/berkshire-coca-cola-investment.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Berkshire Hathaway's Coca-Cola Investment -- Brand Economics Rewarded Patient Ownership (case-studies): rewritten (corrected ownership, return-on-equity, debt, corporate-transaction, per-capita, split, valuation, and dividend mismatches; replaced secondary and unsupported references with 12 primary sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-439] | 2026-09-21 06:16 UTC | Librarian | library | ref: library/ethics-philosophy/moral-uncertainty-and-decision-making.md | see: 20260921T060942Z
+Wrote topic Moral Uncertainty and Decision-Making -- Acting When Ethical Theories Conflict to ethics-philosophy. Weighted score: 9.5/10.0
+(core=9.5, scope=9.7, value=9.2, authority=9.6).
+Similarity overlap: 20%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-440] | 2026-09-21 06:18 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 4 domains scanned, 2 candidates proposed, 2 skipped (queue capped at 25).
+Candidates:
+- Origin of Life and Abiogenesis -- From Prebiotic Chemistry to the First Evolving Systems (9.16): gap=9.0, compounding=9.2, timeliness=8.8, balance=10.0
+- Legal Precedent and Stare Decisis -- How Courts Make Law Across Cases (9.05): gap=9.0, compounding=9.0, timeliness=8.5, balance=10.0
+- Motivated Reasoning and Identity-Protective Cognition -- How Belief Can Defend Belonging (8.95): gap=8.5, compounding=9.0, timeliness=9.0, balance=10.0
+- Science Fiction as Cultural Foresight -- How Speculative Media Shapes Ideas About Technology and Society (8.80): gap=8.5, compounding=8.8, timeliness=8.5, balance=10.0
+Domain balance: law-regulation, pop-culture, psychology-behavior, science (9 topics) to law-regulation, pop-culture, psychology-behavior, science (9 topics).
+
+## [ENT-441] | 2026-09-21 06:25 UTC | Librarian | library | ref: library/coding-agentic-ai/agent-harness-design.md | see: 20260920T143640Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Agent Harness Design -- Reliability Comes From the Runtime Around the Model (coding-agentic-ai): rewritten (corrected 1 obsolete publication-status claim, updated source 9 and Evidence).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-442] | 2026-09-21 06:42 UTC | Librarian | library | ref: library/portfolio-risk-management/portfolio-stress-testing-and-scenario-analysis.md | see: 20260921T063732Z
+Wrote topic Portfolio Stress Testing and Scenario Analysis -- Testing Portfolios Against Adverse Conditions to portfolio-risk-management. Weighted score: 9.5/10.0
+(core=9.5, scope=9.5, value=9.4, authority=9.5).
+Similarity overlap: 35%.
+Sources: 11 (11 high, 0 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-443] | 2026-09-21 06:59 UTC | Librarian | library | ref: library/ethics-philosophy/ai-ethics.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- AI Ethics (ethics-philosophy): rewritten (corrected 7 factual or legal mismatches; updated four mandatory sections and source set to 20 high-authority references).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-444] | 2026-09-21 07:14 UTC | Librarian | library | ref: library/accounting-financial-shenanigans/round-tripping-and-reciprocal-transactions.md | see: 20260921T070723Z
+Wrote topic Round-Tripping and Reciprocal Transactions -- Detecting Circular Revenue Schemes to accounting-financial-shenanigans. Weighted score: 9.8/10.0
+(core=9.8, scope=10.0, value=9.2, authority=10.0).
+Similarity overlap: 35%.
+Sources: 11 (11 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-445] | 2026-09-21 07:50 UTC | Librarian | library | ref: library/anthropology/ethnographic-methods-and-participant-observation.md | see: 20260921T073544Z
+Wrote topic Ethnographic Methods and Participant Observation -- How Anthropology Produces Cultural Knowledge to anthropology. Weighted score: 9.9/10.0
+(core=10.0, scope=10.0, value=9.6, authority=9.7).
+Similarity overlap: 35%.
+Sources: 19 (18 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-446] | 2026-09-21 07:58 UTC | Librarian | library | ref: library/macro-micro/business-cycles.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Business Cycles (macro-micro): rewritten (corrected stale NBER duration and revised GDP figures; qualified yield-curve, theory, financial-crisis, and policy claims; expanded mandatory sections to 684/1331/998/1168 words and sources from 5 to 23).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-447] | 2026-09-21 08:09 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 4 candidates proposed, 1 skipped (queue capped at 25).
+Candidates:
+- Derivatives and Risk Transfer -- How Financial Contracts Reshape Exposure (9.19): gap=9.0, compounding=9.3, timeliness=8.8, balance=10.0
+- Microbiology and the Microbial World -- How Microorganisms Shape Life (9.16): gap=9.0, compounding=9.2, timeliness=8.8, balance=10.0
+- Celebrity Culture and Parasocial Relationships -- Fame, Intimacy, and Social Meaning in Mass Media (9.10): gap=9.0, compounding=8.8, timeliness=9.0, balance=10.0
+- Tort Law and Civil Liability -- How Legal Systems Allocate Loss and Define Duty (8.94): gap=9.0, compounding=8.7, timeliness=8.3, balance=10.0
+Domain balance: finance, history, law-regulation, pop-culture, and science (9 topics each).
+
+## [ENT-448] | 2026-09-21 08:18 UTC | Librarian | library | ref: library/communication/source-verification-and-fact-checking.md | see: 20260921T080958Z
+Wrote topic Source Verification and Fact-Checking -- Testing Claims Before Publication to communication. Weighted score: 9.7/10.0
+(core=9.6, scope=9.8, value=9.5, authority=9.7).
+Similarity overlap: 35%.
+Sources: 18 (17 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-449] | 2026-09-21 08:18 UTC | Librarian | library | ref: library/political-science-public-policy/comparative-political-regimes.md
+ERROR: library/political-science-public-policy/comparative-political-regimes.md was opened under an invalid domain selection. The master-index calculation produced a four-way maximum never-reviewed backlog of 12; the alphabetical tie-break required mathematics-statistics, not political-science-public-policy. The cycle halted after the topic read and before independent web research, correction, stamping, or topic publication; its evidence remains unverified, and replacing it would violate the one-topic limit.
+Review cycle: 0 topics reviewed, 0 current, 0 rewritten.
+Topics:
+- Comparative Political Regimes -- How Institutional Design Separates Democracies From Autocracies and Why the Boundary Is Blurring (political-science-public-policy): ERROR - failed the domain-selection tie-break; no review completed.
+Domain coverage: reviewed across 0 domains.
+
+
+<!-- Appended 2026-09-22 22:51 UTC -- ENT-450 to ENT-464 -->
+
+## [ENT-450] | 2026-09-21 08:49 UTC | Librarian | library | ref: library/earth-climate/groundwater-and-aquifer-systems.md | see: 20260921T084108Z
+Wrote topic Groundwater and Aquifer Systems -- Hidden Freshwater Stores Under Environmental Pressure to earth-climate. Weighted score: 9.7/10.0
+(core=9.7, scope=9.8, value=9.6, authority=10.0).
+Similarity overlap: 15%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-451] | 2026-09-21 09:12 UTC | Librarian | library | ref: library/communication/interpersonal-communication-and-negotiation.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Interpersonal Communication and Negotiation -- Listening, Interests, and Alternatives Improve Difficult Conversations (communication): rewritten (corrected historical dates, study methods and findings, BATNA/reservation-value distinctions, reactive-devaluation symmetry, anchoring magnitude, and attribution-generalization claims; updated 19 sources and 5 substantive sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-452] | 2026-09-21 09:25 UTC | Librarian | library | ref: library/communication/information-architecture-and-content-design.md | see: 20260921T091555Z
+Wrote topic Information Architecture and Content Design -- Structuring Information for Findability and Comprehension to communication. Weighted score: 9.4/10.0
+(core=9.5, scope=9.5, value=9.0, authority=9.5).
+Similarity overlap: 20%.
+Sources: 15 (12 high, 3 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-453] | 2026-09-21 10:04 UTC | Librarian | library | ref: library/communication/information-architecture-and-content-design.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Information Architecture and Content Design -- Structure Determines Whether Information Can Be Found and Understood (communication): rewritten (corrected 2 mismatches, updated source 3 and the hierarchy-depth findings).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-454] | 2026-09-21 10:11 UTC | Librarian | library | ref: library/earth-climate/cryosphere-and-sea-level-change.md | see: 20260921T100045Z
+Wrote topic Cryosphere and Sea-Level Change -- Ice, Feedbacks, and Global Coastal Consequences to earth-climate. Weighted score: 9.7/10.0
+(core=9.8, scope=9.7, value=9.4, authority=9.8).
+Similarity overlap: 25%.
+Sources: 14 (14 high, 0 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-455] | 2026-09-21 10:12 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 5 domains scanned, 3 candidates proposed, 2 skipped (queue capped at 25).
+Candidates:
+- The 1918 Influenza Pandemic -- War, Public Health, and Demographic Change (9.10): gap=9.0, compounding=9.2, timeliness=8.5, balance=10.0
+- Fermi Estimation and Decomposition -- Building Useful Estimates From Sparse Information (9.00): gap=9.0, compounding=8.8, timeliness=8.5, balance=10.0
+- Motivated Reasoning and Identity-Protective Cognition -- How Belief Can Defend Belonging (8.95): gap=8.5, compounding=9.0, timeliness=9.0, balance=10.0
+Skipped (queue capacity):
+- Rachel Carson -- Evidence, Public Communication, and Environmental Reform (8.95): gap=9.0, compounding=9.0, timeliness=8.0, balance=10.0
+- Science Fiction as Cultural Foresight -- How Speculative Media Shapes Ideas About Technology and Society (8.80): gap=8.5, compounding=8.8, timeliness=8.5, balance=10.0
+Domain balance: history, notable-people, pop-culture, probabilistic-thinking-forecasting, psychology-behavior (9 topics) to history, notable-people, pop-culture, probabilistic-thinking-forecasting, psychology-behavior (9 topics).
+
+## [ENT-456] | 2026-09-21 10:30 UTC | Librarian | library | ref: library/earth-climate/atmospheric-science-weather-systems.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Atmospheric Science and Weather Systems -- How Circulation Organizes Earth's Weather and Climate (earth-climate): rewritten (corrected circulation, ENSO, predictability, hydrology, cloud-feedback, and scope mismatches; updated citations, sources, and all mandatory sections).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-457] | 2026-09-21 10:47 UTC | Librarian | library | ref: library/industries-sectors/semiconductor-industry-structure-and-economics.md | see: 20260921T103949Z
+Wrote topic Semiconductor Industry Structure and Economics -- Capital Intensity, Supply Chains, and the Economics of Modern Chips to industries-sectors. Weighted score: 9.8/10.0
+(core=9.8, scope=9.8, value=9.7, authority=9.5).
+Similarity overlap: 35%.
+Sources: 10 (8 high, 2 medium, 0 low).
+Cross-references: 6 topics.
+
+## [ENT-458] | 2026-09-21 11:08 UTC | Librarian | library | ref: library/earth-climate/biodiversity-sixth-extinction.md
+ERROR: Review of library/earth-climate/biodiversity-sixth-extinction.md could not be published.
+Failed check: shared publication returned HALT because the existing legacy topic identity has name 'Biodiversity and the Sixth Extinction', tier '1', and id 'lib-00049'; the publisher requires name equal to the path slug and tier 'library-topic' while review rules require preserving name, tier, id, domain, and original author.
+Unresolved execution conflict: publishing the corrected topic would require an identity migration forbidden by the review procedure.
+Outcome: 0 topics reviewed; the live topic and its reviewed date remain unchanged.
+
+## [ENT-459] | 2026-09-21 11:17 UTC | Librarian | library | ref: library/finance/financial-market-microstructure.md | see: 20260921T110556Z
+Wrote topic Financial Market Microstructure -- How Trading Rules, Liquidity, and Market Makers Determine Prices to finance. Weighted score: 9.8/10.0
+(core=10.0, scope=9.8, value=9.4, authority=9.5).
+Similarity overlap: 32%.
+Sources: 15 (15 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-460] | 2026-09-21 11:30 UTC | Librarian | library | ref: library/earth-climate/biodiversity-sixth-extinction.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Biodiversity and the Sixth Extinction (earth-climate): rewritten (corrected completed-extinction framing, stale 2022 population and 2025 Red List figures, unsupported rate and driver claims, and policy scope; updated all four mandatory sections, inline citations, and 15 sources).
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-461] | 2026-09-21 11:46 UTC | Librarian | library | ref: library/law-regulation/administrative-law-and-agency-rulemaking.md | see: 20260921T113852Z
+Wrote topic Administrative Law and Agency Rulemaking -- How Regulators Make, Interpret, and Enforce Rules to law-regulation. Weighted score: 9.9/10.0
+(core=10.0, scope=10.0, value=9.7, authority=10.0).
+Similarity overlap: 34%.
+Sources: 20 (20 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-462] | 2026-09-21 12:03 UTC | Librarian | library | ref: library/mathematics-statistics/bayesian-statistics.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Bayesian Statistics (mathematics-statistics): rewritten (corrected 5 factual mismatches, updated all four body sections and expanded sources from 5 to 15)
+Domain coverage: reviewed across 1 domains.
+
+## [ENT-463] | 2026-09-21 12:14 UTC | Librarian | library | ref: library/probabilistic-thinking-forecasting/ergodicity-and-path-dependent-decision-making.md | see: 20260921T120751Z
+Wrote topic Ergodicity and Path-Dependent Decision-Making -- Why Average Outcomes Can Mislead Individual Decisions to probabilistic-thinking-forecasting. Weighted score: 9.7/10.0
+(core=10.0, scope=9.5, value=9.5, authority=9.5).
+Similarity overlap: 35%.
+Sources: 11 (10 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-464] | 2026-09-21 12:16 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 4 candidates proposed, 2 skipped (queue capped at 25).
+Candidates:
+- Rachel Carson -- Evidence, Public Communication, and Environmental Reform (9.0): gap=9.0, compounding=9.2, timeliness=8.0, balance=10.0
+- The French Revolution -- Revolution, Rights, and the Remaking of Political Order (8.9): gap=9.0, compounding=8.8, timeliness=8.0, balance=10.0
+- The Law of Small Numbers -- Why Small Samples Produce False Certainty (8.9): gap=8.5, compounding=9.0, timeliness=8.5, balance=10.0
+- Science Fiction as Cultural Foresight -- How Speculative Media Shapes Ideas About Technology and Society (8.8): gap=8.5, compounding=8.8, timeliness=8.5, balance=10.0
+Skipped (queue capacity):
+- Photosynthesis and Primary Production -- How Light Energy Builds the Biosphere (8.8): gap=8.5, compounding=8.8, timeliness=8.5, balance=10.0
+- Fundamental Attribution Error -- Why We Overweight Character and Underweight Situation (8.7): gap=8.5, compounding=8.8, timeliness=8.0, balance=10.0
+Domain balance: all selected domains (9 topics) to all selected domains (9 topics).
+

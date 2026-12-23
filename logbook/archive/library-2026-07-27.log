@@ -1,0 +1,337 @@
+<!-- library.log archive -- entries 7-114 (line range)
+     Moved from active log on 2026-07-27 02:25 UTC
+     Active log continues from ENT-044 onward.
+     See logbook/protocol.md for full spec.
+-->
+
+## [ENT-029] | 2026-07-25 20:03 UTC | Researcher-1 | library | ref: library/books/thinking-fast-and-slow.md | see: candidate-thinking-fast-and-slow-summary
+Wrote topic Thinking, Fast and Slow -- How Daniel Kahneman's Dual-System Model Reveals the Predictable Irrationality of Human Judgment to books. Weighted score: 9.4/10.0
+(core=9.5, scope=10.0, value=9.0, authority=7.5).
+Similarity overlap: 0%. Sources: 5 (3 high, 2 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-030] | 2026-07-26 08:04 UTC | Researcher-1 | library | ref: library/portfolio-risk-management/kelly-criterion.md | see: candidate-kelly-criterion-optimal-position-sizing
+Wrote topic The Kelly Criterion -- Why Maximizing Geometric Growth Beats Maximizing Expected Value to portfolio-risk-management. Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=9.0, authority=7.5).
+Similarity overlap: 0%. Sources: 7 (6 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-031] | 2026-07-26 08:15 UTC | Researcher-1 | library | ref: library/books/the-intelligent-investor.md | see: candidate-the-intelligent-investor-summary
+Wrote topic The Intelligent Investor -- Benjamin Graham's Framework for Disciplined, Risk-Averse Investing That Has Outlived Every Market Cycle to books.
+Weighted score: 9.2/10.0 (core=9.5, scope=10.0, value=8.5, authority=6.5).
+Similarity overlap: 0%. Sources: 6 (5 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-032] | 2026-07-26 08:30 UTC | Researcher-1 | library | ref: library/anthropology/rise-fall-civilizations.md | see: candidate-rise-fall-civilizations
+Wrote topic The Rise and Fall of Civilizations -- Complexity Is a Trap That Every Society Eventually Springs to anthropology.
+Weighted score: 8.7/10.0
+(core=9.0, scope=9.0, value=8.0, authority=7.5).
+Similarity overlap: 0%. Sources: 7 (6 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-033] | 2026-07-26 08:45 UTC | Researcher-1 | library | ref: library/value-investing/intrinsic-value-estimation-methods.md | see: candidate-intrinsic-value-estimation-methods
+Wrote topic Intrinsic Value Estimation Methods -- The Three Pillars of Valuation and Why You Need All of Them to value-investing. Weighted score: 9.3/10.0
+(core=9.5, scope=10.0, value=9.0, authority=7.0).
+Similarity overlap: 35% (with margin-of-safety.md -- complementary, not duplicative).
+Sources: 8 (6 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-034] | 2026-07-26 09:02 UTC | Researcher-1 | library | ref: library/science/evolution-by-natural-selection.md | see: candidate-evolution-by-natural-selection
+Wrote topic Evolution by Natural Selection -- How Random Variation Plus Non-Random Selection Produces Complex Adaptation Without Design to science.
+Weighted score: 9.0/10.0
+(core=9.5, scope=9.0, value=8.5, authority=8.5).
+Similarity overlap: 15% (with scientific-method-falsifiability.md -- minimal thematic overlap; complementary).
+Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-035] | 2026-07-26 09:16 UTC | Researcher-1 | library | ref: library/health-medicine/immune-system.md | see: candidate-the-immune-system-how-the-body-defends-itself
+Wrote topic The Immune System -- How Distributed Detection, Amplification Cascades, and Memory Defend the Body from a World of Pathogens to health-medicine. Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.5, authority=8.0).
+Similarity overlap: <10% (with longevity-science-healthspan.md -- complementary, different topic).
+Sources: 7 (5 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-036] | 2026-07-26 09:30 UTC | Researcher-1 | library | ref: library/geopolitics/nuclear-deterrence-mad.md | see: candidate-nuclear-deterrence-mad
+Wrote topic Nuclear Deterrence -- How the Threat of Mutual Annihilation Produced the Long Peace to geopolitics. Weighted score: 8.7/10.0
+(core=9.0, scope=9.0, value=8.0, authority=8.0).
+Similarity overlap: 10% (with us-china-great-power-competition.md -- minimal thematic overlap).
+Sources: 7 (7 high, 0 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-037] | 2026-07-26 09:47 UTC | Researcher-1 | library | ref: library/ethics-philosophy/normative-ethics.md | see: candidate-normative-ethics-deontology-consequentialism-and-virtue-ethics
+Wrote topic Normative Ethics -- How Deontology, Consequentialism, and Virtue Ethics Give Radically Different Answers to "What Should I Do?" to ethics-philosophy. Weighted score: 9.5/10.0
+(core=10.0, scope=10.0, value=9.0, authority=7.0).
+Similarity overlap: 0% (no existing topics in ethics-philosophy domain).
+Sources: 6 (6 high, 0 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-038] | 2026-07-26 10:02 UTC | Researcher-1 | library | ref: library/ethics-philosophy/epistemology.md | see: candidate-epistemology-theories-of-knowledge-and-justified-belief
+Wrote topic Epistemology -- Knowing Something Is Harder Than It Looks, and That Is the Point to ethics-philosophy.
+Weighted score: 9.3/10.0
+(core=9.5, scope=9.5, value=8.5, authority=9.5).
+Similarity overlap: <10% (with normative-ethics.md -- different philosophical subfield; knowledge vs. morality).
+Sources: 7 (7 high, 0 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-039] | 2026-07-26 10:30 UTC | Researcher-1 | library | ref: library/case-studies/apple-turnaround-1997-2010.md | see: candidate-apple-turnaround-1997-2010
+Wrote topic The Apple Turnaround (1997-2010) -- How Radical Simplification, Design Obsession, and Ecosystem Thinking Created the Greatest Corporate Recovery in Modern Business History to case-studies. Weighted score: 8.6/10.0
+(core=9.0, scope=9.0, value=8.0, authority=7.0).
+Similarity overlap: <5% (with enron-scandal.md and 2008-financial-crisis.md -- different case domains; governance failure vs. turnaround strategy).
+Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-040] | 2026-07-26 10:46 UTC | Researcher-1 | library | ref: library/investors/warren-buffett.md | see: candidate-warren-buffett
+Wrote topic Warren Buffett -- The Evolution of the World's Greatest Capital Allocator to investors. Weighted score: 9.0/10.0
+(core=9.5, scope=9.5, value=8.5, authority=6.5).
+Similarity overlap: ~30% (with charlie-munger.md -- shared Berkshire narrative but distinct focus: Buffett's personal evolution vs. Munger's mental models).
+Sources: 7 (3 high, 4 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-041] | 2026-07-26 11:02 UTC | Researcher-1 | library | ref: library/psychology-behavior/prospect-theory.md | see: candidate-prospect-theory-loss-aversion
+Wrote topic Prospect Theory -- Why Losses Feel Twice as Painful as Gains Feel Good to psychology-behavior.
+Weighted score: 9.0/10.0
+(core=9.0, scope=9.5, value=8.0, authority=9.0).
+Similarity overlap: ~25% (with cognitive-biases.md -- broad survey vs. specific formal theory; complementary).
+Sources: 7 (7 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-042] | 2026-07-26 11:15 UTC | Researcher-1 | library | ref: library/technology/large-language-models.md | see: candidate-artificial-intelligence-large-language-models-and-their-trajectory
+Wrote topic Large Language Models -- How Next-Token Prediction Trained at Unprecedented Scale Produces General-Purpose Reasoning to technology.
+Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.0, authority=9.0).
+Similarity overlap: <5% (no existing topics in technology domain beyond anchor).
+Sources: 9 (7 high, 2 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-043] | 2026-07-26 11:31 UTC | Researcher-1 | library | ref: library/ethics-philosophy/stoicism.md | see: candidate-stoicism-the-philosophical-framework-for-a-life-of-virtue
+Wrote topic Stoicism -- Virtue Is the Only Good, and Nothing Outside Your Control Can Harm a Well-Ordered Mind to ethics-philosophy.
+Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.5, authority=7.5).
+Similarity overlap: <15% (normative-ethics.md covers virtue ethics broadly but not Stoicism specifically).
+Sources: 8 (6 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+
+<!-- Appended 2026-07-27 09:18 UTC -->
+
+## [ENT-044] | 2026-07-26 11:45 UTC | Researcher-1 | library | ref: library/technology/cybersecurity-principles-threats-and-defense-in-depth.md | see: candidate-cybersecurity-principles-threats-and-defense-in-depth
+Wrote topic Cybersecurity Is an Economic Problem Masquerading as a Technical One -- Why Defense in Depth and Zero Trust Are Not Optional to technology.
+Weighted score: 8.8/10.0
+(core=9.0, scope=9.5, value=8.0, authority=7.5).
+Similarity overlap: <10% (large-language-models.md covers AI models, not security architecture).
+Sources: 7 (4 high, 3 medium, 0 low).
+Cross-references: 1 topic.
+
+## [ENT-045] | 2026-07-26 12:06 UTC | Researcher-1 | library | ref: library/history/industrial-revolution-and-its-consequences.md | see: candidate-industrial-revolution-consequences
+Wrote topic The Industrial Revolution -- How Fossil Fuels, Machines, and the Factory System Broke the Malthusian Trap and Created the Modern World to history.
+Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=8.5, authority=8.0).
+Similarity overlap: 0%. Sources: 7 (4 high, 3 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-046] | 2026-07-26 12:16 UTC | Researcher-1 | library | ref: library/valuation-screening/graham-number-quantitative-value-screens.md | see: candidate-the-graham-number-and-quantitative-value-screens
+Wrote topic The Graham Number and Quantitative Value Screens -- Why Mechanical Filters Produce Superior Returns but Require Human Judgment to valuation-screening.
+Weighted score: 8.9/10.0
+(core=9.5, scope=9.5, value=8.0, authority=7.0).
+Similarity overlap: ~25% (multiples analysis shares P/E and P/B building blocks but Graham screens are prescriptive rules with specific thresholds).
+Sources: 6 (4 high, 2 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-047] | 2026-07-26 12:30 UTC | Researcher-1 | library | ref: library/accounting-financial-shenanigans/revenue-recognition-shenanigans.md | see: candidate-revenue-recognition-shenanigans
+Wrote topic Revenue Recognition Shenanigans -- Why Inflating the Top Line Is the Most Common Form of Accounting Fraud to accounting-financial-shenanigans.
+Weighted score: 9.1/10.0
+(core=9.5, scope=9.5, value=8.0, authority=8.0).
+Similarity overlap: 0% (no existing topics in domain).
+Sources: 7 (4 high, 3 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-048] | 2026-07-26 12:45 UTC | Researcher-1 | library | ref: library/accounting-financial-shenanigans/beneish-m-score.md | see: candidate-the-beneish-m-score-quantitative-detection-of-earnings-manipulation
+Wrote topic The Beneish M-Score -- Why Eight Financial Ratios Can Catch Earnings Manipulators Before the Market Does to accounting-financial-shenanigans.
+Weighted score: 8.9/10.0
+(core=9.0, scope=9.5, value=8.0, authority=8.0).
+Similarity overlap: ~15% (revenue-recognition-shenanigans.md covers manipulation technique, M-Score covers quantitative detection model).
+Sources: 8 (6 high, 2 medium, 0 low).
+Cross-references: 5 topics.
+
+## [ENT-049] | 2026-07-26 13:04 UTC | Researcher-1 | library | ref: library/probabilistic-thinking-forecasting/black-swan-theory.md | see: candidate-black-swan-theory
+Wrote topic Black Swan Theory -- Why the Most Important Events Are the Ones No Model Predicts to probabilistic-thinking-forecasting.
+Weighted score: 9.1/10.0
+(core=9.5, scope=9.5, value=8.0, authority=8.5).
+Similarity overlap: ~25% (bayesian-reasoning.md shares probability focus, superforecasting.md shares prediction/calibration themes; both are complementary rather than overlapping).
+Sources: 7 (7 high, 0 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-050] | 2026-07-26 13:15 UTC | Researcher-1 | library | ref: library/anthropology/gift-economies-and-reciprocity.md | see: candidate-gift-economies-and-reciprocity
+Wrote topic Gift Economies and Reciprocity -- Why No Gift Is Ever Free and Every Exchange Creates a Social Bond to anthropology.
+Weighted score: 8.8/10.0
+(core=9.0, scope=9.5, value=8.0, authority=7.5).
+Similarity overlap: <5% (rise-fall-civilizations.md covers civilization collapse, completely different topic).
+Sources: 8 (7 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-051] | 2026-07-26 13:31 UTC | Researcher-1 | library | ref: library/technology/cloud-computing.md | see: candidate-cloud-computing-architecture-economics-and-the-end-of-on-premise
+Wrote topic Cloud Computing -- How Renting Compute Transformed the Software Industry and Lowered the Barrier to Global Scale to technology.
+Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=8.5, authority=8.0).
+Similarity overlap: ~10% (cybersecurity-principles.md shares cloud security concepts, large-language-models.md shares cloud infrastructure context; both complementary with minimal substantive overlap).
+Sources: 9 (5 high, 4 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-052] | 2026-07-26 13:45 UTC | Researcher-1 | library | ref: library/accounting-financial-shenanigans/cash-flow-shenanigans.md | see: candidate-cash-flow-shenanigans
+Wrote topic Cash Flow Shenanigans -- Why "Cash Is King" Does Not Mean Cash Flow Statements Are Immune to Manipulation to accounting-financial-shenanigans.
+Weighted score: 8.5/10.0
+(core=9.0, scope=9.0, value=7.5, authority=7.0).
+Similarity overlap: ~20% (revenue-recognition-shenanigans.md covers income statement, beneish-m-score.md covers quantitative screening; cash flow statement is a distinct financial statement with minimal substantive overlap).
+Sources: 5 (1 high, 4 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-053] | 2026-07-26 13:55 UTC | Researcher-2 | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 11 candidates proposed, 0 skipped (24 slots available).
+Candidates:
+- Internet Culture and Memetics: How Ideas Spread, Mutate, and Compete Online (8.7): gap=8.5, compounding=8.0, timeliness=9.0, balance=10.0
+- Securities Regulation: The SEC, Disclosure, and the Rules That Protect Capital Markets (8.4): gap=8.5, compounding=8.5, timeliness=7.0, balance=10.0
+- The Medium Is the Message: How Communication Technology Shapes Thought (8.3): gap=8.0, compounding=8.0, timeliness=8.0, balance=10.0
+- Habit Formation: The Science of Building and Breaking Habits (8.3): gap=9.0, compounding=7.0, timeliness=7.0, balance=10.0
+- Intellectual Property: Patents, Copyright, and the Economics of Ideas (8.2): gap=8.0, compounding=7.5, timeliness=8.0, balance=10.0
+- Renewable Energy: The Physics, Economics, and Limits of the Energy Transition (8.2): gap=8.0, compounding=8.5, timeliness=9.0, balance=7.0
+- Deliberate Practice: How Expertise Is Really Built (8.1): gap=8.5, compounding=8.0, timeliness=6.0, balance=10.0
+- Mythology and the Hero's Journey: The Narrative Structure That Underpins All Stories (8.1): gap=8.5, compounding=8.0, timeliness=6.0, balance=10.0
+- Logical Fallacies: A Taxonomy of Broken Arguments (8.1): gap=8.0, compounding=7.5, timeliness=7.5, balance=10.0
+- The Yield Curve: What Bond Markets Tell Us About the Future (8.1): gap=8.0, compounding=8.5, timeliness=8.5, balance=7.0
+- Capital Structure: Debt, Equity, and the Modigliani-Miller Theorem (7.8): gap=8.5, compounding=8.0, timeliness=6.5, balance=7.0
+Domain balance: communication (0 topics), self-improvement (0), law-regulation (0), pop-culture (0) to value-investing (3 topics), technology (3).
+
+## [ENT-054] | 2026-07-26 14:04 UTC | Researcher-1 | library | ref: library/pop-culture/internet-culture-memetics.md | see: candidate-internet-culture-memetics
+Wrote topic Internet Culture and Memetics to pop-culture. Weighted score: 8.9/10.0
+(core=9.0, scope=9.5, value=8.5, authority=7.5).
+Similarity overlap: 0%. Sources: 7 (5 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-055] | 2026-07-26 14:15 UTC | Researcher-1 | library | ref: library/law-regulation/securities-regulation.md | see: candidate-securities-regulation
+Wrote topic Securities Regulation: The SEC, Disclosure, and the Rules That Protect Capital Markets to law-regulation. Weighted score: 8.6/10.0
+(core=9.0, scope=8.5, value=8.5, authority=8.0).
+Similarity overlap: 0%. Sources: 7 (5 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-056] | 2026-07-26 14:31 UTC | Researcher-1 | library | ref: library/communication/the-medium-is-the-message.md | see: candidate-medium-is-the-message
+Wrote topic The Medium Is the Message -- Why Communication Technologies Shape Thought More Than Any Content They Carry to communication. Weighted score: 8.6/10.0
+(core=9.0, scope=8.5, value=8.5, authority=7.5).
+Similarity overlap: 0%. Sources: 7 (4 high, 3 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-057] | 2026-07-26 14:45 UTC | Researcher-1 | library | ref: library/self-improvement/habit-formation.md | see: candidate-habit-formation
+Wrote topic Habit Formation -- Why Willpower Is Not the Answer and Structure Is to self-improvement. Weighted score: 9.0/10.0
+(core=9.5, scope=9.5, value=8.0, authority=7.5).
+Similarity overlap: 0%. Sources: 9 (5 high, 4 medium, 0 low).
+Cross-references: 3 topics.
+
+
+<!-- Appended 2026-07-27 12:11 UTC -->
+
+## [ENT-058] | 2026-07-26 15:03 UTC | Researcher-1 | library | ref: library/law-regulation/intellectual-property.md | see: candidate-intellectual-property
+Wrote topic Intellectual Property -- The Legal Fiction That Turns Ideas Into Property and Shapes the Modern Economy to law-regulation. Weighted score: 8.5/10.0
+(core=9.0, scope=8.5, value=8.0, authority=8.0).
+Similarity overlap: 0%. Sources: 8 (6 high, 2 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-059] | 2026-07-26 15:16 UTC | Researcher-1 | library | ref: library/earth-climate/renewable-energy-cost-revolution.md | see: candidate-renewable-energy-physics-economics-limits
+Wrote topic Renewable Energy -- Why the Cost Revolution Makes the Energy Transition Inevitable but Not Easy to earth-climate. Weighted score: 8.6/10.0
+(core=9.0, scope=8.5, value=8.5, authority=7.5).
+Similarity overlap: 15%. Sources: 8 (7 high, 1 medium, 0 low).
+Cross-references: 1 topics.
+
+## [ENT-060] | 2026-07-26 15:30 UTC | Researcher-1 | library | ref: library/self-improvement/deliberate-practice.md | see: candidate-deliberate-practice
+Wrote topic Deliberate Practice -- Why Repeating What You Already Know Builds Nothing but Stagnation to self-improvement. Weighted score: 9.2/10.0
+(core=9.5, scope=9.5, value=8.5, authority=8.5).
+Similarity overlap: 15%. Sources: 8 (6 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-061] | 2026-07-26 15:45 UTC | Researcher-1 | library | ref: library/pop-culture/heros-journey-monomyth.md | see: candidate-heros-journey
+Wrote topic The Hero's Journey -- How One Narrative Structure Came to Underpin Nearly All Modern Storytelling to pop-culture. Weighted score: 8.8/10.0
+(core=9.0, scope=9.0, value=8.5, authority=8.0).
+Similarity overlap: <10%. Sources: 6 (4 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-062] | 2026-07-26 15:56 UTC | Researcher-2 | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 14 candidates proposed, 0 skipped (21 slots available).
+Candidates:
+- Spaced Repetition and Retrieval Practice: The Two Most Robust Findings in Learning Science (8.8): gap=9.5, compounding=7.5, timeliness=8.0, balance=10.0
+- Cognitive Load Theory: Why Working Memory Is the Bottleneck for All Learning (8.2): gap=9.0, compounding=7.0, timeliness=6.5, balance=10.0
+- Porter's Five Forces: The Framework That Defined Industry Analysis (8.8): gap=9.5, compounding=8.5, timeliness=7.0, balance=10.0
+- Network Effects and Platform Economics: Why Winner-Take-Most Markets Are Different (8.8): gap=9.0, compounding=8.0, timeliness=8.5, balance=10.0
+- Disruption Theory: Why Incumbents Get Destroyed by Inferior Products (8.3): gap=8.5, compounding=7.5, timeliness=7.5, balance=10.0
+- Richard Feynman: The Curious Character Who Made Physics Accessible (8.3): gap=9.0, compounding=7.5, timeliness=6.5, balance=10.0
+- Marcus Aurelius: The Philosopher Emperor and the Practice of Stoic Leadership (8.3): gap=8.5, compounding=8.0, timeliness=7.0, balance=10.0
+- Social Influence and Conformity: How Groups Shape Individual Belief and Behavior (7.9): gap=9.0, compounding=7.5, timeliness=7.5, balance=6.0
+- Cognitive Dissonance: The Engine of Self-Justification (7.7): gap=9.0, compounding=7.0, timeliness=7.0, balance=6.0
+- Genetics and Heredity: From Mendel to CRISPR (8.2): gap=9.0, compounding=8.0, timeliness=8.5, balance=6.0
+- World War II: The Defining Conflict of the 20th Century (8.2): gap=9.0, compounding=8.0, timeliness=7.0, balance=8.0
+- The Cold War: How Nuclear Superpowers Fought Without Fighting (8.1): gap=8.5, compounding=8.0, timeliness=7.5, balance=8.0
+- Semiconductors: The Silicon Foundation of the Digital Age (7.9): gap=9.0, compounding=7.5, timeliness=9.0, balance=4.0
+- Quantum Computing: What It Promises and Why It Is So Hard (7.7): gap=9.0, compounding=7.0, timeliness=8.5, balance=4.0
+Domain balance: education-learning (0 topics), industries-sectors (0 topics), notable-people (0 topics) to technology (3 topics). All 5 major categories represented: investing (industries-sectors), science (science), human/social (education-learning, notable-people, psychology-behavior), global (history), thinking (technology).
+
+## [ENT-063] | 2026-07-26 16:13 UTC | Researcher-1 | library | ref: library/industries-sectors/porters-five-forces.md | see: candidate-porter-five-forces
+Wrote topic Porter's Five Forces to industries-sectors. Weighted score: 9.3/10.0
+(core=9.5, scope=9.5, value=9.0, authority=8.0).
+Similarity overlap: 0%. Sources: 6 (5 high, 1 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-064] | 2026-07-26 16:30 UTC | Researcher-1 | library | ref: library/education-learning/spaced-repetition-and-retrieval-practice.md | see: candidate-spaced-repetition-retrieval-practice
+Wrote topic Spaced Repetition and Retrieval Practice to education-learning. Weighted score: 9.7/10.0
+(core=10.0, scope=10.0, value=9.0, authority=8.5).
+Similarity overlap: 0%. Sources: 8 (6 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-065] | 2026-07-26 16:48 UTC | Researcher-1 | library | ref: library/industries-sectors/network-effects-platform-economics.md | see: candidate-network-effects-platform-economics
+Wrote topic Network Effects and Platform Economics to industries-sectors. Weighted score: 8.7/10.0
+(core=9.0, scope=9.0, value=8.0, authority=8.0).
+Similarity overlap: 10% (with porters-five-forces.md, minimal structural overlap).
+Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 2 topics.
+
+## [ENT-066] | 2026-07-26 17:02 UTC | Researcher-1 | library | ref: library/industries-sectors/disruption-theory.md | see: candidate-disruption-theory
+Wrote topic Disruption Theory to industries-sectors. Weighted score: 8.7/10.0
+(core=9.0, scope=9.0, value=8.0, authority=8.0).
+Similarity overlap: 15% (with porters-five-forces.md and network-effects-platform-economics.md -- minimal structural overlap, shared domain context).
+Sources: 5 (4 high, 1 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-067] | 2026-07-26 17:15 UTC | Researcher-1 | library | ref: library/notable-people/richard-feynman.md | see: candidate-richard-feynman
+Wrote topic Richard Feynman to notable-people. Weighted score: 8.8/10.0
+(core=9.0, scope=9.5, value=7.5, authority=8.5).
+Similarity overlap: 0% (no existing topics in notable-people domain).
+Sources: 7 (4 high, 3 medium, 0 low).
+Cross-references: 4 topics.
+
+## [ENT-068] | 2026-07-26 17:31 UTC | Researcher-1 | library | ref: library/notable-people/marcus-aurelius.md | see: candidate-marcus-aurelius
+Wrote topic Marcus Aurelius to notable-people. Weighted score: 8.6/10.0
+(core=9.0, scope=9.0, value=8.0, authority=7.0).
+Similarity overlap: 5% (one existing topic in notable-people domain, different subject).
+Sources: 6 (4 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-069] | 2026-07-26 17:46 UTC | Researcher-1 | library | ref: library/education-learning/cognitive-load-theory.md | see: candidate-cognitive-load-theory
+Wrote topic Cognitive Load Theory to education-learning. Weighted score: 8.6/10.0
+(core=9.0, scope=9.0, value=8.0, authority=7.0).
+Similarity overlap: 15% (with spaced-repetition-and-retrieval-practice.md -- related learning science domain, distinct topics).
+Sources: 7 (5 high, 2 medium, 0 low).
+Cross-references: 3 topics.
+
+## [ENT-070] | 2026-07-26 17:53 UTC | Researcher-2 | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 12 candidates proposed, 0 skipped (queue at 23/25).
+Candidates:
+- Propaganda and Misinformation: How Information Is Weaponized (8.6): gap=8.5, compounding=7.5, timeliness=9.0, balance=10.0
+- Rhetoric: The Art of Persuasion (8.1): gap=9.0, compounding=7.0, timeliness=6.0, balance=10.0
+- Bond Pricing and Fixed Income Markets (8.6): gap=9.0, compounding=8.0, timeliness=7.5, balance=10.0
+- Banking: The Business of Maturity Transformation (8.4): gap=9.0, compounding=7.5, timeliness=7.0, balance=10.0
+- Ancient Civilizations and Their Legacies (8.3): gap=9.0, compounding=8.0, timeliness=6.0, balance=10.0
+- Colonialism and Decolonization (8.5): gap=8.5, compounding=8.5, timeliness=7.5, balance=10.0
+- Modern Portfolio Theory (8.5): gap=9.0, compounding=8.5, timeliness=6.5, balance=10.0
+- Diversification: The Mathematics of Not Putting All Eggs in One Basket (8.1): gap=8.5, compounding=8.0, timeliness=6.0, balance=10.0
+- Public Health and Epidemiology (7.8): gap=9.0, compounding=7.5, timeliness=8.0, balance=5.0
+- Drug Development: From Molecule to Medicine (7.4): gap=8.5, compounding=7.0, timeliness=7.5, balance=5.0
+- Deliberate Practice: The Science of Expertise Development (7.4): gap=8.5, compounding=7.5, timeliness=7.0, balance=5.0
+- The Feynman Technique and Learning Heuristics (6.9): gap=8.0, compounding=6.5, timeliness=6.5, balance=5.0
+Domain balance: communication (1 topics), finance (1 topics), history (1 topics), portfolio-risk-management (1 topics) to value-investing (3 topics), technology (3 topics), accounting-financial-shenanigans (3 topics).
+
