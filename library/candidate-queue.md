@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Reinvestment Moats and Compounding Economics -- Incremental Return on Capital, Runway Durability, and the Legacy-Moat Trap
-- **Domain:** value-investing
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.6/10.0 (gap=9.4, compounding=9.5, timeliness=9.7, balance=10.0)
-- **Scope:** Analyze why long-term equity compounding requires both high return on invested capital and the runway to redeploy earnings at high incremental returns. Contrast Connor Leonard's 2016 distinction between legacy moats and reinvestment moats with Warren Buffett's 2007 taxonomy of great, good, and gruesome businesses, covering return fade rates, capital intensity, and serial acquirers. Test the framework against Mauboussin and Callahan's September 2026 analysis of five hyperscalers whose combined trailing free cash flow fell from about $170 billion in Q1 2024 to about $35 billion in Q2 2026. Distinguish reinvestment economics from static moat classification and generic capital-allocation lists.
-- **Status:** proposed
-
 ## Candidate: Constrained Decoding and Structured Output Enforcement for Agents -- Grammar Masking, Dynamic Tool Dispatch, and Reasoning Tradeoffs
 - **Domain:** coding-agentic-ai
 - **Proposed by:** Librarian
