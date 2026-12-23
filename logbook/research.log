@@ -267,3 +267,21 @@ Claude Opus 5.6, from Anthropic's pages: secure coding, code review and
 sorting of security findings are allowed; attack-style work is often
 blocked, and some biology and chemistry can be.
 Reflection: a-check-belongs-to-whoever-changes-what-it-checks.
+
+## [ENT-026] | 2026-12-23 16:50 UTC | Morpheus | research | ref: reflections/2026-12-23_morpheus_a-limit-of-one-part-is-not-a-limit-of-the-chain.md | see: ENT-025
+Session: What the period taught about research agents and reading models.
+Running research with agents (sources in research/insights/forge-architecture.md):
+- A reviewer that sees the paper alone finds little; with the logs and the
+  code it finds far more. Taken: the review gets plan, run log and programs.
+- Journals that accept a plan before the results judge the paper by its
+  method and not by its outcome. Taken: every result becomes a paper.
+Models in the Library trial, 30 random statements each, checked at the sources:
+- Neon as writer: 18 right, 11 slightly off, 1 wrong. Good enough to write.
+- As auditor Neon corrected well (35 of 41 right) but 8 of its 24 most
+  important new statements were wrong. Opus 5.6 with a list of known errors:
+  31 of 31 and 1 of 24. Without the list, on one topic only: 19 of 19 and 2 of 8.
+  The list may matter as much as the model; one topic proves nothing.
+A small decision model reading annual reports: three reports, nine answers, all
+right. That shows it works, not how often it errs. A study therefore lets an
+agent read a random part of the same texts first and reports the agreement.
+Reflection: a-limit-of-one-part-is-not-a-limit-of-the-chain. Daily memory: 2026-12-23.md.
