@@ -58,6 +58,8 @@ in the published topic file.
 - [ ] `## Core Concepts` section present with essential ideas. Title MAY vary by domain (e.g. `## Core Biases by Category`, `## Core Principles`) but the section MUST exist. Contains substantive content -- at least 1200 words. (G12) (PASS / HALT)
 - [ ] `## Evidence` section present with empirical support, research findings, or case studies. Title MAY vary (e.g. `## Evidence and Research Foundation`) but MUST exist. Contains substantive content -- at least 900 words. (G12) (PASS / HALT)
 - [ ] `## Implications` section present -- why the topic matters, practical application. Contains substantive content -- at least 900 words. (G12) (PASS / HALT)
+- [ ] Written for the reader (G13): plain meaning before figures, only the deciding numbers, terms explained (PASS / HALT)
+- [ ] `python3 scripts/library-check.py <draft>` (a review adds `--review <captured topic>`) exits 0 (PASS / HALT)
 - [ ] Section minimums verified by word count on the extracted section text:
       `awk '/^## /{sec=$2; next} {c[sec]+=NF} END{for (s in c) print s, c[s]}' <topic-file>` (PASS / HALT)
 - [ ] Domain-specific body sections (if any) positioned correctly: between Core Concepts and Evidence, or between Implications and Sources (PASS / HALT)
@@ -153,6 +155,21 @@ agree or disagree with. Not a label -- a statement.
 Summarize the topic in 2-3 sentences. A reader with no domain knowledge
 should understand what this topic is about and why it matters. State
 the core claim or finding up front. Do not bury the lead.
+
+### Writing for the reader
+
+Write for an intelligent reader who is new to the field.
+
+- Say in plain words what a finding means, then give the figure that
+  carries it. Explain a term or abbreviation where it first appears.
+- One idea per sentence, about 25 words on average; at most 15 percent of
+  sentences run over 40 words.
+- Choose the numbers. Give the one or two results that decide the point,
+  with unit, sample and period. Leave test statistics, robustness variants
+  and subsample tables in the source unless they change the conclusion.
+- Body length: 4000 to 6500 words, from the opening paragraph to the last
+  section before Sources, tables not counted. More sources are no reason
+  for a longer text.
 
 ### Sections in Order
 
@@ -260,6 +277,27 @@ AI-written encyclopedias such as Grokipedia) are never sources.
 Wikipedia and other open wikis lead you to sources; cite one only when
 no better source supports the claim, and rate it `[low]`.
 
+### Checking claims
+
+Compare every figure, name, date, quote and causal claim with the passage
+in the cited source, not with your notes or memory. Mistakes that keep
+coming back:
+
+- a figure from another sample, year, table or unit, or a share or
+  multiple nobody recalculated
+- a direction or the shape of a relation turned around
+- a null, mixed or corrected result left out, or an old finding without
+  its failed replication
+- a correlation, a single study or a conditional result written as a
+  general cause, or a reason the source does not give
+- a recommendation written as a binding rule, or a model estimate as an
+  observed value
+- a claim credited to the wrong work, or to a paper that only cites it
+- a Sources link that opens another work or only an abstract
+- a See Also line that promises content the linked file lacks
+
+Correct or remove what the source does not say.
+
 ## See Also
 
 A `## See Also` section at the end (after Sources, final section)
@@ -335,14 +373,19 @@ and preserves the required structure during rewrites.
   (Background, Core Concepts, Evidence, Implications) MUST contain
   substantive, non-trivial content. Minimums: Background 600 words,
   Core Concepts 1200 words, Evidence 900 words, Implications 900
-  words. Verified by word count on the extracted section text:
-  `awk '/^## /{sec=$2; next} {c[sec]+=NF} END{for (s in c) print s, c[s]}' <topic-file>`.
+  words. Verified by `scripts/library-check.py`, which counts every
+  section.
   A section with only one sentence, a bare bullet list without
   explanation, or placeholder text fails this gate. The section
   must be worth reading independently -- if a reader skipped to
   this section, they would learn something. Word count alone does
   not pass this gate: the section must develop its concepts, not
   pad to reach the floor.
+- **G13 -- Written for the Reader:** The text follows Writing for the
+  reader. A new topic keeps its limits for sentences and body length. A
+  review applies the rules to the text it adds or rewrites and does not
+  restyle the rest. It leaves the topic no longer and no harder to read
+  than these limits, or than it was before if it was beyond them.
 
 ## Anti-patterns
 
@@ -357,6 +400,7 @@ and preserves the required structure during rewrites.
 | Human-rounded id | `20260721T000000Z` instead of `20260721T143527Z`. | Always use `date -u +'%Y%m%dT%H%M%SZ'`. Never type by hand. |
 | Missing mandatory sections | `## Core Concepts` or `## Evidence` omitted; body content embedded in ad-hoc domain sections. | The topic MUST include `## Background`, `## Core Concepts`, `## Evidence`, and `## Implications` as dedicated sections. |
 | Empty mandatory sections | A section heading with one sentence or placeholder text below it. | Each mandatory section must contain substantive content worth reading independently. (G12) |
+| Number pile | One sentence strings five results with test statistics and subsamples. | Say what was found, keep the one or two figures that decide it. (G13) |
 | Content after See Also | Additional text, notes, or references appended after `## See Also`. | `## See Also` MUST be the final section. No content may follow. |
 | Cross-references to non-existent files | Linking to a file the agent assumed exists but never verified with `ls` in the clone. | Verify every cross-referenced path with `ls <path>` in the brain clone before committing. Do not assume a file exists because it is mentioned in a domain anchor or candidate description. |
 

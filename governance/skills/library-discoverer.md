@@ -94,9 +94,8 @@ VPS-connected agents: use the same clone through the approved route above.
 
 ### 2. Survey domain coverage
 
-As Librarian, check `Discovery Coverage and Source-Access Patterns`
-for prior gaps or source-access lessons. Use the private page route in
-the Library Guide's Publication section, not just a search snippet.
+As Librarian, ask the notes for gaps, duplicates and rejected ideas in the
+least-covered domains (Library Guide, private notes route).
 
 Read `library/index-library.md` -- the master index table lists every
 domain with its live topic count and anchor description. Use the topic

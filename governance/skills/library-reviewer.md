@@ -69,6 +69,7 @@ instead of a review stamp. HALT on failure; a logged ERROR is not a review.
 - [ ] Captured topic read in full; core statements of every section checked against that research and their cited sources as step 4 specifies; replaced or orphaned sources removed; new sources follow the template; every citation resolves (PASS / HALT)
 - [ ] Whole final topic passes the Library Topic Checklist, including measured section word counts; G3 applied as the template scopes it for review; creation-only actions excluded as specified below (PASS / HALT)
 - [ ] `reviewed: <YYYY-MM-DD>` added or updated in frontmatter of each reviewed topic (PASS / HALT)
+- [ ] Every correction and addition checked as the template's Checking claims defines; no correct, useful content lost (PASS / HALT)
 - [ ] Changes limited to corrections, rewrites the findings require, additions whose absence left the topic wrong or seriously incomplete, and template compliance; no padding or cosmetic rewrites (PASS / HALT)
 - [ ] Logbook entry written to logbook/library.log (PASS / HALT)
 - [ ] Logbook entry format: each data field on its own line, matching the step 7 example (PASS / HALT)
@@ -113,8 +114,8 @@ format specification and Library Topic Checklist throughout the review.
 
 ### 4. Review the topic
 
-As Librarian, check `Reviewer Audit Patterns and Failure Modes` via the
-Library Guide's private page route for recurring errors.
+As Librarian, ask the notes for errors reviews caught in this domain
+(Library Guide, private notes route).
 
 1. Capture the topic and anchor with `snapshot`, redirecting the JSON
    straight to private cycle storage. It includes the full topic. Check
@@ -171,7 +172,14 @@ Library Guide's private page route for recurring errors.
      synthesis if it is the topic's own reasoning.
 5. Correct any other text your research shows is wrong the same way. Add
    new material only where its absence leaves the topic wrong or
-   seriously incomplete.
+   seriously incomplete. Write it as the template's Writing for the reader
+   asks, and cut what a correction makes redundant. A review corrects a
+   topic; it does not enlarge it with everything you read.
+   Your own corrections are claims too: check them as the template's
+   Checking claims defines. Change an author, title or date only after
+   seeing it in the work itself, on its title page or in its PDF; a web
+   page that leaves it out proves nothing. Keep correct, useful content,
+   above all practical steps, and name in the log what you removed and why.
 6. Keep Sources consistent. Support each statement with one verified
    source unless it reports findings from several. Cite an existing entry
    when it is the source you verified; add an entry only for a source not
@@ -190,8 +198,9 @@ Library Guide's private page route for recurring errors.
 
 Re-read `governance/template-library.md` in full. Verify the entire final
 draft, including unchanged sections, against its Library Topic Checklist,
-applying G3 as the template scopes it for review. Run the section
-word-count check and verify every other content, source, format, and
+applying G3 and G13 as the template scopes them for review. Run
+`python3 scripts/library-check.py --review <captured topic> <draft>`,
+fix every FAIL and verify every other content, source, format, and
 cross-reference requirement. Keep the original ID and author; do not
 repeat creation-only actions (new ID, initial omission of `reviewed`, or
 candidate selection/scoring). Fix failures and recheck the final draft.
@@ -241,7 +250,8 @@ Domain coverage: reviewed across N domains.
 ```
 
 Use one topic line. Its outcome is `current, no changes` or
-`rewritten (corrected <mismatches>, updated <sources/sections>)`.
+`rewritten (corrected <mismatches>, updated <sources/sections>)`. Name the
+corrections that change what a reader would believe, at most 100 words.
 
 For unresolved topics or execution failures, prepare a log-only body
 beginning `ERROR:` with the topic, failed check, and unresolved evidence.

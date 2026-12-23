@@ -68,6 +68,7 @@ complete a topic.
 - [ ] Library Guide publication returned PASS; the log and all changes for that outcome form one commit (PASS / HALT)
 - [ ] Failed or incomplete research did not remove the candidate or publish a partial topic (PASS / HALT)
 - [ ] Every source read and cited as the template's Reading sources defines (PASS / HALT)
+- [ ] Step 8b done: whole draft checked as the template's Checking claims defines; `library-check.py` exits 0 (PASS / HALT)
 - [ ] Exact committed work verified on the remote mirror; a fresh unrelated watcher log line alone is insufficient (PASS / HALT)
 
 ## Procedure
@@ -125,9 +126,8 @@ are non-negotiable.
 
 ### 5. Research the topic
 
-As Librarian, check `Writer Craft and Recurring Quality Pitfalls` via
-the Library Guide's private page route for recurring errors in claims,
-trial conditions and citations.
+As Librarian, ask the notes for errors reviews caught in this domain
+(Library Guide, private notes route).
 
 Follow `web-search` for Office Research. Search with public terms from
 the domain and topic title; never send drafts, private notes or the queue.
@@ -200,6 +200,11 @@ before invoking the same helper as the clone owner.
 
 `<topic-slug>`: lowercase kebab-case, max 80 chars, unique within the
 domain. Derive from the topic title.
+
+### 8b. Check the draft against the sources
+
+Check the whole draft as the template's Checking claims defines. Then run
+`python3 scripts/library-check.py <draft>` and fix every FAIL.
 
 ### 9. Verify cross-references
 

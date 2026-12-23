@@ -217,11 +217,13 @@ the independent reading gate. Keep private inputs out of web tools.
 Do not bypass a refusal, stop signal or budget limit. Only the role and
 the template determine which evidence counts.
 
-**Private page route:** Only when acting as Librarian with the assigned
-`private-librarian` bank, read the role's named page by ID. On Hermes use
-`hindsight_search_pages` to find the ID, then `hindsight_read_page`; on
-AGY use `hindsight_private` `search_pages` then `get_page`. A configured
-page ID can be used directly. Retain warranted lessons with Hermes
+**Private notes route:** Only when acting as Librarian with the assigned
+`private-librarian` bank, ask the notes once per cycle, before research:
+Hermes `hindsight_recall`, AGY `hindsight_private` `recall` with
+`max_tokens` 2000. Name the role's question and the domain, for example
+"errors reviews caught in finance topics and how to prevent them". Do not
+open the bank's pages: they are far longer than one read returns. Retain
+warranted lessons with Hermes
 `hindsight_retain` or AGY `hindsight_private` `retain`. Never substitute
 another bank or copy private notes into public artifacts. Report unavailable
 tools and respect the caller's required checks.
