@@ -283,9 +283,10 @@ Compare every figure, name, date, quote and causal claim with the passage
 in the cited source, not with your notes or memory. Mistakes that keep
 coming back:
 
-- a figure from another sample, year, table or unit, or a share or
-  multiple nobody recalculated
-- a direction or the shape of a relation turned around
+- a figure from another sample, year, table, unit or measure, such as raw
+  beside adjusted, or a share or multiple nobody recalculated
+- a direction or the shape of a relation turned around, or a case lost:
+  "no more than" where the source says "equal to"
 - a null, mixed or corrected result left out, or an old finding without
   its failed replication
 - a correlation, a single study or a conditional result written as a
