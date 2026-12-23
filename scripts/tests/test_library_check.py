@@ -55,6 +55,14 @@ class LibraryCheck(unittest.TestCase):
         self.assertEqual(tool.strong(text), [old, new])
         self.assertEqual(tool.strong(text, topic(cite=" " + old.replace("[2]", "[7]"))), [new])
 
+    def test_a_review_that_replaces_most_of_the_old_text_gets_a_note_not_a_failure(self):
+        old = topic()
+        def line(new):
+            return [r for r in tool.check(new, TEMPLATE, self.brain.name, old) if r[1].startswith("old text:")]
+        self.assertEqual([r[0] for r in line(old.replace("[1]", "[2]"))], ["PASS"])
+        self.assertEqual([r[0] for r in line(old.replace("This plain", "That simple"))], ["NOTE"])
+        self.assertFalse([r for r in tool.check(old, TEMPLATE, self.brain.name) if r[1].startswith("old text:")])
+
     def test_a_review_may_not_make_a_topic_longer_or_harder_than_limit_and_old_version(self):
         long, longer = topic(core=6000), topic(core=7000)
         self.assertEqual(self.failed(long, old=long), [])

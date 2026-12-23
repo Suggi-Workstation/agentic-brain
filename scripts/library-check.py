@@ -57,15 +57,22 @@ def before_sources(text):
     return re.split(r"(?m)^## Sources\s*$", re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S))[0]
 
 
+def sentences(topic):
+    """The sentences before Sources, without headings and code."""
+    body = re.sub(r"(?ms)^```.*?^```", "", before_sources(topic))
+    parts = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n|\n(?=\s*- |\s*\d+\. )", body)]
+    return [s for p in parts if p and not p.startswith("#") for s in re.split(r"(?<=[.!?])" + STOP + r"\s+(?=[\"'(*_`A-Z0-9])", p)]
+
+
+def bare(sentence):
+    """A sentence without its citation numbers, which a review may renumber."""
+    return re.sub(r"\[\d+\]", "", sentence)
+
+
 def strong(text, old=None):
     """Cited sentences with absolute wording; with old, only those the old topic does not contain."""
-    def cited(topic):
-        body = re.sub(r"(?ms)^```.*?^```", "", before_sources(topic))
-        parts = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n|\n(?=\s*- |\s*\d+\. )", body)]
-        parts = [p for p in parts if p and not p.startswith("#")]
-        return [s for p in parts for s in re.split(r"(?<=[.!?])" + STOP + r"\s+(?=[\"'(*_`A-Z0-9])", p) if re.search(r"\[\d+\]", s)]
-    known = {re.sub(r"\[\d+\]", "", s) for s in cited(old)} if old else set()
-    return [s for s in cited(text) if STRONG.search(s) and re.sub(r"\[\d+\]", "", s) not in known]
+    known = {bare(s) for s in sentences(old)} if old else set()
+    return [s for s in sentences(text) if bare(s) != s and STRONG.search(s) and bare(s) not in known]
 
 
 def check(text, template, brain, old=None):
@@ -104,6 +111,13 @@ def check(text, template, brain, old=None):
     rule(low <= words <= high, "body length: %d words, %d to %d" % (words, low, high))
     rule(over <= share, "sentences: %.0f words on average, %.0f percent run over %d words, at most %.0f percent"
          % (average, over, size, share))
+
+    if review:
+        before, now = [bare(s) for s in sentences(old)], {bare(s) for s in sentences(text)}
+        kept = 100 * sum(s in now for s in before) / max(1, len(before))
+        rule(kept >= 50, "old text: %.0f percent of %d sentences kept" % (kept, len(before)) +
+             ("" if kept >= 50 else "; go through the old topic section by section, put back what is right and useful, name in the log what you dropped and why"),
+             soft=True)
 
     listed = [int(n) for n in re.findall(r"(?m)^(\d+)\. ", sections.get("Sources", ""))]
     cited = {int(n) for n in re.findall(r"\[(\d+)\]", main)}

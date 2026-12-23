@@ -294,6 +294,8 @@ coming back:
   observed value
 - a stronger word than the source uses: must for should, always for
   often, only or necessary where it sets no such limit, a dropped may
+- a rule without its exceptions: they often stand one sentence or
+  paragraph further on, so read to the end of that section
 - your own conclusion or advice with a citation number, as if the source
   gave it: mark it as the author's and cite only the facts in it
 - a detail of a study taken from another paper's summary of it: open the

@@ -180,6 +180,9 @@ As Librarian, ask the notes for errors reviews caught in this domain
    seeing it in the work itself, on its title page or in its PDF; a web
    page that leaves it out proves nothing. Keep correct, useful content,
    above all practical steps, and name in the log what you removed and why.
+   Rewrite a passage only where a finding or the template requires it. If
+   the check in step 5 notes that less than half of the old sentences
+   remain, do what the note says before you publish.
 6. Keep Sources consistent. Support each statement with one verified
    source unless it reports findings from several. Cite an existing entry
    when it is the source you verified; add an entry only for a source not
