@@ -42,7 +42,7 @@ def prose(body):
 def reading(main, size):
     """(words, average words of a sentence, percent of sentences over size words)"""
     parts = prose(main)
-    lens = [len(s.split()) for p in parts for s in re.split(r"(?<=[.!?])" + STOP + r"\s+(?=[\"'(A-Z0-9])", p)]
+    lens = [len(s.split()) for p in parts for s in re.split(r"(?<=[.!?])" + STOP + r"\s+(?=[\"'(*_`A-Z0-9])", p)]
     lens = [n for n in lens if n > 2] or [0]
     return sum(len(p.split()) for p in parts), sum(lens) / len(lens), 100 * sum(n > size for n in lens) / len(lens)
 

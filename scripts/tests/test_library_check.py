@@ -44,6 +44,11 @@ class LibraryCheck(unittest.TestCase):
                            (topic().replace("author: Librarian\n", ""), "creation fields")):
             self.assertTrue(any(word in m for m in self.failed(text)), word)
 
+    def test_a_sentence_may_start_with_italics_or_code(self):
+        for start in ("*Media* ", "`code` ", "_Media_ "):
+            words, average, over = tool.reading((start + "runs on for about twenty words and then " * 4 + "it ends here. ") * 3, 40)
+            self.assertEqual(over, 0, start)
+
     def test_a_review_may_not_make_a_topic_longer_or_harder_than_limit_and_old_version(self):
         long, longer = topic(core=6000), topic(core=7000)
         self.assertEqual(self.failed(long, old=long), [])
