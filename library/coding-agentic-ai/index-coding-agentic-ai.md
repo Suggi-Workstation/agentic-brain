@@ -1,6 +1,6 @@
 # Coding Agentic Ai -- Topics
 
-20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-coding-agentic-ai.md](anchor-coding-agentic-ai.md)
+20 topics (8 reviewed, 12 unreviewed). Anchor: [anchor-coding-agentic-ai.md](anchor-coding-agentic-ai.md)
 
 - [Agent Resource Governance -- Reliability Requires Budgets for Cost, Latency, and Work](agent-cost-latency-and-resource-governance.md) -- [reviewed: 2026-09-29] -- A tool-using agent is reliable only when it can achieve a defined task outcome inside an explicit resource envelope. The author's synthesis is that tokens, model calls, tool calls, wall time, memory, network traffic, concurrency, and money therefore need enforceable budgets, trace-level attribution, and degradation rules; unconstrained search or arbitrary truncation does not establish efficient performance.
 
@@ -14,7 +14,7 @@
 
 - [Agent Planning and Task Decomposition -- Reliable Autonomy Requires Executable Work Units and Replanning](agent-planning-and-task-decomposition.md) -- [reviewed: 2026-09-30] -- Agent planning converts an open-ended goal into bounded work units whose dependencies, inputs, outputs, and completion conditions can be inspected before the system claims success. Research distinguishes reactive action selection, plan-first execution, search over alternative plans, external-planner assistance, and adaptive decomposition; no one pattern is reliable for every task or environment.
 
-- [Agent Protocol Design -- Interoperability Requires Explicit Contracts, Not Shared Assumptions](agent-protocol-design.md) -- [reviewed: never] -- Agent protocol design turns an otherwise private agent implementation into a system that another agent, client, tool server, or human-facing application can discover and use without sharing its internals. The central engineering claim is that interoperability comes from explicit contracts for identity, capabilities, message shape, lifecycle, authorization, and failure handling; a common model, framework, or natural-language convention is not a substitute for those contracts [1][2][7][8].
+- [Agent Protocol Design -- Interoperability Requires Explicit Contracts, Not Shared Assumptions](agent-protocol-design.md) -- [reviewed: 2026-12-23] -- Agent protocol design turns an otherwise private agent implementation into a system that another agent, client, tool server, or human-facing application can discover and use without sharing its internals. The central engineering claim is that interoperability comes from explicit contracts for identity, capabilities, message shape, lifecycle, authorization, and failure handling; a common model, framework, or natural-language convention is not a substitute for those contracts [1][2][7][8].
 
 - [Agent Sandboxing and Security -- Why Tool-Using Agents Need Hard Boundaries Outside the Model](agent-sandboxing-and-security.md) -- [reviewed: never] -- An AI agent that can execute code or call external tools needs enforceable runtime boundaries because prompt or tool-output manipulation can turn legitimate capabilities into unintended actions. Sandboxing, least-privilege authorization, data handling, deterministic policy gates, and observable approvals reduce the possible harm even when a model misreads or follows adversarial content. [1][5][6]
 
