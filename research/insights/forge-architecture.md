@@ -127,10 +127,15 @@ run, measure or experiment [4]. That question is the reviewer's main work.
 3. The worker reads its stage procedure, does that one stage, writes its file,
    updates only its own row, adds a log entry and commits. The commit starts
    the next step.
-4. A study that is ready for its paper waits for its lead, who gets a message in
-   the shared logbook. No program starts a core agent. Other rows go on.
-5. Every ending, and every run that got stuck, is reported once in the same
-   place. A run that fails or leaves the board unchanged holds only its own row.
+4. A study that is ready for its paper waits for its lead. The dispatcher calls
+   the lead in its own chat, also when the paper was sent back and when the study
+   or idea has ended. A busy lead gets the message when it is free; a repeated
+   call arrives once; a paper that stays open brings one reminder, then a call to
+   the operator. Other rows go on, so a run accepts commits that touch only
+   other pipelines.
+5. Every ending, and every run that got stuck, is also written once to the shared
+   logbook. A run that fails or leaves the board unchanged holds only its own
+   row, and the operator is called.
 
 `STATUS.md` is the board and shows only open work. The log is the history.
 `LEARNINGS.md` holds lessons about method, added only after a review and only
