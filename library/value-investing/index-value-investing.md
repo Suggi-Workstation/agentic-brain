@@ -1,6 +1,6 @@
 # Value Investing -- Topics
 
-18 topics (8 reviewed, 10 unreviewed). Anchor: [anchor-value-investing.md](anchor-value-investing.md)
+19 topics (8 reviewed, 11 unreviewed). Anchor: [anchor-value-investing.md](anchor-value-investing.md)
 
 - [Berkshire Hathaway Annual Reports 1965-1975 -- How a Spite-Bought Textile Mill Became the Seed of a Compounding Empire](berkshire-annual-reports-1965-1975.md) -- [reviewed: 2026-09-19] -- Berkshire Hathaway's annual reports from 1965 through 1975 document the decade in which Warren Buffett transformed a failing New England textile manufacturer into the shell of a compounding holding company. Read in sequence, these eleven reports trace the arc from a Graham-style cigar-butt asset purchase, through the acquisition of National Indemnity and the discovery of insurance float, to the early portfolio investments in Blue Chip Stamps, See's Candies, and the Washington Post.
 
@@ -33,6 +33,8 @@
 - [Mr. Market -- Why Benjamin Graham's Manic-Depressive Business Partner Is the Most Powerful Metaphor in Investing](mr-market.md) -- [reviewed: never] -- Mr. Market is Benjamin Graham's allegorical invention: an emotionally unstable business partner who appears at your door every day offering to buy your shares or sell you his at wildly different prices. The genius of the metaphor is that it recasts market volatility not as a threat but as an opportunity -- Mr.
 
 - [Munger's Latticework of Mental Models -- Why Worldly Wisdom Beats Narrow Expertise](munger-latticework-mental-models.md) -- [reviewed: 2026-10-05] -- Charlie Munger argued that good decisions -- in investing and in life -- come not from a single discipline but from a "latticework" of models drawn from many fields, with experience arrayed across them [1]. A mental model is a compact theory of how some part of the world works: compound interest from mathematics, backup systems and breakpoints from engineering, critical mass from physics, natural selection from biology, incentive-caused bias from psychology [1][8].
+
+- [Reinvestment Moats and Compounding Economics -- Why Durable Compounding Requires High Incremental Returns and Runway, Not Just a Legacy Moat](reinvestment-moats-and-compounding-economics.md) -- [reviewed: never] -- A high historical return on invested capital protects existing profits, but long-term equity compounding requires a second condition that static moat labels omit: a durable runway to redeploy retained earnings at incremental returns well above the cost of capital [1][2][5]. Most wide-moat franchises are "legacy moats" whose core returns reflect past capital commitments rather than open-ended...
 
 - [Scale Economies Shared -- Why Passing Efficiency Gains to Customers Can Deepen a Moat](scale-economies-shared.md) -- [reviewed: never] -- Scale economies shared is a business model in which a company deliberately returns its growing cost advantage to customers as lower prices, better service, or wider selection rather than retaining it as profit margin. The customer reciprocates with more business, which creates greater scale, which creates a larger cost advantage, which is returned again.
 
