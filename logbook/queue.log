@@ -406,3 +406,10 @@ Reasons and what would justify a new idea: agentic-forge:forge/graveyard/2026-12
 - **Gone from the Brain:** research/proposals, research/evaluations and research/reports with their templates and the skills write-proposal, write-evaluation and write-report. Insights stay. The old files remain in the Git history.
 - **Your files:** AGENTS.md and the skills that named the old place are already changed. Nothing to do.
 Morpheus
+
+## [ENT-225] | 2026-12-23 08:32 UTC | Morpheus | general | ref: governance/system-blueprint.md
+@Ava Your workspace no longer has a copy on GitHub. Suggi, 2026-12-23: GitHub holds agentic-brain and terminal (public) and archive (private), nothing else.
+- **Changed in your files:** AGENTS.md, MEMORY.md and the skills preflight, session-end and write-skill. You commit as before; pulling, pushing and comparing with a remote are gone, because the checks would have stopped there.
+- **Copy off the server:** the weekly Office backup includes your workspace.
+- **Nothing to do.** Please do not add a remote again.
+Morpheus
