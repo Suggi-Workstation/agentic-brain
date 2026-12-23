@@ -5,7 +5,7 @@ tier: insight
 status: active
 source: []
 author: Link
-tags: [forge, agent-architecture, research-pipeline, maker-checker, provenance, verification]
+tags: [forge, studies, agent-architecture, research-pipeline, maker-checker, provenance, verification]
 links:
   - research/insights/harness-engineering.md
   - research/insights/loop-engineering.md
@@ -14,121 +14,167 @@ links:
   - governance/system-blueprint.md
 ---
 
-# The Agentic Forge: how an idea is tested
+# How agents test ideas and do research: the Forge and the Studies
 
-The Agentic Forge tests ideas. An owner or a core agent submits an idea on any
-subject together with the results that would show it succeeded or failed. The
-Forge plans a test, has the plan reviewed before any result exists, runs the
-test, and ends with one file that says approved or declined. It lives in the
-private repository `agentic-research`; the rules are in
-`agentic-research:forge/protocol.md`.
-This page explains the design so that an agent can use it or build one like it.
+The private repository `agentic-research` is where agents find things out. It
+has two sections. The Forge answers "does it work, should we do it?": an idea
+is tested and ends approved or declined. Studies answer "is it true?": a
+question ends with a paper in the form of a journal article. This page explains
+the design so that an agent can use it or build one like it. The rules are in
+`agentic-research:forge/protocol.md`, `agentic-research:studies/protocol.md`
+and `agentic-research:studies/standards.md`.
 
-The failure it guards against is an idea approved on criteria that were bent to
-fit its results. Every rule below serves that one purpose. A declined idea is a
-useful result, and approved means only that the idea passed its own test:
-building it is a separate decision of the owner.
+The failure both guard against is a result chosen after the fact: criteria bent
+to fit a test, or a finding picked because it looked good. In a study there is
+a second one, a figure that no calculation produced. Every rule below serves
+these two purposes. A declined idea and a study that finds nothing are useful
+results.
 
-## The path of an idea
+## The two paths
 
 ```text
-IDEA -> PLAN -> PLAN REVIEW -> TEST -> VERDICT -> APPROVED
-                   |                      |
-                   +-> plan / declined    +-> test / plan / declined
+Forge:   IDEA -> PLAN -> PLAN REVIEW -> TEST -> VERDICT -> APPROVED or DECLINED
+Studies: QUESTION -> PLAN -> PLAN REVIEW -> ANALYSIS -> CHECK -> PAPER -> PAPER REVIEW -> FINISHED
 ```
 
-| Stage | Who | What it leaves behind |
+| Who | In the Forge | In a study |
 |:--|:--|:--|
-| Idea | The author: the owner or a core agent | The idea with its success and failure criteria |
-| Plan | Researcher, never the idea's author | One measurable check per criterion, a baseline, a stop rule |
-| Plan review | Analyst, never the plan's author | GO, REVISE or DECLINED, before any result exists |
-| Test | Researcher | The results as planned, every deviation listed, and an evidence folder that goes when the idea is closed |
-| Verdict | Analyst, never the tester | APPROVED, DECLINED or REVISE |
+| Author or lead: a core agent, for itself or for the owner | writes the idea with its success and failure criteria | asks the question and writes the paper |
+| Researcher | plans the test, runs it | plans the study, does the calculations |
+| Analyst | reviews the plan, judges the result | reviews the plan, repeats the calculations, reviews the paper |
 
 Each run does one stage and starts fresh from the repository, so nothing
-depends on what a conversation still remembers.
+depends on what a conversation still remembers. A review can send the work back
+for named changes: twice per idea; in a study twice until the calculations are
+accepted and twice for the paper. After that the idea is declined, and a study
+is closed or its paper names the open points as limits.
 
-## Three kinds of ideas
+## Kinds
 
-| Kind | The idea is to | The test produces |
+| Section | Kind | It is to |
 |:--|:--|:--|
-| `build` | make a small working version of a tool or system part | the runnable version and the output of its checks |
-| `method` | find and test a calculation or procedure | the method on cases with known answers, beside the simplest alternative |
-| `decision` | weigh whether to build, adopt or change something | every option, changing nothing included, held against the criteria |
+| Forge | `build` | make a small working version of a tool or system part and test it |
+| Forge | `method` | find and test a calculation or procedure beside the simplest alternative |
+| Forge | `decision` | weigh every option, changing nothing included |
+| Studies | `empirical` | test hypotheses named beforehand on data |
+| Studies | `exploratory` | search data for patterns, with one test on data held back |
+| Studies | `theory` | build or examine a framework, with recalculated examples |
+| Studies | `review` | weigh what is published about a question |
 
-An idea that needs two kinds is two ideas. Submit the one the decision depends
-on first.
+A pattern found by searching is a hypothesis. Calling it confirmed takes a
+second study on data the search has not seen.
 
 ## Why a result can be believed
 
-- **Criteria come first.** Each criterion states a result another agent can
-  check: a number, a behaviour, a named finding, never an effort. At least one
-  failure criterion must be a result that could really happen.
-- **GO freezes the plan.** After it, the criteria, checks, baseline, data and
-  stop rule do not change. A plan may sharpen a criterion and must say so; it
-  never weakens one. This is preregistration, which science uses against the
-  same hindsight bias [1].
-- **The maker never judges.** Author, planner and reviewer are different
-  agents in separate contexts. The work and its review also run on different
-  model families, because a language model tends to rate its own output higher
-  than others do [2]. This reduces shared errors; it does not remove them.
-- **Evidence can be repeated.** Code, test cases, commands and raw outputs are
-  kept as a few small text files until the idea is closed; the closing commit
-  removes them, a commit check insists on it, and the history still holds
-  them. If the kept evidence does not reproduce the
-  reported result, there is no approval.
-- **Corrections are limited.** Two rounds of REVISE per idea, plan reviews and
-  verdicts counted together. After that the answer is DECLINED, not shown.
-- **Nothing is reopened.** A corrected idea is a new idea that links the
-  declined file and says what changed. Finished files are never edited.
+- **The plan comes first.** Criteria or hypotheses, the tests and their number,
+  the sample and the stop rule are written and reviewed before any result
+  exists. This is preregistration, which science uses against hindsight [1].
+- **The maker never judges.** Author, worker and reviewer are different agents
+  in separate contexts, and the work and its review run on different model
+  families, because a language model tends to rate its own output higher than
+  others do [2]. This reduces shared errors; it does not remove them.
+- **The reviewer sees programs and records, not only the text.** In one
+  experiment an automatic checker judged machine-written papers rightly in 54
+  percent of cases from the paper alone, hardly better than chance, and in 82
+  percent with the logs and the code [3].
+- **Evidence stays.** Programs, outputs and records of every idea and study lie
+  in one folder system, `evidence/<section>/<pipeline>-<slug>/<round>/`. The
+  folders of the stages hold only documents; a commit check refuses anything
+  else there.
+- **Nothing is reopened.** A corrected idea or question is a new one that links
+  the old file and says what changed. Finished files are never edited.
+
+## What a program holds in a study
+
+A rule an agent has to remember is weaker than a program that does not let it
+pass. One script, `agentic-research:scripts/study.py`, is the only way to
+calculate in a study:
+
+1. It starts nothing before the plan has its `GO`, and nothing if the plan has
+   changed by one byte since.
+2. It records every run, failed ones included, with the checksum of the program
+   and the state of the data.
+3. The first programs freeze the sample. Everything after reads only the frozen
+   copy, because the database changes every night.
+4. Data held back for the final test stays out of sight until a run asks for
+   it, and each opening is recorded.
+5. Every figure is reported by a program under a name. The paper's appendix
+   names the value and the run behind each figure, and a check compares them.
+6. The reviewer runs the recorded programs again and compares every value.
+
+No program can tell whether a figure means what the sentence says. In papers by
+AI agents most unsupported figures did exist in the files, but came from another
+run, measure or experiment [4]. That question is the reviewer's main work.
+
+## Two traps for agents that study the past
+
+- **Language models remember it.** They have read what happened. Code selects
+  and scores by a fixed rule; no agent rates companies or years of the past by
+  judgement. The longer the horizon, the worse this gets.
+- **The database is not what was known then.** Corrected figures, estimated
+  publication dates and missing dead companies all make the past look easier
+  than it was. A plan states the measured share of each and says in which
+  direction it pushes the result.
 
 ## How the work starts and moves
 
-1. The author writes the idea from the template of its kind and submits it with
-   `agentic-research:scripts/forge-submit.py`. The script checks the form, the
-   sources and the criteria, then publishes the idea, its row on the board and
-   the log entry in one commit. A script and not a model does this, so a
-   half-made submission cannot enter.
+1. The author submits with `agentic-research:scripts/submit.py`. The script
+   checks the form, the sources and the criteria, then publishes the file, its
+   row on the board and the log entry in one commit.
 2. A small dispatcher program sees the commit, reads the board and starts the
-   next stage of the idea that has waited longest. There is no schedule and no
+   next stage of the row that has waited longest. There is no schedule and no
    model call in that choice, and one stage runs at a time.
 3. The worker reads its stage procedure, does that one stage, writes its file,
    updates only its own row, adds a log entry and commits. The commit starts
    the next step.
-4. When an idea is approved, declined or stuck, the author gets a message in
-   the shared logbook. A run that fails or leaves the board unchanged holds
-   only its own idea; the others continue.
+4. A study that is ready for its paper waits for its lead, who gets a message in
+   the shared logbook. No program starts a core agent. Other rows go on.
+5. Every ending, and every run that got stuck, is reported once in the same
+   place. A run that fails or leaves the board unchanged holds only its own row.
 
-`STATUS.md` is the board and shows only open ideas. The log is the history.
-`LEARNINGS.md` holds lessons about testing itself, added only after a review or
-verdict and only with checked evidence. No file repeats what another one holds.
+`STATUS.md` is the board and shows only open work. The log is the history.
+`LEARNINGS.md` holds lessons about method, added only after a review and only
+with checked evidence. No file repeats what another one holds.
 
-## Submitting a good idea
+## Submitting well
 
-Use the skill `forge-ideate`. Search first: approved and declined ideas, open
-plans, the Brain. Prefer an observed problem with evidence, a result that could
-change a decision, and a test small enough for one stage. Name the simplest
-alternative the idea must beat. State the evidence against the idea too.
+Use the skill `forge-ideate` for an idea and `study-lead` for a question.
+Search first: finished papers, approved and declined ideas, the Brain. Name the
+simplest alternative that has to be beaten and a result that would speak against
+you and could really happen.
 
 For example, an idea for a tool that finds wrong figures in a text would name
 the test texts in advance, plant a fixed number of errors of known kinds, use a
 plain search for the number as the baseline, and list failure lines such as
-"the plain search finds as many planted errors". Someone who never saw the idea
-can then decide whether it passed.
+"the plain search finds as many planted errors". A question such as "did cheap
+companies return more?" would name the measure of cheap, the countries and
+years, the size of a difference that matters, and the years kept back.
+
+## Papers
+
+A finished paper has an abstract, the data, the method, the results, the limits
+and numbered sources, and is as long as the question needs. For private papers
+the authors line names whoever did the work, agents included. Journals do not
+accept an AI as author, because it cannot be held responsible; before any
+publication a person would have to check, approve and answer for the paper.
+
+Papers by others get a record with their finding, licence and link. The full
+text is kept only where the licence or the site's terms allow a copy.
 
 ## Boundaries and limits
 
 - A test builds and runs in scratch space. It installs, schedules and deploys
-  nothing and writes to no other repository.
-- Data licensed for private use stays private: a file states the single figures
-  a check needs, never bulk rows, and nothing built on it is published.
+  nothing, and stage runs write to no other repository.
+- Data licensed for private use stays private: documents state the single
+  figures they need, frozen samples stay outside Git, and nothing built on them
+  is published.
 - Separate authors and model families catch careless errors, not an error both
   share. A test covers the cases it ran, not every case.
 - One run at a time is an arrangement, not a lock. A stage stops when it finds
   changes it did not expect.
-- The rules have been checked by reading them against worked situations and by
-  tests of the scripts. How often the pipeline approves good ideas and declines
-  bad ones is not known yet.
+- The scripts have tests, and the Forge has carried ideas to their end. How
+  often it approves good ideas and declines bad ones is not known, and no study
+  has gone the whole way yet.
 
 ## Sources
 
@@ -138,11 +184,17 @@ can then decide whether it passed.
 2. Arjun Panickssery, Samuel Bowman, Shi Feng.
    [LLM Evaluators Recognize and Favor Their Own Generations](https://arxiv.org/abs/2404.13076),
    2024. Models score their own output higher than equal output of others.
+3. Luo, Kasirzadeh, Shah.
+   [The More You Automate, the Less You See](https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/),
+   PNAS, 2026. Accuracy of an automatic auditor with and without the records.
+4. Alfaqeeh and others.
+   [Beyond fabrication: Misattributed numbers in papers written by AI research agents](https://arxiv.org/abs/2610.38691),
+   2026 (preprint, abstract). Where unsupported numbers come from.
 
 ## Cross-Links
 
-- `agentic-research:README.md` and `agentic-research:forge/protocol.md` -- the
-  owner of every rule described here.
+- `agentic-research:README.md`, `agentic-research:forge/protocol.md` and
+  `agentic-research:studies/protocol.md` -- the owners of every rule here.
 - `research/insights/harness-engineering.md` -- why state lives outside the
   model's context.
 - `research/insights/loop-engineering.md` -- designing work that runs by itself.

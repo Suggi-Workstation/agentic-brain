@@ -32,8 +32,8 @@ links:
 | Link | Local peer | Hermes (PC) | none (local only) | Suggi's local PC personal assistant |
 | Linkie | Local peer | Hermes (laptop) | none (local only) | Suggi's local laptop personal assistant |
 | Librarian | Subagent | Hermes (VPS) | none (VPS only) | Library pipeline: discovers, writes, and reviews Library topics |
-| Analyst | Subagent | Hermes, Antigravity (VPS) | none (VPS only) | Forge pipeline: reviews test plans, judges results |
-| Researcher | Subagent | Hermes, Antigravity (VPS) | none (VPS only) | Forge pipeline: plans and runs the tests of submitted ideas |
+| Analyst | Subagent | Hermes, Antigravity (VPS) | none (VPS only) | Research: reviews plans, calculations and papers, judges test results |
+| Researcher | Subagent | Hermes, Antigravity (VPS) | none (VPS only) | Research: plans and runs the tests of ideas and the calculations of studies |
 
 Link and Linkie are local (PC and laptop) assistants with access to the VPS.
 Morpheus and Ava are independent managers of the VPS who help Suggi build and

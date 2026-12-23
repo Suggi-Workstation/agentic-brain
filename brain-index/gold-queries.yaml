@@ -584,7 +584,7 @@ queries:
   - research/insights/brain-search-system.md
   domain: research
 - qid: g139
-  question: Where should Neo's Forge keep ANCHOR, STATUS, JOURNAL and LEARNINGS, and what separate role does each file play?
+  question: When an agent writes a research paper, which parts of its honesty are held by a program and which question can only the reviewer answer?
   gold_files:
   - research/insights/forge-architecture.md
   domain: research
