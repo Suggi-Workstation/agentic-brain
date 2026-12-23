@@ -46,7 +46,7 @@ needs a check at its source.
 | Browser components | `frontend/` | Svelte 5 components for Home, Chat, Jobs and Files, built with Vite. |
 | Manuals | `hub_books.py`, `docs/catalog.json`, `docs/<book>/<chapter>.md` | One chapter source for the operator and scoped agent readers. |
 | Chat, Jobs and Files | `hub_chat.py`, `hub_rooms.py`, `hub_jobs.py`, `hub_files.py`, `hub_fs_ops.py`, `bridges/` | Route each action to the owning harness. Shared files are not shared chat history. |
-| Direct speech | `static/chat.js`, `static/voice.js`, `hub_voice.py`, `hub_voice_native.py` | Edit local dictation or start a provider call. The chat, not the audio connection, accepts work. |
+| Direct speech | `frontend/src/chat/`, `hub_voice.py`, `hub_voice_native.py`, `hub_wire.py`, `bridges/agy_voice.py` | Dictate or call through one interface for every engine. The chat, not the audio connection, accepts work. |
 | Investing | `hub_investing.py` and matching assets | The owners' page inside the common frame. It may bring its own pages, menu rows, files and inputs. |
 | Desktop client | `Agentic-Hud.exe`, `/manifest.webmanifest` | Windows WebView2 or an installed web app. Both render the same release locally. |
 | Configuration | `config.json` | Selects content volumes, application settings and local data readers. Keep deployment settings private. |
@@ -225,27 +225,30 @@ history, rapid pane switches and a notification during a running task.
 Open Chat's handbook section **Talk to
 a direct chat** in `workstation/mission.md`. Rooms do not take calls.
 
-**Mic** turns speech into editable text on the device. Windows can show a
-preview before local recognition finishes. Only the submitted text goes to
-the agent. **Voice** opens a menu. Starting a call sends audio to the
-selected provider. The Hub handles setup and keeps credentials on the
-server. The browser carries audio over WebRTC. Google Live and Duplex use
-the same preset per identity and consume API usage separately from agent
-work. Native means subscription-only GPT-Live for Hermes, an interactive
-terminal handoff for AGY, or the OpenClaw app for Talk.
+**Mic** writes down what you say. The device's own recognition keeps the
+sound at home; a cloud service can write through pauses, learn names and
+change the text on request. Either way only the submitted text goes to the
+agent. **Voice** opens a call. The Hub sets it up and keeps credentials on
+the server. Where a harness brings a voice of its own, that voice is the
+agent; a provider's voice is a helper that writes down what you want.
 
-The transcript shows the conversation. The draft is a proposed request,
-not evidence of delivery. Review it and send it to the named chat. Only
-chat acceptance means sent or queued. Automatic submission of limited
-named questions and sharing a reply excerpt are separate opt-ins. Check
-the full answer in chat. Do not retry an uncertain submission blindly.
+What you ask for during a call goes into the normal message box at once,
+one line per request. A separate draft that follows the newest sentence
+loses the earlier ones as soon as the talk goes on. Only your own words or
+your click send the message, never words of the model, and only acceptance
+by the chat means sent or queued. The matched answer is told back into the
+call. Do not retry an uncertain submission blindly.
 
-The clock shows elapsed time. After 25 seconds without user speech the
-HUD warns; at 30 seconds it disconnects without redialling. Ending audio
-does not cancel work. On hangup, timeout or panel close, the unsent draft
-moves once into the same chat's message box. Review existing text and
-attachments too. Do not restore sent or dismissed requests, copy the log
-into a message or carry a draft across sessions. Reloading loses drafts.
+A quiet call ends by itself after a warning, but waits while the agent
+works for it. Hanging up cancels no work and moves no text: it already
+stands where you type. Sending each request at once is a setting, off at
+first, because a misheard sentence would start work.
+
+Three traps from building it. A voice model fills pauses with progress it
+made up, unless told to be silent. A provider may ignore the session's
+instructions without an error: ask the voice who it is, and if it gives
+the wrong name, put the rules into the conversation itself. A harness
+conversation takes one writer: hold the chat's turn for the whole call.
 
 ## Rules
 
