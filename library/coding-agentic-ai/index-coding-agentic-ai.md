@@ -1,6 +1,6 @@
 # Coding Agentic Ai -- Topics
 
-19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-coding-agentic-ai.md](anchor-coding-agentic-ai.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-coding-agentic-ai.md](anchor-coding-agentic-ai.md)
 
 - [Agent Resource Governance -- Reliability Requires Budgets for Cost, Latency, and Work](agent-cost-latency-and-resource-governance.md) -- [reviewed: 2026-09-29] -- A tool-using agent is reliable only when it can achieve a defined task outcome inside an explicit resource envelope. The author's synthesis is that tokens, model calls, tool calls, wall time, memory, network traffic, concurrency, and money therefore need enforceable budgets, trace-level attribution, and degradation rules; unconstrained search or arbitrary truncation does not establish efficient performance.
 
@@ -25,6 +25,8 @@
 - [Coding Agent Workflows -- A Verified Patch Requires an Evidence Chain, Not Just Code Generation](coding-agent-workflows-from-repository-context-to-a-verified-patch.md) -- [reviewed: never] -- A coding agent produces trustworthy repository work only when it converts an issue into a bounded change and an auditable chain of evidence. The workflow must connect repository state, requirements, authorized edits, tests, diff review, and exact revision status; a plausible patch or a model's declaration of success is not enough.
 
 - [Computer-Use and GUI Agents -- Screen Grounding, Long-Horizon State Drift, and On-Screen Prompt Injection Limit Reliable Interface Automation](computer-use-and-gui-agents.md) -- [reviewed: never] -- Computer-use and graphical user interface (GUI) agents are language-model-driven software systems that operate desktop applications and web browsers through human-facing observations -- rendered screenshots, Document Object Model (DOM) trees, or accessibility trees -- and low-level mouse and keyboard actions rather than structured application programming interfaces (APIs) [1][4][8][16].
+
+- [Constrained Decoding and Structured Output Enforcement for Agents -- Runtime Grammar Masking Guarantees Syntax but Trades Off Compilation Cost and Reasoning Fidelity](constrained-decoding-and-structured-output-enforcement.md) -- [reviewed: never] -- Constrained decoding enforces formal syntax rules on a large language model (LLM) during generation by masking out any next token that would violate a regular expression, JSON Schema, or context-free grammar (CFG) [1][5][6]. For tool-using agents whose outputs feed directly into APIs, code interpreters, and protocol parsers, runtime grammar masking eliminates syntactic parse errors that prompting and fine-tuning cannot fully prevent [4][5][10].
 
 - [Context Window Management -- Why the Prompt Is the Scarce Resource in Agent Engineering](context-window-management.md) -- [reviewed: never] -- Context window management is the discipline of controlling what an AI agent "remembers" during a session to maximize task performance while minimizing token consumption, latency, and cost. Every turn an agent takes adds reasoning traces, tool outputs, and observations to the prompt; without management, context grows unbounded until it overflows the model's window or degrades performance through attention dilution.
 
