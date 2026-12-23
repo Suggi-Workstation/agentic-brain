@@ -62,8 +62,8 @@ One menu on the left leads to the sections and shows what the open one holds.
 The top bar is the same on every page: where you are, the agents with a status
 dot, who runs the Library, what Research works on with its step, then `Ctrl K`
 search, the matching handbook and the dark/light switch. The mark is two
-crescents that hold each other; only together they form the S. A repository has one color everywhere: yellow for the brain, red
-for research, green for investing.
+crescents that hold each other; only together they form the S. A repository has one color everywhere: yellow for the brain,
+orange for research, green for investing.
 
 | Section | Path | Shows |
 |:--|:--|:--|

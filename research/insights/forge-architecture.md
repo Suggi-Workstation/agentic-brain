@@ -43,11 +43,28 @@ Studies: QUESTION -> PLAN -> PLAN REVIEW -> ANALYSIS -> CHECK -> PAPER -> PAPER 
 | Researcher | plans the test, runs it | plans the study, does the calculations |
 | Analyst | reviews the plan, judges the result | reviews the plan, repeats the calculations, reviews the paper |
 
+The lead of a study is the expert on its subject, and the question stands as he
+wrote it. Planner and reviewer decide how it is answered; whether it is worth
+asking and what should come out is not theirs to judge. The second half is
+known from journals with pre-results review: the plan is reviewed before the
+results exist, the paper later only for whether it followed the plan and reports
+every planned test, never for what came out [5]. There a reviewer may also judge
+the question; here that is the expert's part. Only one thing sends it back:
+a line that cannot be done as written. The lead then changes the line or stops
+the study.
+
+A question is written as single lines: what is expected, what would speak
+against it, what would leave it open, which conditions hold, and what has to be
+shown at the end. The plan carries every line word for word under a number, the
+analysis and the paper answer every number, and a program compares them. So
+nobody can drop, soften or forget one on the way.
+
 Each run does one stage and starts fresh from the repository, so nothing
 depends on what a conversation still remembers. A review can send the work back
 for named changes: twice per idea; in a study twice until the calculations are
-accepted and twice for the paper. After that the idea is declined, and a study
-is closed or its paper names the open points as limits.
+accepted and twice for the paper. After that the idea is declined; a study goes
+on, and its paper names the open points as limits. Every result becomes a paper,
+also an empty or unwelcome one.
 
 ## Kinds
 
@@ -77,10 +94,10 @@ second study on data the search has not seen.
   experiment an automatic checker judged machine-written papers rightly in 54
   percent of cases from the paper alone, hardly better than chance, and in 82
   percent with the logs and the code [3].
-- **Evidence stays.** Programs, outputs and records of every idea and study lie
-  in one folder system, `evidence/<section>/<pipeline>-<slug>/<round>/`. The
-  folders of the stages hold only documents; a commit check refuses anything
-  else there.
+- **Evidence stays.** Every idea and study has one folder with numbered
+  documents, from `1-question` to `8-finished-paper`, and beside them
+  `evidence/` with the programs, outputs and records of each round. A commit
+  check keeps documents and evidence apart.
 - **Nothing is reopened.** A corrected idea or question is a new one that links
   the old file and says what changed. Finished files are never edited.
 
@@ -121,18 +138,20 @@ run, measure or experiment [4]. That question is the reviewer's main work.
 1. The author submits with `agentic-research:scripts/submit.py`. The script
    checks the form, the sources and the criteria, then publishes the file, its
    row on the board and the log entry in one commit.
-2. A small dispatcher program sees the commit, reads the board and starts the
-   next stage of the row that has waited longest. There is no schedule and no
-   model call in that choice, and one stage runs at a time.
-3. The worker reads its stage procedure, does that one stage, writes its file,
-   updates only its own row, adds a log entry and commits. The commit starts
-   the next step.
+   With `--hold` the row waits until someone lets it go.
+2. A small dispatcher program sees the commit, reads the board and gives each
+   free worker the row that has waited longest. There is no schedule and no
+   model call in that choice. Researcher and Analyst work at the same time, each
+   on one idea or study.
+3. The worker reads its stage procedure, does that one stage and writes only in
+   the folder of its project. One program commits it: it checks the file, its
+   verdict and the next stage, updates the row, writes the log entry, and holds a
+   lock only for that moment. The commit starts the next step.
 4. A study that is ready for its paper waits for its lead. The dispatcher calls
-   the lead in its own chat, also when the paper was sent back and when the study
-   or idea has ended. A busy lead gets the message when it is free; a repeated
+   the lead in its own chat, also when the paper was sent back, when a line of the
+   question needs a decision and when the study or idea has ended. A busy lead gets the message when it is free; a repeated
    call arrives once; a paper that stays open brings one reminder, then a call to
-   the operator. Other rows go on, so a run accepts commits that touch only
-   other pipelines.
+   the operator. Other rows go on.
 5. Every ending, and every run that got stuck, is also written once to the shared
    logbook. A run that fails or leaves the board unchanged holds only its own
    row, and the operator is called.
@@ -175,11 +194,11 @@ text is kept only where the licence or the site's terms allow a copy.
   is published.
 - Separate authors and model families catch careless errors, not an error both
   share. A test covers the cases it ran, not every case.
-- One run at a time is an arrangement, not a lock. A stage stops when it finds
-  changes it did not expect.
-- The scripts have tests, and the Forge has carried ideas to their end. How
-  often it approves good ideas and declines bad ones is not known, and no study
-  has gone the whole way yet.
+- Agents that share one work tree must not commit by hand. One owner per folder,
+  append-only logs written by a program and a short lock around the commit are
+  what lets them work side by side.
+- The scripts have tests, and both paths have been walked to their end. How often
+  the Forge approves good ideas and declines bad ones is not known.
 
 ## Sources
 
@@ -195,6 +214,9 @@ text is kept only where the licence or the site's terms allow a copy.
 4. Alfaqeeh and others.
    [Beyond fabrication: Misattributed numbers in papers written by AI research agents](https://arxiv.org/abs/2610.38691),
    2026 (preprint, abstract). Where unsupported numbers come from.
+5. Journal of Development Economics.
+   [Pre-results review, reviewer FAQ](https://afosterri.org/jdepreresults/reviewer-faq),
+   read 2026-12-23. What is judged before and after the results are known.
 
 ## Cross-Links
 
