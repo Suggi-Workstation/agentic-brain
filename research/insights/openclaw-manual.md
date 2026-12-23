@@ -254,7 +254,7 @@ Sub-agent sessions only inject AGENTS.md and TOOLS.md.
 - Increase these if truncation warnings appear for important files.
 
 ### Our Workspace Conventions:
-- Workspace is mirrored 1:1 to a GitHub repo (`workspace-ava`) via git.
+- Workspace is a local git repository on the VPS, without a GitHub copy.
 - The `## Workspace Layout` section in AGENTS.md lists every required
   file and folder. The preflight gate verifies they all exist.
 - Every workspace contains ASCII infra: `.github/workflows/ascii-guard.yml`,

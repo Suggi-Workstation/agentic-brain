@@ -75,8 +75,8 @@ follow that publication procedure instead.
    git merge-base --is-ancestor <commit-sha> origin/main
    ```
 
-   Research and Investing: never compare with `origin`, whose copy is no
-   longer updated. Confirm the commit on local `main`, then `OK --` from the
+   Research and Investing: they have no GitHub copy, so there is
+   no `origin` to compare with. Confirm the commit on local `main`, then `OK --` from the
    freshness check in `query-research-vps` or `query-investing-vps`.
 
    ```bash

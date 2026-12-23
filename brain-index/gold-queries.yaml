@@ -528,7 +528,7 @@ queries:
   - governance/system-constitution.md
   domain: governance
 - qid: g121
-  question: How must a file in one organization repository reference a file in another, and which repositories no longer sync with GitHub?
+  question: How must a file in one organization repository reference a file in another, and which repositories live only on the server?
   gold_files:
   - governance/system-blueprint.md
   domain: governance

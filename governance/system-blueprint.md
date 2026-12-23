@@ -28,7 +28,7 @@ links:
 | Neo | Core agent | Hermes (VPS) | none (VPS only) | Suggi's Value-Investing Partner; researches and values businesses |
 | Cassandra | Core agent | Hermes (VPS) | none (VPS only) | Scholar of human affairs: history, politics and geopolitics, anthropology, philosophy, and human behaviour |
 | Trinity | Peer agent | Antigravity (VPS) | none (VPS only) | Independent Graham/Buffett/Munger Value-Investing Partner |
-| Ava | Peer agent | OpenClaw (VPS) | `workspace-ava` | VPS manager and personal assistant |
+| Ava | Peer agent | OpenClaw (VPS) | none (VPS only) | VPS manager and personal assistant |
 | Link | Local peer | Hermes (PC) | none (local only) | Suggi's local PC personal assistant |
 | Linkie | Local peer | Hermes (laptop) | none (local only) | Suggi's local laptop personal assistant |
 | Librarian | Subagent | Hermes (VPS) | none (VPS only) | Library pipeline: discovers, writes, and reviews Library topics |
@@ -43,8 +43,8 @@ investment decisions and trade execution remain with Suggi.
 
 ## Cross-Repo Link Convention
 
-Every repo in this org is a namespace. The token before `:` is the GitHub
-repo name; everything after it is the path inside that repo.
+Every repo of ours is a namespace, on GitHub or on the server alone. The token
+before `:` is the repo name; everything after it is the path inside that repo.
 
 | Form | Meaning |
 |:--|:--|
@@ -57,12 +57,15 @@ Rules:
 
 - Cross-repo references MUST carry the `repo:` prefix -- bare relative
   paths are ambiguous across repos and forbidden between them.
-- The prefix equals the repository name exactly as it appears in the org.
+- The prefix equals the repository name exactly.
   No aliases, no abbreviations.
 - Frontmatter `links:` follow the same convention.
 
 
 ## Repos
+
+GitHub holds #1, #2 and #3. #4, #5 and the agents' workspaces live only on
+the server.
 
 ### #1 - terminal (public)
 https://github.com/Suggi-Workstation/terminal - *the main terminal.*
@@ -118,26 +121,19 @@ https://github.com/Suggi-Workstation/agentic-brain - *the shared brain hub.*
 - library/engineering-infrastructure
 - library/anthropology
 
-### #3 - agentic-research (private)
-
-The private repository and its search index (`research-index/`) live
-only on the server. The Forge tests ideas; in Studies, agents
-conduct original research and write a paper. The GitHub copy is outdated
-and still named `agentic-forge`; use `agentic-research:` for live links.
-
-### #4 - investing-hub (private)
-https://github.com/Suggi-Workstation/investing-hub - *The investing hub. Private investing research and valuation frameworks.*
-
-Private on GitHub (not visible to external guests). The live working copy sits
-on the VPS with local hybrid search indexing (`investing-index/`); it does not
-sync with GitHub, and the GitHub copy is no longer updated.
-
-### #5 - workspace-ava (private)
-https://github.com/Suggi-Workstation/workspace-ava - *Ava's live workspace.*
-
-Mirrored from the VPS. Contains Ava's core files.
-
-### #6 - archive (private)
+### #3 - archive (private)
 https://github.com/Suggi-Workstation/archive - *the archive.*
 
 Old, archived workspaces and repositories are stored here.
+
+### #4 - agentic-research (private, server only)
+*Our own research.*
+
+The Forge tests ideas; in Studies, agents conduct original research and
+write a paper. It has its own search index (`research-index/`). Until
+2026-12-23 it was called `agentic-forge`; use `agentic-research:` for links.
+
+### #5 - investing-hub (private, server only)
+*The investing hub. Private investing research and valuation frameworks.*
+
+It has its own search index (`investing-index/`).
