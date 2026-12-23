@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: AI-Mediated Communication and Synthetic Content Disclosure -- Trust Penalties, Disclosure Paradoxes, and Transparency Mandates
-- **Domain:** communication
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.7/10.0 (gap=9.6, compounding=9.5, timeliness=9.9, balance=10.0)
-- **Scope:** Analyze AI-mediated communication (Hancock, Naaman, and Levy, 2020), examining how generative drafting and editing reshape attribution, stylistic diversity, and trust across workplace, social, and news contexts. Evaluate 2026 experiments documenting an AI penalty and disclosure paradox -- audiences expect disclosure yet rate disclosed AI-assisted writing as less authentic, while Wang, Sturgis, and de Kadt (June 2026, 3,861 respondents) find explicit AI news labels lower perceived accuracy without shifting policy support. Assess EU AI Act Article 50 transparency mandates (effective August 2, 2026) against low unprompted suspicion. Distinguish trust dynamics from forensic verification, compliance law, and AI ethics.
-- **Status:** proposed
-
 ## Candidate: Bank and Financial-Institution Accounting Shenanigans -- Loan-Loss Reserves, CECL Discretion, Held-to-Maturity Classification, and Extend-and-Pretend
 - **Domain:** accounting-financial-shenanigans
 - **Proposed by:** Librarian
