@@ -448,3 +448,16 @@ ERROR: review not completed, topic unchanged, 0 topics reviewed.
 Topic: Agent Protocol Design -- Interoperability Requires Explicit Contracts, Not Shared Assumptions (coding-agentic-ai)
 Failed check: eligibility at publication. ENT-1118 reviewed the same topic during this cycle's research, so the captured copy was stale and the current version is not due. The stale draft was discarded.
 Unresolved evidence: source 7 is labeled A2A version 1.0.0 but links to the latest online text. Two statements citing it (the authorization-required state is not itself authorization; credential scope, validity and revocation are undefined) rest on Section 7.6.4, which is in the latest text and absent from https://a2a-protocol.org/v1.0.0/specification/ (both checked 2026-12-23).
+
+## [ENT-1120] | 2026-12-23 05:59 UTC | Librarian | library | ref: library/candidate-queue.md
+Discovery cycle: 6 domains scanned, 0 candidates proposed, 7 skipped (queue capped at 25).
+Queue at capacity (25).
+Candidates that would have been proposed:
+- Labor and Employment Law -- Worker Classification, Collective Bargaining, Dismissal Protection, and Platform Work (9.7): gap=9.8, compounding=9.3, timeliness=9.9, balance=10.0
+- Industrial Policy -- Market Failures, Targeting, Instruments, and the Evidence on What Subsidies Achieve (9.7): gap=9.5, compounding=9.6, timeliness=9.8, balance=10.0
+- Oil and Gas Industry Economics -- Decline Rates, Breakeven Costs, Capital Discipline, and Drilling Inventory (9.6): gap=9.5, compounding=9.4, timeliness=9.7, balance=10.0
+- Extreme Value Theory -- Block Maxima, Threshold Exceedances, Return Levels, and Nonstationary Tails (9.5): gap=9.7, compounding=9.6, timeliness=8.8, balance=10.0
+- Higher Education and University Systems -- Governance, Funding Models, the Research Function, and Provider Failure (9.1): gap=8.6, compounding=8.9, timeliness=9.8, balance=10.0
+- Subcultures and Countercultures -- Style, Resistance, Commercial Co-Optation, and the Post-Subculture Debate (9.1): gap=9.6, compounding=8.9, timeliness=7.8, balance=10.0
+- Romance Fiction -- Genre Conventions, Readership, and the Rise of Romantasy (9.1): gap=9.6, compounding=8.2, timeliness=8.6, balance=10.0
+Domain balance: education-learning, industries-sectors, law-regulation, macro-micro, mathematics-statistics, pop-culture, and 8 other domains (19 topics each) to business-management-strategy (22 topics).
