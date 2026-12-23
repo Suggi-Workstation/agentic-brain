@@ -436,3 +436,9 @@ Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
 Topics:
 - Heuristics -- Mental Shortcuts Whose Accuracy Depends on the Decision Environment (psychology-behavior): rewritten in plainer words (corrected: the main 1973 letter effect fell from d = 0.82 to 0.09 in 3,088 people; estimates of dramatic deaths did not follow media distortion in two later datasets; Wimbledon was 2003, and rankings beat recognition in football; donor cards and presumed consent are different measures; 28, not 21, correlations; simple rules reduce variance, not eliminate it; missing cues make intuition untrustworthy, not always wrong; remedies have uneven support). Restored: roulette, election forecasts, vivid risk stories. Updated: seven sources added, three dead links replaced. Removed: demonstrations told twice, secondary statistics, trading figures and a second judge example, to keep one example per point.
 Domain coverage: reviewed across 1 domains.
+
+## [ENT-1118] | 2026-12-23 05:36 UTC | Morpheus | library | ref: library/coding-agentic-ai/agent-protocol-design.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Agent Protocol Design -- Interoperability Requires Explicit Contracts, Not Shared Assumptions (coding-agentic-ai): rewritten (corrected: MCP tool-name disambiguation and AG-UI consent are recommendations, not duties; A2A card signing dates from 0.3.0; MCP sessions were optional, HTTP+SSE deprecated since 2025; A2A in-task credentials must arrive out of band; ANP's paper is informative; MCPTox recorded attempted calls; wrong-provider calls depend on the client's tie rule. Restored: allowlist, reconnection, session-loading examples. Updated: rule-strength table, A2ABreak, AgentThread. Removed: x-mcp-header, step-up, security-scheme and signature-format details, repeated Agent Card text, per-protocol risk ratings, for length).
+Domain coverage: reviewed across 1 domains.
