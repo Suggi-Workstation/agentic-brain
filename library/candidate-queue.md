@@ -177,3 +177,35 @@
 - **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.8, timeliness=9.9, balance=9.5)
 - **Scope:** Explain how urban spatial equilibrium, agglomeration economies, and supply constraints govern housing prices, rents, and labor allocation (Saiz, 2010; Hsieh and Moretti, 2019). Evaluate moving-chain filtering evidence from Mast (2023) and Bratu, Harjunen, and Saarimaa (2023) on how new market-rate supply affects lower-income submarkets. Weigh Ho, Hsieh, Hsu, and Luo's July 2026 NBER study of U.S. zoning wedges versus Taipei against Greenaway-McGrevy and So's October 2026 Economic Inquiry finding that Auckland upzoning cut rents 23 percent after eight years. Distinguish housing economics from urban sociology, real estate investing, and crisis history.
 - **Status:** proposed
+
+## Candidate: Neurodegenerative Diseases and Dementia -- Alzheimer's and Parkinson's Pathophysiology, Blood Biomarkers, and Disease-Modifying Trials
+- **Domain:** health-medicine
+- **Proposed by:** Librarian
+- **Date:** 2026-12-23
+- **Discovery score:** 9.9/10.0 (gap=9.9, compounding=9.8, timeliness=9.9, balance=10.0)
+- **Scope:** Examine the pathophysiology, diagnosis, and clinical management of Alzheimer's disease, Parkinson's disease, and related dementias, connecting protein aggregation and vascular pathology to progression. Evaluate anti-amyloid antibody trials -- lecanemab (FDA traditional approval July 2023, N=1,795) and donanemab (July 2024, N=1,736) -- weighing modest cognitive slowing against boxed ARIA risks and ApoE4 stratification. Assess blood biomarkers from May 2025 FDA clearance of Lumipulse pTau217/Abeta42 (N=499; 91.7 percent positive, 97.3 percent negative agreement) through August 2026 Elecsys pTau217 clearance. Distinguish clinical neurodegeneration from basic neuroscience, cellular proteostasis, and bioethics philosophy.
+- **Status:** proposed
+
+## Candidate: Social Determinants of Health and Health Inequality -- Fundamental Cause Theory, Socioeconomic Gradients, and Institutional Pathways
+- **Domain:** sociology-demography
+- **Proposed by:** Librarian
+- **Date:** 2026-12-23
+- **Discovery score:** 9.9/10.0 (gap=9.9, compounding=9.8, timeliness=9.8, balance=10.0)
+- **Scope:** Analyze how socioeconomic stratification, structural discrimination, and living conditions produce persistent health inequalities across populations, anchored in Link and Phelan's (1995) fundamental cause theory and social-gradient models. Evaluate the WHO's May 2025 World Report on Social Determinants of Health Equity, documenting a 33-year cross-country life-expectancy gap, 13-fold higher under-five mortality in low-income nations, and widening within-country disparities off track for 2040 targets. Weigh causal evidence from Schmitz, Lazarevic, and Luy (2024, N=2,421 monks) alongside Stonkute, Lorenti, and Hale (2025, 10 European countries) on institutional mediation. Distinguish sociological health stratification from clinical medicine, epidemiology, and life-table methodology.
+- **Status:** proposed
+
+## Candidate: Condensed Matter Physics and Emergent Phases of Matter -- Band Theory, Symmetry Breaking, Superconductivity, and Topological States
+- **Domain:** science
+- **Proposed by:** Librarian
+- **Date:** 2026-12-23
+- **Discovery score:** 9.9/10.0 (gap=9.9, compounding=9.8, timeliness=9.8, balance=10.0)
+- **Scope:** Explain how collective interactions among vast numbers of electrons and atoms produce emergent phases of matter, covering electronic band theory, spontaneous symmetry breaking, quasiparticles, superconductivity, and topological invariants. Evaluate experimental milestones establishing altermagnetism as a third collinear magnetic class with vanishing net magnetization and spin-split bands, including nanoscale imaging and control in MnTe (Amin and colleagues, Nature, 2024). Assess strongly correlated superconductivity in ambient-pressure strained La3Ni2O7 thin films (Hao and colleagues, Nature Materials, 2025, Tc near 42 K; Sun and colleagues, Nature Physics, 2026, ARPES gap). Distinguish condensed-matter physics from semiconductor engineering, materials corrosion, and philosophy of emergence.
+- **Status:** proposed
+
+## Candidate: Chemical and Process Engineering -- Unit Operations, Mass and Energy Balances, Separations, and Process Intensification
+- **Domain:** engineering-infrastructure
+- **Proposed by:** Librarian
+- **Date:** 2026-12-23
+- **Discovery score:** 9.8/10.0 (gap=9.9, compounding=9.7, timeliness=9.7, balance=10.0)
+- **Scope:** Explain how chemical and process engineering converts feedstocks into fuels, materials, and pharmaceuticals through mass and energy balances, transport phenomena, reactor scale-up, and separations such as distillation and membranes. Evaluate modular chemical process intensification (Bielenberg and Palou-Rivera, 2019), which combines reaction and separation steps to overcome transport bottlenecks and shrink capital footprint. Assess process electrification in Baldea and colleagues (July 2025, I&ECR), noting U.S. chemicals and refining generated 31.5 percent of manufacturing greenhouse gases in 2022 and contrasting exogenous heating with endogenous emissions. Distinguish process design from laboratory kinetics, process safety management, and chemical-industry economics.
+- **Status:** proposed
