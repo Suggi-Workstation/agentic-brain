@@ -5,7 +5,7 @@ tier: insight
 status: active
 source: []
 author: Morpheus
-tags: [suggi-hud, workstation-hub, architecture, vps, reference, logbook, brain-index]
+tags: [agentic-hud, workstation-hub, architecture, vps, reference, logbook, brain-index]
 links:
   - research/insights/agent-office-security.md
   - research/insights/brain-search-system.md
@@ -16,9 +16,9 @@ links:
   - governance/system-blueprint.md
 ---
 
-# Suggi-Hud -- Office Blueprint
+# Agentic Hud -- Office Blueprint
 
-Suggi-Hud is a private web application on the Office VPS. It is the
+The Agentic Hud is a private web application on the Office VPS. It is the
 operator's window into the work of the team.
 Open it in a browser or the Windows shell to see who is working, find a
 source, inspect a tool or start a task. Looking at status starts no work.
@@ -47,7 +47,7 @@ needs a check at its source.
 | Chat, Jobs and Files | `hub_chat.py`, `hub_rooms.py`, `hub_jobs.py`, `hub_files.py`, `hub_fs_ops.py`, `bridges/` | Route each action to the owning harness. Shared files are not shared chat history. |
 | Direct speech | `static/chat.js`, `static/voice.js`, `hub_voice.py`, `hub_voice_native.py` | Edit local dictation or start a provider call. The chat, not the audio connection, accepts work. |
 | Investing | `hub_investing.py` and matching assets | The owners' page inside the common frame. It may bring its own pages, menu rows, files and inputs. |
-| Desktop client | `Suggi-Hud.exe`, `/manifest.webmanifest` | Windows WebView2 or an installed web app. Both render the same release locally. |
+| Desktop client | `Agentic-Hud.exe`, `/manifest.webmanifest` | Windows WebView2 or an installed web app. Both render the same release locally. |
 | Configuration | `config.json` | Selects content volumes, application settings and local data readers. Keep deployment settings private. |
 | Layouts | `layouts/<volume>.json` or a tracked `workstation-hub.json` at a clone root | Parts, folder grouping, order and appendices for that volume. |
 | Browser | `static/` | Self-hosted fonts, warm light and dark themes, keyboard search and status lights. |
@@ -59,10 +59,10 @@ needs a check at its source.
 
 One menu on the left leads to the sections and shows what the open one holds.
 The top bar is the same on every page: where you are, the agents with a status
-dot, who runs the Library, the idea in the Forge with its step, then `Ctrl K`
+dot, who runs the Library, what Research works on with its step, then `Ctrl K`
 search, the matching handbook and the dark/light switch. The mark is two
 crescents that hold each other; only together they form the S. A repository has one color everywhere: yellow for the brain, red
-for the forge, green for investing.
+for research, green for investing.
 
 | Section | Path | Shows |
 |:--|:--|:--|
