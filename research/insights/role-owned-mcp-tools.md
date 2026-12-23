@@ -21,7 +21,7 @@ links:
 A specialist owns a workflow, including the last step of getting it to
 its users. The Model Context Protocol (MCP) connects the tool server in
 the domain runtime to clients in agent workspaces. A skill teaches the
-workflow. Workstation Hub reports what each connection can prove. This
+workflow. The Agentic Hud reports what each connection can prove. This
 split lets specialists improve their tools without making the platform
 operator the release desk for every change.
 

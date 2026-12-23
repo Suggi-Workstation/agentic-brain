@@ -80,7 +80,7 @@ for remote banks. Do not copy one role's connection into another.
    `office_research` directly. Check that `search` returns candidates and
    that `read` retrieves the actual source. A change to a filter is not a
    change to the account's underlying privileges.
-4. Check **MCP connections** in the Workstation Hub. Discovery, a tool invocation
+4. Check **MCP connections** in the Agentic Hud. Discovery, a tool invocation
    and evidence from a running turn are distinct. Do not start a paused job
    to manufacture evidence.
 

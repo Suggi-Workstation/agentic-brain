@@ -10,14 +10,15 @@ links:
   - reflections/2026-08-22_morpheus_desktop-app-state-has-three-tiers.md
 ---
 
-# One Hermes Backend Serves Every Profile on the VPS
+# One Hermes Backend per Install Serves Every Profile
 
-The fleet VPS runs exactly one Hermes backend: the systemd system service
-`suggi-vps-hermes`, a `hermes dashboard` process on the VPS's
-Tailscale address. It serves every agent profile on the box to the
-Hermes Desktop apps on the operator's computers, and it serves the web
-dashboard to a browser. A separate service, the gateway, runs crons,
-messaging and terminal chats. This page is the blueprint: what the parts
+A Hermes install runs exactly one backend: a systemd system service with a
+`hermes dashboard` process on the VPS's Tailscale address. It serves every
+agent profile of that install to the Hermes Desktop apps on the operator's
+computers, and it serves the web dashboard to a browser. The fleet VPS runs two
+installs side by side, each with a home, backend, gateway and updates of its own;
+the examples here use the unit name `suggi-vps-hermes`. A separate service, the
+gateway, runs crons, messaging and terminal chats. This page is the blueprint: what the parts
 are, how to build the setup from scratch, how it works, and how to run it.
 
 Placeholders: `<tailnet-ip>`, `<tailnet-host>` and `<port>` are the VPS's
@@ -116,21 +117,25 @@ live only on the VPS and never in a repository.
    recorded spawner, no Desktop SSH lock, older than 180 seconds -- the new
    one terminates it (log line "reaped orphaned ... backend owner"). Every
    systemd system service fits that test, so two backend units on one host
-   kill each other.
+   kill each other when they belong to one install. A second install under
+   its own Linux account runs beside the first undisturbed.
 4. **Gateway beside it.** The gateway is not a backend and has no web
    port. It keeps running while the backend restarts, and the backend keeps
    running while the gateway restarts.
 
 ## Rules
 
-- **Exactly one backend.** Never start a second `hermes serve` or
-  `hermes dashboard` on the VPS, including for a test.
+- **Exactly one backend per install.** Never start a second `hermes serve` or
+  `hermes dashboard` in the same install, including for a test.
+- **A second install is for separation, not for load.** It needs its own port,
+  sign-in and update run, and appears in the Desktop app as a second remote gateway.
 - **Run `hermes dashboard`, not `hermes serve`.** `hermes serve` shows
   the login page, then answers "Headless backend (hermes serve): web UI
   disabled", and has no setting to enable the browser UI. The official web
   dashboard guide ("Remote dashboard setup") documents one `hermes
   dashboard` unit as the backend for Desktop clients and the browser.
-- **New agents are new profiles** on this backend (build step 3).
+- **New agents are new profiles** of the install they belong to, never a
+  backend of their own.
 - **Restart only when no agent is mid-turn.** A restart drops every open
   Desktop chat for a few seconds and ends any turn running on it.
 - **No logins or addresses in repositories.** They stay in the VPS's
@@ -155,7 +160,7 @@ live only on the VPS and never in a repository.
 
 ## Limits
 
-- **One crash domain.** All Desktop and browser access stops together,
+- **One crash domain per install.** Its Desktop and browser access stops together,
   and there is no per-profile restart of the backend.
 - **Hand-written unit.** Hermes has no install command for a backend
   service (upstream issue #135478), so the unit above is maintained by

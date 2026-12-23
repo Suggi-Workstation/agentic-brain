@@ -7,6 +7,7 @@ source: []
 author: Morpheus
 tags: [agentic-hud, workstation-hub, architecture, vps, reference, logbook, brain-index]
 links:
+  - research/insights/office-pipeline.md
   - research/insights/agent-office-security.md
   - research/insights/brain-search-system.md
   - research/insights/role-owned-mcp-tools.md
@@ -60,7 +61,8 @@ needs a check at its source.
 
 One menu on the left leads to the sections and shows what the open one holds.
 The top bar is the same on every page: where you are, the agents with a status
-dot, who runs the Library, what Research works on with its step, then `Ctrl K`
+dot, who runs the Library, what Research works on with its step (two runs can be
+at work at once), then `Ctrl K`
 search, the matching handbook and the dark/light switch. The mark is two
 crescents that hold each other; only together they form the S. A repository has one color everywhere: yellow for the brain,
 orange for research, green for investing.
@@ -74,7 +76,7 @@ orange for research, green for investing.
 | Investing | `/investing-desk` | The page of the investing agents: portfolios, screening, companies, valuation and economics from the Investing runtime. |
 | Knowledge | `/knowledge` | Everything written down in one list, newest first: documents, log entries and handbook chapters, filtered by source, kind, author, month, tag and words. One reader opens them all. |
 | Knowledge: volumes | `/<volume>/` | One repository: its parts, then the latest changes. |
-| Knowledge: views | `/library`, `/reflections`, `/logbook`, `/handbooks`, `/pipeline` | Narrower lists of the same index: topics by domain and review state, reflections by month, log entries by day, open to read, with the archive, manuals with the component they explain, and Research on one page: the steps of studies and ideas with what was made at each, the way of the one in work, one table of every question, plan, review, result and paper, and the insights. Texts open in place. |
+| Knowledge: views | `/library`, `/reflections`, `/logbook`, `/handbooks`, `/pipeline` | Narrower lists of the same index: topics by domain and review state, reflections by month, log entries by day, open to read, with the archive, manuals with the component they explain, and Research on one page: the steps of studies and ideas with what was made at each, the way of one chosen run, one table of every question, plan, review, result and paper, and the insights. Texts open in place. |
 | Knowledge: search | `/search` | Words across the repositories, or meaning within one volume. |
 | Studio | `/studio` | Pictures and videos in rows by collection; one opens large with prompt, facts and arrow keys. |
 | System | `/database` | What needs a look, then one line per part, usage limits, spending and call statistics. |
@@ -91,8 +93,10 @@ and decide, the subagents that work, the steps of each pipeline, and what
 remains as knowledge. The server draws it as plain HTML. The browser asks for
 the moving part again when the pipelines report a change, and every 20 seconds.
 A box or a step is lit only while a live record names that worker and that step;
-a waiting step has a ring, everything else stays quiet. Click an agent for its
-chat, a subagent for its jobs, a step for the texts it produced.
+everything else stays quiet. All boxes have one size and say what the agent does
+now. Several runs can be open: each has its own line and color. Click an agent for
+its chat, a subagent for its jobs, a step for the texts it produced. How the
+records come about is in [The office pipeline](office-pipeline.md).
 
 `/api/office/stream` sends a snapshot, changes and heartbeats. A heartbeat
 confirms the connection, not activity. If the stream fails, the client can poll
@@ -255,8 +259,8 @@ conversation takes one writer: hold the chat's turn for the whole call.
 - Keep browsing distinct from acting. Tool forms run the read-only
   connector, while chat, job controls and file actions target the selected
   owner. Check the recipient and current state before making a change.
-- Keep status colors and text consistent across screens. Red is also the
-  forge's color, so a state is always written in words. Respect reduced
+- Keep status colors and text consistent across screens. Red means failure
+  and no repository or run has it. A state is always written in words too. Respect reduced
   motion and retain keyboard access without relying on animation.
 - Charts: compare timing across metric lanes, not heights on different
   scales. Inspect dates, units and exact values against the statement.
@@ -410,6 +414,7 @@ client is a thin native WebView2 shell rather than an Electron bundle:
 
 ## Cross-Links
 
+- [The office pipeline](office-pipeline.md) -- the chain of work behind the chart on Home.
 - [Agent Office security](agent-office-security.md) -- authorization, verification and the limits of a tool list.
 - [Backstage TechDocs](https://backstage.io/docs/features/techdocs/) and
   [Diataxis](https://diataxis.fr/) -- keep guides near code and separate

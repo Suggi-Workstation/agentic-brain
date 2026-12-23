@@ -23,7 +23,7 @@ links:
 Hindsight Cloud stores the Agent Office's conversational memory. A bank is
 a separately selected collection of documents, facts, observations
 and pages. Give each identity a private bank. Use a shared bank only for
-material the other members need. The Workstation Hub displays sources
+material the other members need. The Agentic Hud displays sources
 separately. Local archives are recovery copies, not a second live writer
 or an automatic fallback. Authored research and governance remain in Git.
 

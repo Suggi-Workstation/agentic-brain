@@ -10,6 +10,7 @@ links:
   - research/insights/harness-engineering.md
   - research/insights/loop-engineering.md
   - research/insights/evolving-agentic-harness.md
+  - research/insights/office-pipeline.md
   - governance/system-constitution.md
   - governance/system-blueprint.md
 ---
@@ -119,6 +120,16 @@ calculate in a study:
    names the value and the run behind each figure, and a check compares them.
 6. The reviewer runs the recorded programs again and compares every value.
 
+The gates limit how a figure comes about, not what a study may read. Its programs
+can join all investing files, fetch whole annual reports from the regulator's
+archive, also of companies that are gone, download public data, and let a small
+decision model answer the same questions about many reports. The workers
+themselves also search papers, the web and our own repositories. What a program
+got from outside is frozen like the rest, answers of the model included. A model
+that reads is tested first: an agent reads a random part of the same texts before
+it, and the paper shows how often the two agree. "The data does not exist" may be
+said only after looking in all these places.
+
 No program can tell whether a figure means what the sentence says. In papers by
 AI agents most unsupported figures did exist in the files, but came from another
 run, measure or experiment [4]. That question is the reviewer's main work.
@@ -149,9 +160,9 @@ run, measure or experiment [4]. That question is the reviewer's main work.
    lock only for that moment. The commit starts the next step.
 4. A study that is ready for its paper waits for its lead. The dispatcher calls
    the lead in its own chat, also when the paper was sent back, when a line of the
-   question needs a decision and when the study or idea has ended. A busy lead gets the message when it is free; a repeated
-   call arrives once; a paper that stays open brings one reminder, then a call to
-   the operator. Other rows go on.
+   question needs a decision and when the study or idea has ended. A busy lead
+   gets the message when it is free; a repeated call arrives once; a step that
+   stays open brings one reminder, then a call to the operator. Other rows go on.
 5. Every ending, and every run that got stuck, is also written once to the shared
    logbook. A run that fails or leaves the board unchanged holds only its own
    row, and the operator is called.
@@ -220,6 +231,8 @@ text is kept only where the licence or the site's terms allow a copy.
 
 ## Cross-Links
 
+- `research/insights/office-pipeline.md` -- how the steps start each other and how
+  the Agentic Hud shows them.
 - `agentic-research:README.md`, `agentic-research:forge/protocol.md` and
   `agentic-research:studies/protocol.md` -- the owners of every rule here.
 - `research/insights/harness-engineering.md` -- why state lives outside the

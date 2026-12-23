@@ -145,7 +145,7 @@ software installer or a hardware-isolated virtual machine.
 
 ## Operations and verification
 
-Check **MCP connections** in the [Workstation Hub](workstation-hub.md). Read
+Check **MCP connections** in the [Agentic Hud](workstation-hub.md). Read
 client identity, sample time, selected names and last-turn evidence
 separately. Readiness is discovery, not a successful task. Compare a
 permitted call and a denied test at the actual resource. Keep security
@@ -203,6 +203,6 @@ here, as long as those updates really happen.
 
 - [Agent sandboxing and security](../../library/coding-agentic-ai/agent-sandboxing-and-security.md) -- threats and isolation options.
 - [Role-owned MCP tools](role-owned-mcp-tools.md) -- specialist ownership and client verification.
-- [Workstation Hub](workstation-hub.md) -- viewing status versus taking action.
+- [Agentic Hud](workstation-hub.md) -- viewing status versus taking action.
 - [Hindsight](hindsight-system.md) -- private and shared memory.
 - [Constitution](../../governance/system-constitution.md), [Prime Directives](../../governance/system-primedirectives.md) and [system blueprint](../../governance/system-blueprint.md) -- authority, responsibilities and scope.
