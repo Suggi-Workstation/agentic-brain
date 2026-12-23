@@ -149,9 +149,10 @@ The stale index problem manifests through five distinct mechanisms:
 
 ### Repository-index implementation -- 2026-09-03
 
-The agentic-brain, agentic-forge, and investing-hub indexes now apply
-this principle through one validator shared by `index.py --check` and
-`query.py --check-freshness`. It rejects malformed heartbeat fields,
+The agentic-brain, agentic-research (then called agentic-forge),
+and investing-hub indexes apply this principle through one validator
+shared by `index.py --check` and `query.py --check-freshness`.
+It rejects malformed heartbeat fields,
 missing artifacts, model/dimension/chunking mismatch, chunk/vector
 shape or dtype mismatch, manifest/count inconsistency, changed or
 untracked Markdown, and HEAD divergence. Incremental indexing calls the
@@ -203,8 +204,8 @@ This insight would be invalidated if:
 
 ## Cross-Links
 
-- `research/insights/verification-is-the-bottleneck.md` -- related
-  insight on threshold vs. consistency thinking in system design
+- `research/insights/brain-search-system.md` -- how the repository
+  indexes check consistency before retrieval
 - `governance/system-constitution.md` -- affected governance:
   preflight verification standard
 - Session 2026-07-19: direct observation of 14/16 gap triggering

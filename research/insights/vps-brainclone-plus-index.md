@@ -26,15 +26,13 @@ links:
 # VPS Live Mirrors and Watcher -- How the Repo Clones and Search Indexes Stay Current
 
 The fleet VPS holds the working copies of the org's three content
-repositories (`agentic-brain`, `agentic-forge`, `investing-hub`) and a
+repositories (`agentic-brain`, `agentic-research`, `investing-hub`) and a
 search index for each. Agents on the VPS read and write these clones
-directly; GitHub is the mirror for the outside world. One program, the
-watcher (`/opt/repo-tools/watch.py`), runs once a minute and does two
-jobs: it keeps each clone and its GitHub repository equal in both
-directions, and it keeps every search index equal to the files it
-indexes. The same run keeps the search index of every agent workspace
-current. Agents therefore never push, pull or rebuild an index: they
-commit, and within a minute the commit is on GitHub and searchable.
+directly. The watcher (`/opt/repo-tools/watch.py`) runs once a minute.
+It syncs only `agentic-brain` with GitHub, in both directions. The private
+repositories stay on the server. The same run keeps the repository and
+workspace search indexes current. Agents commit locally and leave sync
+and indexing to the watcher.
 
 ## Parts
 
@@ -50,8 +48,8 @@ commit, and within a minute the commit is on GitHub and searchable.
 | Index data | `/srv/<name>/index/` | The built index, outside the repository; the tool reaches it as `~/.<name>-index` |
 | Logs | `/srv/<name>/logs/` | `<name>-pull.log` (sync) and `<name>-index.log` (index) |
 
-`<name>` is `brain`, `forge` or `investing`; the clones are
-`/srv/brain/agentic-brain`, `/srv/forge/agentic-forge` and
+`<name>` is `brain`, `research` or `investing`; the clones are
+`/srv/brain/agentic-brain`, `/srv/research/agentic-research` and
 `/srv/investing/investing-hub`. Clones, index data, logs and tools belong
 to the group `agents` and sit outside every agent's home, so no single
 agent's lifecycle owns them.
@@ -59,14 +57,14 @@ agent's lifecycle owns them.
 The crontab line:
 
 ```
-* * * * * /opt/repo-tools/watch.py /srv/brain/agentic-brain /srv/forge/agentic-forge /srv/investing/investing-hub 2>&1 | logger -t repo-watch
+* * * * * /opt/repo-tools/watch.py /srv/brain/agentic-brain /srv/research/agentic-research /srv/investing/investing-hub 2>&1 | logger -t repo-watch
 ```
 
 ## Targets
 
 | Kind | Found by | Synced with GitHub | Index tool | Index log |
 |:--|:--|:--|:--|:--|
-| Repository | its clone path on the crontab line | yes | `<clone>/<name>-index/` | `/srv/<name>/logs/<name>-index.log` |
+| Repository | its clone path on the crontab line | `agentic-brain` only | `<clone>/<name>-index/` | `/srv/<name>/logs/<name>-index.log` |
 | Agent workspace | every `<profiles>/<agent>/workspace-<agent>/` that contains `scripts/workspace-search/` | no | that folder | `<profiles>/<agent>/logs/workspace-search-refresh.log` |
 
 `<profiles>` is the Hermes profiles folder of the `hermes` user. A
@@ -79,7 +77,7 @@ folders are indexed is set in its own `config.yaml`
 Each target runs in its own thread, so a slow target delays no other. A
 run with nothing to do takes about a second.
 
-Sync, for repositories only, under the sync lock:
+Sync, for `agentic-brain` only, under the sync lock:
 
 1. `git fetch origin`.
 2. If the clone has commits that GitHub lacks, push them. The push waits
@@ -150,7 +148,7 @@ push, a failing check) is logged once, not every minute.
 ## Rules
 
 - Agents commit in the clone under their own name and never push, pull
-  or rebase there; the watcher publishes
+  or rebase there; the watcher publishes only the Brain
   (`governance/skills/repo-write-vps.md`).
 - Nobody rebuilds an index by hand in normal operation. `STALE` that
   lasts longer than a build is a fault to report, not a reason to
@@ -182,13 +180,13 @@ index runtime.
 | Add a repository | Clone it to `/srv/<name>/<repo>` with a `<name>-index/` tool folder, an index data folder and a logs folder like the existing three, add its two logs to `/etc/logrotate.d/brain-tools`, and append the clone path to the crontab line |
 | Add a workspace | Give the agent's workspace the `scripts/workspace-search/` folder; the next run builds its index |
 | Full rebuild after a change of embedding model, dimension or chunking | `cd /srv/<name>/<repo> && flock .git/repo-pull.index.lock env -u PYTHONPATH /opt/repo-tools/venv/bin/python <name>-index/index.py --force`; the lock keeps the watcher out |
-| Resolve a conflict | In the clone, naming yourself on each git command (`git -c user.name=<name> -c user.email=<email> ...`): `fetch origin`, `rebase origin/main`, fix the marked lines, `add` them, `rebase --continue`. The next run pushes the result |
-| Change the watcher | Run `python3 /opt/repo-tools/watch-test.py`; then prove it on the live repositories: a probe file committed in each clone must reach GitHub and the index on its own, and deleting it on GitHub must remove it from the clone and the index on its own |
+| Resolve a sync conflict | In the Brain clone, naming yourself on each git command (`git -c user.name=<name> -c user.email=<email> ...`): `fetch origin`, `rebase origin/main`, fix the marked lines, `add` them, `rebase --continue`. The next run pushes the result |
+| Change the watcher | Run `python3 /opt/repo-tools/watch-test.py`; then verify that adding and deleting a probe updates each index. Test GitHub sync in both directions only for the Brain |
 
 ## Limits
 
-- Up to one minute passes between a commit and its publication, and
-  between a change on GitHub and its arrival on the VPS.
+- For the Brain, up to one minute passes between a commit and its
+  publication, and between a change on GitHub and its arrival on the VPS.
 - A same-line conflict stops the sync of that repository until it is
   resolved; the other targets continue.
 - While GitHub is unreachable, sync waits; the index still follows local
@@ -211,6 +209,6 @@ index runtime.
 - `governance/skills/repo-write-vps.md` -- how an agent writes to a
   watched clone
 - `governance/skills/query-brain-vps.md`,
-  `governance/skills/query-forge-vps.md`,
+  `governance/skills/query-research-vps.md`,
   `governance/skills/query-investing-vps.md` -- the query procedures
 - `governance/template-insights.md` -- the template this file follows

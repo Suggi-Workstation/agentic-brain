@@ -13,7 +13,7 @@ disable-model-invocation: false
   lessons, research and decisions.
 - Library topics in any domain, agents' reflections, governance, templates,
   or insights.
-- Forge ideas, research, evaluations, proposals, protocol or method lessons.
+- Forge ideas, test plans, reviews and results, or Studies and their papers.
 - Portfolios, watchlist, companies, investment theses, valuation or scoring
   frameworks, screening data or financial source documents.
 
@@ -22,7 +22,7 @@ disable-model-invocation: false
 | Need | Repository | Query skill |
 |---|---|---|
 | Library topics, reflections, governance, templates, insights | `agentic-brain` | `query-brain-vps` |
-| Forge ideas, research, evaluations, proposals, protocol, method lessons | `agentic-forge` | `query-forge-vps` |
+| Forge ideas, test plans, reviews, results, studies, papers | `agentic-research` | `query-research-vps` |
 | Portfolios, watchlist, companies, theses, valuation/scoring frameworks, screening data, source documents | `investing-hub` | `query-investing-vps` |
 
 General investing concepts are Library topics; a specific company, valuation
@@ -32,8 +32,9 @@ or portfolio belongs to `investing-hub`.
 
 1. Load the selected query skill with `skill_view` and follow it fully,
    or use `suggi_vps_db` `repo_search` where available.
-   Prefer one available scope: `brain`, `forge`, `investing`, `workspace`
-   or `memory`. `all` includes accessible repositories, workspace and memory.
+   Prefer the selected repository's scope as listed by the tool. Use
+   `workspace` or `memory` for those sources. `all` includes accessible
+   repositories, workspace and memory.
    Request `logbook` or `handbooks` separately where offered. Check the
    reported age. For recent changes or `[STALE]`, verify the current source
    directly. For a repository index, run its `--check-freshness` where

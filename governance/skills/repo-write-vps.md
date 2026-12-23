@@ -18,7 +18,7 @@ follow that publication procedure instead.
 | Clone | Commit ends |
 |:--|:--|
 | `/srv/brain/agentic-brain` | Published: the watcher pushes it to GitHub |
-| `/srv/forge/agentic-forge`, `/srv/investing/investing-hub` | On this server: indexed, never pushed |
+| `/srv/research/agentic-research`, `/srv/investing/investing-hub` | On this server: indexed, never pushed |
 
 ## Procedure
 
@@ -75,9 +75,9 @@ follow that publication procedure instead.
    git merge-base --is-ancestor <commit-sha> origin/main
    ```
 
-   Forge and Investing: never compare with `origin`, whose copy is no
+   Research and Investing: never compare with `origin`, whose copy is no
    longer updated. Confirm the commit on local `main`, then `OK --` from the
-   freshness check in `query-forge-vps` or `query-investing-vps`.
+   freshness check in `query-research-vps` or `query-investing-vps`.
 
    ```bash
    git merge-base --is-ancestor <commit-sha> main
@@ -92,7 +92,7 @@ follow that publication procedure instead.
 - [ ] Staged diff and exact commit contain only the intended changes.
 - [ ] Commit author and committer match your name/email; Git settings unchanged.
 - [ ] Brain: exact commit is on origin/main after the watcher's push.
-- [ ] Forge or Investing: exact commit is on local main and the index reads `OK --`.
+- [ ] Research or Investing: exact commit is on local main and the index reads `OK --`.
 - [ ] Task-owned temporary files cleaned; unrelated files untouched.
 
 PASS requires every applicable check. Otherwise HALT and report the failed check.

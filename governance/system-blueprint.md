@@ -118,20 +118,12 @@ https://github.com/Suggi-Workstation/agentic-brain - *the shared brain hub.*
 - library/engineering-infrastructure
 - library/anthropology
 
-### #3 - agentic-forge (private)
-https://github.com/Suggi-Workstation/agentic-forge - *The agentic forge. Stage-based research and evaluation happen here.*
+### #3 - agentic-research (private)
 
-Private on GitHub (not visible to external guests). The live working copy sits
-on the VPS with local hybrid search indexing (`forge-index/`); it does not sync
-with GitHub, and the GitHub copy is no longer updated.
-
-| Path | Holds |
-|:--|:--|
-| `forge/` | Pipeline stages (`ideas/`, `plans/`, `reviews/`, `results/`, `approved/`, `graveyard/`) and `protocol.md`. |
-| `governance/` | Forge artifact templates. |
-| `logbook/` | Append-only `progress.log` and `errors.log`. |
-| `forge-index/` | Hybrid search tooling (indexer, query, eval). |
-| `scripts/`, `tests/` | Maintenance scripts and Forge validator tests. |
+The private repository and its search index (`research-index/`) live
+only on the server. The Forge tests ideas; in Studies, agents
+conduct original research and write a paper. The GitHub copy is outdated
+and still named `agentic-forge`; use `agentic-research:` for live links.
 
 ### #4 - investing-hub (private)
 https://github.com/Suggi-Workstation/investing-hub - *The investing hub. Private investing research and valuation frameworks.*

@@ -20,7 +20,8 @@ The Agentic Forge tests ideas. An owner or a core agent submits an idea on any
 subject together with the results that would show it succeeded or failed. The
 Forge plans a test, has the plan reviewed before any result exists, runs the
 test, and ends with one file that says approved or declined. It lives in the
-private repository `agentic-forge`; the rules are in its `forge/protocol.md`.
+private repository `agentic-research`; the rules are in
+`agentic-research:forge/protocol.md`.
 This page explains the design so that an agent can use it or build one like it.
 
 The failure it guards against is an idea approved on criteria that were bent to
@@ -84,10 +85,10 @@ on first.
 ## How the work starts and moves
 
 1. The author writes the idea from the template of its kind and submits it with
-   `scripts/forge-submit.py`. The script checks the form, the sources and the
-   criteria, then publishes the idea, its row on the board and the log entry in
-   one commit. A script and not a model does this, so a half-made submission
-   cannot enter.
+   `agentic-research:scripts/forge-submit.py`. The script checks the form, the
+   sources and the criteria, then publishes the idea, its row on the board and
+   the log entry in one commit. A script and not a model does this, so a
+   half-made submission cannot enter.
 2. A small dispatcher program sees the commit, reads the board and starts the
    next stage of the idea that has waited longest. There is no schedule and no
    model call in that choice, and one stage runs at a time.
@@ -140,8 +141,8 @@ can then decide whether it passed.
 
 ## Cross-Links
 
-- `agentic-forge:README.md` and `agentic-forge:forge/protocol.md` -- the owner of
-  every rule described here.
+- `agentic-research:README.md` and `agentic-research:forge/protocol.md` -- the
+  owner of every rule described here.
 - `research/insights/harness-engineering.md` -- why state lives outside the
   model's context.
 - `research/insights/loop-engineering.md` -- designing work that runs by itself.

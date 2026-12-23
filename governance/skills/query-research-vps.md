@@ -1,15 +1,15 @@
 ---
-name: query-forge-vps
-description: "Use when searching the shared agentic-forge index on the VPS."
+name: query-research-vps
+description: "Use when searching the shared agentic-research index on the VPS."
 user-invocable: true
 disable-model-invocation: false
 ---
 
-# Query-Forge-VPS -- Search the Agentic-Forge
+# Query-Research-VPS -- Search the Agentic-Research
 
 ## Purpose
 
-Searches `agentic-forge` with the watcher-maintained VPS index. The engine runs
+Searches `agentic-research` with the watcher-maintained VPS index. The engine runs
 embedding-based semantic search and BM25 keyword search in parallel, combines
 them with Reciprocal Rank Fusion (RRF), reorders the first fused chunks with a
 reranker when `reranker.enabled` is set in the tool's `config.yaml`, and returns
@@ -27,10 +27,10 @@ Gold questions are an offline quality test. They never influence live ranking.
 
 | Item | Path |
 |:--|:--|
-| Repository | `/srv/forge/agentic-forge` |
-| Search tool | `forge-index/` |
-| Index data | `~/.forge-index` (`/srv/forge/index`) |
-| Index log | `/srv/forge/logs/forge-index.log` |
+| Repository | `/srv/research/agentic-research` |
+| Search tool | `research-index/` |
+| Index data | `~/.research-index` (`/srv/research/index`) |
+| Index log | `/srv/research/logs/research-index.log` |
 
 Run repository commands as your own Linux user, never root. VPS-connected agents
 use their own established key door to run the same commands; this skill does not
@@ -46,11 +46,11 @@ to mask an inherited-package mismatch.
 ### 1. Verify watcher ownership
 
 ```bash
-find /srv/forge/logs/forge-index.log -mmin -5
+find /srv/research/logs/research-index.log -mmin -5
 ```
 
 The watcher (`/opt/repo-tools/watch.py`) writes to this log every minute while
-it serves `/srv/forge/agentic-forge`.
+it serves `/srv/research/agentic-research`.
 Do not run the watcher or rebuild the index during a normal query.
 
 PASS: the command prints the log's path. HALT: no output.
@@ -58,19 +58,19 @@ PASS: the command prints the log's path. HALT: no output.
 ### 2. Verify freshness
 
 ```bash
-cd /srv/forge/agentic-forge
-env -u PYTHONPATH /opt/repo-tools/venv/bin/python forge-index/query.py --check-freshness
+cd /srv/research/agentic-research
+env -u PYTHONPATH /opt/repo-tools/venv/bin/python research-index/query.py --check-freshness
 ```
 
 PASS: exit code 0 and output begins `OK --`. HALT: nonzero, `STALE`,
-`NO INDEX`, or `UNVERIFIED`; inspect `/srv/forge/logs/forge-index.log` and report the fault.
+`NO INDEX`, or `UNVERIFIED`; inspect `/srv/research/logs/research-index.log` and report the fault.
 Never hide a freshness failure by rebuilding first.
 
 ### 3. Query
 
 ```bash
-cd /srv/forge/agentic-forge
-env -u PYTHONPATH /opt/repo-tools/venv/bin/python forge-index/query.py "<question>" --top-k 20
+cd /srv/research/agentic-research
+env -u PYTHONPATH /opt/repo-tools/venv/bin/python research-index/query.py "<question>" --top-k 20
 ```
 
 Use the default hybrid mode. Use `--no-dense` or `--no-sparse` only for a
@@ -80,7 +80,7 @@ PASS: ranked repository paths and snippets returned. HALT: command failure.
 
 ### 4. Read results
 
-Read the top 3-5 relevant files from `/srv/forge/agentic-forge/<returned-path>`. Snippets
+Read the top 3-5 relevant files from `/srv/research/agentic-research/<returned-path>`. Snippets
 select candidates; they are not enough for understanding or citation.
 
 PASS: full files read before using their claims. HALT: conclusions drawn from
@@ -94,7 +94,7 @@ index, config, or runtime changes.
 ## Same-Repository Fallback
 
 If the index tool is unavailable but the repository is readable, use
-`search_files` against `/srv/forge/agentic-forge` with an appropriate Markdown filter, then
+`search_files` against `/srv/research/agentic-research` with an appropriate Markdown filter, then
 read the matching files. This is keyword-only and has no semantic ranking.
 
 If the repository itself is unavailable, HALT and report it. Never substitute
@@ -105,13 +105,13 @@ another repository's query skill; that silently searches the wrong corpus.
 These commands are maintenance gates, not part of each query:
 
 ```bash
-cd /srv/forge/agentic-forge
-env -u PYTHONPATH /opt/repo-tools/venv/bin/python forge-index/index.py --check
-env -u PYTHONPATH /opt/repo-tools/venv/bin/python forge-index/eval.py --validate-only
-env -u PYTHONPATH /opt/repo-tools/venv/bin/python forge-index/eval.py --verbose
-env -u PYTHONPATH /opt/repo-tools/venv/bin/python forge-index/eval.py --baseline <earlier eval-results.json>
-env -u PYTHONPATH /opt/repo-tools/venv/bin/python forge-index/eval.py --rerank on|off
-env -u PYTHONPATH /opt/repo-tools/venv/bin/python forge-index/self-test.py
+cd /srv/research/agentic-research
+env -u PYTHONPATH /opt/repo-tools/venv/bin/python research-index/index.py --check
+env -u PYTHONPATH /opt/repo-tools/venv/bin/python research-index/eval.py --validate-only
+env -u PYTHONPATH /opt/repo-tools/venv/bin/python research-index/eval.py --verbose
+env -u PYTHONPATH /opt/repo-tools/venv/bin/python research-index/eval.py --baseline <earlier eval-results.json>
+env -u PYTHONPATH /opt/repo-tools/venv/bin/python research-index/eval.py --rerank on|off
+env -u PYTHONPATH /opt/repo-tools/venv/bin/python research-index/self-test.py
 ```
 
 Run evaluation after model, chunking, fusion, or ranking changes and when the
@@ -126,7 +126,7 @@ config says.
 - [ ] Watcher wrote the index log within five minutes (PASS / HALT)
 - [ ] Python commands use the watcher venv with child-only `PYTHONPATH` removal; HALT unisolated invocations (PASS / HALT)
 - [ ] Freshness command returned exit 0 and literal `OK --` (PASS / HALT)
-- [ ] Query returned ranked paths from `agentic-forge` (PASS / HALT)
+- [ ] Query returned ranked paths from `agentic-research` (PASS / HALT)
 - [ ] Top 3-5 relevant files read in full (PASS / HALT)
 - [ ] No manual rebuild or write occurred during retrieval (PASS / HALT)
 
@@ -145,6 +145,6 @@ config says.
 
 ## Related
 
-- `forge-index/README.md` -- engine and evaluation commands
+- `agentic-research:research-index/README.md` -- engine and evaluation commands
 - `agentic-brain:research/insights/brain-search-system.md` -- retrieval design
 - `agentic-brain:research/insights/vps-brainclone-plus-index.md` -- watcher design

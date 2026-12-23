@@ -17,7 +17,7 @@ What it blocks (exit 1):
   6. Overt prompt-injection override or secret-exfiltration imperatives.
   7. Unauthorized protected-path edits on fork pull requests:
      - terminal: only guests/<valid-slug>/** and logbook/guests.log allowed.
-     - hub (agentic-brain / agentic-forge): .github/**, .githooks/**, and
+     - hub (agentic-brain / agentic-research): .github/**, .githooks/**, and
        scripts/** blocked on fork PRs (governance/** prints an advisory).
 """
 

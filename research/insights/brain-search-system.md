@@ -29,7 +29,7 @@ links:
 # Brain Search System -- The Complete Blueprint
 
 The repository search system turns the fleet's three Markdown repositories
-(`agentic-brain`, `agentic-forge`, and `investing-hub`) into fast, evaluated,
+(`agentic-brain`, `agentic-research`, and `investing-hub`) into fast, evaluated,
 fail-closed knowledge bases. Each repository ships its own sibling package
 (`<name>-index/`: `index.py`, `query.py`, `eval.py`, `config.yaml`,
 `gold-queries.yaml`, `self-test.py`) sharing one architecture: local dense
@@ -46,10 +46,10 @@ The original Brain search design came from an internal proposal of July
 
 | Part | Where | What it does |
 |:--|:--|:--|
-| Repo index package | `<repo>/<name>-index/` (`brain-index/`, `forge-index/`, `investing-index/`) | Versioned indexing, hybrid querying, gold-set evaluation, and regression tests (`self-test.py`) |
-| Derived index data | Local filesystem outside Git (`~/.brain-index/`, `~/.forge-index/`, `~/.investing-index/`; on the VPS symlinked to `/srv/<repo>/index/`) | `chunks.jsonl`, `vectors.npy` (float16, 1024-dim), `meta.json`, `manifest.json`, `heartbeat.json` |
+| Repo index package | `<repo>/<name>-index/` (`brain-index/`, `research-index/`, `investing-index/`) | Versioned indexing, hybrid querying, gold-set evaluation, and regression tests (`self-test.py`) |
+| Derived index data | Local filesystem outside Git (`~/.brain-index/`, `~/.research-index/`, `~/.investing-index/`; on the VPS symlinked to `/srv/<repo>/index/`) | `chunks.jsonl`, `vectors.npy` (float16, 1024-dim), `meta.json`, `manifest.json`, `heartbeat.json` |
 | Warm model daemon | `/opt/repo-tools/brain-embed.py` (`brain-embed.service`, loopback HTTP) | Keeps `IEITYuan/Yuan-embedding-2.0-en` and fallback ONNX `cross-encoder/ettin-reranker-150m-v1` loaded in RAM so queries skip cold model loads |
-| Watcher | `/opt/repo-tools/watch.py` (minute cron) | Syncs each clone with GitHub and runs incremental `index.py` (with chunk-text vector reuse) whenever files change |
+| Watcher | `/opt/repo-tools/watch.py` (minute cron) | Syncs only `agentic-brain` with GitHub and runs incremental `index.py` (with chunk-text vector reuse) whenever files change |
 | Database MCP search | `/opt/database-tools/mcp_server.py` + `search_runner.py` | Exposes `suggi_vps_db repo_search` across all three repos, the agent's workspace, mirrored memory, and `scope="logbook"` (`log_fts`) |
 | Routing skill | Shared skill `repo-search` (plus `query-*-vps` CLI skills) | Directs agents when to search which repo, how to read full files after hits, and how to handle degraded mode |
 
@@ -95,8 +95,8 @@ Every search runs the same two-stage pipeline (`hybrid_search` in `query.py`):
 ## Corpus Scope and Exclusions
 
 - **Included:** Markdown knowledge files across `governance/`, `library/`,
-  `research/`, and `reflections/` in `agentic-brain`, plus the corresponding
-  knowledge/proposal/research/company/framework folders in `agentic-forge` and
+  `research/`, and `reflections/` in `agentic-brain`, plus Forge tests and
+  Studies in `agentic-research` and company research and frameworks in
   `investing-hub`.
 - **Excluded from `.md` vector indexes:**
   - `**/SKILL.md` (enforced via `exclude_patterns` in `config.yaml`, `index.py`,
@@ -130,19 +130,19 @@ Every index is fail-closed before retrieval (`research/insights/stale-index-prob
   MRR, nDCG@20, rerank mode breakdown, and latency. `--baseline` runs a paired
   95% confidence interval comparison on reciprocal rank.
 
-### Verified Gold-Set Performance
+### Historical Gold-Set Results
 
 | Repository | Gold Queries | Top-1 | Top-3 | Top-5 | Recall@20 | MRR | nDCG@20 | Avg Latency |
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|
 | `agentic-brain` | 265 | 243 (91.7%) | 262 (98.9%) | 263 (99.2%) | 100.0% | 0.9533 | 0.9648 | 0.37 s/q |
-| `agentic-forge` | 43 | 33 (76.7%) | 38 (88.4%) | 41 (95.3%) | 100.0% | 0.8409 | 0.8794 | 0.39 s/q |
+| `agentic-research` (then called `agentic-forge`) | 43 | 33 (76.7%) | 38 (88.4%) | 41 (95.3%) | 100.0% | 0.8409 | 0.8794 | 0.39 s/q |
 | `investing-hub` | 41 | 39 (95.1%) | 41 (100.0%) | 41 (100.0%) | 98.8% | 0.9715 | 0.9670 | 0.25 s/q |
 
 ## Usage
 
 - **Core VPS agents (preferred):** Call `suggi_vps_db repo_search` with the narrowest
-  `scope` (`brain`, `forge`, `investing`, `workspace`, `memory`, `logbook`, or
-  `all`), then read matching files whole with `suggi_vps_db read` or `read_file`.
+  `scope` the tool offers for the target repository, then read matching files
+  whole with `suggi_vps_db read` or `read_file`.
 - **Direct CLI (standalone / non-MCP agents):**
   ```bash
   python <name>-index/query.py --check-freshness
