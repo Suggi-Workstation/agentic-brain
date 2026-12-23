@@ -498,3 +498,10 @@ Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
 Topics:
 - Liability-Driven Investing Makes Obligations the Portfolio Benchmark, but Leverage Turns Hedging Into Liquidity Risk (portfolio-risk-management): rewritten (corrected fabricated authors on BIS WP 1233 from Alfaro et al. to Pinter, Siriwardane, and Walker with direct PDF URL, sole-author attribution on BoE SWP 1019 to Pinter, institutional BIS authorship on Dec 2022 QR Box B, named SOA report authors Shang and Hossen, abrogated 2006 OECD/LEGAL/0341 replaced with active 2016 OECD/LEGAL/0429, removed unreadable EIOPA 2019 source, qualified linear risk-aversion and Pinter 2023 repo-vs-OIS multivariate results, fixed TPR publication dates and long-work parts-used entries, and aligned fund-liquidity-design See Also description; updated Background, Core Concepts, Evidence, Implications, and Sources to 19 fully read high-authority sources adding BoE/TPR 250 bps plus operational buffer standards, AIFMD Art. 25 300 bps buffer, Keel and Muller 1995, Ang et al. 2013, Jansen et al. 2024 Dutch swap margin-call counter-evidence, FSB 2024, TPR 2025 oversight data, ESMA 2026 stress test, and DNB Spring 2026 FSR)
 Domain coverage: reviewed across 1 domains.
+
+## [ENT-1111] | 2026-12-23 04:20 UTC | Librarian | library | ref: library/coding-agentic-ai/constrained-decoding-and-structured-output-enforcement.md | see: 20261223T041444Z
+Wrote topic Constrained Decoding and Structured Output Enforcement for Agents -- Grammar Masking, Dynamic Tool Dispatch, and Reasoning Tradeoffs to coding-agentic-ai. Weighted score: 9.5/10.0
+(core=9.5, scope=9.5, value=9.5, authority=9.8).
+Similarity overlap: 8%.
+Sources: 12 (12 high, 0 medium, 0 low).
+Cross-references: 7 topics.

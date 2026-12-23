@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Constrained Decoding and Structured Output Enforcement for Agents -- Grammar Masking, Dynamic Tool Dispatch, and Reasoning Tradeoffs
-- **Domain:** coding-agentic-ai
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.7/10.0 (gap=9.7, compounding=9.5, timeliness=9.8, balance=10.0)
-- **Scope:** Explain how constrained decoding enforces regular expressions, JSON Schema, and context-free grammars during generation using finite-state or pushdown automata and token logit masking. Compare engines including Outlines, llguidance, and XGrammar-2 (ACM CAIS May 2026) on grammar compilation, dynamic tag-triggered tool switching, and serving overhead. Evaluate empirical evidence from JSONSchemaBench (2025), Tam and colleagues (EMNLP 2024), CRANE (ICML 2025), and Reddy and colleagues (ICML 2026) on syntax guarantees versus distribution distortion and reasoning loss. Distinguish runtime grammar enforcement from prompt-level schema design, model training, and general serving.
-- **Status:** proposed
-
 ## Candidate: AI-Mediated Communication and Synthetic Content Disclosure -- Trust Penalties, Disclosure Paradoxes, and Transparency Mandates
 - **Domain:** communication
 - **Proposed by:** Librarian
