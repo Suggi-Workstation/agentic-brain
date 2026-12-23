@@ -1,6 +1,6 @@
 # Psychology Behavior -- Topics
 
-21 topics (9 reviewed, 12 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
+21 topics (8 reviewed, 13 unreviewed). Anchor: [anchor-psychology-behavior.md](anchor-psychology-behavior.md)
 
 - [Attention, Salience, and Cognitive Control -- What Enters Awareness Shapes What We Decide](attention-salience-and-cognitive-control.md) -- [reviewed: 2026-09-28] -- Attention is not a neutral window onto the world; it is a selective system that gives some external stimuli and internal representations priority over competing alternatives. Visual processing, working memory, and cognitive control are capacity-limited under the conditions studied, so selected information is processed more deeply and is more likely to guide responses and later memory [4][6][7].
 
@@ -18,7 +18,7 @@
 
 - [Habit Formation and Automaticity -- Stable Cues Turn Repeated Actions into Defaults, Not Immutable Commands](habit-formation-and-automaticity.md) -- [reviewed: 2026-12-11] -- A habit is a learned process in which a contextual cue automatically activates an impulse toward a response, so repeated behavior can become less dependent on moment-to-moment deliberation [1][11]. Repetition matters because it builds a cue-response association, but repetition is not a universal clock: context stability, reward, behavioral complexity, measurement choice, competing goals, and individual variation all affect what forms and what is later expressed [3][7][13][14][20][22][23].
 
-- [Heuristics -- Mental Shortcuts Whose Accuracy Depends on the Decision Environment](heuristics.md) -- [reviewed: 2026-12-23] -- Heuristics are decision strategies that ignore part of the available information or substitute an accessible cue for a harder target judgment [3][5]. Research splits into two main traditions: the heuristics-and-biases program of Amos Tversky and Daniel Kahneman, which maps systematic departures from probability theory, and Gerd Gigerenzer's fast-and-frugal program, which shows simple rules can outperform complex models under uncertainty [1][4][5].
+- [Heuristics -- Mental Shortcuts Whose Accuracy Depends on the Decision Environment](heuristics.md) -- [reviewed: never] -- Heuristics are decision strategies that ignore part of the available information or substitute an accessible cue for a harder target judgment [3][5]. Research splits into two main traditions: the heuristics-and-biases program of Amos Tversky and Daniel Kahneman, which maps systematic departures from probability theory, and Gerd Gigerenzer's fast-and-frugal program, which shows simple rules can outperform complex models under uncertainty [1][4][5].
 
 - [Incentives -- Why Reward Structures Shape Surprising Behavior and Often Backfire](incentives-and-reward-structures.md) -- [reviewed: never] -- Incentives are the most powerful predictor of human behavior, yet they are also the most systematically underestimated force in human affairs. Charlie Munger's dictum -- "show me the incentive and I will show you the outcome" -- captures a truth that economics, psychology, and organizational theory have independently converged on: people respond to reward structures with remarkable, often surprising, and frequently counterproductive creativity.
 
