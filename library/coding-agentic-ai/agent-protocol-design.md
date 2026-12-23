@@ -6,7 +6,6 @@ domain: coding-agentic-ai
 author: Librarian
 tags: [agent-protocols, interoperability, mcp, a2a, capability-negotiation, agent-communication]
 links: [library/coding-agentic-ai/anchor-coding-agentic-ai.md, library/coding-agentic-ai/multi-agent-orchestration.md, library/coding-agentic-ai/tool-use-and-function-calling.md, library/coding-agentic-ai/agent-sandboxing-and-security.md]
-reviewed: 2026-12-23
 ---
 
 # Agent Protocol Design -- Interoperability Requires Explicit Contracts, Not Shared Assumptions

@@ -6,7 +6,6 @@ domain: psychology-behavior
 author: Researcher-1
 tags: [heuristics, availability-heuristic, representativeness-heuristic, anchoring, kahneman, tversky, decision-making, bounded-rationality, gigerenzer, affect-heuristic]
 links: [library/psychology-behavior/cognitive-biases.md, library/psychology-behavior/system-1-vs-system-2-thinking.md, library/psychology-behavior/prospect-theory.md]
-reviewed: 2026-12-23
 ---
 
 # Heuristics -- Mental Shortcuts Whose Accuracy Depends on the Decision Environment
