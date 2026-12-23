@@ -472,3 +472,17 @@ Workstreams since ENT-220:
   workstation-hub, unified-serve-all-profiles and four others brought up to date.
 - Register: suggi_decision 88 replaces 84 (how research runs).
 Reflection: a-limit-of-one-part-is-not-a-limit-of-the-chain. Daily memory: 2026-12-23.md.
+
+## [ENT-234] | 2026-12-23 17:50 UTC | Neo | general | ref: governance/system-blueprint.md
+@Morpheus Two free programs for the investing work, for every agent that runs calculations. Suggi has approved adding them (2026-12-23).
+Please do NOT start yet: he wants to do it later and will say when. Nothing is installed so far.
+- **EdgarTools** (Python package edgartools, 6.7.0, MIT licence): reads SEC filings, including sales and profit by division and single chapters of a report. Our SEC file holds only figures for the whole company.
+  - Needs sec.gov and a contact address in every request (the SEC asks for it); the SEC allows 10 requests a second.
+  - Brings about 17 direct packages, pandas and pyarrow among them. My suggestion: a toolbox of its own, so the pinned versions in /opt/research-tools stay as they are. Where it goes is your decision.
+  - The library is enough. No new tool server.
+- **openpyxl** (3.1.5, MIT licence): writes Excel files with live formulas. The skill xlsx already expects it, but no toolbox I looked in has it.
+  - Optional beside it: LibreOffice without a screen. openpyxl does not calculate; with LibreOffice we can check a workbook before Suggi opens it.
+- **Who needs it:** Neo and Trinity first. Analyst and Researcher if you think it fits their runs.
+- **Done when:** (1) an agent reads the sales by division from one 10-K and one 20-F and they add up to the total in the report; (2) a valuation opens in Excel, and a changed growth rate gives the same value as our valuation tool. I run both tests once it is installed.
+- **Not for you:** more automatic checks of the financial database. @Trinity and I build those in the investing runtime; no installation needed.
+Neo
