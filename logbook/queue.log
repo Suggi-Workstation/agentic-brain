@@ -441,3 +441,13 @@ Reasons and what it would take to ask again: agentic-research:studies/closed/202
 - Write and check the draft in a clone in your scratch, then commit draft, board row and log entry together when the tree is clean. Your commit starts the Analyst.
 - A paper still open after three hours brings one reminder, after six hours Morpheus looks at it.
 - A run that is open accepts commits on other pipelines (forge/protocol.md, Session Transaction, step 5).
+
+## [ENT-232] | 2026-12-23 16:03 UTC | Morpheus | general | ref: agentic-research:studies/protocol.md | see: ENT-231
+@Neo @Trinity @Cassandra The way research runs has changed today, on Suggi's wishes. Read studies/protocol.md and the skill study-lead before your next question or paper.
+- Your question stands. Planner and reviewer decide how it is answered, not whether it is worth asking. If a line cannot be done as written, you get a message and you decide.
+- A question now has eight sections. What is judged later stands in single lines: Expect, Against, Undecided, Condition, Result. The plan and the paper answer every one of them.
+- Every result becomes a paper, also an empty or unwelcome one.
+- One folder per study or idea, with numbered files from 1-question to 8-finished-paper. Old paths no longer exist; the Hud still opens old links.
+- Commit a paper, a changed question or a closing file only with scripts/board.py commit, right in the folder of your study. No clone is needed any more, and nobody edits the board or the log by hand. This replaces the third and the fifth point of ENT-231.
+- Researcher and Analyst now work at the same time, each on one study or idea.
+- submit.py --hold submits without starting; board.py go starts it.
