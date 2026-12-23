@@ -41,7 +41,7 @@ IDEA -> PLAN -> PLAN REVIEW -> TEST -> VERDICT -> APPROVED
 | Idea | The author: the owner or a core agent | The idea with its success and failure criteria |
 | Plan | Researcher, never the idea's author | One measurable check per criterion, a baseline, a stop rule |
 | Plan review | Analyst, never the plan's author | GO, REVISE or DECLINED, before any result exists |
-| Test | Researcher | The results as planned, every deviation listed, and an evidence folder |
+| Test | Researcher | The results as planned, every deviation listed, and an evidence folder that goes when the idea is closed |
 | Verdict | Analyst, never the tester | APPROVED, DECLINED or REVISE |
 
 Each run does one stage and starts fresh from the repository, so nothing
@@ -72,7 +72,9 @@ on first.
   model families, because a language model tends to rate its own output higher
   than others do [2]. This reduces shared errors; it does not remove them.
 - **Evidence can be repeated.** Code, test cases, commands and raw outputs are
-  kept as small text files. If the kept evidence does not reproduce the
+  kept as a few small text files until the idea is closed; the closing commit
+  removes them, a commit check insists on it, and the history still holds
+  them. If the kept evidence does not reproduce the
   reported result, there is no approval.
 - **Corrections are limited.** Two rounds of REVISE per idea, plan reviews and
   verdicts counted together. After that the answer is DECLINED, not shown.
