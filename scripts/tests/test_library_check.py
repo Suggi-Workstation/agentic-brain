@@ -8,7 +8,7 @@ spec = importlib.util.spec_from_file_location("library_check", ROOT / "scripts/l
 tool = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(tool)
 TEMPLATE = (ROOT / "governance/template-library.md").read_text(encoding="utf-8")
-SHORT = "This plain sentence has exactly ten words in it now [1]. "
+SHORT = "This plain sentence has about ten words in it now [1]. "
 LONG = "This one " + "runs on " * 22 + "and ends here [2]. "
 
 
@@ -48,6 +48,12 @@ class LibraryCheck(unittest.TestCase):
         for start in ("*Media* ", "`code` ", "_Media_ "):
             words, average, over = tool.reading((start + "runs on for about twenty words and then " * 4 + "it ends here. ") * 3, 40)
             self.assertEqual(over, 0, start)
+
+    def test_strong_lists_absolute_cited_sentences_and_in_a_review_only_the_new_ones(self):
+        plain, old, new = "Clients should ask first [1].", "Servers must answer [2].", "This eliminates variance [3]."
+        text = topic(cite=" " + " ".join((plain, old, new, "All of this is my own view.")))
+        self.assertEqual(tool.strong(text), [old, new])
+        self.assertEqual(tool.strong(text, topic(cite=" " + old.replace("[2]", "[7]"))), [new])
 
     def test_a_review_may_not_make_a_topic_longer_or_harder_than_limit_and_old_version(self):
         long, longer = topic(core=6000), topic(core=7000)

@@ -59,7 +59,7 @@ in the published topic file.
 - [ ] `## Evidence` section present with empirical support, research findings, or case studies. Title MAY vary (e.g. `## Evidence and Research Foundation`) but MUST exist. Contains substantive content -- at least 900 words. (G12) (PASS / HALT)
 - [ ] `## Implications` section present -- why the topic matters, practical application. Contains substantive content -- at least 900 words. (G12) (PASS / HALT)
 - [ ] Written for the reader (G13): plain meaning before figures, only the deciding numbers, terms explained (PASS / HALT)
-- [ ] `python3 scripts/library-check.py <draft>` (a review adds `--review <captured topic>`) exits 0 (PASS / HALT)
+- [ ] `python3 scripts/library-check.py <draft>` (a review adds `--review <captured topic>`) exits 0; every sentence its `--strong` list shows was compared with the source (PASS / HALT)
 - [ ] Section minimums verified by word count on the extracted section text:
       `awk '/^## /{sec=$2; next} {c[sec]+=NF} END{for (s in c) print s, c[s]}' <topic-file>` (PASS / HALT)
 - [ ] Domain-specific body sections (if any) positioned correctly: between Core Concepts and Evidence, or between Implications and Sources (PASS / HALT)
@@ -292,11 +292,21 @@ coming back:
   general cause, or a reason the source does not give
 - a recommendation written as a binding rule, or a model estimate as an
   observed value
+- a stronger word than the source uses: must for should, always for
+  often, only or necessary where it sets no such limit, a dropped may
+- your own conclusion or advice with a citation number, as if the source
+  gave it: mark it as the author's and cite only the facts in it
+- a detail of a study taken from another paper's summary of it: open the
+  study itself
 - a claim credited to the wrong work, or to a paper that only cites it
 - a Sources link that opens another work or only an abstract
 - a See Also line that promises content the linked file lacks
 
-Correct or remove what the source does not say.
+Correct or remove what the source does not say. Then run
+`python3 scripts/library-check.py --strong <draft>` (a review adds
+`--review <captured topic>`). It lists the cited sentences with absolute
+wording: open the passage for each one and keep the word only if the
+source is as strong.
 
 ## See Also
 

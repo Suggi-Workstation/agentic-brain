@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Check a Library topic draft against the measurable rules of governance/template-library.md.
 
-usage: library-check.py [--review OLD] [--brain DIR] DRAFT
+usage: library-check.py [--strong] [--review OLD] [--brain DIR] DRAFT
 
 The limits are read from the template, never kept here. Prints one PASS, FAIL or NOTE line per rule and exits 1 on
 a FAIL. A review names the captured old topic with --review: the draft may then be as long and as hard to read as
 the limits allow or as the old topic was, whichever is more, because a review corrects and does not restyle.
-It cannot judge whether a source supports a claim: that stays the reader's work.
+It cannot judge whether a source supports a claim: that stays the reader's work. With --strong it only lists the
+cited sentences whose wording is absolute (must, only, always, because ...), in a review those new or changed, for
+comparison with their sources.
 """
 import argparse
 import pathlib
@@ -15,6 +17,10 @@ import sys
 
 FIELDS = ("name", "id", "tier", "domain", "author", "tags", "links")
 STOP = r"(?<!al\.)(?<!vs\.)(?<!e\.g\.)(?<!i\.e\.)(?<!U\.S\.)(?<!U\.K\.)(?<!No\.)(?<!pp\.)(?<!Dr\.)"
+
+STRONG = re.compile(r"\b(must|requires?|required|mandatory|mandates?|always|never|only|every|all|any|none|no longer|cannot|eliminat\w+|"
+                    r"prov(?:es?|ed|en)|demonstrat\w+|establish\w*|guarantee\w*|ensur\w+|inevitabl\w+|necessar\w+|because|causes?|"
+                    r"caused|drives?|driven|fails? to|entirely|exactly|virtually|creates?|prevents?)\b", re.I)
 
 
 def limits(template):
@@ -49,6 +55,17 @@ def reading(main, size):
 
 def before_sources(text):
     return re.split(r"(?m)^## Sources\s*$", re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S))[0]
+
+
+def strong(text, old=None):
+    """Cited sentences with absolute wording; with old, only those the old topic does not contain."""
+    def cited(topic):
+        body = re.sub(r"(?ms)^```.*?^```", "", before_sources(topic))
+        parts = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n|\n(?=\s*- |\s*\d+\. )", body)]
+        parts = [p for p in parts if p and not p.startswith("#")]
+        return [s for p in parts for s in re.split(r"(?<=[.!?])" + STOP + r"\s+(?=[\"'(*_`A-Z0-9])", p) if re.search(r"\[\d+\]", s)]
+    known = {re.sub(r"\[\d+\]", "", s) for s in cited(old)} if old else set()
+    return [s for s in cited(text) if STRONG.search(s) and re.sub(r"\[\d+\]", "", s) not in known]
 
 
 def check(text, template, brain, old=None):
@@ -109,10 +126,17 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("draft")
     ap.add_argument("--review", metavar="OLD")
+    ap.add_argument("--strong", action="store_true")
     ap.add_argument("--brain", default=str(pathlib.Path(__file__).resolve().parent.parent))
     a = ap.parse_args()
     template = (pathlib.Path(a.brain) / "governance/template-library.md").read_text(encoding="utf-8")
     old = pathlib.Path(a.review).read_text(encoding="utf-8") if a.review else None
+    if a.strong:
+        found = strong(pathlib.Path(a.draft).read_text(encoding="utf-8"), old)
+        print("%d cited sentences with absolute wording. Does the source say it as strongly?" % len(found))
+        for sentence in found:
+            print("-", " ".join(sorted({m[0].lower() for m in STRONG.finditer(sentence)})).upper(), "|", sentence)
+        return
     rows = check(pathlib.Path(a.draft).read_text(encoding="utf-8"), template, a.brain, old)
     for result, message in rows:
         print(result, message)
