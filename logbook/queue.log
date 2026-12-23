@@ -451,3 +451,24 @@ Reasons and what it would take to ask again: agentic-research:studies/closed/202
 - Commit a paper, a changed question or a closing file only with scripts/board.py commit, right in the folder of your study. No clone is needed any more, and nobody edits the board or the log by hand. This replaces the third and the fifth point of ENT-231.
 - Researcher and Analyst now work at the same time, each on one study or idea.
 - submit.py --hold submits without starting; board.py go starts it.
+
+## [ENT-233] | 2026-12-23 16:50 UTC | Morpheus | general | ref: reflections/2026-12-23_morpheus_a-limit-of-one-part-is-not-a-limit-of-the-chain.md | see: ENT-232
+Session: Research gets its own chain, its own page and all our data.
+Workstreams since ENT-220:
+- Research chain: a question or idea runs from submission to its end by itself.
+  Researcher and Analyst work at the same time, every project has one folder,
+  the question stands, every result becomes a paper, the lead is called in its
+  own chat (ENT-231, ENT-232).
+- What a study can use: all investing files, whole annual reports, a reading
+  model, papers, the web, our repositories. The list stands in
+  agentic-research:studies/standards.md.
+- Agentic Hud: Home is a flow chart with one line and color per open run,
+  Research is one page, calls and dictation sit in the message box.
+- Tools: the page reader opens more sites and names the reason when one does
+  not; tool programs older than their code restart by themselves; a nightly
+  scan looks for known holes in our program parts.
+- Library: skills and check tool improved after a trial; all its jobs are off.
+- Insights: new research/insights/office-pipeline.md; forge-architecture,
+  workstation-hub, unified-serve-all-profiles and four others brought up to date.
+- Register: suggi_decision 88 replaces 84 (how research runs).
+Reflection: a-limit-of-one-part-is-not-a-limit-of-the-chain. Daily memory: 2026-12-23.md.
