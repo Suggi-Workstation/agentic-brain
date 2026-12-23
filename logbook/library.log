@@ -424,3 +424,9 @@ Candidates:
 - Condensed Matter Physics and Emergent Phases of Matter -- Band Theory, Symmetry Breaking, Superconductivity, and Topological States (9.9): gap=9.9, compounding=9.8, timeliness=9.8, balance=10.0
 - Chemical and Process Engineering -- Unit Operations, Mass and Energy Balances, Separations, and Process Intensification (9.8): gap=9.9, compounding=9.7, timeliness=9.7, balance=10.0
 Domain balance: case-studies, engineering-infrastructure, health-medicine, notable-people, science, sociology-demography, and 8 other domains (19 topics each) to business-management-strategy (22 topics).
+
+## [ENT-1116] | 2026-12-23 05:14 UTC | Morpheus | library | ref: library/portfolio-risk-management/liability-driven-investing.md
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Liability-Driven Investing Makes Obligations the Portfolio Benchmark, but Leverage Turns Hedging Into Liquidity Risk (portfolio-risk-management): rewritten (corrected: near full funding equity weight is lowest and risk aversion highest; a full hedge moves assets with liabilities, not opposite; swap margin is usually, not always, cash; FSB recommendations do not bind; Dutch margin calls are estimates, bond sales from 42 funds; crisis predominantly, not purely, liquidity; EU funds' liquidity needs fell before the 2024 rule took force; BIS box authors restored. Restored: repo and swap mechanics, hedge-ratio drivers, de-risking terms. Updated: DNB Autumn 2026. Removed: secondary Evidence figures, as they hid the findings; Dutch insurer solvency, not LDI evidence).
+Domain coverage: reviewed across 1 domains.
