@@ -6,709 +6,660 @@ domain: psychology-behavior
 author: Researcher-1
 tags: [heuristics, availability-heuristic, representativeness-heuristic, anchoring, kahneman, tversky, decision-making, bounded-rationality, gigerenzer, affect-heuristic]
 links: [library/psychology-behavior/cognitive-biases.md, library/psychology-behavior/system-1-vs-system-2-thinking.md, library/psychology-behavior/prospect-theory.md]
+reviewed: 2026-12-23
 ---
 
 # Heuristics -- Mental Shortcuts Whose Accuracy Depends on the Decision Environment
 
-Heuristics are decision strategies that ignore part of the available
-information or substitute an accessible cue for a harder target judgment
-[3][5]. Research splits into two main traditions: the heuristics-and-biases
-program of Amos Tversky and Daniel Kahneman, which maps systematic
-departures from probability theory, and Gerd Gigerenzer's fast-and-frugal
-program, which shows simple rules can outperform complex models under
-uncertainty [1][4][5]. Across replications and field studies, heuristics
-are neither universally flawed nor universally optimal; their accuracy
-depends on how well the shortcut matches the decision environment
-[5][6][8][10].
+Heuristics are mental shortcuts: rules of judgment that use only part of
+the available information, or that answer a hard question by answering
+an easier one [3][5]. Amos Tversky and Daniel Kahneman showed where such
+shortcuts lead to predictable errors, while Gerd Gigerenzer and his
+colleagues showed that simple rules can match or beat complex models
+when the future is uncertain [1][4][5]. Read together, the two programs
+suggest that a shortcut is as good as its fit with the situation in
+which it is used [5][6].
 
 ## Background
 
 ### From Rational Choice and Intuitive Statistics to Bounded Rationality
 
-For much of the twentieth century, formal theories of choice in economics
-and statistics relied on expected utility maximization and Bayesian
-updating [4][5]. These models assume that decision makers know every
-relevant option, consequence, and probability, and can combine all
-information without error [4][5]. Leonard Savage (1954), as discussed by
-Gigerenzer and Gaissmaier (2011), called such fully known settings "small
-worlds" [5]. He contrasted them with "large worlds," where key
-probabilities are unknown or must be estimated from sparse, noisy data
-[5].
+The classical model of rational choice assumes a person who knows every
+relevant option, its consequences and their probabilities, in a world
+without surprises [5]. Leonard Savage (1954), as discussed by Gigerenzer
+and Gaissmaier (2011), called such fully known settings "small worlds"
+[5]. In "large worlds," part of the relevant information is unknown or
+must be estimated from small samples [5].
 
-Before the 1970s, many psychologists viewed human inference as a rough
-match to probability theory [16]. Researchers including Jean Piaget,
-Barbel Inhelder, Egon Brunswik, and Ward Edwards studied reasoning using
-physical random devices and many learning trials [16]. Reviewing 110
-experiments, Peterson and Beach (1967), as summarized by Gigerenzer
-(2025), concluded that statistical laws were a good first approximation
-to human inference [16]. People appeared to behave as "conservative"
-Bayesians who revised beliefs in the right direction, though too slowly
-[16].
+Before the 1970s, many psychologists saw human inference as a rough
+match to probability theory [16]. Jean Piaget and Barbel Inhelder tested
+children with random devices, and Ward Edwards compared adults'
+judgments with Bayes' rule, the formula for updating a belief on new
+evidence [16]. Peterson and Beach (1967), as summarized by Gigerenzer
+(2025), reviewed 110 experimental articles. They concluded that the laws
+of statistics were a good first approximation of how people infer [16].
+People seemed to be good but "conservative" Bayesians [16]. In this
+debate the word means that they give new evidence too little weight [1].
 
-Herbert Simon challenged classical optimization by introducing bounded
-rationality in the 1950s [4][5]. Real decision makers face limited time,
-incomplete information, and finite memory, so they often satisfice --
-choosing the first option that meets an aspiration level instead of
-searching exhaustively for the optimum [4][5]. Simon did not merely state
-a constraint. Together with Allen Newell, he built formal heuristic
-search models to trim vast search spaces, and he described rationality as
-a scissors whose two blades are cognitive limits and environmental
-structure [4][5].
+Herbert Simon had already questioned the ideal from another side in the
+1950s [4][5]. Real decision makers have limited time, knowledge and
+computing power, so they often satisfice: they take the first option
+that meets a chosen standard instead of searching for the best one
+[4][5]. With Allen Newell, Simon also built formal models of heuristics
+that cut down large search spaces [5]. He compared rationality to a pair
+of scissors: one blade is the structure of the task, the other the
+capacity of the mind [4].
 
 ### The Heuristics and Biases Program
 
-In the early 1970s, Daniel Kahneman and Amos Tversky transformed how the
-behavioral sciences viewed mental shortcuts [1][3][16]. Instead of using
-physical random devices over repeated trials, they gave concise single
-text problems to high-school students, undergraduates, and statistically
-trained scientists [1][2][16]. Their first joint study surveyed
-experienced research psychologists at professional meetings [1][3][6].
-Even trained methodologists neglected sample size when estimating
-statistical power and replicability [1][3][6].
+In the early 1970s, the work of Kahneman and Tversky moved attention
+from how well people follow probability theory to how they depart from
+it [1][16]. Their first joint study asked methodologists and
+statisticians, including two authors of statistics textbooks, to choose
+sample sizes for realistic studies [6]. Even these experts followed
+intuitions that broke rules they knew well [3][6]. For example, they put
+too much trust in small samples [1].
 
-In their landmark 1974 Science review, Tversky and Kahneman grouped these
-judgment patterns under three core heuristics: representativeness,
-availability, and adjustment from an anchor [1]. They emphasized that
-these rules are "highly economical and usually effective," while showing
-that they produce severe, systematic errors when the mental cue diverges
-from the target property [1]. Because the 1974 paper offered no unified
-definition of a heuristic, Kahneman and Shane Frederick later framed
-representativeness, availability, and the affect heuristic as cases of
-attribute substitution [3]. In this dual-system account, fast, automatic
-System 1 impressions are monitored -- often loosely -- by slower,
-deliberate System 2 reasoning [3]. Crucially, Kahneman noted in his 2002
-Nobel lecture that anchoring falls outside attribute substitution,
-because an anchor elevates a candidate value on the target scale rather
-than substituting a different attribute [3].
+Their 1974 review in Science sorted such errors under three heuristics:
+representativeness, availability, and adjustment from an anchor [1]. It
+called them "highly economical and usually effective," but prone to
+"systematic and predictable errors" [1].
+
+The 1974 article gave no general definition of a heuristic [3]. Kahneman
+and Shane Frederick later supplied one, called attribute substitution: a
+person asked about one property answers with a related property that
+comes to mind more easily [3]. In their account, fast and automatic
+thinking (System 1) proposes the answer, and slow, deliberate thinking
+(System 2) may or may not correct it [3]. The definition covers
+representativeness and availability, and it added a newer case, the
+affect heuristic [3]. It leaves out anchoring, which makes one value on
+the scale more accessible but does not swap one property for another
+[3].
 
 ### Ecological Rationality and Naturalistic Decision Making
 
-Two later programs pushed back against treating heuristics mainly as
-sources of bias [4][5][6]. Starting in the 1990s, Gerd Gigerenzer and
-colleagues formalized heuristics as explicit algorithms and judged them
-by ecological rationality -- how accurately they perform in real
-environments -- rather than by content-free logical coherence [4][5].
-Computer competitions and field studies showed that ignoring information
-can cut estimation error and yield "less-is-more" effects [4][5].
+Two other programs objected to treating heuristics mainly as sources of
+error. In the 1990s, Gigerenzer and colleagues began to write heuristics
+down as exact step-by-step rules and to test how well they predict real
+quantities [4][5]. Their standard is ecological rationality: the
+question is in which environments a given strategy does better than
+others [5]. Some tests showed a "less-is-more" effect, in which using
+less information gave more accurate predictions [5].
 
-At the same time, Gary Klein and naturalistic decision-making researchers
-studied experienced practitioners, such as firefighting commanders and
-neonatal intensive-care nurses, acting under acute time pressure [6]. In
-an adversarial collaboration, Kahneman and Klein (2009) reached a shared
-framework [6]. Intuitive judgments reflect genuine skill when an
-environment supplies valid cues and rapid feedback, but they mislead when
-those conditions are absent [6]. Together, these three traditions shifted
-the central question from whether heuristics are rational to when
-specific shortcuts help or hurt [3][5][6].
+Meanwhile Gary Klein and others studied how professionals decide at
+work, an approach called naturalistic decision making [6]. Fire
+commanders usually considered a single option, recognized from years of
+experience, and checked it in their imagination before acting [6].
+Nurses in neonatal intensive care could spot life-threatening infections
+before blood tests did, without at first being able to say how [6].
+
+Kahneman and Klein (2009) then wrote a joint paper to find out where
+they really disagreed [6]. They agreed that skilled intuition needs two
+things: an environment with stable, usable cues, and enough practice
+with good feedback to learn them [6]. Where either is missing, a
+confident intuition may still turn out right, but there is little reason
+to trust it [6].
 
 ## Core Concepts
 
 ### The Availability Heuristic
 
-The availability heuristic judges the frequency of a class or the
-likelihood of an event by how easily relevant examples, associations, or
-scenarios come to mind [1][2]. Because frequent events usually leave
-stronger memory traces, ease of recall is often an informative cue
-[1][2]. The shortcut fails when retrievability is driven by factors
-unrelated to true frequency, such as vividness, fame, recency, or the
-way memory search is organized [1][2].
+People who use the availability heuristic judge how common or likely
+something is by how easily examples come to mind [1][2]. This often
+works, because frequent events are usually recalled better and faster
+than rare ones [1]. It fails when something other than frequency makes
+examples easy to recall, such as fame, a recent experience, or the way
+memory is searched [1][2].
 
-Tversky and Kahneman (1973) tested availability across ten experiments
-with roughly 1,500 participants [2]. In their letter-position study, 152
-respondents judged whether five English consonants (K, L, N, R, and V)
-appear more often as the first letter or the third letter of words of
-three or more letters [2]. Although all five letters occur more often in
-third place -- K is roughly twice as frequent there -- 105 participants
-chose the first position versus 47 who chose the third [2]. The median
-estimated ratio was 2 to 1 in favor of the first position, and accuracy
-payoffs did not erase the bias [2]. In a separate study, participants
-heard lists of 39 names containing 19 famous figures of one sex and 20
-less famous figures of the other [2]. Eighty of 99 judges mistakenly
-reported that the sex with famous names was more numerous [2].
+Tversky and Kahneman (1973) tested the idea in ten studies [2]. In the
+best known, 152 people judged whether each of five consonants, such as
+K, appears more often as the first or as the third letter of a word [2].
+Words are easier to find by their first letter, and 105 of the 152 chose
+the first position for most of the letters [2]. In fact all five are
+more frequent in third place [2]. In another study, people heard 39
+names: 19 famous people of one sex and 20 less famous people of the
+other [2]. Of 99 listeners, 80 wrongly said that the sex with the famous
+names was the larger group [2].
 
-Tversky and Kahneman documented three distinct availability mechanisms
-[1][2]:
+The heuristic can mislead in three ways:
 
-- **Retrievability and search structure:** Salient, familiar, or recent
-  instances come to mind faster, and people search memory more easily by
-  a word's opening letter than by its third letter [1][2]. Seeing an
-  overturned car by the roadside temporarily inflates the perceived risk
-  of traffic accidents even when baseline danger has not changed [1][2].
-- **Imaginability and scenario construction:** When examples are not
-  stored directly in memory, people judge likelihood by how easily they
-  can construct cases or stories [1][2]. Asked how many distinct
-  committees of 2 versus 8 people can be formed from 10 people,
-  participants gave median estimates of 70 for 2-member committees and 20
-  for 8-member committees, even though both equal exactly 45 [1][2].
-- **Associative strength and illusory correlation:** Strong prior links
-  between two concepts inflate estimates of how often they co-occurred
-  [1][2]. As a result, judges perceive relationships that are absent or
-  even negative in the actual data [1][2].
+- **Ease of recall:** Vivid or recent cases weigh too much. Seeing an
+  overturned car by the road raises the felt risk of an accident for a
+  while, although the roads are no more dangerous than before [1][2].
+- **Ease of imagining:** When no examples are stored, people judge by
+  how easily they can construct them [1]. Asked how many different
+  committees can be formed from 10 people, they gave a median answer of
+  70 for committees of two and 20 for committees of eight [1]. The
+  correct answer is 45 in both cases, but small committees are easier to
+  picture [1].
+- **Strength of association:** Two things that seem to belong together
+  are remembered as having occurred together [1]. Participants in one
+  study kept "seeing" such a link even when the true correlation was
+  negative [1].
 
-Later research refined and limited the availability account. Norbert
-Schwarz and colleagues (1991), as reviewed by Kahneman (2002) and Tamayo
-et al. (2026), separated the subjective ease of recalling items from the
-sheer number of recalled examples [3][12]. Furthermore, availability does
-not always explain frequency estimates. When Sedlmeier, Hertwig, and
-Gigerenzer (1998), reviewed by Gigerenzer and Gaissmaier (2011),
-independently measured retrieval speed and the number of recalled words
-in the letter-position task, neither predicted frequency judgments as
-well as actual letter frequencies did [5][16]. Preregistered experiments
-by Tamayo, Ayala, and Olivera-La Rosa (2026) likewise found that
-ease-of-retrieval manipulations did not shift credibility ratings for
-ambiguous news headlines when task difficulty was high and familiarity or
-argument direction dominated [12].
+The explanation itself has been challenged. Sedlmeier and colleagues
+(1998), as reviewed by Gigerenzer and Gaissmaier (2011), turned
+availability into two measurable quantities: how fast a first word is
+retrieved, and how many words are retrieved in a fixed time [5]. Neither
+predicted people's estimates; the actual frequencies predicted them best
+[5].
 
 ### The Representativeness Heuristic
 
-The representativeness heuristic evaluates the probability that a case
-belongs to a category, or that a sample came from a process, by how
-closely it resembles the prototype of that category or process [1][8]. In
-Tversky and Kahneman's (1974) example, "Steve" is described as shy,
-withdrawn, tidy, and detail-oriented [1]. Because Steve resembles the
-stereotype of a librarian more than that of a farmer, judges tend to rank
-librarian as more likely despite farmers vastly outnumbering librarians
-[1].
+People who use the representativeness heuristic judge how likely it is
+that a case belongs to a group, or that an event came from a certain
+process, by how much the one resembles the other [1]. Tversky and
+Kahneman (1974) describe Steve, who is shy, tidy and fond of detail [1].
+He sounds like a librarian, so people tend to rate that as likely. The
+fact that there are many more farmers than librarians should count, but
+resemblance does not reflect it [1].
 
-Two classic experiments are frequently conflated and should be kept
-distinct [1][3]. In the engineer-lawyer study reported in Tversky and
-Kahneman (1974), participants read sketches supposedly sampled at random
-from a pool of either 70 engineers and 30 lawyers or 30 engineers and 70
-lawyers [1]. Given no sketch, respondents matched the prior base rates
-(0.70 and 0.30) [1]. Given an uninformative sketch ("Dick"), however,
-they rated the probability of being an engineer at 0.50 in both pools,
-ignoring the stated base rates [1]. By contrast, the Tom W. study
-(Kahneman and Tversky, 1973, reviewed by Kahneman, 2002) never gave a
-70-to-30 pool [3]. Psychology graduate students ranked nine graduate
-fields after reading a stereotypic sketch based on dubious high-school
-tests [3]. Their likelihood rankings correlated at 0.97 with similarity
-rankings, even though similarity correlated at -0.65 with estimated field
-sizes [3].
+Two classic experiments are easy to confuse. In the engineer-lawyer
+study, people read short sketches said to come from a pool of 70
+engineers and 30 lawyers, or the reverse [1]. Without a sketch, they
+used these proportions correctly [1]. With a sketch that said nothing
+useful, they put the chance of an engineer at 50 percent in both pools
+[1]. The Tom W. study gave no proportions at all [3]. People ranked nine
+fields of graduate study for a student described as orderly, mechanical
+and unsociable [3]. They were told that the sketch rested on doubtful
+tests, and it was written to fit the smaller fields [3]. Their ranking
+by probability was almost the same as another group's ranking by
+resemblance (a correlation of 0.97, where 1 is perfect agreement) [3].
 
-Judging probability by similarity produces four major statistical
-distortions [1][3][8]:
+Judging by resemblance leads to four kinds of error:
 
-- **Base-rate neglect:** Judges underweight prior category frequencies
-  when stereotypic case descriptions are present [1][3]. Yet Kahneman
-  (2002) explicitly acknowledged that base-rate neglect in the explicit
-  engineer-lawyer paradigm is fragile [3]. Gigerenzer, Hell, and Blank
-  (1988), as cited by Kahneman (2002) and Gigerenzer (2025), found that
-  having participants draw descriptions from a physical urn largely
-  eliminated the error [3][16].
-- **Insensitivity to sample size:** Sample size does not change how
-  closely a sample proportion matches a population average, so people
-  often neglect it [1][8]. In Tversky and Kahneman's (1974) two-hospital
-  problem, 53 of 95 undergraduates judged a large hospital (about 45
-  births per day) and a small hospital (about 15 births per day) equally
-  likely to record days with more than 60 percent boys [1]. Twenty-one
-  picked the larger hospital and only 21 picked the statistically correct
-  smaller hospital [1].
-- **The conjunction fallacy:** In the Linda problem (Tversky and
-  Kahneman, 1983, reviewed by Kahneman, 2002), participants ranked eight
-  statements about a philosophy major active in social justice [3].
-  Eighty-nine percent ranked "bank teller and active in the feminist
-  movement" as more probable than "bank teller," violating the rule that
-  a conjunction cannot be more likely than either component [3]. Error
-  rates dropped sharply among statistically trained respondents on
-  stripped-down two-item comparisons [3]. Across four studies by Hertwig
-  and Gigerenzer (1999), reviewed by Gigerenzer (2025), asking about
-  frequencies ("how many out of 100") cut conjunction errors from 84
-  percent to 7 percent [16].
-- **Misconceptions of chance and regression:** People expect short random
-  sequences to look balanced, rating H-T-H-T-T-H as more likely than
-  H-H-H-T-T-T and fueling the gambler's fallacy [1]. They also overlook
-  regression toward the mean. Tversky and Kahneman (1974) noted flight
-  instructors who concluded that scolding improved rough landings while
-  praise worsened smooth ones, mistaking statistical regression for
-  causal feedback [1]. Still, statistical norms require close checking.
-  Miller and Sanjurjo (2018), reviewed by Gigerenzer (2025), showed that
-  a small-sample selection bias overturned the classic claim of a "hot
-  hand fallacy" in basketball free throws [16]. Hahn and Warren (2009),
-  also reviewed by Gigerenzer (2025), showed that H-H-H-T genuinely
-  appears more often than H-H-H-H across a finite 20-flip sequence (about
-  75 percent versus 50 percent) [16].
+- **Neglect of base rates:** A base rate is how common a category is to
+  begin with. A vivid description can crowd it out [1][3]. Kahneman
+  (2002) himself called the effect fragile when the base rates are
+  stated openly, as in the engineer-lawyer study [3]. When Gigerenzer,
+  Hell and Blank (1988) let people draw the descriptions from a real
+  urn, the neglect largely disappeared, as Gigerenzer (2025) reports
+  [16].
+- **Neglect of sample size:** A town has a large hospital with about 45
+  births a day and a small one with about 15 [1]. Which has more days on
+  which over 60 percent of the babies are boys? The small one, because
+  small samples stray further from the average [1]. Of 95 students, 53
+  said "about the same" and only 21 chose the small hospital [1].
+- **The conjunction fallacy:** Linda is described as outspoken and
+  concerned with social justice [3]. In one version, 89 percent ranked
+  "bank teller and active in the feminist movement" as more probable
+  than "bank teller," although the first group is contained in the
+  second [3]. In a bare two-option version, statistically trained people
+  made the error far less often [3]. Wording matters too. In four
+  studies by Hertwig and Gigerenzer (1999), as reported by Gigerenzer
+  (2025), 84 percent made the error when asked which is "more probable,"
+  but 7 percent when asked "how many" [16]. The word "and" is ambiguous
+  as well: someone who invites "friends and colleagues" usually means
+  both groups, not only people who are both [16].
+- **Misreading chance:** People expect even a short random sequence to
+  look random [1]. The gambler's fallacy follows from this. After a long
+  run of red at the roulette wheel, most people feel that black is due
+  [1]. But the wheel does not correct itself: earlier spins are only
+  diluted by later ones, not balanced out [1]. People also overlook
+  regression toward the mean, the tendency of an extreme result to be
+  followed by a more ordinary one [1]. Flight instructors saw good
+  landings get worse after praise and bad ones improve after criticism,
+  and wrongly concluded that praise does harm and criticism helps [1].
+
+Researchers can misread chance as well. A famous study called the "hot
+hand" in basketball, the belief that a player can be on a scoring
+streak, an illusion [16]. Miller and Sanjurjo (2018), as reported by
+Gigerenzer (2025), found a statistical flaw in the analysis, and the
+corrected data showed a hot hand in free throws [16]. Most people also
+think that three heads followed by a tail come up more often than four
+heads in a row, and researchers called this a mistake [16]. Yet in 20
+flips of a fair coin, the first pattern has about a 75 percent chance of
+appearing at least once, and the second about 50 percent [16]. (The
+average number of appearances is the same for both, by the author's
+calculation, because runs of heads come in clusters.)
+
+How a problem is shown can also decide which shortcut people use.
+Tversky and Kahneman (1973) gave the same chance problem in two forms
+[2]. Drawn as paths through a grid, only 13 of 73 people picked the more
+frequent of two outcomes, because paths of the other kind were easier to
+construct [2]. Told as a card game, 71 of 82 picked it, because it
+looked like the mix of the pack [2].
 
 ### Anchoring and Adjustment
 
-Anchoring occurs when numerical estimates remain pulled toward an initial
-starting value, even when that anchor is arbitrary or uninformative
-[1][9]. In Tversky and Kahneman's (1974) wheel-of-fortune study,
-participants watched a rigged wheel stop on 10 or 65, judged whether the
-share of African nations in the United Nations was higher or lower, and
-gave an estimate [1]. Median estimates were 25 percent after the 10
-anchor and 45 percent after the 65 anchor, and accuracy payoffs did not
-shrink the gap [1]. Incomplete mental calculation creates similar
-anchoring. High-school students given five seconds to estimate
-`1 x 2 x ... x 8` gave a median of 512, whereas those shown
-`8 x 7 x ... x 1` gave a median of 2,250, both far below 40,320 [1].
+Anchoring means that an estimate stays too close to a starting number,
+even one that is plainly irrelevant [1]. Tversky and Kahneman (1974)
+spun a wheel of fortune in front of their participants and asked whether
+the share of African countries in the United Nations was above or below
+the number it showed [1]. People who saw 10 then gave a median estimate
+of 25 percent, and people who saw 65 gave 45 percent [1]. Paying for
+accuracy did not reduce the gap [1].
 
-Tversky and Kahneman (1974) also linked anchoring to compound probability
-errors and overconfident confidence intervals [1]. Anchoring on a single
-step's success rate leads people to overestimate conjunctive events,
-such as every stage of a complex project finishing on time [1]. The same
-insufficient adjustment leads them to underestimate disjunctive risks,
-such as at least one failure in a complex machine [1]. Similarly,
-adjusting outward from a best guess leaves subjective confidence
-intervals too narrow: across calibration studies reviewed in 1974, true
-values fell outside judges' 98-percent intervals roughly 30 percent of
-the time [1].
+The anchor can also be a person's own first step. Given five seconds to
+estimate the product of 1, 2, 3 and so on up to 8, students gave a
+median of 512 [1]. Given the same numbers from 8 down to 1, others gave
+2,250 [1]. The correct answer is 40,320 [1]. The same habit helps to
+explain two planning errors. People overrate the chance that a project
+with many likely steps will succeed as a whole [1]. The reverse holds
+for risk: when each part of a complex system rarely fails, people
+underrate the chance that at least one essential part will [1]. They
+also give ranges that are too narrow: in the studies reviewed in 1974,
+the true value fell outside ranges meant to cover 98 percent of cases
+about 30 percent of the time [1].
 
-Anchoring appears reliably in legal and valuation decisions [9][15]. In
-courtroom studies by Englich and Mussweiler (2001), summarized by Berthet
-(2022) and analyzed in Bystranowski et al. (2021), criminal trial judges
-given a prosecutor's demand of 34 months averaged sentences of 24.41
-months, versus 17.64 months after a 12-month demand [9][15]. In Guthrie
-et al. (2001), reviewed by Berthet (2022), federal magistrate judges
-awarded $882,000 on average after ruling on a $75,000 jurisdictional
-motion, compared with $1,249,000 without that motion [15].
+Professionals are not immune. In a study by Englich and Mussweiler
+(2001), as summarized by Berthet (2022), trial judges heard that the
+prosecutor demanded either 34 or 12 months for the same crime [15].
+Their average sentences were 24.4 and 17.6 months [15].
 
-The cognitive mechanism of anchoring remains unresolved [9]. Early work
-blamed insufficient adjustment from a starting number [1][9]. Later
-models proposed selective accessibility -- testing whether the anchor is
-accurate primes anchor-consistent facts -- or scale distortion, where an
-anchor shifts how impressions map onto response numbers [6][9].
-Bystranowski et al. (2021) found that neither selective accessibility nor
-scale distortion accounted for all moderator patterns in legal anchoring
-[9]. Moreover, anchoring has clear boundary conditions. Roseler et al.
-(2020) failed to replicate subliminal anchoring across two high-powered
-preregistered studies and noted failed replications of incidental
-environmental anchoring, suggesting that deliberately considering the
-anchor as a possible answer is necessary [10].
+What causes anchoring is not settled. When people produce their own
+starting point, they adjust from it step by step and tend to stop soon
+after reaching a value that seems plausible [19]. That is usually too
+early, and people who think harder adjust further [19]. When the number
+comes from someone else, extra effort helps little [19]. One explanation
+is that considering it brings matching facts to mind [19]. Its main
+rival holds that the anchor changes only how people use the number
+scale, not what they believe [9]. A meta-analysis of legal studies gave
+grounds to doubt both [9].
 
 ### The Affect Heuristic and Prototype Substitution
 
-Paul Slovic and colleagues identified the affect heuristic to explain how
-rapid positive or negative feelings guide complex evaluations of risk and
-benefit [3][11]. Instead of estimating risks and benefits separately,
-people consult the overall affective tag tied to an activity or
-technology [11]. Objective risks and benefits in the real world are often
-independent or positively correlated, yet subjective ratings are strongly
-negatively correlated because a single favorable or unfavorable feeling
-steers both judgments [11].
+People who use the affect heuristic let a quick good or bad feeling
+stand in for a careful judgment [3][11]. The clearest sign concerns risk
+and benefit. In the real world the two are often unrelated, or rise
+together: nuclear power can be both useful and dangerous [11]. In
+people's minds they move in opposite directions, so that whatever feels
+good seems both useful and safe [11]. Finucane and colleagues (2000), as
+reported by Skagerlund et al. (2020), tested the cause directly.
+Favorable information about an activity raised its perceived benefit and
+lowered its perceived risk at the same time [11]. Under time pressure
+the link became stronger [11].
 
-Alhakami and Slovic (1994), reviewed by Skagerlund et al. (2020), first
-documented this inverse link [11]. Finucane et al. (2000), reviewed by
-Kahneman (2002) and Skagerlund et al. (2020), demonstrated causality:
-giving favorable benefit information about a technology lowered perceived
-risk even when no risk information was provided, and time pressure
-amplified the inverse link [3][11]. Skagerlund, Forsblad, Slovic, and
-Vastfjall (2020) tested 575 Swedish adults on 64 everyday activities and
-found virtually identical inverse correlations under joint evaluation
-(r = -0.85) and separate evaluation (r = -0.86), ruling out a simple
-comparison artifact [11].
-
-Kahneman (2002) placed affect beside representativeness and availability
-as a broad form of attribute substitution, and linked all three to
-prototype heuristics that substitute an accessible average for a harder
-sum [3]. Prototype substitution explains scope neglect in public-goods
-valuation. In Desvousges et al. (1993), cited by Kahneman (2002),
-households reported nearly identical willingness to pay -- $80, $78, and
-$88 -- to save 2,000, 20,000, or 200,000 migratory birds [3]. It also
-explains duration neglect in pain memory. In Redelmeier and Kahneman
-(1996), reviewed by Kahneman (2002), colonoscopy patients' global pain
-ratings tracked peak-and-end intensity (r = 0.67) rather than procedure
-duration (r = 0.03) [3].
+Kahneman (2002) also described a family of prototype heuristics, in
+which people replace a sum with a typical example or an average [3].
+Representativeness is one member [3]. Another shows up when people value
+public goods. Asked what they would pay to save 2,000, 20,000 or 200,000
+birds, different groups of households named almost the same amount: 80,
+78 and 88 dollars [3]. They seemed hardly to notice the number, as if
+they had pictured a typical bird [3]. A third concerns memory. Patients'
+overall rating of a painful examination followed the average of its
+worst and its final moments, and was almost unrelated to how long it
+lasted (correlations of 0.67 and 0.03) [3].
 
 ## The Gigerenzer Critique and Ecological Rationality
 
 ### Fast and Frugal Heuristics and the Bias-Variance Trade-Off
 
-Gerd Gigerenzer and colleagues challenged the view that heuristics always
-sacrifice accuracy to save effort [4][5]. Defining a heuristic as a
-strategy that ignores part of the information to decide faster, more
-frugally, or more accurately than complex methods, they build explicit
-models from three building blocks: search rules (how cues are ordered),
-stopping rules (when search halts), and decision rules (how the choice is
-made) [5]. Together with the core capacities they exploit, such as
-recognition memory, these rules form the "adaptive toolbox" [5].
+Gigerenzer and colleagues reject the idea that a shortcut always buys
+speed at the price of accuracy [5]. They describe a heuristic by three
+building blocks: where to look for information, when to stop looking,
+and how to decide [5]. The collection of such rules, together with the
+basic abilities they rely on, such as recognizing a name, is called the
+"adaptive toolbox" [5].
 
-The statistical reason ignoring information can improve accuracy is the
-bias-variance trade-off: total prediction error equals bias squared plus
-estimation variance plus irreducible noise [5][14]. Complex models with
-many free parameters fit past observations closely [5][14]. In uncertain
-"large worlds" with small samples or shifting patterns, however, complex
-models overfit random noise and suffer high variance on new data
-[5][14]. Simple heuristics with zero or few free parameters accept some
-systematic bias to eliminate variance, creating an inverse-U curve
-between complexity and out-of-sample accuracy [5][14].
+Why can ignoring information help? A prediction can go wrong in two ways
+that can be influenced. It can be systematically off target (bias), or
+it can react too strongly to the accidents of one particular sample
+(variance) [5]. A flexible model with many adjustable parts fits past
+data well, but is more likely to mistake noise for a pattern [5][14]. A
+simple rule accepts some bias in return for less variance [5]. With
+small samples and an uncertain future, that can be the better bargain
+[5]. Simplicity can also go too far: predictive power is often highest
+at a middle level of complexity [14].
 
-Three classes of formal heuristics show how ecological rationality works
-in practice [4][5]:
+Three types of rule show the idea:
 
-- **Recognition-based heuristics:** The recognition heuristic infers that
-  a recognized option ranks higher than an unrecognized one when name
-  recognition tracks the target criterion [4][5]. When recognition
-  validity exceeds the validity of further knowledge, partial ignorance
-  can beat complete recognition -- a less-is-more effect [4][5].
-- **One-reason heuristics and fast-and-frugal trees:** Take-the-best
-  checks binary cues in order of validity and halts at the first cue that
-  discriminates between two options, ignoring all other cues [4][5].
-  Fast-and-frugal trees apply sequential yes-or-no exits to
-  classification tasks such as medical triage [5][14]. Single-cue rules
-  such as the gaze heuristic allow outfielders to catch fly balls by
-  holding a constant optical angle rather than calculating trajectories
-  [5].
-- **Equal-weight trade-off heuristics:** Tallying counts positive cues
-  without estimating regression weights [5]. Similarly, the `1/N` rule
-  splits resources equally across N alternatives, avoiding parameter
-  estimation altogether [5].
+- **Recognition:** If you recognize one of two options and not the
+  other, infer that the recognized one ranks higher [5]. This works only
+  where recognition goes along with what you want to know. Recognizing
+  Swiss cities is a good guide to their size, but useless for their
+  distance from the center of the country [5].
+- **One good reason:** Take-the-best compares two options on the most
+  valid cue first and stops at the first cue that separates them [4][5].
+  A fast-and-frugal tree does the same for classification, with a few
+  yes-or-no questions in a row [5]. Ball players use a rule of this
+  kind: once the ball is high in the air, they keep the angle of gaze
+  constant while running and need not compute where it will land
+  [5][24].
+- **Equal weights:** Tallying counts the points in favor and ignores
+  their relative importance [5]. The `1/N` rule spreads money equally
+  over all N options [5].
+
+These rules suit different environments. Take-the-best does well when
+one cue is much more valid than the rest or when the cues largely repeat
+each other [5][24]. Tallying does well when the cues are about equally
+valid and do not repeat each other [24]. No single rule is best
+everywhere, which is the central claim of ecological rationality [5].
 
 ### Critiques on Both Sides and Emerging Synthesis
 
-The "rationality wars" exposed real blind spots in both traditions
-[5][13][16]. Gigerenzer (2025) faulted heuristics-and-biases studies for
-applying narrow, content-blind norms to ambiguous text problems while
-ignoring everyday meanings of words like "probable" and "and" [16]. He
-also argued that vague labels such as "representativeness" are used post
-hoc to explain opposite outcomes, including both the gambler's fallacy
-and the hot-hand effect, fueling a "bias bias" that mistakes random noise
-or valid pragmatic inference for flawed thinking [16].
+Gigerenzer (2025) faults the biases program on two counts [16]. First,
+it judged answers by a narrow logical norm and ignored that words such
+as "probable" have several everyday meanings [16]. Second, a label such
+as "representativeness" is so vague that it has been used to explain
+both the gambler's fallacy and its opposite, the hot hand [16]. He calls
+the tendency to see systematic errors where there is only noise, or no
+error, the "bias bias" [16]. This is the view of a party to the dispute.
 
-Empirical tests have equally bounded strong claims for fast-and-frugal
-heuristics [5][13]. Less-is-more effects failed to appear in several
-recognition studies (Pohl, 2006; Pachur and Biele, 2007, reviewed by
-Gigerenzer and Gaissmaier, 2011) [5]. Individual-level tests also show
-that many people integrate contradicting cues rather than following
-recognition noncompensatorily [5]. Challenging the common link between
-heuristics and unconscious gut feelings, Hilbig, Scholl, and Pohl (2010)
-found across two city-size experiments that deliberative instructions
-*increased* noncompensatory reliance on the recognition heuristic
-compared with intuitive instructions [13]. Finally, a fast-and-frugal
-rule can be normatively flawed. Dhami (2003), reviewed by Gigerenzer and
-Gaissmaier (2011), showed that a three-cue tree predicted 92 percent and
-85 percent of London magistrates' bail rulings by copying punitive cues
-from police or prosecutors, violating due process [5].
+The strong claims of the other side have limits too. Knowing less can
+help only under a condition: recognizing a name must be a better guide
+than the further facts people know, and both must stay equally good as
+more names become familiar [5]. Some studies found no such effect,
+possibly because it is expected to be small [5]. When people know facts
+that speak against the recognized option, some stop following
+recognition. What they do instead is unclear, because those studies did
+not test rival models; a later study that did found none that predicted
+better [5]. Nor is a simple rule the same as a gut feeling. In two small
+experiments, Hilbig, Scholl and Pohl (2010) asked people to judge city
+sizes either by careful thought or by intuition [13]. Those told to
+think carefully relied on recognition alone more often, clearly so in
+the second experiment (an estimated 72 versus 63 percent of cases) [13].
+A rule can also predict well and still be wrong to use. Dhami (2003), as
+reviewed by Gigerenzer and Gaissmaier (2011), found that a simple tree
+predicted 92 and 85 percent of bail decisions in two London courts [5].
+It did so by copying earlier decisions of the police, the prosecution or
+another court, which violates due process [5].
 
-As a synthesis of both literatures, neither extreme holds everywhere.
-Kahneman and Klein (2009) showed that intuitive pattern recognition works
-in regular, high-validity environments with rapid feedback and fails in
-low-validity environments [6]. Gigerenzer and Gaissmaier (2011) showed
-that simple formal heuristics beat complex statistical models when small
-samples, uncertainty, redundant cues, or skewed cue weights make
-parameter estimation noisy [5]. Heuristics are best understood as
-task-contingent tools whose value depends on the structure and goals of a
-specific decision setting [5][6].
+In the author's reading, the two sides answer different questions: when
+to trust a person's intuition, and when a simple written rule predicts
+better than a complex one. The last section takes them in turn.
 
 ## Evidence and Research Foundation
 
-Five decades of experiments, multisite replications, meta-analyses, and
-field competitions clarify which heuristic effects hold up, which fail to
-generalize, and where simple rules outperform complex algorithms
-[5][7][8][9][10][12].
-
-### Foundational Demonstrations
-
-Early laboratory studies showed that intuitive judgments systematically
-depart from textbook probability rules [1][2][3]. Tversky and Kahneman
-(1973) documented availability biases in letter-position estimates (105
-of 152 favoring first place) and famous-name frequency counts (80 of 99
-favoring the famous sex) [2]. They also showed that problem format steers
-which heuristic people adopt: on mathematically identical binomial tasks,
-54 of 73 respondents erred on visual paths (including 38 of 50 offered a
-cash bonus), whereas 71 of 82 answered by representativeness when shown
-card proportions [2]. Tversky and Kahneman (1974) brought together the
-engineer-lawyer base-rate task, the two-hospital sample-size problem (53
-of 95 answering "about the same"), the UN wheel-of-fortune anchoring gap
-(25 percent versus 45 percent), the five-second factorial gap (512 versus
-2,250 against 40,320), and overly tight confidence intervals [1].
-Kahneman (2002) later reviewed direct attribute-substitution tests
-showing a 0.97 rank correlation between similarity and likelihood in Tom
-W. and a 0.99 correlation in Linda, where 89 percent committed the
-conjunction error [3].
+The classic experiments are about fifty years old. Newer evidence comes
+from replications with thousands of participants, from meta-analyses,
+and from contests in which simple rules and complex models predict the
+same data.
 
 ### Multinational Replications, Meta-Analyses, and Failed Extensions
 
-Large preregistered replications confirm core heuristic effects while
-exposing sharp boundary conditions [7][8][9][10][12]. In the Many Labs 1
-project (Klein et al., 2014), 36 independent samples totaling 6,344
-participants across 27 laboratories and 9 online settings tested 13
-psychological effects [7]. All four anchoring tasks adapted from Jacowitz
-and Kahneman (1995) -- daily US births, Mount Everest's height, Chicago's
-population, and the distance from San Francisco to New York (5,284 to
-5,627 participants per item) -- replicated in 100 percent of sites [7].
-Weighted standardized mean differences (Cohen's d) ranged from 1.17 to
-2.42, exceeding the original 1995 aggregate estimate of d = 0.93 [7].
-Retrospective gambler's fallacy (d = 0.61, 83 percent of sites) and
-gain-versus-loss framing (d = 0.60, 86 percent of sites) also replicated
-reliably, whereas subtle social priming effects (flag priming d = 0.03;
-currency priming d = 0.02) did not [7].
+**Anchoring holds up well, if people consider the anchor.** Many Labs 1
+repeated 13 psychological effects in 36 samples with 6,344 participants
+[7]. It included four anchoring questions, such as the height of Mount
+Everest [7]. All four worked in every single sample, with very large
+effects (Cohen's d, the gap between group averages in standard
+deviations, ran from 1.17 to 2.42) [7]. A relative of the gambler's
+fallacy also held up: people who imagined walking in on a roll of three
+sixes believed that more rolls had come before than people who imagined
+a less striking roll [7].
 
-For representativeness, Mayiwar, Wan, Lohre, and Feldman (2025) ran a
-preregistered close replication of nine statistical problems from
-Kahneman and Tversky (1972) with 623 US online adults (about 346 per
-task) [8]. The nine problems covered birth sequences, high-school
-proportions, marble randomness, sampling distributions, small-versus-
-large samples, and posterior probabilities -- not the later Linda or Tom
-W. tasks [8]. Eight of the nine problems replicated, confirming
-persistent insensitivity to sample size and randomness norms; fewer than
-half answered any small-versus-large sample task correctly, and
-non-binomial posterior probability replicated at d = 0.33 [8]. However,
-the binomial posterior-probability task (Problem 10) failed to replicate
-the original pairwise ordering across sample ratios, even though answers
-remained non-normative [8]. Crucially, heuristic responses showed very
-low cross-problem consistency: only 2 of 21 pairwise correlations reached
-significance (r = 0.23 and r = -0.16) [8]. Neither intuitive decision
-style (r = 0.03) nor rational style (r = 0.03) predicted overall
-representativeness reliance, challenging the idea of one unified trait or
-mechanism [8].
+Anchors also move legal decisions. Bystranowski et al. (2021) combined
+29 studies with 8,549 participants, about a quarter of them legal
+professionals or law students [9]. A high instead of a low anchor
+shifted decisions by d = 0.91 [9]. The authors found signs that studies
+with weak results had gone unpublished, and their correction lowered the
+estimate to 0.62 [9]. They warn that it is hard to compare this size
+with anchoring in other fields [9]. Professionals were swayed slightly
+less than laypeople, but the difference was not statistically
+significant [9].
 
-Meta-analyses and preregistered tests likewise establish boundaries on
-anchoring and availability [9][10][12]. Bystranowski, Janik, Prochnicki,
-and Skorska (2021) meta-analyzed 29 legal anchoring studies covering 93
-effect sizes and 8,549 participants (2,177 legal professionals or law
-students and 6,372 laypeople) [9]. Anchoring effects were substantial
-both against unanchored controls (d = 0.58; publication-bias adjusted
-d = 0.40) and between high and low anchors (d = 0.91; adjusted d = 0.62),
-with high heterogeneity and evidence of publication bias [9]. Legal
-professionals anchored slightly less than laypeople across both designs,
-but the difference was not statistically significant [9]. Meanwhile,
-Roseler et al. (2020) conducted two high-powered preregistered
-replications of subliminal anchoring (N = 165, d = -0.148; N = 170,
-null anchor-by-time-pressure interaction) and found no evidence that
-subliminal numbers bias estimates, joining failed replications of
-incidental environmental anchoring [10]. For availability, Tamayo et al.
-(2026) ran two preregistered experiments (N = 128 and N = 135) on
-ambiguous real and fake news headlines [12]. Generating six reasons felt
-harder than generating two, yet the manipulation had no reliable impact
-on headline credibility (d = 0.03 in Experiment 1; pooled d = 0.08) [12].
-Instead, assigned argument direction (d = 0.97) and headline familiarity
-(r = 0.40) governed credibility ratings [12].
+Anchors that nobody consciously considers are another matter. Two
+preregistered replications by Roseler et al. (2020) found no effect of
+numbers flashed too briefly to be seen [10]. The authors note that
+numbers that merely appear in the surroundings have also failed to
+replicate [10]. They conclude that people probably have to consider the
+number as a possible answer [10].
+
+**Representativeness holds for most tasks, but people do not rely on it
+consistently.** Mayiwar et al. (2025) repeated nine problems from a 1972
+paper by Kahneman and Tversky with 623 American adults [8]. Eight of the
+nine replicated; the exception was one of two problems on judging which
+population a sample came from [8]. In the problems on sample size, no
+group did better than 49.7 percent correct [8]. Yet people who used the
+shortcut in one problem were hardly more likely to use it in the next.
+Of the 28 pairs of answers compared, two were reliably related, one of
+them negatively [8]. Whether people called themselves intuitive or
+rational thinkers was almost unrelated to it (r = 0.03 for both) [8].
+The paper did not test the Linda and Tom W. problems.
+
+**The best-known test of availability shrank sharply on its main
+measure.** Many Labs 3 repeated the letter study with 3,088 participants
+[18]. Only 52 percent favored the first position, compared with 69
+percent in 1973; the bias was still detectable, but its size fell from d
+= 0.82 to 0.09 [18]. A second measure still showed a clear bias (d =
+0.50): people were asked how often each letter comes first compared with
+third [18]. Results also differed from letter to letter [18]. A related
+idea holds that the mere feeling of easy recall sways judgment. In two
+preregistered experiments by Tamayo et al. (2026), 128 and 135
+participants gave either two or six reasons for or against ambiguous
+news headlines [12]. Finding six reasons felt harder, but did not change
+how credible the headline seemed [12]. What counted was which side
+people had argued and whether the headline was familiar [12]. The
+authors note that a large recent replication of the original
+ease-of-recall study had failed too [12].
+
+A well-known claim about risk has also lost ground. A study from 1978 is
+widely cited for the idea that people overestimate dramatic causes of
+death, such as tornadoes and murder, because the media report them so
+often [21]. Pachur (2024) reanalyzed its data together with two later
+replications [21]. The media did overreport dramatic deaths in all three
+datasets [21]. But people's estimates showed the matching distortion
+only in the original one [21]. Their estimates followed cases among
+family, friends and acquaintances instead [21]. That is still judgment
+by available examples, but people may discount examples that seem a poor
+guide to the question [21].
 
 ### Fast-and-Frugal Competitions and Limits
 
-Out-of-sample model competitions document concrete settings where simple
-heuristics rival or surpass complex algorithms [4][5][14][16]. In
-Gigerenzer and Goldstein's (1996) simulation of the 83 largest German
-cities across 3,403 pairs and six knowledge levels, Take-the-Best
-averaged 65.8 percent accuracy [4]. It matched weighted tallying (65.8
-percent) and edged multiple regression (65.7 percent) while inspecting an
-average of 5.91 of 20 cue values -- less than one-third of the data [4].
-Cross-validation across 20 real-world datasets later showed Take-the-Best
-matching or beating multiple regression and machine-learning decision
-trees such as classification and regression trees (CART) and C4.5,
-particularly on smaller training samples [5].
+Gigerenzer and Goldstein (1996) simulated people with patchy knowledge
+who had to say which of two German cities is larger [4]. Take-the-best
+was right in 65.8 percent of cases, as good as multiple regression (65.7
+percent) [4]. It looked up fewer than six of 20 pieces of information
+[4]. A harder test asks a rule to predict cases it has not seen. In such
+tests across 20 environments, take-the-best usually beat several complex
+methods, including decision trees built by machine learning [5].
 
-Applied comparisons show similar less-is-more results across fields
-[5][14][16]. In sports forecasting, Serwe and Frings (2006), reviewed by
-Gigerenzer and Gaissmaier (2011), found that amateur players' collective
-recognition predicted 72 percent of 2004 Wimbledon men's tennis matches,
-beating Association of Tennis Professionals (ATP) Entry Rankings (66
-percent), Champions Race rankings (68 percent), and Wimbledon expert
-seeding (69 percent) [5]. In retail management, Wubben and Wangenheim
-(2008), reviewed by Gigerenzer and Gaissmaier (2011), tested managers'
-single-cue hiatus heuristic against the complex Pareto/negative binomial
-distribution (Pareto/NBD) statistical model [5]. The hiatus rule beat or
-tied the statistical model at all three firms: 83 versus 75 percent in
-apparel, 77 versus 74 percent at an airline, and 77 percent each at an
-online music store [5]. In emergency medicine, Green and Mehr (1997),
-reviewed by Marewski and Gigerenzer (2012), tested a three-question
-fast-and-frugal tree for coronary care unit admission [14]. Physicians
-had been sending 90 percent of chest-pain patients to intensive care when
-only 25 percent had heart attacks, yet the simple tree achieved higher
-sensitivity and fewer false alarms than both doctors and the
-50-probability Heart Disease Predictive Instrument logistic regression
-[5][14]. Similarly, a three-test bedside eye exam detected 100 percent of
-strokes in dizzy patients versus 88 percent for early magnetic resonance
-imaging (MRI) (Kattah et al., 2009, in Gigerenzer and Gaissmaier, 2011)
-[5]. In finance, none of 14
-optimizing models consistently beat the `1/N` equal-weight rule across
-seven investment problems (DeMiguel et al., 2009, in Gigerenzer and
-Gaissmaier, 2011), and a single-point recency heuristic beat Google Flu
-Trends every year from 2008 to 2015 (Katsikopoulos et al., 2022, in
-Gigerenzer, 2025) [5][16].
+Contests on real problems give a mixed picture:
 
-These advantages are conditional rather than universal. Recognition-based
-stock portfolios outperformed benchmarks in Ortmann et al. (2008),
-reviewed by Gigerenzer and Gaissmaier (2011), but Boyd (2001) found no
-such gain using student recognition during a bear market [5]. Process
-modeling by Hilbig, Scholl, and Pohl (2010) across two Canadian city-size
-experiments (N = 19 and N = 37) showed higher noncompensatory recognition
-heuristic reliance under deliberative instructions than intuitive
-instructions (model parameter r = 0.72 versus 0.63 in Experiment 2) with
-equal accuracy [13]. That result separates effort-reducing heuristics
-from purely automatic gut impulses [13].
+- **Sports:** For Wimbledon 2003, the names that German amateur players
+  recognized, taken together, predicted 72 percent of the matches,
+  against 66 and 68 percent for two official rankings and 69 percent for
+  the expert seedings [20]. For the European football championship in
+  2004, the order was reversed: recognition by laypeople gave 71
+  percent, clearly less than official rankings and past results [20].
+- **Elections:** In German federal and state elections, forecasts from
+  name recognition were as accurate as asking voters whom they intended
+  to vote for [5]. This holds especially for small parties, for which
+  polls are usually missing because they would need huge samples [5].
+- **Customers:** Managers often treat a customer as lost after a fixed
+  number of months without a purchase. This rule beat a complex
+  statistical model at a clothing retailer (83 versus 75 percent
+  correct) and an airline (77 versus 74), and tied at an online music
+  store [5].
+- **Heart attacks:** At a Michigan hospital, doctors sent about 90
+  percent of patients with severe chest pain to the coronary care unit,
+  though only about 25 percent of those sent there had a heart attack
+  [5][14]. A tree with up to three questions missed fewer heart attacks
+  than a statistical chart with some 50 probabilities, and nearly halved
+  the doctors' false alarms [5].
+- **Strokes:** In 101 patients with sudden, lasting vertigo and at least
+  one risk factor for stroke, a one-minute eye examination in three
+  steps caught every stroke [23]. An early MRI scan caught 88 percent
+  [23]. One examiner tested all patients in a high-risk group, and the
+  authors asked for confirmation in a broader one [23].
+- **Flu:** Forecasting doctor visits for flu from the most recent figure
+  beat Google Flu Trends in every year from 2008 to 2015, according to
+  the team that ran the test [16].
+- **Portfolios:** DeMiguel, Garlappi and Uppal (2009) compared 14
+  methods of portfolio optimization with the `1/N` rule on seven
+  datasets [22]. None was consistently better on data it had not seen;
+  the errors made in estimating returns and risks from the past cost
+  more than the optimization gained [22]. With figures typical of the US
+  stock market and 25 assets, the standard method would need more than
+  3,000 months of data to win [22].
+
+Details matter. Stock portfolios of the best-known companies did well in
+three studies, but not in another that asked college students which
+names they knew [5]. The author adds a caution: the reviews that collect
+these contests were written largely by supporters of simple rules.
 
 ### Affect Heuristic and Clinical-Professional Evidence
 
-Studies of affect and professional judgment reinforce both the reach and
-the limits of heuristic evidence [11][15][17]. Skagerlund et al. (2020)
-verified strong inverse risk-benefit correlations across 64 everyday
-activities in 575 Swedish adults whether judged jointly (r = -0.85) or
-separately (r = -0.86) [11]. Correlations were strongest in health
-(r = -0.92) and social or economic activities (r = -0.82), and weaker in
-low-stakes recreation (r = -0.35) [11]. In an exploratory follow-up with
-41 university students, individual risk-benefit slopes ranged from -0.04
-to -0.86 [11]. Lower reliance on the affect heuristic correlated with
-higher scores on the Cognitive Reflection Test (a three-item measure of
-overriding intuitive impulses) even after controlling for general
-intelligence (partial r = 0.32), whereas working memory and executive
-inhibition showed no link [11].
+The link between good feeling and low perceived risk is strong when
+answers are averaged. Skagerlund et al. (2020) analyzed how 575 young
+Swedish adults rated 64 everyday activities [11]. The higher the average
+benefit, the lower the average risk, whether the same people judged both
+(r = -0.85) or different people judged each (r = -0.86) [11]. The link
+was strong for health (r = -0.92) and weak for recreation (r = -0.35)
+[11]. Averages hide large differences, however. In a follow-up with 41
+people, the same correlation computed for each person ran from -0.04 to
+-0.86 [11]. It was weaker in people who did well on a short test of
+resisting the first answer that comes to mind, though the sample was
+small [11].
 
-In applied professions, Berthet's (2022) review of 79 articles across
-management, finance, medicine, and law and Saposnik et al.'s (2016)
-systematic review of 20 physician studies (6,810 doctors) highlight
-important evidence gaps [15][17]. Biases including overconfidence,
-anchoring, and availability were associated with diagnostic inaccuracies in
-36.5 to 77 percent of medical scenarios and with management errors in 5
-of 7 studies [17]. Yet 77 percent of medical studies in Blumenthal-Barby
-and Krieger (2015), cited by Berthet (2022), and 70 percent in Saposnik
-et al. (2016) relied on hypothetical vignettes rather than real clinical
-encounters [15][17]. Sixty percent of the studies in Saposnik et al.
-scored low on methodological quality, reported bias prevalence varied
-wildly (anchoring 5.9 to 87.8 percent; availability 7.8 to 75.6 percent),
-and only two studies measured actual patient outcomes [17]. In addition,
-Zwaan et al. (2017), reviewed by Berthet (2022), found that physicians
-reading identical clinical workups identified nearly twice as many biases
-when told the outcome was a diagnostic error (3.45 biases) than when told
-the diagnosis was correct (1.75 biases), warning that hindsight distorts
-retrospective blame [15].
+Studies of professionals are numerous but often weak. Saposnik et al.
+(2016) reviewed 20 studies with, by their count, 6,810 physicians [17].
+Biases such as overconfidence and anchoring went along with diagnostic
+errors in 36.5 to 77 percent of the test cases [17]. But 14 of the 20
+studies used written cases instead of real patients, and 12 were rated
+low in quality [17]. Estimates of how common a bias is differed
+enormously, from 6 to 88 percent for anchoring [17]. Only two studies
+looked at what happened to patients [17]. Berthet (2022), who reviewed
+79 articles on managers, investors, doctors and lawyers, sees the same
+two gaps: too many invented cases, and too little attention to
+differences between people [15].
+
+Bias is also easy to see in hindsight. Zwaan et al. (2017), as reported
+by Berthet (2022), gave 37 physicians case reports to search for biases
+[15]. They found almost twice as many when the ending implied a wrong
+diagnosis (3.45 against 1.75 on average) [15].
 
 ## Implications
 
 ### For Clinical, Legal, and Organizational Decision Making
 
-Domain experience alone does not prevent heuristic error, because
-subjective confidence tracks internal story coherence rather than
-objective validity [1][6][9][15]. At the same time, individual
-susceptibility varies widely, meaning a blanket intervention may aid
-highly susceptible judges while offering little benefit to others [15].
-Effective decision design focuses on matching procedures and incentives
-to the task rather than trying to eliminate shortcuts altogether
-[5][6][14][17].
+Experience alone does not protect against these errors, and feeling sure
+is a poor sign of being right [6]. Confidence often reflects how well a
+story hangs together, not how good the evidence is [6]. People also
+differ in how strongly biases affect them [15], so one remedy is
+unlikely to suit everyone. The following steps have some support, not
+all of it strong.
 
-Empirical findings support five practical steps across clinical, legal,
-and organizational settings [3][6][9][14][15][17]:
-
-- **Use joint evaluation to expose neglected dimensions:** Separate
-  evaluation leaves decision makers vulnerable to prototype heuristics
-  and dominance violations [3]. In Hsee's (1998, 1999) dinnerware study,
-  reviewed by Kahneman (2002), participants evaluating one set at a time
-  bid $33 for 24 intact pieces but only $23 for a larger set containing
-  those 24 pieces plus 7 intact and 9 broken pieces [3]. Joint
-  side-by-side comparison reversed the error by making dominance and
-  neglected scope visible to System 2 [3].
-- **Present probabilities as natural frequencies:** Translating
-  conditional percentages into natural frequencies improves Bayesian
-  diagnosis [14][16]. In a study of 160 gynecologists reviewed by
-  Marewski and Gigerenzer (2012), 60 percent mistakenly estimated an
-  8-to-9-in-10 cancer chance after a positive mammogram under standard
-  probabilities (when the true risk was roughly 1 in 10), whereas
-  natural-frequency trees enabled 87 percent to answer accurately [14].
-- **Use validated fast-and-frugal trees, checklists, and reflective
-  pauses:** Simple triage trees, cognitive checklists, and reflective
-  review reduce availability errors and false alarms under time pressure
-  [5][14][17]. However, each tool must be validated out-of-sample and
-  audited against ethical or legal standards so it does not codify
-  unfair shortcuts [5][14].
-- **Run premortems and supply relevant reference anchors:** Kahneman and
-  Klein (2009) jointly endorsed the premortem -- asking team members to
-  imagine a plan has failed and independently list reasons why -- to curb
-  overconfidence and surface suppressed dissent [6]. In courts and
-  negotiations, Bystranowski et al. (2021) noted that providing relevant
-  benchmarks (such as average awards in comparable cases), increasing
-  accountability, and raising awareness appear more promising than
-  statutory damage caps, which can themselves act as upward anchors [9].
-- **Reform institutional incentives before blaming cognition:** Marewski
-  and Gigerenzer (2012) noted that 93 percent of over 800 high-risk US
-  specialists surveyed by Studdert et al. (2005) reported defensive
-  testing or overtreatment [14]. That "err on the safe side" heuristic is
-  an ecologically rational response to malpractice liability; changing
-  legal and organizational incentives changes which heuristics
-  professionals deploy [14].
+- **Compare options side by side.** In a study by Hsee (1999), as
+  reported by Kahneman (2002), people who saw one set of dishes offered
+  33 dollars for 24 intact pieces [3]. Others offered only 23 dollars
+  for a larger set that included the same 24 pieces, 7 more intact ones,
+  and 9 broken ones [3]. People who saw both sets were willing to pay
+  more for the larger one [3].
+- **State risks as counts of people.** In one study, 160 gynecologists
+  were given the accuracy of mammograms in percentages [14]. Sixty
+  percent believed that 8 or 9 of 10 women with a positive result have
+  cancer, while the right answer is about 1 in 10 [14]. The same facts
+  can be put as counts: of 1,000 women, 10 have cancer and 9 of them
+  test positive; so do about 89 of the 990 healthy women [14]. In this
+  form, 87 percent understood the result [14].
+- **Use short written rules, and test them first.** The coronary care
+  tree shows what a simple rule can do in one hospital. It does not show
+  that checklists work everywhere. A rule should be tested on new cases
+  and not only on the data it was built from [14]. The author would add
+  a check for fairness, since the London bail tree predicted well by
+  copying bad practice. Evidence on asking doctors to pause and reflect
+  is thin: only one of the 20 studies reviewed by Saposnik et al. tested
+  any remedy [17]. In that study, careful reflection did improve the
+  diagnoses of doctors in training [17].
+- **Imagine the failure in advance.** In a premortem, a team supposes
+  that its plan has already failed, and each member writes down why [6].
+  Kahneman and Klein (2009) agree that it is a promising way to reduce
+  overconfidence and to bring out doubts that people keep to themselves
+  [6].
+- **Offer a relevant number.** Courts could give decision makers a
+  meaningful anchor, such as the average award in similar cases [9].
+  Legal caps on damages may backfire, because the cap itself works as an
+  anchor [9]. Warnings about anchoring and holding people accountable
+  showed some promise, but the authors consider the data too scarce to
+  base policy on them [9].
+- **Look at incentives before blaming the mind.** In a survey of more
+  than 800 American specialists at high risk of being sued, 93 percent
+  reported ordering tests or treatments to protect themselves [14].
+  Marewski and Gigerenzer (2012) argue that this is not a thinking error
+  but a sensible response to the legal environment [14]. On this view,
+  the way to change it is to change that environment.
 
 ### For Risk Communication and Public Policy
 
-Because affect and availability shape risk perception under both joint
-and separate evaluation, public concern frequently diverges from
-actuarial mortality and morbidity [1][11]. Vivid, dread-inducing threats
-draw outsized attention while routine statistical risks fail to register
-[3][11]. Social heuristics also drive large behavioral differences across
-policies. Johnson and Goldstein (2003), reviewed by Gigerenzer and
-Gaissmaier (2011) and Marewski and Gigerenzer (2012), showed that the
-same default heuristic ("if there is a default, do nothing") produced
-sharply different organ-donor registration rates across legal regimes --
-roughly 12 percent in opt-in Germany and 28 percent in the United States
-at the time, versus 99.9 percent in presumed-consent France and Austria
-[5][14].
+A vivid story can inform or mislead. Tversky and Kahneman (1974) give
+the example of an expedition: describe its possible disasters vividly,
+and it seems extremely dangerous, however unlikely they are [1]. Dangers
+that are hard to imagine are underrated in the same way [1]. The
+author's advice for reading a frightening report is to ask how often the
+event happens, and compared with what. The evidence on causes of death
+adds some comfort: people do not simply absorb the picture drawn by the
+media [21]. But for the same reason, more balanced reporting may do
+little to correct their estimates [21].
 
-Policy design must respect the limits of heuristic nudges [12][14][16].
-Because ease-of-retrieval manipulations failed to shift credibility
-judgments for ambiguous news headlines in Tamayo et al. (2026),
-anti-misinformation programs are better served by critical-reasoning
-prompts and source-verification training than by subtle fluency cues
-[12]. Gigerenzer (2025) likewise advocated "boosting" statistical
-literacy through brief natural-frequency instruction in schools, medical
-training, and public reporting so citizens can evaluate uncertainty
-directly [14][16].
+Feelings work differently from recalled examples. Praise for the
+benefits of a technology can also make it seem safer [11]. In the
+author's view, anyone who explains a risk should therefore state risks
+and benefits separately. This does not switch the feeling off: in the
+Swedish study the link was just as strong when different people judged
+the two.
+
+Defaults show how a simple rule can act through the law. Many people
+follow the heuristic "if there is a default, do nothing about it" [5].
+In Germany and the United States, where people must opt in, about 12 and
+28 percent had signed an organ donor card [5]. In France and Austria,
+where everyone counts as a donor unless they object, 99.9 percent were
+potential donors [5]. The first figure is a personal decision, the
+second a legal status. They show that a default decides who counts as a
+donor, not how many organs are donated.
+
+Against misinformation, making a true message easier to process may not
+be enough. Tamayo et al. (2026) suggest that teaching people to examine
+sources and arguments may work better, though they did not test this
+[12]. Gigerenzer (2025) reports that most ten-year-olds can solve
+Bayesian problems when the quantities are shown in an intuitive way
+[16]. A two-hour course on natural frequencies can have lasting effects
+[16].
 
 ### For Investing and Finance
 
-Financial markets reveal a sharp split between tasks where unstructured
-heuristics destroy value and tasks where simple rules excel [5][6][15].
-Unlike clinical or legal research, behavioral finance relies heavily on
-archival brokerage and executive records [15]. Those records document
-severe miscalibration and overtrading. Across 40 quarterly surveys from
-2001 to 2011, Ben-David et al. (2013), reviewed by Berthet (2022), found
-that senior finance executives' 80-percent confidence intervals for
-one-year S&P 500 returns captured realized outcomes only 36.3 percent of
-the time [15]. Among 66,465 brokerage households studied by Barber and
-Odean (2000) from 1991 to 1996, also reviewed by Berthet (2022), the most
-active traders earned 11.4 percent annually versus 16.4 percent on average,
-while Odean (1998) found investors were 50 percent more likely to sell
-winners than losers [15]. Kahneman and Klein (2009) classified predicting
-individual stock returns as a near-zero-validity environment in which
-experience fosters an illusion of skill rather than trustworthy intuition
-[6].
+Market forecasts are a poor place for intuition: Kahneman and Klein
+(2009) treat the future value of single stocks as close to unpredictable
+[6]. Confidence is high all the same. In quarterly surveys from 2001 to
+2011, reviewed by Berthet (2022), financial executives gave ranges for
+the stock market's return that should have been right 80 percent of the
+time [15]. They were right 36 percent of the time [15].
 
-Even so, heuristics are not universally liabilities in finance [5]. In
-portfolio allocation, estimating expected returns and covariances from
-limited historical windows introduces severe estimation error [5].
-DeMiguel, Garlappi, and Uppal (2009), reviewed by Gigerenzer and
-Gaissmaier (2011), compared 14 optimizing models -- including Markowitz
-mean-variance portfolios -- against the zero-parameter `1/N` equal-weight
-heuristic across seven investment problems [5]. None of the complex
-models consistently beat `1/N` out-of-sample [5]. Investors should
-therefore separate unstructured narratives from robust simple rules: use
-checklists and pre-committed valuation criteria to curb overconfidence
-and purchase-price anchoring, while recognizing that low-variance
-allocation heuristics often beat overfitted optimization [5][6][15].
+Simple rules, by contrast, can do well where complex estimates are
+fragile, as the `1/N` comparison shows. That result concerns spreading
+money over given portfolios, not picking stocks. One method that used
+the characteristics of the assets did better when there were 100 of them
+[22].
+
+The advice that follows is the author's. Write down the criteria for a
+purchase before looking at the price. Do not let the price paid serve as
+an anchor for the price expected. Ask any complex allocation model to
+beat the equal split on data it has not seen.
 
 ### For Evaluating Human Rationality and Strategy Selection
 
-The broadest implication of heuristic research is that rationality cannot
-be assessed by examining cognition apart from its environment [4][5][6].
-The author's synthesis of the heuristics-and-biases, naturalistic
-decision-making, and ecological-rationality programs points to two
-distinct environmental checks [5][6][16].
+Whether a judgment is sensible depends on the environment in which it is
+made [4][5]. From this the author draws two questions.
 
-First, when deciding whether to trust *unstructured expert intuition*,
-evaluate environmental validity and feedback quality [6]. Skilled
-intuition develops in regular, high-validity environments with rapid,
-unequivocal feedback -- such as firefighting, chess, or routine bedside
-recognition [6]. In low-validity or "wicked" environments where feedback
-is delayed, noisy, or misleading, simple mechanical rules beat human
-judgment primarily through consistency. In Grove et al.'s (2000)
-meta-analysis of 136 clinical-versus-mechanical prediction studies,
-reviewed by Kahneman and Klein (2009), mechanical algorithms outperformed
-human judges in 63 studies, tied in 65, and lost in only 8 [6].
+**Can I trust this person's intuition?** Ask whether the field offers
+stable cues, and whether the person has had long practice with quick and
+clear feedback [6]. Firefighting and much of medicine offer such cues,
+but a doctor may be an expert in some diagnoses and not in others [6].
+Forecasts of political events far ahead do not [6]. Some environments
+are worse than unpredictable, because their feedback teaches the wrong
+lesson [6]. Where cues are weak, a simple formula often does better,
+largely because it is consistent [6]. Grove et al. (2000), as reported
+by Kahneman and Klein (2009), compared the judgments of experts with
+formulas in 136 studies, most of them in clinical psychology and
+medicine [6]. The formulas were better in 63, equal in 65 and worse in 8
+[6].
 
-Second, when choosing between *formalized simple heuristics* and *complex
-statistical optimization*, evaluate predictability, sample size, and cue
-structure [5][14]. In stable "small worlds" with large samples, high
-predictability, and reliable parameter estimates, complex statistical
-models earn their flexibility [5][16]. In uncertain "large worlds" with
-small samples, shifting patterns, redundant cues, or skewed cue weights,
-simple heuristics such as Take-the-Best, tallying, recency, fast-and-
-frugal trees, or `1/N` curb variance and frequently outperform
-information-greedy algorithms [5][14][16]. Good judgment does not mean
-suppressing every shortcut; it means auditing whether the decision
-environment matches the tool being used [5][6].
+**Should I use a simple rule or a complex model?** Ask how predictable
+the outcome is, how much data there is, and how the cues relate to each
+other [5]. With plenty of reliable data and a stable world, a flexible
+model can use its strengths. With little data and an uncertain future, a
+simple rule is a serious rival and at least deserves a test [5][22].
+Which simple rule to use depends on whether one cue dominates, or many
+count about equally and add something new [24].
+
+Good judgment, then, does not mean getting rid of shortcuts. It means
+knowing which one is in use, and checking whether it fits the situation.
 
 ## Sources
 
 1. Tversky, A. & Kahneman, D. (1974). "Judgment under Uncertainty:
    Heuristics and Biases." Science, 185(4157), 1124-1131.
-   https://pages.ucsd.edu/~mckenzie/TverskyKahneman1974Science.pdf [high]
+   https://web.stanford.edu/~knutson/jdm/tversky74.pdf [high]
 
 2. Tversky, A. & Kahneman, D. (1973). "Availability: A Heuristic for
    Judging Frequency and Probability." Cognitive Psychology, 5(2),
@@ -717,7 +668,7 @@ environment matches the tool being used [5][6].
 3. Kahneman, D. (2002). "Maps of Bounded Rationality: A Perspective on
    Intuitive Judgment and Choice." Prize Lecture, December 8, 2002,
    Nobel Foundation, 449-489.
-   https://nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf [high]
+   https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf [high]
 
 4. Gigerenzer, G. & Goldstein, D. G. (1996). "Reasoning the Fast and
    Frugal Way: Models of Bounded Rationality." Psychological Review,
@@ -735,7 +686,7 @@ environment matches the tool being used [5][6].
 7. Klein, R. A., Ratliff, K. A., Vianello, M., Adams, R. B., Bahnik, S.,
    et al. (2014). "Investigating Variation in Replicability: A 'Many
    Labs' Replication Project." Social Psychology, 45(3), 142-152.
-   https://repository.tilburguniversity.edu/bitstreams/95bd7d66-a9ca-4dba-9899-4733f244f534/download [high]
+   https://web.stanford.edu/~knutson/jdm/klein14.pdf [high]
 
 8. Mayiwar, L., Wan, K. H., Lohre, E., & Feldman, G. (2025). "Revisiting
    Representativeness Heuristic Classic Paradigms: Replication and
@@ -787,7 +738,43 @@ environment matches the tool being used [5][6].
 17. Saposnik, G., Redelmeier, D., Ruff, C. C., & Tobler, P. N. (2016).
     "Cognitive biases associated with medical decisions: a systematic
     review." BMC Medical Informatics and Decision Making, 16, 138.
-    https://utoronto.scholaris.ca/server/api/core/bitstreams/acf5c89d-7302-488e-9c8c-57062fd632e0/download [high]
+    https://bmcmedinformdecismak.biomedcentral.com/counter/pdf/10.1186/s12911-016-0377-1.pdf [high]
+
+18. Ebersole, C. R., Atherton, O. E., Belanger, A. L., Skulborstad, H. M.,
+    Allen, J. M., et al. (2016). "Many Labs 3: Evaluating participant pool
+    quality across the academic semester via replication." Journal of
+    Experimental Social Psychology, 67, 68-82.
+    https://tonyhermann.info/uploads/2/1/9/4/21945864/ebersole_et_al_2016_jesp-_many_labs_3.pdf [high]
+
+19. Epley, N. & Gilovich, T. (2006). "The Anchoring-and-Adjustment
+    Heuristic: Why the Adjustments Are Insufficient." Psychological
+    Science, 17(4), 311-318.
+    https://cdn.prod.website-files.com/5c484e0f4aa6f839dc553c45/5c92b6e61f695257a0b75731_EpleyGilovich2006.pdf [high]
+
+20. Pachur, T., Todd, P. M., Gigerenzer, G., Schooler, L. J., & Goldstein,
+    D. G. (2011). "The recognition heuristic: a review of theory and
+    tests." Frontiers in Psychology, 2, 147.
+    https://dangoldstein.com/papers/Pachur_et_al_Recognition_Heuristic_Review_Frontiers_Cognitive_Science_2011.pdf [high]
+
+21. Pachur, T. (2024). "The perception of dramatic risks: Biased media,
+    but unbiased minds." Cognition, 246, 105736.
+    https://pure.mpg.de/rest/items/item_3564894_10/component/file_3570670/content [high]
+
+22. DeMiguel, V., Garlappi, L., & Uppal, R. (2009). "Optimal Versus Naive
+    Diversification: How Inefficient is the 1/N Portfolio Strategy?"
+    Review of Financial Studies, 22(5), 1915-1953.
+    https://heisetraining.at/pdf/DeMiguel-2009-Optimal-Versus-Naive-Diversification.pdf [high]
+
+23. Kattah, J. C., Talkad, A. V., Wang, D. Z., Hsieh, Y.-H., &
+    Newman-Toker, D. E. (2009). "H.I.N.T.S. to Diagnose Stroke in the
+    Acute Vestibular Syndrome: Three-Step Bedside Oculomotor Exam More
+    Sensitive than Early MRI DWI." Stroke, 40(11), 3504-3510.
+    https://pmc.ncbi.nlm.nih.gov/articles/PMC4593511/ [high]
+
+24. Gigerenzer, G. & Brighton, H. (2009). "Homo Heuristicus: Why Biased
+    Minds Make Better Inferences." Topics in Cognitive Science, 1,
+    107-143.
+    https://pure.mpg.de/rest/items/item_2099728/component/file_2563980/content [high]
 
 ## See Also
 
@@ -801,4 +788,4 @@ environment matches the tool being used [5][6].
 - `library/psychology-behavior/prospect-theory.md` -- Kahneman and
   Tversky's descriptive theory of decision-making under risk, addressing
   reference dependence, loss aversion, and nonlinear probability
-  weighting alongside their heuristics research.
+  weighting.
