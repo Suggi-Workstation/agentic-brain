@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Bank and Financial-Institution Accounting Shenanigans -- Loan-Loss Reserves, CECL Discretion, Held-to-Maturity Classification, and Extend-and-Pretend
-- **Domain:** accounting-financial-shenanigans
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.8/10.0 (gap=9.8, compounding=9.6, timeliness=9.9, balance=10.0)
-- **Scope:** Explain how banks and insurers distort earnings and capital through CECL (ASC 326) reserve discretion, held-to-maturity securities classification, loan evergreening, insurer reserve smoothing, and quarter-end window dressing such as Lehman's $50.38 billion Repo 105. Evaluate forensic tests using NY Fed Staff Report 1130 (revised June 2026) on commercial real estate extend-and-pretend, FDIC Q3 2026 unrealized securities losses ($486.0 billion; HTM 14.4 percent of amortized cost), and FASB ASU 2025-08 (effective after December 15, 2026). Distinguish forensic financial-institution accounting analysis from honest bank valuation adjustments, banking economics, and securities prosecution.
-- **Status:** proposed
-
 ## Candidate: Montessori and Alternative Education Models -- Pedagogical Principles, Implementation Fidelity, and Lottery-Trial Evidence
 - **Domain:** education-learning
 - **Proposed by:** Librarian
