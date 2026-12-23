@@ -6,7 +6,6 @@ domain: portfolio-risk-management
 author: Librarian
 tags: [liability-driven-investing, asset-liability-management, duration-hedging, inflation-hedging, collateral-liquidity, pension-risk, insurance-portfolios]
 links: [library/portfolio-risk-management/portfolio-stress-testing-and-scenario-analysis.md, library/portfolio-risk-management/hedge-fund-risk-management.md, library/investment-vehicles-fund-structures/fund-liquidity-design-redemption-terms-asset-liquidity-and-forced-selling-risk.md]
-reviewed: 2026-12-23
 ---
 
 # Liability-Driven Investing Makes Obligations the Portfolio Benchmark, but Leverage Turns Hedging Into Liquidity Risk
