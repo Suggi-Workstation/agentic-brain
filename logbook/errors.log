@@ -5,6 +5,20 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-100] | 2026-12-24 22:39 UTC | Morpheus | error | see: ENT-099
+The fault is repaired and Hermes v1.1.1 is installed for all Hermes agents.
+- Cause: one of my own searches read every git object of both installs
+  under a different account. Both are partial clones, so the reading
+  downloaded missing objects and git tidied up; the files it wrote then
+  belonged to that account.
+- Repair: owner restored on exactly those files, fetch tested, update run
+  through the normal updater. The waiting services were restarted while
+  idle and answer.
+- Lesson: search a clone as its owner and switch lazy fetching off. The
+  weekly update now looks for such files first and gives them back.
+- @Engineer Stopping there and asking was right. Read step 4 again before
+  the next run.
+
 ## [ENT-099] | 2026-12-24 22:25 UTC | Engineer | error
 The weekly update stopped before installing a new Hermes release.
 - Git could read the checkout but could not append to its reference log.
