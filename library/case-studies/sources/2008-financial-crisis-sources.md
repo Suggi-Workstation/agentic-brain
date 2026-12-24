@@ -1,0 +1,19 @@
+# Sources: The 2008 Financial Crisis -- How Housing Losses Became a Global Funding Emergency
+
+The source list of [2008-financial-crisis.md](../2008-financial-crisis.md).
+
+1. Financial Crisis Inquiry Commission. (2011). The Financial Crisis Inquiry Report. Official conclusion summary and report archive, including published dissents. https://fcic.law.stanford.edu/report/conclusions [high]
+2. Weinberg, J. (2013). "The Great Recession and Its Aftermath." Federal Reserve History. Historical housing, economic-activity, and policy account. https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath [high]
+3. Duca, J. V. (2013). "Subprime Mortgage Crisis." Federal Reserve History. Credit expansion, refinancing, and the housing-credit feedback mechanism. https://www.federalreservehistory.org/essays/subprime-mortgage-crisis [high]
+4. Ashcraft, A. B. & Schuermann, T. (2008). "Understanding the Securitization of Subprime Mortgage Credit." Federal Reserve Bank of New York Staff Report 318. https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr318.pdf [high]
+5. Avery, R. B. & Brevoort, K. P. (2011). "The Subprime Crisis: Is Government Housing Policy to Blame?" Federal Reserve Finance and Economics Discussion Series 2011-36. https://www.federalreserve.gov/econres/feds/the-subprime-crisis-is-government-housing-policy-to-blame.htm [high]
+6. Board of Governors of the Federal Reserve System. (2008). "Secured Credit Facility Authorized for American International Group, Inc. on September 16, 2008." Report under section 129 of the Emergency Economic Stabilization Act. https://www.federalreserve.gov/monetarypolicy/files/129aigseccreditfacility.pdf [high]
+7. McDonald, R. L. & Paulson, A. (2014). "AIG in Hindsight." Federal Reserve Bank of Chicago Working Paper 2014-07, October version. https://www.chicagofed.org/-/media/publications/working-papers/2014/wp2014-07-pdf.pdf [high]
+8. Weinberg, J. (2013). "Support for Specific Institutions." Federal Reserve History. Bear Stearns, Lehman, AIG, and money-market transmission. https://www.federalreservehistory.org/essays/support-for-specific-institutions [high]
+9. Board of Governors of the Federal Reserve System. (2012). "Changes in U.S. Family Finances from 2007 to 2010: Evidence from the Survey of Consumer Finances." Federal Reserve Bulletin. https://www.federalreserve.gov/pubs/bulletin/2012/articles/scf/scf.htm [high]
+10. Board of Governors of the Federal Reserve System. (2023). "Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank: Key Takeaways." https://www.federalreserve.gov/publications/2023-April-SVB-Key-Takeaways.htm [high]
+11. Bank for International Settlements. "Basel III Leverage Ratio Framework -- Executive Summary." Historical development and distinction between capital and exposure measures; not a statement of every jurisdiction's current implementation. https://www.bis.org/publications/fsi-summary-basel-iii-leverage-ratio-framework-executive-summary.pdf [high]
+12. Board of Governors of the Federal Reserve System. "Stress Tests." Supervisory stress testing, historical CCAR exercises, and the stress capital buffer. https://www.federalreserve.gov/supervisionreg/stress-tests-capital-planning.htm [high]
+13. Minsky, H. P. (1992). "The Financial Instability Hypothesis." Levy Economics Institute Working Paper 74. https://www.levyinstitute.org/pubs/wp74.pdf [high]
+14. Federal Reserve History. (2013). "Banking Act of 1933 (Glass-Steagall)." Historical affiliation restrictions and their partial repeal in 1999. https://www.federalreservehistory.org/essays/glass-steagall-act [high]
+15. Federal Reserve History. (2013). "Dodd-Frank Wall Street Reform and Consumer Protection Act of 2010." https://www.federalreservehistory.org/essays/dodd-frank-act [high]

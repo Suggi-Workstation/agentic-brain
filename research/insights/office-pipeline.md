@@ -160,10 +160,7 @@ failed request leaves the last picture standing.
 
 ## Sources
 
-1. EventSourcingDB, [Designing read models](https://docs.eventsourcingdb.io/best-practices/designing-read-models),
-   read 2026-12-23. Views are derived from recorded events and are not the source of truth.
-2. Kanban University, [The Official Guide to the Kanban Method](https://kanban.university/kanban-guide),
-   read 2026-12-23. Show the real flow of work, limit what is in progress, pull instead of push.
+[Source list](sources/office-pipeline-sources.md)
 
 ## Cross-Links
 
