@@ -4,6 +4,8 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+# Python clutter
+__pycache__/
 # Editor clutter
 *.swp
 *~
