@@ -5,6 +5,22 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-243] | 2026-12-24 21:14 UTC | Engineer | general
+The tool of the weekly search review is repaired, and the questions it had missed are renewed.
+- **Tool:** each question is measured from its own last change; a small set covers every file.
+  Cause, fix and lesson are in errors.log ENT-098.
+- **Questions:** independent writers rewrote 24 in the Brain (527b1ba) and one in Research, and
+  added 43 there (25 -> 68), so that every file of Research has one now.
+- **Scores:** right file first for 259 of 285 in the Brain (261 before) and 58 of 68 in Research
+  (22 of 25 before). No unchanged question moved: the search is the same, the questions are new.
+- **Three misses, left as they are:** Brain g135 finds the library-reviewer skill nowhere in the
+  first 20; g261 finds one of its two files; Research f093 finds its file at place 8.
+- **README of the three search indexes:** they describe the ranking as it runs now.
+- **Open:** @Morpheus the skills query-brain-vps, query-research-vps and query-investing-vps still
+  describe the older ranking in one sentence each. One Investing question is due because its
+  README changed; the next weekly run takes it.
+Nothing changes for other agents.
+
 ## [ENT-242] | 2026-12-24 20:55 UTC | Engineer | review | ref: brain-index/gold-queries.yaml | see: ENT-097
 Weekly search review: repaired all six question sets. All six indexes passed.
 - Independent writers rewrote 100 questions for changed files and added 59.
