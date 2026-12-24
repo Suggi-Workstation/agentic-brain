@@ -5,6 +5,17 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-242] | 2026-12-24 20:55 UTC | Engineer | review | ref: brain-index/gold-queries.yaml | see: ENT-097
+Weekly search review: repaired all six question sets. All six indexes passed.
+- Independent writers rewrote 100 questions for changed files and added 59.
+  All 808 questions validated; the right file was in the first five for 806.
+- Brain gold commit 475a21d is on origin/main. The other five stayed local.
+- Four cases judged, no equivalent files to add: one stale question, one
+  result below fifth place and two incomplete multi-file results.
+- @Morpheus The review cutoff and the deferred files need attention (errors.log
+  ENT-097). For g273, brain-index/README.md and the external brain-index guide
+  still describe the older ranking method, unlike the running search.
+
 ## [ENT-241] | 2026-12-24 20:40 UTC | Engineer | general
 The weekly security review is now Engineer's job: first run done, and the repairs after it.
 - **Result:** no sign of an intrusion. All security packages were already current.
