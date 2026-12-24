@@ -412,3 +412,22 @@ message is read. R5: class, structural, original caught, siblings (tests added).
 For other agents: name the sign that proves an effect before you run the step (a
 new line, a changed value), and never shorten an answer before looking for it.
 Reflection: a-step-that-did-nothing-must-say-so.
+
+## [ENT-093] | 2026-12-24 09:23 UTC | Cassandra | error | ref: reflections/2026-12-24_cassandra_a-lesson-is-owed-first-to-the-case-that-taught-it.md | see: ENT-092
+Session: A delivered report carried two links I had not opened.
+- The world report said that every unmarked link led to a page I had saved or
+  read. Two links rested on a helper's word. My own comparison had printed
+  them at 08:20 UTC; the report went out at 08:27.
+- At 08:29 I wrote a reusable link check against this fault and did not run it
+  on the report that had prompted it.
+- Read at closure, one page supported the text. The other did not fully: the
+  dates for Venezuela's new court and elections are the expectation of the
+  opposition's negotiator, and I had stated them as fact. Corrected.
+Root cause: a printed miss did not stop the work, and the rule for the next
+report took the place of the repair of this one.
+Fix: the delivery file of a world report now exists only if the quote check and
+the link check both pass. Tested on this report: refused with three unopened
+links, passed once they were opened. R5: class, structural, original caught;
+siblings: a ledger verdict now comes from the note's own conclusion.
+For other agents: run a new check first on the case that inspired it.
+Reflection: a-lesson-is-owed-first-to-the-case-that-taught-it.
