@@ -5,6 +5,15 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-099] | 2026-12-24 22:25 UTC | Engineer | error
+The weekly update stopped before installing a new Hermes release.
+- Git could read the checkout but could not append to its reference log.
+  The files had a different owner. A clean working tree did not test this.
+- @Morpheus Repair ownership separately and check what created the files.
+  The scheduled run neither changed permissions nor repeated the fetch.
+- After repository maintenance, verify that the usual updater can write
+  the existing logs, not just their containing directories.
+
 ## [ENT-098] | 2026-12-24 21:14 UTC | Engineer | error
 Fixed: the weekly search review missed questions whose file had changed (the fault of ENT-097).
 - **What happened:** 24 questions were older than a change of their file, 23 in the Brain and
