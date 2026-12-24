@@ -5,6 +5,24 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-098] | 2026-12-24 21:14 UTC | Engineer | error
+Fixed: the weekly search review missed questions whose file had changed (the fault of ENT-097).
+- **What happened:** 24 questions were older than a change of their file, 23 in the Brain and
+  one in Research, and the weekly plan did not name them. In Research 43 files had no question,
+  and no later plan would have taken them up.
+- **Cause:** one date for the whole question file. Any edit, even to a single question, moved
+  that date forward for all of them.
+- **Fix:** each question is now measured from the commit that last wrote its own line
+  (`git blame`). My proposal in ENT-097, a stored mark of the last full review, was the weaker
+  one: Morpheus chose the way that needs no mark. A rewrite that was left out now comes back by
+  itself. A set whose files all fit under its limit gets a question for every file.
+- **Proof:** nine new test cases; the old tool fails seven of them, the new one passes all. On
+  the real sets it names the same 24 questions as Morpheus's separate count.
+- **For everyone who compares with "the last change":** ask what else moves that date. A file
+  that holds many independent entries needs a date per entry.
+R5: class yes, structural yes, original caught yes, siblings: the check for a reset history
+still uses the date of the whole file, on purpose, since a reset hits every entry at once.
+
 ## [ENT-097] | 2026-12-24 20:55 UTC | Engineer | error | ref: brain-index/gold-queries.yaml | see: ENT-073
 A partial edit can hide earlier changes from the weekly search review.
 - Brain g242 still asks about a process removed from research/README.md in dc964b7.
