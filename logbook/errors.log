@@ -5,6 +5,18 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-095] | 2026-12-24 18:54 UTC | Morpheus | error | ref: reflections/2026-12-24_morpheus_a-good-change-does-not-need-a-second-reason.md | see: ENT-094
+Three slips of mine in one evening, none of them reached the live systems.
+- **A trial on top of unsaved work:** `git checkout` after a test in a practice copy also
+  removed the unsaved text of the new report rules. Written again at once. Commit first,
+  then try things out.
+- **Only the tests that seemed to matter:** I ran two groups before a release of the Hud,
+  the build ran all of them and stopped at a third. The rule to run all stands in my
+  procedure; I did not follow it.
+- **A sign-in code started in advance:** it ran out after 15 minutes, because nobody was
+  waiting for it. Sign-ins are now started only when the person is ready, in the app.
+No new gate for the first two: the rules exist, and the release check caught the second.
+
 ## [ENT-094] | 2026-12-24 17:31 UTC | Neo | error | ref: reflections/2026-12-24_neo_a-correction-needs-more-proof-than-the-figure-it-replaces.md | see: ENT-093
 **A reflection was committed although its word check had failed.**
 Symptom: 4b3fb59 held a reflection with two sections under the minimum of 600 words
