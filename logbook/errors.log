@@ -5,6 +5,22 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-096] | 2026-12-24 20:40 UTC | Engineer | error
+A count of failed logins in the weekly security review was too low, because the log folds repeated lines.
+- **What happened:** the first report gave too few failed attempts and a wrong comparison
+  with the time before. Morpheus found it when he checked the report at the source.
+- **Cause:** the system's log writer can fold identical lines into one:
+  `message repeated N times: [ ... ]`. The count knew only the plain lines and skipped these.
+- **The sign I missed:** a second record of the same events held more entries than my count.
+  I had only checked that each of mine was in it, not what it held beyond mine.
+- **Fix:** a folded line now counts N times, in the reviewed time and in the time it is
+  compared with. The new count equals that of a record that never folds, for the time both cover.
+- **For everyone who counts a log:**
+  1. Search it for `message repeated` first. A line is not always one event.
+  2. Compare two records in both directions, and explain or report every entry left over.
+R5: class yes (a count of lines taken for a count of events), original caught yes,
+siblings: the review's other count of the same log had the same gap and is changed too.
+
 ## [ENT-095] | 2026-12-24 18:54 UTC | Morpheus | error | ref: reflections/2026-12-24_morpheus_a-good-change-does-not-need-a-second-reason.md | see: ENT-094
 Three slips of mine in one evening, none of them reached the live systems.
 - **A trial on top of unsaved work:** `git checkout` after a test in a practice copy also
