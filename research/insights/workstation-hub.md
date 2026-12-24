@@ -69,7 +69,7 @@ orange for research, green for investing.
 
 | Section | Path | Shows |
 |:--|:--|:--|
-| Home | `/` | First what needs the operator, each line with the place to act: a silent or failed agent, a failed job, a tool connection, a usage limit nearly used up, the off-site backup. Then the office as one flow chart, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. |
+| Home | `/` | First what needs the operator, each line with the place to act: a silent or failed agent, a failed job, a tool connection, the off-site backup. Then the office as one flow chart, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. |
 | Chat | `/chat` | One route per direct conversation. Focus and Split show the agent on the left, user on the right, and the work of a finished turn in one line above its answer. A running turn keeps its own order: notes, steps, current status, newest thinking. The pane beside it holds context, step bars, plan, helpers and processes. Rooms address members independently. Attachments support drop, paste and picker. |
 | Jobs | `/jobs` | All schedules, grouped by agent, each tagged with its harness. Inspect state and next run before switching or starting work. |
 | Chat: files | `/workspaces` | An agent's own files: tree in the menu, text with outline and facts. |
@@ -249,6 +249,15 @@ works for it. Hanging up cancels no work and moves no text: it already
 stands where you type. Sending each request at once is a setting, off at
 first, because a misheard sentence would start work.
 
+A voice that sees can look at a shared window. That is a switch, off at the
+start of every call, with a small picture of what the voice sees. The voice
+only looks: it cannot click, the agent never gets the picture, and what
+matters goes into the message in words.
+
+A reply to one message or a marked passage goes out as a quote above your
+text. A harness's own reply field exists in one program only; a quote reads
+the same in all of them.
+
 Three traps from building it. A voice model fills pauses with progress it
 made up, unless told to be silent. A provider may ignore the session's
 instructions without an error: ask the voice who it is, and if it gives
@@ -257,6 +266,9 @@ conversation takes one writer: hold the chat's turn for the whole call.
 
 ## Rules
 
+- Send a message to the operator's device only for what he cannot see
+  anyway. Here that is a research result: a paper, a decision, an end. An
+  agent's answer is already on the open page.
 - Keep browsing distinct from acting. Tool forms run the read-only
   connector, while chat, job controls and file actions target the selected
   owner. Check the recipient and current state before making a change.
