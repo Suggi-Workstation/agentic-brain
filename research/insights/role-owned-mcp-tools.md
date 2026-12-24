@@ -51,8 +51,8 @@ can describe a boundary but cannot enforce it. In repository search,
 `all` means the union available to that caller, including for follow-up
 reads. A shared implementation need not grant identical access.
 
-For public research, `office_research` is the client connection; Keenable
-and Parallel are upstream providers. Test the connector, provider result
+For public research, `office_research` is the client connection; the
+search indexes and paper catalogs are upstream providers. Test the connector, provider result
 and source read separately. If a cloud service offers more than the role
 needs, select operations explicitly. Check that the selection exists even
 when today's upstream list happens to match. A matching list without a

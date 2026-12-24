@@ -114,12 +114,16 @@ An agent calls `office_research` directly. No second AI agent is needed.
 Only the public question or source crosses into the retrieval path. The
 chat, private workspace and standing rights do not travel with it.
 
-1. **Find.** `search` uses Keenable or Parallel behind one connector. Send
+1. **Find.** `search` puts several independent indexes behind one tool.
+   When one is down or at its limit, the next one answers, and the reply
+   says who was asked. A refusal of our own never moves on to another. Send
    public terms, not copied messages, internal names, signed links or
    holdings. Where enabled, `rank` sends the public question and short
    excerpts to Gemini Decision 2. This optional paid step suggests reading
    order, not truth or safety. Keep the provider's original results. For a
-   paper, OpenAlex discovery is a separate tool where available.
+   paper, `paper_search` on the same connector asks two open catalogs.
+   Read the terms before adding an index: some forbid an agent to open the
+   links it found.
 2. **Read.** Pass a public HTTPS source to `read`. A disposable downloader
    checks the destination, including redirects. A separate offline worker
    extracts text. Check the returned source, expected sections and coverage.

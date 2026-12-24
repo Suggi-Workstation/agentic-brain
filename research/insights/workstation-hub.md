@@ -121,8 +121,9 @@ real turn before declaring that difference fixed. Do not wake an agent
 or run a paid action merely to light up the board.
 
 For public research, look for `office_research` in **Connections**. Search
-for Keenable or Parallel to find the same connector, not separate servers.
-Its `search` finds sources; `read` retrieves a public source. A ready
+for the name of an index behind it to find the same connector, not separate
+servers. Its `search` finds pages, `paper_search` finds academic papers and
+`read` retrieves a public source. A ready
 connector means neither that a search engine replied nor that a paid ranker
 ran. See [Office security](agent-office-security.md) for what crosses the
 boundary. The Hub's own Search page is for local records.
