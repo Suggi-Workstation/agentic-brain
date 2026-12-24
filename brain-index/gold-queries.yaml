@@ -1,4 +1,4 @@
-version: '3.10'
+version: '3.11'
 status: provisional-agent-curated
 description: Balanced Brain retrieval benchmark.
 queries:
@@ -528,7 +528,7 @@ queries:
   - governance/system-constitution.md
   domain: governance
 - qid: g121
-  question: How must a file in one organization repository reference a file in another, and which repositories live only on the server?
+  question: Which of our repositories are public, which are private or server-only, and how must a file in another repository be referenced?
   gold_files:
   - governance/system-blueprint.md
   domain: governance
@@ -538,7 +538,7 @@ queries:
   - governance/system-primedirectives.md
   domain: governance
 - qid: g123
-  question: How many words must each mandatory section of a new library topic contain, and how many high-authority sources are required?
+  question: How many words and highly rated sources does a library topic need, and how must each cited paper or book be read?
   gold_files:
   - governance/template-library.md
   domain: governance
@@ -548,7 +548,7 @@ queries:
   - governance/skills/archive/write-evaluation-old.md
   domain: governance
 - qid: g127
-  question: Should a living manual of a fleet system or pipeline record its change history, or describe only how it works now?
+  question: Which body sections suit an insight about a program versus a pipeline or a durable lesson, and how is a replaced one marked?
   gold_files:
   - governance/template-insights.md
   domain: governance
@@ -579,12 +579,12 @@ queries:
   - governance/skills/loop-feynman.md
   domain: governance
 - qid: g138
-  question: Why does search over the shared knowledge repositories leave out skill files and logbook entries, and skip following wikilinks to related pages?
+  question: How are heading trails added to keyword scoring without recomputing embeddings, and how are semantic and keyword scores weighted together in repository search?
   gold_files:
   - research/insights/brain-search-system.md
   domain: research
 - qid: g139
-  question: When an agent writes a research paper, which parts of its honesty are held by a program and which question can only the reviewer answer?
+  question: How does our research process keep agents from cherry-picking findings, through reviewed plans, frozen samples and a separate reviewer rerunning the calculations?
   gold_files:
   - research/insights/forge-architecture.md
   domain: research
@@ -594,12 +594,12 @@ queries:
   - research/insights/gold-query-maintenance-procedure.md
   domain: research
 - qid: g141
-  question: How are the library's browsable topic indexes regenerated automatically, and how do they catch reviews becoming overdue when agents are paused?
+  question: How do the browsable library indexes get regenerated automatically, and what makes a topic count as overdue for review?
   gold_files:
   - research/insights/library-system.md
   domain: research
 - qid: g142
-  question: Why did the fleet choose an append-only event log over threaded request-reply messages for agents to communicate asynchronously?
+  question: Why do the agents keep a shared running record of events instead of sending each other threaded request and reply messages?
   gold_files:
   - research/insights/logbook.md
   domain: research
@@ -624,7 +624,7 @@ queries:
   - research/insights/stale-index-problem.md
   domain: research
 - qid: g147
-  question: What goes wrong if the VPS runs hermes serve or a second backend unit instead of one hermes dashboard for every profile?
+  question: Why does a second Hermes backend in the same install get the first one terminated, and how should one service host all agent profiles?
   gold_files:
   - research/insights/unified-serve-all-profiles.md
   domain: research
@@ -634,7 +634,7 @@ queries:
   - research/insights/vps-brainclone-plus-index.md
   domain: research
 - qid: g149
-  question: How did the original plan for searching each agent's own notes differ from how it runs now, in covered folders and index refresh?
+  question: How does an agent search only its own notes rather than the shared repositories, and which folders are indexed for each role?
   gold_files:
   - research/insights/workspace-search-system.md
   domain: research
@@ -819,7 +819,7 @@ queries:
   - library/psychology-behavior/motivated-reasoning-and-identity-protective-cognition.md
   domain: library
 - qid: g193
-  question: How does the library publishing helper lock the clone, and what should I do if my request is rejected or the clone is busy?
+  question: How do I prepare a publish request for a finished library article, from capturing a snapshot to removing its candidate from the queue?
   gold_files:
   - library/guide-library.md
   domain: library
@@ -1069,7 +1069,7 @@ queries:
   - research/insights/council-of-five.md
   domain: research
 - qid: g247
-  question: How do I correct a wrong fact in an agent's memory bank so that the observations and pages built on it also change?
+  question: How do I correct a wrong fact in an agent's long-term memory so that derived observations and pages no longer repeat it?
   gold_files:
   - research/insights/hindsight-system.md
   domain: research
@@ -1151,7 +1151,7 @@ queries:
   - README.md
   domain: root
 - qid: g273
-  question: What does each script in the knowledge base's hybrid search tool folder do, from index building to evaluation and self-tests?
+  question: Who rebuilds the hybrid search data on the server versus my own clone, which metrics judge a change, and when is reranking skipped?
   gold_files:
   - brain-index/README.md
   - governance/skills/external/brain-index.md
@@ -1233,7 +1233,7 @@ queries:
   - reflections/2026-12-10_morpheus_public-hygiene-fails-at-the-boundary-nobody-checks.md
   domain: reflections
 - qid: g289
-  question: What procedure should an agent follow to document an investing screening pipeline as a standalone reference in the investing hub, from template to commit?
+  question: What steps does an agent follow to write, verify and commit a manual about a valuation engine or screening pipeline in the investing repository?
   gold_files:
   - governance/skills/write-insight-investing.md
   domain: governance
@@ -1348,7 +1348,7 @@ queries:
   - reflections/2026-12-13_morpheus_two-records-from-one-closing-answer-the-same-question.md
   domain: reflections
 - qid: g312
-  question: Which database route should an agent pick for exact counts, draft contradiction checks or memory snapshots, and how are wrong facts corrected safely?
+  question: Which database connector call should an agent use for exact counts, prior work, a handbook section, or ranking many candidates?
   gold_files:
   - governance/skills/fleet-database.md
   domain: governance
@@ -1358,7 +1358,7 @@ queries:
   - reflections/2026-12-21_morpheus_a-gate-before-the-switch-reads-the-old-release.md
   domain: reflections
 - qid: g314
-  question: For our single-owner agent server, which security controls are already operating and what must still be proven, such as a full backup rebuild?
+  question: How should we check the third-party components in our own programs for known vulnerabilities without raising alarms nobody can act on?
   gold_files:
   - research/insights/agent-office-security.md
   domain: research
@@ -1368,7 +1368,7 @@ queries:
   - reflections/2026-12-20_morpheus_probably-ours-is-not-a-finding.md
   domain: reflections
 - qid: g316
-  question: Who may update a tool server shared by two agents, and what evidence shows the new tool actually reached each agent's conversation?
+  question: If a new MCP tool appears in a fresh client listing but not in the agent's last turn, what does each check prove?
   gold_files:
   - research/insights/role-owned-mcp-tools.md
   domain: research
@@ -1396,4 +1396,39 @@ queries:
   question: What did we learn when a cancelled hosted memory import kept adding observations while the provider billed it as retained input?
   gold_files:
   - reflections/2026-12-15_morpheus_a-cancelled-job-can-still-fill-its-destination.md
+  domain: reflections
+- qid: g322
+  question: Did removing reference lists from the search index improve ranking, and why should an unproven benefit not be used to justify a change?
+  gold_files:
+  - reflections/2026-12-24_morpheus_a-good-change-does-not-need-a-second-reason.md
+  domain: reflections
+- qid: g323
+  question: How does a finished research step automatically start the next one, and what does the dashboard show when a run is waiting or stopped?
+  gold_files:
+  - research/insights/office-pipeline.md
+  domain: research
+- qid: g324
+  question: Why did overwriting vendor financial data with figures from company filings barely improve accuracy, and what should be verified before such bulk replacements?
+  gold_files:
+  - reflections/2026-12-24_neo_a-correction-needs-more-proof-than-the-figure-it-replaces.md
+  domain: reflections
+- qid: g325
+  question: How did a news report claim a tanker had sunk although its text matched the saved pages, and which comparison exposed the error?
+  gold_files:
+  - reflections/2026-12-24_cassandra_faithful-to-the-source-is-not-yet-true.md
+  domain: reflections
+- qid: g326
+  question: After building a link checker prompted by unsupported links in a world report, why was the already delivered report left uncorrected?
+  gold_files:
+  - reflections/2026-12-24_cassandra_a-lesson-is-owed-first-to-the-case-that-taught-it.md
+  domain: reflections
+- qid: g327
+  question: How can tools avoid reporting success when a refresh, reload or log write was silently skipped, and what third outcome should they name?
+  gold_files:
+  - reflections/2026-12-24_morpheus_a-step-that-did-nothing-must-say-so.md
+  domain: reflections
+- qid: g328
+  question: What should I ask before telling a colleague something cannot be done, when I have only tested one component of a research pipeline?
+  gold_files:
+  - reflections/2026-12-23_morpheus_a-limit-of-one-part-is-not-a-limit-of-the-chain.md
   domain: reflections
