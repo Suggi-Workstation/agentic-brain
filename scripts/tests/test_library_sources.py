@@ -50,6 +50,12 @@ class Sources(unittest.TestCase):
         self.assertNotIn("Kahneman", text)
         self.assertTrue(listed.startswith("# Sources: A Claim\n") and listed.endswith(LIST))
 
+    def test_another_way_to_read(self):
+        path = self.put("t.md", TOPIC)
+        sources.split(path)
+        kept = {p.relative_to(self.dir): p.read_text() for p in (path, sources.place(path))}
+        self.assertEqual(sources.whole("t.md", kept.__getitem__), TOPIC)
+
     def test_a_second_split_changes_nothing(self):
         path = self.put("t.md", TOPIC)
         sources.split(path)

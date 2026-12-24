@@ -85,11 +85,11 @@ def is_split(text, name):
     return span is not None and text[slice(*span)].strip() == link(name)
 
 
-def whole(path):
-    """The text of a file with its list, wherever the list lies."""
+def whole(path, read=lambda path: path.read_text(encoding="utf-8")):
+    """The text of a file with its list, wherever the list lies. read: another way to get a file, such as an old revision."""
     path = Path(path)
-    text = path.read_text(encoding="utf-8")
-    return paste(text, place(path).read_text(encoding="utf-8"), path.stem) if is_split(text, path.stem) else text
+    text = read(path)
+    return paste(text, read(place(path)), path.stem) if is_split(text, path.stem) else text
 
 
 def save(path, text):
