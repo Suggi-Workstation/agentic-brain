@@ -250,7 +250,9 @@ tools and respect the caller's required checks.
    The JSON result contains exact `files` text and matching SHA-256 values
    in `expected`. A queue snapshot
    also returns `candidate`: the first proposed candidate's `title`, `domain`,
-   and `sha256`, or null when none exists. Read each captured input in full
+   and `sha256`, or null when none exists. A topic comes whole, with its source
+   list, which is stored beside it in `sources/<topic-slug>-sources.md`; its
+   hash covers both files. Read each captured input in full
    at its role step; preserve the original hash or candidate fingerprint.
    For review, never display the raw snapshot: it includes the article.
    Extract the full anchor separately. Expose only eligibility metadata
@@ -283,7 +285,9 @@ tools and respect the caller's required checks.
    }
    ```
 
-   `writes` contains only topic drafts. `expected` must contain exactly those
+   `writes` contains only topic drafts, each with its whole list under
+   `## Sources`; the helper stores the list in `sources/` and links to it.
+   `expected` must contain exactly those
    topic paths: null for a new topic, the captured topic hash for a review.
    Do not include queue, index, or other read-only input hashes, or copy the
    entire snapshot into the request. `log.see` is optional and must identify

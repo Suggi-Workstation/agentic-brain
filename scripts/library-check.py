@@ -15,6 +15,9 @@ import pathlib
 import re
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import sources  # noqa: E402  (a published topic keeps its list in a file beside it)
+
 FIELDS = ("name", "id", "tier", "domain", "author", "tags", "links")
 STOP = r"(?<!al\.)(?<!vs\.)(?<!e\.g\.)(?<!i\.e\.)(?<!U\.S\.)(?<!U\.K\.)(?<!No\.)(?<!pp\.)(?<!Dr\.)"
 
@@ -144,14 +147,14 @@ def main():
     ap.add_argument("--brain", default=str(pathlib.Path(__file__).resolve().parent.parent))
     a = ap.parse_args()
     template = (pathlib.Path(a.brain) / "governance/template-library.md").read_text(encoding="utf-8")
-    old = pathlib.Path(a.review).read_text(encoding="utf-8") if a.review else None
+    old = sources.whole(a.review) if a.review else None
     if a.strong:
-        found = strong(pathlib.Path(a.draft).read_text(encoding="utf-8"), old)
+        found = strong(sources.whole(a.draft), old)
         print("%d cited sentences with absolute wording. Does the source say it as strongly?" % len(found))
         for sentence in found:
             print("-", " ".join(sorted({m[0].lower() for m in STRONG.finditer(sentence)})).upper(), "|", sentence)
         return
-    rows = check(pathlib.Path(a.draft).read_text(encoding="utf-8"), template, a.brain, old)
+    rows = check(sources.whole(a.draft), template, a.brain, old)
     for result, message in rows:
         print(result, message)
     sys.exit(any(r == "FAIL" for r, _ in rows))

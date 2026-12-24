@@ -96,6 +96,10 @@ The repo is private and lives only on the VPS: write directly to
 `/srv/investing/investing-hub/insights/<file>.md`, where `<file>` is
 `YYYY-MM-DD_<author>_<short-slug>` per the template's Naming Convention.
 
+Outside sources go into a numbered list under `## Sources`. Before the commit move
+that list into its own file with the command in the template's Sources section and
+stage both files.
+
 ### 6. Verify live
 
 Re-read the file. Check every path, table, view, endpoint, count, and

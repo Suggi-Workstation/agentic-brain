@@ -16,6 +16,9 @@ import sys
 import tempfile
 import time
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sources  # noqa: E402  (scripts/sources.py: the source list lies in a file beside the topic)
+
 
 class PublicationError(Exception):
     """A failed precondition; publication must not be reported as successful."""
@@ -191,6 +194,28 @@ def review_due(text, today=None):
     return reviewed <= cutoff
 
 
+def whole(path):
+    """The bytes of a library file as writers and reviewers handle it: a topic with its source list. None when absent."""
+    if not path.exists():
+        return None
+    try:
+        return sources.whole(path).encode("ascii")
+    except (sources.Fault, OSError) as error:
+        raise PublicationError("Topic and source list do not fit together: " + path.name) from error
+
+
+def move_lists(updates):
+    """Topics are drafted whole; they are stored with their numbered list in `sources/` beside them."""
+    for name in [name for name in updates if name.count("/") == 2]:
+        text = updates[name].decode("ascii")
+        if sources.is_split(text, Path(name).stem):
+            raise PublicationError("The draft holds only the link to its sources; prepare it from the snapshot")
+        parts = sources.cut(text, Path(name).stem)
+        if parts:
+            updates[name] = parts[0].encode("ascii")
+            updates[sources.place(name).as_posix()] = parts[1].encode("ascii")
+
+
 def validate_topics(repo, request, updates):
     topics = set(updates) - {"library/candidate-queue.md"}
     if request["kind"] == "review" and (len(topics) != 1 or len(topics) != len(updates)):
@@ -269,8 +294,7 @@ def snapshot(repo, names, timeout=30):
             raise PublicationError("Working tree or staging area is not clean")
         data = {}
         for name in names:
-            path = library_path(repo, name)
-            data[name] = path.read_bytes() if path.exists() else None
+            data[name] = whole(library_path(repo, name))
         result = {"status": "PASS",
                   "expected": {name: hashlib.sha256(raw).hexdigest() if raw is not None else None
                                for name, raw in data.items()},
@@ -308,8 +332,8 @@ def publish_locked(repo, request):
     if request["kind"] == "log" and drafts:
         raise PublicationError("Log-only requests cannot change library files")
     for name, expected in request["expected"].items():
-        source = repo / name
-        actual = hashlib.sha256(source.read_bytes()).hexdigest() if source.exists() else None
+        current = whole(repo / name)
+        actual = hashlib.sha256(current).hexdigest() if current is not None else None
         if actual != expected:
             raise PublicationError("Source changed; read and prepare again: " + name)
     updates = {name: Path(draft).read_bytes() for name, draft in drafts.items()}
@@ -319,6 +343,11 @@ def publish_locked(repo, request):
         validate_queue_change(repo, request, updates)
     if request["kind"] in {"write", "review"}:
         validate_topics(repo, request, updates)
+        move_lists(updates)
+        for name in updates:
+            if Path(name).parent.name == sources.FOLDER:
+                (repo / name).parent.mkdir(mode=0o775, exist_ok=True)
+                ordinary_path(repo, repo / name)
     path = ordinary_path(repo, repo / "logbook/library.log")
     previous = path.read_text(encoding="ascii")
     ids = re.findall(r"^## \[ENT-(\d+)\]", previous, re.M)

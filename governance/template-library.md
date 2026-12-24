@@ -216,8 +216,12 @@ Do not use labels such as `(Source 1)` or `(Sources 12 and 14)`.
 
 ## Sources
 
-A `## Sources` section at the end of the file (before See Also) listing
-all references. Each source entry includes:
+A `## Sources` section at the end of the draft (before See Also) listing
+all references. `library-publish.py` stores the list in a file of its own,
+`library/<domain>/sources/<topic-slug>-sources.md`, and leaves a link to it
+under the heading, so a topic stays short to read and its list stays out of
+the search index. A draft always holds the whole list: the publisher's
+`snapshot` returns a topic together with it. Each source entry includes:
 
 1. The source title or description.
 2. The URL (if accessible).
@@ -583,7 +587,7 @@ sometimes have a similar impact, and sometimes loom smaller [9].
 
 | Version | Date | Author | Change |
 |:--|:--|:--|:--|
-| 7 | 2026-10-23 | Morpheus | Reading sources: long works name the parts used in their Sources entry. |
+| 8 | 2026-12-24 | Morpheus | The publisher stores the source list in `sources/` beside the topic. |
 
 ---
 

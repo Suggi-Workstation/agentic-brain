@@ -45,7 +45,8 @@ class PublisherTests(unittest.TestCase):
         source = self.root / "source/scripts"
         tests = source / "tests"
         tests.mkdir(parents=True)
-        (source / SCRIPT.name).write_bytes(SCRIPT.read_bytes())
+        for name in (SCRIPT.name, "sources.py"):
+            (source / name).write_bytes((SCRIPT.parent / name).read_bytes())
         test_script = tests / Path(__file__).name
         test_script.write_bytes(Path(__file__).read_bytes())
         env = {key: value for key, value in os.environ.items()
@@ -185,6 +186,57 @@ class PublisherTests(unittest.TestCase):
         self.assertNotIn("## Candidate:", (self.repo / "library/candidate-queue.md").read_text())
         self.assertEqual((self.repo / "library/science/fixture-topic.md").read_bytes(),
                          Path(request["writes"]["library/science/fixture-topic.md"]).read_bytes())
+
+    LISTED = "\n## Sources\n\n1. One. https://example.test/a [high]\n2. Two. [low]\n\n## See Also\n\n- `library/science/anchor-science.md` -- x\n"
+
+    def test_a_written_topic_is_stored_with_its_list_beside_it(self):
+        data = self.prepare_write()
+        draft = self.root / "topic.md"
+        whole = draft.read_text() + self.LISTED
+        draft.write_text(whole)
+        result = self.run_request(data)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        text = (self.repo / "library/science/fixture-topic.md").read_text()
+        listed = (self.repo / "library/science/sources/fixture-topic-sources.md").read_text()
+        self.assertIn("## Sources\n\n[Source list](sources/fixture-topic-sources.md)\n\n## See Also", text)
+        self.assertNotIn("example.test/a", text)
+        self.assertIn("1. One. https://example.test/a [high]\n2. Two. [low]\n", listed)
+        self.assertIn("library/science/sources/fixture-topic-sources.md", git(self.repo, "show", "--format=", "--name-only", "HEAD"))
+        self.assertEqual(git(self.repo, "status", "--porcelain"), "")
+        shot = self.snapshot("library/science/fixture-topic.md")
+        self.assertEqual(shot["files"]["library/science/fixture-topic.md"], whole)
+        self.assertEqual(shot["expected"]["library/science/fixture-topic.md"], hashlib.sha256(whole.encode()).hexdigest())
+
+    def snapshot(self, *names):
+        run = subprocess.run([sys.executable, "-B", str(SCRIPT), "--repo", str(self.repo), "snapshot", *names], capture_output=True, text=True)
+        self.assertEqual(run.returncode, 0, run.stderr)
+        return json.loads(run.stdout)
+
+    def test_a_review_changes_text_and_list_together_and_sees_a_changed_list(self):
+        data = self.prepare_write()
+        name, draft = "library/science/fixture-topic.md", self.root / "topic.md"
+        draft.write_text(draft.read_text() + self.LISTED)
+        self.assertEqual(self.run_request(data).returncode, 0)
+        shot = self.snapshot(name)
+        today = datetime.now(timezone.utc).date().isoformat()
+        new = shot["files"][name].replace("\ntags:", "\nreviewed: %s\ntags:" % today).replace("2. Two. [low]", "2. Three. [high]")
+        draft.write_text(new)
+        request = self.request(kind="review", expected=shot["expected"], writes={name: str(draft)}, log={"ref": name, "body": "REVIEWED: x.\n"})
+        listed = self.repo / "library/science/sources/fixture-topic-sources.md"
+        old = listed.read_text()
+        listed.write_text(old.replace("One.", "Uno."))
+        git(self.repo, "commit", "-qam", "a peer corrects a source")
+        self.assert_rejected_unchanged(request, "Source changed")
+        request["expected"] = self.snapshot(name)["expected"]
+        self.assertEqual(self.run_request(request).returncode, 0)
+        self.assertIn("2. Three. [high]", listed.read_text())
+        self.assertEqual(self.snapshot(name)["files"][name], new)
+
+    def test_a_draft_with_only_the_link_is_rejected(self):
+        data = self.prepare_write()
+        draft = self.root / "topic.md"
+        draft.write_text(draft.read_text() + "\n## Sources\n\n[Source list](sources/fixture-topic-sources.md)\n")
+        self.assert_rejected_unchanged(data, "prepare it from the snapshot")
 
     def test_changed_candidate_cannot_overwrite_a_peer_change(self):
         request = self.prepare_write()

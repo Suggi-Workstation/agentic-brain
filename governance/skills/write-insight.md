@@ -99,6 +99,10 @@ cat "<local-scratch>" | ssh -i "$VPS_SSH_KEY" -p 22 <vps-user>@<vps-tailnet-ip> 
 
 `<short-slug>`: kebab-case, max 60 chars, unique.
 
+Outside sources go into a numbered list under `## Sources`. Before the commit move
+that list into its own file with the command in the template's Sources section and
+stage both files.
+
 ### 6. Commit on the agentic-brain clone -- NO push
 
 Run on the VPS as the clone owner, directly or through your approved connection.

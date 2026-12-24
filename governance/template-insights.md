@@ -67,6 +67,7 @@ this checklist in the published file.
 - [ ] Lean: as long as the subject needs and no longer; content owned by another file is linked, not restated  (PASS / HALT)
 - [ ] Public-safe: no secrets, credentials, or private access details  (PASS / HALT)
 - [ ] Cross-links: the files or repos it describes + related insights + governance it is bound by  (PASS / HALT)
+- [ ] Source list, if there is one: moved out with `scripts/sources.py split`, both files committed  (PASS / HALT)
 - [ ] Filename: lowercase, kebab-case slug  (PASS / HALT)
 - [ ] ASCII-only: zero non-ASCII characters in the file  (PASS / HALT)
 
@@ -157,6 +158,21 @@ Writing rules:
 - No mutable counts (R11) unless the number is the point; then derive it
   live before writing.
 
+## Sources
+
+An insight that cites outside sources numbers them as `[1]` in the text and
+lists them under `## Sources`, before Cross-Links, each with its address.
+Write it whole; the last step before the commit is
+
+```bash
+python3 -I scripts/sources.py split research/insights/<short-slug>.md
+```
+
+It moves the list to `research/insights/sources/<short-slug>-sources.md` and
+leaves a link under the heading: the text stays short to read, and the list
+stays out of the search index. `join` puts both together again before an edit,
+`show` prints them together. Cross-Links stay in the insight.
+
 ## Version History
 
 None. Git history is the version record. Do not add version-history tables to these files.
@@ -200,4 +216,4 @@ and who uses it.>
 
 ---
 
-*Last updated: 2026-10-21 by Morpheus, approved by Suggi. Rules are scar tissue -- each one should trace to a failure that proved it necessary.*
+*Last updated: 2026-12-24 by Morpheus, approved by Suggi. Rules are scar tissue -- each one should trace to a failure that proved it necessary.*

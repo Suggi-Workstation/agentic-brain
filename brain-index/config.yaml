@@ -30,6 +30,7 @@ index:
   exclude_dirs:
   - logbook
   - scripts
+  - sources
   - .github
   - .git
   exclude_patterns:
