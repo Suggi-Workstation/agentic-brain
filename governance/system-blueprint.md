@@ -31,7 +31,7 @@ links:
 | Ava | Peer agent | OpenClaw (VPS) | none (VPS only) | VPS manager and personal assistant |
 | Link | Local peer | Hermes (PC) | none (local only) | Suggi's local PC personal assistant |
 | Linkie | Local peer | Hermes (laptop) | none (local only) | Suggi's local laptop personal assistant |
-| Librarian | Subagent | Hermes (VPS) | none (VPS only) | Library pipeline: discovers, writes, and reviews Library topics |
+| Librarian | Subagent | Hermes, Antigravity (VPS) | none (VPS only) | Library pipeline: discovers, writes, and reviews Library topics |
 | Analyst | Subagent | Hermes, Antigravity (VPS) | none (VPS only) | Research: reviews plans, calculations and papers, judges test results |
 | Researcher | Subagent | Hermes, Antigravity (VPS) | none (VPS only) | Research: plans and runs the tests of ideas and the calculations of studies |
 | Engineer | Subagent | Hermes (VPS) | none (VPS only) | Software and security engineer: weekly updates and reviews, builds and repairs our own programs |
