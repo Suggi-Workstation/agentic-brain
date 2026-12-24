@@ -210,8 +210,8 @@ area. They use `scripts/library-publish.py` for local publication; the
 repository watcher (`/opt/repo-tools/watch.py`) owns push/pull. No additional service or cron
 is required. Research and drafting stay outside the shared working tree.
 
-For public evidence follow `web-search` (`office_research` `search` and
-`read`; `suggi_vps_db` `paper_search` for paper discovery where available).
+For public evidence follow `web-search` (`office_research`: `search`,
+`paper_search` for papers, `read`).
 For prior work use `repo-search` without previewing a review topic before
 the independent reading gate. Keep private inputs out of web tools.
 Do not bypass a refusal, stop signal or budget limit. Only the role and
