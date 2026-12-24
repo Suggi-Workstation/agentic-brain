@@ -105,11 +105,42 @@ Every search runs the same two-stage pipeline (`hybrid_search` in `query.py`):
   - `logbook/`: append-only logs are indexed in `suggi-vps.db` (`log_entry` /
     `log_fts`) and queried separately via `suggi_vps_db repo_search(scope="logbook")`
     or SQL, never mixed into `.md` vector results.
+  - `sources/` folders: the source lists of the texts beside them (next section).
   - Tooling/config directories (`.git`, `.github`, `scripts`, `*-index`).
+  - Folders are named under `exclude_dirs` in each index's `config.yaml`.
 - **No 1-hop link expansion:** Benchmarks on Markdown knowledge bases show
   blind 1-hop wikilink expansion pulls hub and sibling pages into the candidate
   pool and reduces precision; cross-links are surfaced for reading rather than
   injected into ranking.
+
+## Source Lists Lie Beside Their Text
+
+The list of a well sourced text can be as long as the text. A chunk of it is
+names, titles and addresses: it matches the words of a question without
+answering it. So every repository and workspace keeps it apart:
+
+| Part | Where |
+|:--|:--|
+| The text | `<folder>/<name>.md`, with `[3]` where a source is used. Under `## Sources` stands one link, `[Source list](sources/<name>-sources.md)`. Cross-Links stay in the text |
+| Its list | `<folder>/sources/<name>-sources.md`, numbered as in the text, with a link back |
+| The program | `scripts/sources.py` in this repository, one for all: `split` moves a list out, `join` puts it back, `show` prints both together, `check` names a list without its text or the reverse |
+
+- **Write and check whole, split last.** Whether each number has its source, and each
+  source its number, can only be checked on both parts together. `split` is the last
+  step before the commit, and both files go into it. Check programs read the pair
+  through `sources.whole(path)`.
+- **Nothing is lost on the way.** `split` followed by `join` returns the text
+  character for character; a test holds this.
+- **Out of the index, not out of reach.** `read` opens a list by its path, and `sql`
+  finds it in the catalog as kind `source-list`. What a list names counts as linked
+  by its text, so "who cites this" still has its answer.
+
+What it brings is shorter texts, a smaller index (6 percent fewer chunks in the Brain,
+24 in Investing) and results that are always texts; with the lists inside, one gold
+question in sixteen had a list among its first five passages. It does not make the
+ranking better by itself: over the 347 gold questions of the three repositories the
+right file stood first 321 times with the lists and 319 times without, and among the
+first five 345 and 346 times.
 
 ## Freshness and Evaluation Gates
 

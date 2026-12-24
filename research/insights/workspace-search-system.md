@@ -79,6 +79,9 @@ workspace. The common parts are:
 2. **Find.** The engine matches the question to dense vectors and to a
    keyword index including file, title and section. It combines scores
    according to the engine configuration and deduplicates results by file.
+   Source lists in `sources/` folders are left out (`exclude_dirs`); the note
+   links to its list, and `read` opens it
+   (`research/insights/brain-search-system.md`, Source Lists Lie Beside Their Text).
 3. **Order.** A clear local winner can skip the second pass. On a close
    result, the configured ranker can compare candidates. If a hosted
    comparison is unavailable the engine can fall back to a local ranker

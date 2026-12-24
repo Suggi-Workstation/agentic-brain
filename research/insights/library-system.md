@@ -44,6 +44,7 @@ library/
     anchor-<domain>.md         # domain anchor (scope, adjacent domains)
     index-<domain>.md          # per-domain topic index (auto-generated)
     <topic-slug>.md            # individual topic files (written by pipeline)
+    sources/<topic-slug>-sources.md   # its numbered source list, linked from the topic
     quarantine/                # excluded from routine review
 ```
 
@@ -202,6 +203,11 @@ publication order. Topic hashes still reject stale review drafts and enforce
 new-topic absence, but unrelated catalogue/index changes do not invalidate
 snapshot-based discovery decisions. The reviewer preserves topic identity
 and checks current eligibility before applying its draft.
+
+Drafts are written and checked whole, with their list under `## Sources`. The
+publisher checks that draft, then stores the topic and its list as two files in the
+same commit (`scripts/sources.py`). A reviewer gets both parts back as one text.
+The index counts topics only, and search leaves the lists out.
 
 Unexpected dirty/staged work or conflicting operations cause HALT, not a reset or
 stash of a peer's work. Ordinary pre-commit failures restore the request's

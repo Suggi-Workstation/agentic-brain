@@ -110,6 +110,10 @@ Write the file to `research/insights/<short-slug>.md` in that clone.
 
 `<short-slug>`: kebab-case, max 60 chars, unique.
 
+Outside sources go into a numbered list under `## Sources`. Before the commit move
+that list into its own file with the command in the template's Sources section and
+stage both files.
+
 ### 6. Commit and open a pull request
 
 Stage only your artifact paths and check the staged diff before committing:

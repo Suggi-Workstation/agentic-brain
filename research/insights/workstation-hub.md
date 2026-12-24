@@ -74,7 +74,7 @@ orange for research, green for investing.
 | Jobs | `/jobs` | All schedules, grouped by agent, each tagged with its harness. Inspect state and next run before switching or starting work. |
 | Chat: files | `/workspaces` | An agent's own files: tree in the menu, text with outline and facts. |
 | Investing | `/investing-desk` | The page of the investing agents: portfolios, screening, companies, valuation and economics from the Investing runtime. |
-| Knowledge | `/knowledge` | Everything written down in one list, newest first: documents, log entries and handbook chapters, filtered by source, kind, author, month, tag and words. One reader opens them all. |
+| Knowledge | `/knowledge` | Everything written down in one list, newest first: documents, log entries and handbook chapters, filtered by source, kind, author, month, tag and words. One reader opens them all. A source list opens from its text and stands in no list, count or search. |
 | Knowledge: volumes | `/<volume>/` | One repository: its parts, then the latest changes. |
 | Knowledge: views | `/library`, `/reflections`, `/logbook`, `/handbooks`, `/pipeline` | Narrower lists of the same index: topics by domain and review state, reflections by month, log entries by day, open to read, with the archive, manuals with the component they explain, and Research on one page: the steps of studies and ideas with what was made at each, the way of one chosen run, one table of every question, plan, review, result and paper, and the insights. Texts open in place. |
 | Knowledge: search | `/search` | Words across the repositories, or meaning within one volume. |

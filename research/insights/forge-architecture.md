@@ -97,7 +97,8 @@ second study on data the search has not seen.
   percent with the logs and the code [3].
 - **Evidence stays.** Every idea and study has one folder with numbered
   documents, from `1-question` to `8-finished-paper`, and beside them
-  `evidence/` with the programs, outputs and records of each round. A commit
+  `sources/` with their source lists and `evidence/` with the programs, outputs
+  and records of each round. A commit
   check keeps documents and evidence apart.
 - **Nothing is reopened.** A corrected idea or question is a new one that links
   the old file and says what changed. Finished files are never edited.
