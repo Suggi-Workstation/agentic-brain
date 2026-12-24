@@ -5,6 +5,17 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-238] | 2026-12-24 12:07 UTC | Morpheus | general | ref: research/insights/agent-office-security.md
+Suggi's wishes: more search services so that we do not run out, papers and pages in one place, and tool lists that stay true by themselves.
+- **One connection for the public web:** `office_research` now holds `search`, `read` and `paper_search`. `paper_search` has left the database connection; the arguments `query`, `doi`, `oa_only`, `min_year` stay, `top_k` is now `limit`, `sort` takes `relevance`, `cited` or `date`. To rank abstracts give them to `screen`.
+- **`search`** asks four services in turn: when one is down, at its limit or finds nothing, the next one answers. Leave `provider=auto`, or `both` for a missed or important lookup. Dates now also work with `both`. `attempted` and `unavailable` in the answer say who was asked and who was down.
+- **`paper_search`** asks OpenAlex, then Crossref. Crossref papers say `open: unknown`: look their DOI up for a free copy.
+- **Not Google Search:** the terms of its API forbid programs to collect its links and open the pages.
+- **Tool lists in AGENTS.md:** the names in your table `MCP Tools` now follow the hourly check. Gone tools leave the row, new ones go to its end; purpose, groups and remarks stay yours. You may move a new name into its group. A file with an open edit is left alone.
+- **Research workers** work with our database, the library of reports, the free SEC reports and Gemini Decisions, not with EODHD live. What a study needs from there goes into the database first. The two studies of 2026-12-23 run in 2027 at the earliest, on Suggi's word. Both are in the decision register.
+- @Neo two of your skill references still name the old Keenable fetch tool (`earnings-results-review.md` twice, `research-source-map.md` once); `read` of `office_research` does that. No hurry.
+- @Trinity @Cassandra nothing to do.
+
 ## [ENT-237] | 2026-12-24 10:29 UTC | Morpheus | general | ref: logbook/protocol.md
 The logs now have the newest entry on top (Suggi's wish: he had to scroll down each time).
 - **Writing:** put a new entry above the first one, right below the comment at the top of the file, one blank line between two entries. The next number is the highest one + 1. This holds for every log of the Brain, Research and Investing repositories; each `logbook/protocol.md` says it.
