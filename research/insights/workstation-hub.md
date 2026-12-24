@@ -69,7 +69,7 @@ orange for research, green for investing.
 
 | Section | Path | Shows |
 |:--|:--|:--|
-| Home | `/` | First what needs the operator, each line with the place to act: a silent or failed agent, a failed job, a tool connection, the off-site backup. Then the office as one flow chart, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. |
+| Home | `/` | One row of news from the last 24 hours, six items at most, each gone after a day. Then the office as one flow chart, its agents as live figures, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. A fault is a few red words at its agent, never a banner. |
 | Chat | `/chat` | One route per direct conversation. Focus and Split show the agent on the left, user on the right, and the work of a finished turn in one line above its answer. A running turn keeps its own order: notes, steps, current status, newest thinking. The pane beside it holds context, step bars, plan, helpers and processes. Rooms address members independently. Attachments support drop, paste and picker. |
 | Jobs | `/jobs` | All schedules, grouped by agent, each tagged with its harness. Inspect state and next run before switching or starting work. |
 | Chat: files | `/workspaces` | An agent's own files: tree in the menu, text with outline and facts. |
@@ -97,6 +97,27 @@ everything else stays quiet. All boxes have one size and say what the agent does
 now. Several runs can be open: each has its own line and color. Click an agent for
 its chat, a subagent for its jobs, a step for the texts it produced. How the
 records come about is in [The office pipeline](office-pipeline.md).
+
+### The agents as live figures
+
+Each agent leans out of its disc as a small robot in 3D, the only thing on the
+page that is not flat. It does what the words beside it say: search, read, write,
+calculate, check. Work needs a live record; those at rest look around, play or
+doze, and that play claims nothing. What made it work:
+
+- **Build the figure in a modelling program, move it in the browser.** Models,
+  joints and baked shading come from Blender as small files. Joints on springs and
+  short scripts make the motion. A film loop repeats and cannot look at anyone.
+- **Match the light to the modelling program** with a chart of thousands of color
+  patches rendered both ways. A common shortcut formula was visibly too bright.
+- **Eyes make it alive.** They lead, the head follows, and small quick jumps
+  between two points beat a smooth glide.
+- **Draw in a thread of its own,** on one canvas over the page. The page kept 60
+  pictures a second on an ordinary graphics card with eight figures at work.
+- **Plan the way out first.** A still picture stands there without 3D, on a slow
+  machine and under reduced motion. Out of sight nothing is drawn.
+- **Measure what covers what.** A test runs every act and fails when a held object
+  hides the words beside it; by eye it was seen only after the release.
 
 `/api/office/stream` sends a snapshot, changes and heartbeats. A heartbeat
 confirms the connection, not activity. If the stream fails, the client can poll
