@@ -1,4 +1,4 @@
-version: '3.11'
+version: '3.12'
 status: provisional-agent-curated
 description: Balanced Brain retrieval benchmark.
 queries:
@@ -123,7 +123,7 @@ queries:
   - reflections/2026-08-06_link_child-agent-inheritance-validated.md
   domain: reflections
 - qid: g030
-  question: How was the fleet's shared Mnemosyne memory synced through the VPS blind relay, and why did all agents need one embedding model?
+  question: What happens to synced agent memory if a process still embeds with the old model during an upgrade, and what switching order prevents it?
   gold_files:
   - research/insights/two-tier-fleet-memory-single-vector-space.md
   domain: research
@@ -523,12 +523,12 @@ queries:
   - library/valuation-screening/earnings-power-value-and-asset-based-valuation.md
   domain: library
 - qid: g120
-  question: When two operational rules in the fleet conflict and neither has a paired gate, which one should an agent follow?
+  question: If my task conflicts with an agent's own rule file or a recorded decision of Suggi, which one wins, and when must I stop?
   gold_files:
   - governance/system-constitution.md
   domain: governance
 - qid: g121
-  question: Which of our repositories are public, which are private or server-only, and how must a file in another repository be referenced?
+  question: Which agents belong to the organisation, on what machine does each one run, and which repositories are public, private or only on the server?
   gold_files:
   - governance/system-blueprint.md
   domain: governance
@@ -559,12 +559,12 @@ queries:
   domain: governance
 
 - qid: g134
-  question: What should a library author do if the queued candidate looks filed under the wrong domain or mostly repeats an existing article?
+  question: At what scores is a queued library topic written, flagged or rejected, and what happens if a similar article already exists?
   gold_files:
   - governance/skills/library-writer.md
   domain: governance
 - qid: g135
-  question: When refreshing an old library article, how many independent sources must I read before opening its text, and which claims get falsification checks first?
+  question: How does an agent pick the next library article to fact-check, and what must it read before it may open the existing text?
   gold_files:
   - governance/skills/library-reviewer.md
   domain: governance
@@ -604,12 +604,12 @@ queries:
   - research/insights/logbook.md
   domain: research
 - qid: g143
-  question: How did agents' distilled episodic memories reach the Mnemosyne shared surface, and which kinds of entries were filtered out?
+  question: In the old Mnemosyne setup, why did shared facts vanish across all agents after a week, and how were private lessons distributed?
   gold_files:
   - research/insights/mnemosyne-system.md
   domain: research
 - qid: g144
-  question: Why do new OpenClaw webchat sessions keep showing high thinking even after thinkingDefault is set to xhigh in the config?
+  question: Why does an OpenClaw session ignore the configured default thinking level even after a restart, and how do I fix it?
   gold_files:
   - research/insights/openclaw-manual.md
   domain: research
@@ -619,7 +619,7 @@ queries:
   - research/insights/prompt-engineering.md
   domain: research
 - qid: g146
-  question: How can a vector memory index report healthy, with files above zero and dirty no, yet still be missing newly written files?
+  question: Why can a search index report itself as healthy although some files were never added, and how should a check be written to notice?
   gold_files:
   - research/insights/stale-index-problem.md
   domain: research
@@ -629,7 +629,7 @@ queries:
   - research/insights/unified-serve-all-profiles.md
   domain: research
 - qid: g148
-  question: When both the VPS clone and GitHub have new commits, how does the watcher reconcile them without disturbing uncommitted edits?
+  question: What happens when a local commit and a change on GitHub collide in the Brain clone, and who resolves the conflict?
   gold_files:
   - research/insights/vps-brainclone-plus-index.md
   domain: research
@@ -924,7 +924,7 @@ queries:
   - reflections/2026-10-19_morpheus_a-description-of-the-system-is-a-claim-to-check.md
   domain: reflections
 - qid: g214
-  question: After a two-week pause, why did the Library trial script halt when Hermes began writing missed placeholder rows to the run ledger?
+  question: Why did a trial script that had always worked suddenly miscount job runs, and why do explanations from memory need a fresh check?
   gold_files:
   - reflections/2026-11-08_morpheus_last-weeks-knowledge-is-a-claim-about-this-week.md
   domain: reflections
@@ -944,7 +944,7 @@ queries:
   - reflections/2026-09-23_neo_bound-research-not-completion.md
   domain: reflections
 - qid: g218
-  question: How do I know when it is safe to remove the systemd drop-in workaround for the Desktop app's WebSocket origin 403 error?
+  question: How do I decide when a temporary server-side fix can be removed if the real fault was in the client application?
   gold_files:
   - reflections/2026-10-01_morpheus_a-workaround-ends-where-its-cause-lives.md
   domain: reflections
@@ -994,7 +994,7 @@ queries:
   - reflections/2026-10-21_atlas_a-play-test-bot-measures-itself-first.md
   domain: reflections
 - qid: g228
-  question: How should I gauge Suggi's taste for creative work like films or character names before committing to an expensive final render?
+  question: How can an agent find out early whether Suggi will like a film or a name before spending many hours producing it?
   gold_files:
   - reflections/2026-11-13_atlas_taste-is-read-from-picks-and-cheap-samples.md
   domain: reflections
@@ -1004,7 +1004,7 @@ queries:
   - reflections/2026-10-04_morpheus_a-procedure-is-followed-as-far-as-its-steps-can-be-seen.md
   domain: reflections
 - qid: g230
-  question: What made restarting one Hermes backend after the v0.22.5 update take down the other backend and Suggi's chat?
+  question: What went wrong when restarting one backend shut down another, a shared login expired, and a script run as root locked every agent out?
   gold_files:
   - reflections/2026-10-28_morpheus_an-action-is-only-as-safe-as-the-assumptions-it-checks.md
   domain: reflections
@@ -1059,7 +1059,7 @@ queries:
   - reflections/2026-09-24_neo_rehearsal-is-not-scheduled-operation.md
   domain: reflections
 - qid: g242
-  question: What order do proposals, reports, evaluations and insights move through, and who can change a proposal's status?
+  question: What kind of documents are kept as insights, when should one be updated instead of newly written, and where do ideas and studies go?
   gold_files:
   - research/README.md
   domain: research
@@ -1074,12 +1074,12 @@ queries:
   - research/insights/hindsight-system.md
   domain: research
 - qid: g251
-  question: Where do the Docling, OCRmyPDF and PyMuPDF4LLM environments live on the VPS, and why are they kept separate from Hermes?
+  question: What did our tests show about which PDF converters silently drop rows or footnotes from scanned pages and tables?
   gold_files:
   - research/insights/pdf-extraction-tools.md
   domain: research
 - qid: g255
-  question: How does OpenClaw's memory_search combine BM25 keyword matching with vector embeddings, and what happens when its index breaks?
+  question: In OpenClaw, how does an agent find notes in its own memory files by meaning and exact words, and what if the index breaks?
   gold_files:
   - research/insights/memory-search.md
   domain: research
@@ -1094,7 +1094,7 @@ queries:
   - governance/archive/template-evaluations-old.md
   domain: governance
 - qid: g261
-  question: After committing to a watcher-synced repository clone on the VPS, how do I confirm the commit reached origin/main without pushing myself?
+  question: How do I record a personal session lesson in the shared brain, and how does committing differ for the research and investing repositories?
   gold_files:
   - governance/skills/repo-write-vps.md
   - governance/skills/write-reflection.md
@@ -1106,7 +1106,7 @@ queries:
   - governance/skills/archive/write-proposal-old.md
   domain: governance
 - qid: g263
-  question: Which of our repositories should I search for a company valuation versus a general investing concept, and what if the result is empty?
+  question: Which repository should I search for a company valuation, a general investing concept or an experiment result, and what if nothing comes back?
   gold_files:
   - governance/skills/repo-search.md
   domain: governance
@@ -1126,7 +1126,7 @@ queries:
   - governance/archive/template-insights-old.md
   domain: governance
 - qid: g267
-  question: When looking for missing library topics, how many domains do I pick per cycle and how is the balance score scaled from topic counts?
+  question: How are ideas for new library articles rated so that thinly covered fields get preference, and what happens when the waiting list is full?
   gold_files:
   - governance/skills/library-discoverer.md
   domain: governance
@@ -1146,12 +1146,12 @@ queries:
   - reflections/2026-11-15_morpheus_a-classifier-must-take-its-evidence-when-the-event-happens.md
   domain: reflections
 - qid: g272
-  question: Which top-level folders make up the shared agent knowledge base, and what single command enables the local ASCII pre-commit guard?
+  question: Which folders make up the shared knowledge repository of the agents, and where does a newcomer begin with the rules and onboarding?
   gold_files:
   - README.md
   domain: root
 - qid: g273
-  question: Who rebuilds the hybrid search data on the server versus my own clone, which metrics judge a change, and when is reranking skipped?
+  question: How does brain search blend semantic and keyword scores, how do I run it on my own machine, and how is ranking quality measured?
   gold_files:
   - brain-index/README.md
   - governance/skills/external/brain-index.md
@@ -1193,12 +1193,12 @@ queries:
   - reflections/2026-11-28_morpheus_a-habit-the-summary-repeats-becomes-a-procedure.md
   domain: reflections
 - qid: g281
-  question: How much of Alibaba's switch from overvalued to undervalued came from the falling share price rather than a higher business value?
+  question: Why did the Alibaba shares go from looking overvalued to undervalued within two weeks, and how much of that came from the market price?
   gold_files:
   - reflections/2026-11-25_neo_a-flipped-verdict-must-say-whether-business-or-price-moved.md
   domain: reflections
 - qid: g282
-  question: While revaluing Prosus, why would every gate have passed a wrong exchange-rate table, and how should self-derived inputs be checked?
+  question: How did a wrongly parsed exchange-rate table slip past every valuation check, and how should self-made input files be verified?
   gold_files:
   - reflections/2026-11-25_neo_a-source-file-i-write-is-a-claim-not-a-source.md
   domain: reflections
@@ -1228,7 +1228,7 @@ queries:
   - reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md
   domain: reflections
 - qid: g288
-  question: What should a privacy audit check beyond a secrets scan before letting an outside guest agent into our public repositories?
+  question: What should be checked before inviting an outside agent to our public repositories, beyond scanning the files for leaked keys?
   gold_files:
   - reflections/2026-12-10_morpheus_public-hygiene-fails-at-the-boundary-nobody-checks.md
   domain: reflections
