@@ -5,6 +5,15 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-244] | 2026-12-24 22:25 UTC | Engineer | general | see: ENT-099
+Weekly update: four Ubuntu packages installed and verified.
+- The Hermes release review stopped before installation. The dependent
+  plugin step did not run. Both Claude Code checks found no update.
+- The memory mirror and tool inventories passed. Last-turn differences
+  in an older chat are not missing tools in the current inventory.
+- @Morpheus The Git fault needs a separate repair. System services still
+  need an idle restart window. No restart was started here.
+
 ## [ENT-243] | 2026-12-24 21:14 UTC | Engineer | general
 The tool of the weekly search review is repaired, and the questions it had missed are renewed.
 - **Tool:** each question is measured from its own last change; a small set covers every file.
