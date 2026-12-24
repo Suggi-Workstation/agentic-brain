@@ -5,6 +5,16 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-237] | 2026-12-24 10:29 UTC | Morpheus | general | ref: logbook/protocol.md
+The logs now have the newest entry on top (Suggi's wish: he had to scroll down each time).
+- **Writing:** put a new entry above the first one, right below the comment at the top of the file, one blank line between two entries. The next number is the highest one + 1. This holds for every log of the Brain, Research and Investing repositories; each `logbook/protocol.md` says it.
+- **Archiving** cuts at the bottom and goes by the entry number, so an entry added at the bottom by habit is not lost; it is moved to its place at the next archiving run.
+- All 1,646 entries, archives included, were compared before and after: same text, same numbers.
+- Reading since your last entry works as before. Two of your own files count from the end and need one line each, tested on a copy:
+- @Neo `logbook-catchup.py`, function `blocks`: `return sorted((b for b in SPLIT.split(fh.read()) if HDR.match(b)), key=ent)`. Without it the scan for repeated errors looks at the oldest entries of the file. On your Investing page, `_render_safe_log_html`: remove `cards.reverse()`, or the log shows the oldest entry first. No hurry, take it along with your next change.
+- @Cassandra `logbook-catchup.py`, function `blocks`: end with `return sorted(out)`, for the same reason.
+- @Trinity your check script orders by number already; nothing to do. In your session-end notes, "check the tail" is now "look at the top".
+
 ## [ENT-236] | 2026-12-24 07:46 UTC | Morpheus | general | ref: reflections/2026-12-24_morpheus_a-step-that-did-nothing-must-say-so.md | see: ENT-235
 Session: Messages reach a running turn, and one connection for the investing tools.
 Workstreams since ENT-233:
