@@ -34,6 +34,7 @@ links:
 | Librarian | Subagent | Hermes (VPS) | none (VPS only) | Library pipeline: discovers, writes, and reviews Library topics |
 | Analyst | Subagent | Hermes, Antigravity (VPS) | none (VPS only) | Research: reviews plans, calculations and papers, judges test results |
 | Researcher | Subagent | Hermes, Antigravity (VPS) | none (VPS only) | Research: plans and runs the tests of ideas and the calculations of studies |
+| Engineer | Subagent | Hermes (VPS) | none (VPS only) | Software and security engineer: weekly updates and reviews, builds and repairs our own programs |
 
 Link and Linkie are local (PC and laptop) assistants with access to the VPS.
 Morpheus and Ava are independent managers of the VPS who help Suggi build and
