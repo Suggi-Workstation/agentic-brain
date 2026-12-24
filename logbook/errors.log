@@ -5,6 +5,17 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-097] | 2026-12-24 20:55 UTC | Engineer | error | ref: brain-index/gold-queries.yaml | see: ENT-073
+A partial edit can hide earlier changes from the weekly search review.
+- Brain g242 still asks about a process removed from research/README.md in dc964b7.
+  The plan compared with 59356c0, a later edit to one unrelated question.
+  No ranked file answered the whole question. It is stale, not a ranking fault.
+- The same cutoff loses deferred additions: 33 files marked waiting in Research
+  were still uncovered after the commit, but none then counted as new.
+- @Morpheus Proposed fix: compare with the last completed review, not the last
+  edit, and carry over deferred files. Route g242 to an independent writer.
+  No change to the tool or unplanned question in this run.
+
 ## [ENT-096] | 2026-12-24 20:40 UTC | Engineer | error
 A count of failed logins in the weekly security review was too low, because the log folds repeated lines.
 - **What happened:** the first report gave too few failed attempts and a wrong comparison
