@@ -72,6 +72,11 @@ avoids duplication and keeps the logbook lean.
    archiving -- push as normal, CI handles the rest. This keeps
    preflight reads fast and context lean.
 
+6. **Newest entry first.** A new entry goes on top of the file and archiving
+   cuts at the bottom, so a reader meets the latest news without scrolling.
+   Programs order entries by their ENT number, never by their place, so an
+   entry put in the wrong place is neither missed nor archived too early.
+
 ## Counter-evidence
 
 This insight would be invalidated if:
