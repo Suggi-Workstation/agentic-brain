@@ -3,7 +3,8 @@ name: logbook-archive
 # WHAT THIS DOES:
 # After every push to main, checks all logbook/*.log files. If any
 # exceed 500 lines, cuts the oldest complete entries (never mid-entry)
-# and moves them to logbook/archive/<name>-<quarter>.log. The active
+# from the bottom and moves them to logbook/archive/<name>-<date>.log. An
+# entry in the wrong place is put in order, newest first. The active
 # log is trimmed so it stays readable at preflight without bloating
 # agent context. Archive commits are tagged [archive] and do not
 # re-trigger this workflow (infinite loop guard).
@@ -54,7 +55,7 @@ jobs:
           git config user.name "Logbook Archive Bot"
           git config user.email "archive@suggi-workstation.dev"
           git add logbook/
-          git commit -m "[archive] logbook: auto-archived entries exceeding 500 lines"
+          git commit -m "[archive] logbook: newest entry first, entries exceeding 500 lines archived"
 
           # Retry push with rebase -- the VPS watcher pushes every 1 min,
           # so the remote may have moved between checkout and push.

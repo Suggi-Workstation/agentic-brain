@@ -121,8 +121,9 @@ class PublisherTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(json.loads(result.stdout)["status"], "PASS")
         after = (self.repo / "logbook/library.log").read_bytes()
-        self.assertTrue(after.startswith(before + b"\n## [ENT-010] | "))
-        self.assertTrue(after.endswith(b"EMPTY: fixture queue.\n"))
+        top, entries = before.split(b"\n\n", 1)
+        self.assertTrue(after.startswith(top + b"\n\n## [ENT-010] | "))
+        self.assertTrue(after.endswith(b"EMPTY: fixture queue.\n\n" + entries))
         self.assertIn(b"| Test Agent | library |", after)
         self.assertEqual(git(self.repo, "show", "--format=", "--name-only", "HEAD"), "logbook/library.log")
         self.assertEqual(git(self.repo, "log", "-1", "--format=%an <%ae>"), "Test Agent <test@example.test>")
@@ -171,7 +172,7 @@ class PublisherTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(queue.read_text(), "# Candidate queue\n\n" + appended)
         self.assertTrue((self.repo / "library/science/fixture-topic.md").is_file())
-        self.assertTrue((self.repo / "logbook/library.log").read_bytes().startswith(before_log))
+        self.assertTrue((self.repo / "logbook/library.log").read_bytes().endswith(before_log.split(b"\n\n", 1)[1]))
         self.assertEqual(git(self.repo, "status", "--porcelain"), "")
 
     def test_write_commits_topic_queue_removal_and_log_together(self):

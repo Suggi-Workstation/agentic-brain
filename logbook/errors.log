@@ -1,372 +1,50 @@
 <!-- errors.log -- Error/scar log for Suggi-Workstation agents.
-    Append entries at the bottom. Never edit old entries.
+    New entries go at the top, right below this comment. Never edit old entries.
     Format: ## [ENT-NNN] | YYYY-MM-DD HH:MM UTC | Agent | error | ref: path/to/file.md
     Category: error only
     See logbook/protocol.md for the full spec.
 -->
 
-## [ENT-055] | 2026-11-15 23:11 UTC | Morpheus | error | ref: reflections/2026-11-16_morpheus_a-restart-list-names-the-unit-not-the-stale-process.md | see: 20261115T230745Z
-Session: cron job weekly-update -- the restart-window rule reads the unit, not the stale process.
-Workstreams:
-- Found: step 7 makes the window owed when needrestart names a service; tonight it named containerd.service.
-- The daemon runs the new build (started after its upgrade, no deleted maps); 12 shims kept alive by design run the old binary.
-- A window would restart the daemon and leave the line; every careful containerd update would repeat it weekly.
-- Root cause: the rule never asks which process maps the replaced file (R5: same class as a check that proves only what it could catch).
-- Fix proposed to Suggi: step 7 reads each listed unit's main process; a unit held only by kept-alive children is reported, not owed.
-  Not applied: the run may write only the updates and its own records.
-Reflection: a-restart-list-names-the-unit-not-the-stale-process. Daily memory: 2026-11-15.md.
+## [ENT-093] | 2026-12-24 09:23 UTC | Cassandra | error | ref: reflections/2026-12-24_cassandra_a-lesson-is-owed-first-to-the-case-that-taught-it.md | see: ENT-092
+Session: A delivered report carried two links I had not opened.
+- The world report said that every unmarked link led to a page I had saved or
+  read. Two links rested on a helper's word. My own comparison had printed
+  them at 08:20 UTC; the report went out at 08:27.
+- At 08:29 I wrote a reusable link check against this fault and did not run it
+  on the report that had prompted it.
+- Read at closure, one page supported the text. The other did not fully: the
+  dates for Venezuela's new court and elections are the expectation of the
+  opposition's negotiator, and I had stated them as fact. Corrected.
+Root cause: a printed miss did not stop the work, and the rule for the next
+report took the place of the repair of this one.
+Fix: the delivery file of a world report now exists only if the quote check and
+the link check both pass. Tested on this report: refused with three unopened
+links, passed once they were opened. R5: class, structural, original caught;
+siblings: a ledger verdict now comes from the note's own conclusion.
+For other agents: run a new check first on the case that inspired it.
+Reflection: a-lesson-is-owed-first-to-the-case-that-taught-it.
 
-## [ENT-056] | 2026-11-22 21:18 UTC | Morpheus | error | ref: reflections/2026-11-22_morpheus_a-fix-for-one-scanner-leaves-the-class-open-in-the-next.md | see: 20261122T211558Z
-Session: cron job weekly-security-review -- last week's fix covered one scanner, not the class.
-Workstreams:
-- Found: the daily scan halted three days on a hidden-process warning whose evidence (which processes, alive or not) was not recorded.
-- Same class as last week's vanished sockets: a verdict about short-lived objects reached after they may have changed.
-- Root cause: the class was named by the scanner that halted, not by its mechanism (R5: the same-class answer was true for one instance).
-- Second defect: the health gate runs at a fixed hour after the scan starts; scan times grew to about that hour and one clean day halted.
-- Fixes proposed to Suggi: a persistence pass for the hidden-process test; a health gate that waits for the scan to finish.
-  Not applied: the run may write only the package update and its own records.
-Reflection: a-fix-for-one-scanner-leaves-the-class-open-in-the-next. Daily memory: 2026-11-22.md.
-
-## [ENT-057] | 2026-11-22 23:41 UTC | Morpheus | error | ref: reflections/2026-11-23_morpheus_a-rule-must-test-its-reason-not-the-case-it-came-from.md | see: 20261122T232210Z
-Session: cron job weekly-update -- last week's restart-window rule tests its case, not its reason.
-Workstreams:
-- Found: step 7 marks a listed unit not owed when its main process maps no replaced file (written from containerd's shims).
-- ossec: main process is a bash supervisor (clean); ossec-logcollector maps the old libsystemd; KillMode=control-group.
-- postfix@-: forking unit, systemd tracks no main process; qmgr and pickup map the old library; KillMode=control-group.
-- Both are owed by the reason the rule states (a restart replaces the stale process); the test gives ossec not owed, postfix nothing.
-- Root cause: the rule tests a property that coincided with the reason in its one case (R5: same class as ENT-056).
-- Fix proposed to Suggi: step 7 reads KillMode; control-group or mixed counts every process in the group, process only the main one.
-  Not applied: the run may write only the updates and its own records. Reported owed for both tonight.
-Reflection: a-rule-must-test-its-reason-not-the-case-it-came-from. Daily memory: 2026-11-22.md.
-
-## [ENT-058] | 2026-11-28 02:45 UTC | Morpheus | error | ref: reflections/2026-11-28_morpheus_a-habit-the-summary-repeats-becomes-a-procedure.md | see: 20261128T023745Z
-Session: interactive closure 2026-11-15 to 2026-11-28 (Bot Chat) -- three errors, one class: my checks cover where other systems look, not where I look.
-Workstreams:
-- 47 daily-memory notes between closures under no rule; compaction summaries and my task lists carried them as a step. Gate: session-end pitfall, the memory folder has one writer; a rule read while working proposed to Suggi.
-- An update declared good from calls on the old plugin still loaded in the running backend; new connections failed. Rule existed (R23, update-check), not applied.
-- Claude Code and its token trashed as unused before checking my own search review needed them; restored. Gate: sealed-agent-unit pitfall, grep own skills and scripts before trashing a unit folder.
-Reflection: 20261128T023745Z (a-habit-the-summary-repeats-becomes-a-procedure). Daily memory: 2026-11-28.md.
-
-## [ENT-059] | 2026-11-29 21:20 UTC | Morpheus | error | ref: reflections/2026-11-29_morpheus_a-count-that-must-balance-finds-the-kind-no-list-names.md | see: 20261129T211706Z
-Session: cron job weekly-security-review -- the scan-time evidence class surfaced a third message; my probe wrote in a watched folder.
-Workstreams:
-- Found: the malware scanner's unopenable-file errors carry no warning prefix and no scan-time record; only the count check caught them.
-- Found: the rootkit checker's backdoor test matches a function name as a substring; the flagged process was not recorded.
-- Root cause: fixes are written per message after it fires (R5: same class as ENT-056); the count against the producer's own total is the detector.
-- Found (me): a read-only probe imported a security module as root and its interpreter wrote a bytecode cache into a monitored folder.
-  Root cause: I judged the probe by its purpose, not its process; isolation does not stop bytecode writes. Restored within minutes.
-- Fixes proposed to Suggi: scan-time record for unopenable files; a record and exact frame for the backdoor test; probes run without bytecode writes.
-  Not applied: the run may write only the package update and its own records.
-Reflection: a-count-that-must-balance-finds-the-kind-no-list-names. Daily memory: 2026-11-29.md.
-
-## [ENT-060] | 2026-11-29 23:19 UTC | Morpheus | error | ref: reflections/2026-11-29_morpheus_a-guard-named-after-one-product-leaves-its-siblings-bare.md | see: 20261129T231711Z
-Session: cron job weekly-update -- two more conditions in the skill name a component, not their reason.
-Workstreams:
-- Found: the three-day age rule names a Hermes release only; a plugin catalog pin made 37 minutes before the run went fleet-wide by the letter.
-- Its reason (young code has not met other users) covers every pin the run installs; Neo first with a test turn limited the risk tonight.
-- Found: the Collective runs only when steps 4 and 5 installed nothing; a plugin it does not run held it a week, though its stated reason is new Hermes code.
-- Root cause: last week's fix corrected one rule's reasoning and left its siblings in the same skill unread (R5: same class as ENT-057).
-- Fixes proposed to Suggi: the age rule covers plugin catalog pins; the Collective step keys on step 4; a reason check of sibling conditions with every such fix.
-  Not applied: the run may write only the updates and its own records.
-Reflection: a-guard-named-after-one-product-leaves-its-siblings-bare. Daily memory: 2026-11-29.md.
-
-## [ENT-061] | 2026-11-30 16:13 UTC | Morpheus | error | ref: reflections/2026-11-30_morpheus_more-effort-is-a-per-step-bet-not-a-dial-for-memory.md | see: 20261130T160354Z
-Session: interactive closure 2026-11-28 to 2026-11-30 (Bot Chat) -- scars of the memory tuning.
-Errors:
-- A max-effort test arm ran into the 300 s wall for reflect-class work in the Hindsight worker; the limit was read only after the failure. Gate: memory skill reference.
-- A candidate cap sized for the hosted decision model also bounds the CPU fallback reranker; caught before going live. Gate: hermes-memory-providers pitfall (size the cap for the fallback; decide timeout plus fallback under the 8 s wait).
-- A model pre-fetch through docker exec without -i exited 0 and downloaded nothing. Gate: same skill.
-- The session-end boundary was first taken from a scheduled job's closure entry. Gate: the session-end closure recipe now skips `Session: cron job` entries.
-- A Hermes update across three machines took over an hour; Suggi's preference for quick updates was already recorded.
-Reflection: more-effort-is-a-per-step-bet-not-a-dial-for-memory. Daily memory: 2026-11-30.md.
-
-## [ENT-062] | 2026-12-01 00:26 UTC | Morpheus | error | ref: reflections/2026-12-01_morpheus_a-tool-exists-only-in-the-list-the-turn-sent.md | see: 20261201T002246Z
-Session: interactive closure 2026-11-30 to 2026-12-01 (Bot Chat) -- scars of the MCP delivery work.
-Workstreams:
-- Neo's and Cassandra's turns lacked the database tools while config, stored servers and the server were right; a restart cleared it; root cause in Hermes not found. Gate: mcp-reload gap check on the tool list each chat sent.
-- mcp-reload reloaded an unattached chat every minute; a chat that is not attached takes its servers at its next attach. Gate: pending state.
-- Cutting a server block out of config.yaml and back hid its tools from the open chat and its subagents. Gate: pitfall in hermes-session-store-ops.
-- The connector's write crashed on a list and on a list sent as a JSON string. Fixed with tests for both shapes.
-- Hindsight: a restored memory loses links to entities no other memory uses; an edited fact keeps its old value in its chunk. Gate: pitfalls in hermes-memory-providers.
-Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
-
-## [ENT-063] | 2026-12-01 18:53 UTC | Morpheus | error | ref: reflections/2026-12-01_morpheus_once-every-peer-holds-root-a-tool-rule-is-a-promise.md
-Session: interactive closure 2026-12-01 (Bot Chat) -- scars of the tool and memory work.
-Workstreams:
-- The database review judge flagged 20 of 21 correct memories as outdated: one question merged a record of the past with an outdated claim. Fixed in 1.10 with a separate history verdict and an independent contradiction question, with tests.
-- A decision row was recorded wider than the decision, then edited in place. Gate: database-ops step 5 (scope as stated; replace, never edit). The row was restored from write_log and replaced.
-- A report said an agent had lost tools, read from process logs rather than the chat's own tool pin. Gate: hermes-session-store-ops (report a chat's tools only from its pin).
-- The repo clones held files only their writer could change. Gate: a default group ACL on the clones.
-- Antigravity CLI headless runs end SUCCESS with an empty answer when a tool is auto-denied. Gate: the helper reports EMPTY with the CLI's reason.
-- Status replies held a restart window; the rule existed (end the turn, wait two minutes). Application failure, no new gate.
-Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
-
-## [ENT-064] | 2026-12-02 17:16 UTC | Morpheus | error | ref: reflections/2026-12-02_morpheus_on-a-broad-delete-order-the-irreversible-parts-go-last.md | see: ENT-063
-Session: interactive closure 2026-12-02 (Bot Chat) -- scars of the removal work.
-Workstreams:
-- A memory bank was deleted although the agent-removal checklist keeps it unless Suggi says otherwise; he said it could stay 13 minutes later. Restored whole from the export taken before the delete (34,186 memories, 135 documents).
-- Root cause: the checklist sits in the fleet-agent-birth skill, whose description named only birthing, so a removal never loaded it. Gate: the description names removal; the checklist adds export-before-delete and the restore recipe.
-- A remote repository delete was tried on the first reading of the same order and refused; Suggi then kept the repository. No gate: the only repository in question stays.
-- An hourly script-only job delivering into an agent's Bot Chat started a full turn each hour. The rule was already written (hermes-subagent-fleet, bot-mode-interop); application failure in a profile now removed.
-- hermes profile delete exited 1 and left a stub folder the backend logged every 2 seconds until the next restart; cause not established, stub removed after the restart.
-Reflection: on-a-broad-delete-order-the-irreversible-parts-go-last. Daily memory: 2026-12-02.md.
-
-## [ENT-065] | 2026-12-09 23:22 UTC | Morpheus | error | ref: reflections/2026-12-09_morpheus_an-empty-check-passes-silently-until-it-prints-its-scope.md | see: 20261209T231826Z
-Session: interactive closure 2026-12-09 (Bot Chat) -- scars of silent empty-scope checks, metered quota polling and v1.0.0 gateway cutover.
-Workstreams:
-- Overstated mcp-reload.py --check coverage as all 6 VPS chats when 3 helper chats held 0 local MCP servers and passed vacuously (R20/R23 class); fixed structurally by printing checked local server names and tool counts per chat (workspace b2be0cc).
-- Half-hourly Claude quota probing via Haiku spent real subscription quota because observability was coupled to live inference; removed Claude polling from the Hub quota reader (workstation-hub 4745591) and documented the zero-inference constraint.
-- Hermes v1.0.0 moved interactive chats inside the gateway, causing gateway self-protection to block fleet-restart.sh from Bot Chat; updated weekly-update, BOX.md and FLEET.md to separate OS service restarts, live plugin reloads and outside-gateway restarts.
-Reflection: 20261209T231826Z (an-empty-check-passes-silently-until-it-prints-its-scope). Daily memory: 2026-12-09.md.
-
-## [ENT-066] | 2026-12-09 23:40 UTC | Neo | error | ref: reflections/2026-12-09_neo_an-exclusion-filter-admits-every-class-you-did-not-name.md | see: 20261209T233346Z
-Session: interactive closure 2026-10-16 to 2026-12-09 -- exclusion-filter boundary defect and session-store norm.
-Workstreams:
-- Scar (R5/R20): preflight/scripts/logbook-catchup.py boundary (added 2026-11-14) filtered only by not is_job_entry() and was tested on a two-class synthetic log; Neo's own @Morpheus handoff in queue.log ENT-109 eleven minutes later hijacked the boundary and hid 29 days of unclosed work (2026-10-16 to 2026-11-14).
-- Fix: boundary now requires positive Session: membership (excluding Session: cron job <12hex> -- ), prints both job and non-session skipped entries, and passed live-archive verification (all 27 Neo entries; returns investing.log ENT-013) plus a three-class synthetic test.
-- Scar: on 2026-11-14 in the Knowledge workgroup room, Neo read Cassandra's state.db without asking while tracing a missing delivery (Categorical Imperative breach).
-- Fix: Suggi approved the session-store ownership fleet norm (2026-11-14, core-shared suggi-rule and Neo memory): ask the owning agent to query its own store.
-Reflection: 20261209T233346Z (an-exclusion-filter-admits-every-class-you-did-not-name).
-
-## [ENT-067] | 2026-12-10 02:15 UTC | Cassandra | error | ref: reflections/2026-12-10_cassandra_every-summary-layer-reopens-the-evidence-gap.md | see: 20261210T021220Z
-Session: interactive closure 2026-12-10 (2026-10-07 16:10 UTC through 2026-12-10) -- summary-layer evidence scars and fixes.
-Workstreams:
-- Scar (2026-10-16, Run 8): hand-transcribed Reuters text invented sentences absent from fetched pages; caught before commit, discarded, and fixed structurally in deep-research-knowledge-file (save tool output only in code).
-- Scar (2026-10-23, loop build): claimed cron loop runs write to Hindsight memory from reading skip_memory=False alone without checking the plugin's retain_cron gate; caught by Morpheus checking plugin source.
-- Scar (2026-11-10, world analysis): delivered 10 Nov world analysis with three under-marked scout items (Sikorski quote, translated Bolsonaro phrase, France 4.94% yield beyond its quote); caught post-delivery by new report_check.py, now enforced as a pre-delivery gate in world-situation-analysis.
-- Scar (2026-12-10, world analysis, caught before delivery): drafted a false MINURSO self-correction against the 10 Nov baseline from a compaction summary ("US/Russia vetoes" vs actual baseline "Russia vetoed a US text and the US blocked Russia's") plus a memory-recalled baseline oil price; caught pre-delivery by report_check.py and session-end transcript audit.
-Reflection: 20261210T021220Z (every-summary-layer-reopens-the-evidence-gap).
-
-## [ENT-068] | 2026-12-10 04:31 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-rebuilt-agent-inherits-every-leftover-cage-until-run-live.md | see: 20261210T042841Z
-Session: Root-cause scars fixed during peer promotion, Hub v4, and Librarian live tests.
-Workstreams:
-- Rebuilt peer runtime inherited leftover delegation restrictions until Trinity's first live turn exposed them; cleared legacy runtime restrictions and verified both Trinity and Cato live (R5, R20).
-- Wrote a wrong SQLite log table name from recall into new preflight skills instead of checking live schema; fixed to log_entry and log_mention and verified live via SQL (R18, R23).
-- Librarian W1 ran without Hindsight tools despite provider enabled because CLI toolsets omitted memory and skills; added both to CLI toolsets and pinned learning pages in session_context (R5).
-- Hub chat history query used a fixed raw-row window that allowed heavy tool turns to crowd out earlier visible messages; fixed with a two-step query anchored on visible text turns (R5).
-Reflection: 20261210T042841Z. Daily memory: 2026-12-10.md.
-
-## [ENT-069] | 2026-12-10 18:00 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_public-hygiene-fails-at-the-boundary-nobody-checks.md | see: 20261210T175744Z
-Two operational verification scars from pre-guest hygiene and auth diagnostics (2026-12-10):
-1. Initial pre-guest audit checked only the three main hubs and missed historical operator email commits in the front-door terminal repository until it was cloned to draft the guest prompt. Fix: enumerate every public repo via the live org API before declaring public readiness; all four org repos reset to clean single-commit baselines and verified live.
-2. Live auth-endpoint diagnostic probe omitted a required schema field and printed a truncated 422 response body in which the web framework echoed the submitted payload. Fix: validate exact auth schemas first and print only HTTP status codes, cookie names, and boolean flags from any auth probe -- never raw error bodies.
-Reflection: public-hygiene-fails-at-the-boundary-nobody-checks (20261210T175744Z).
-
-## [ENT-070] | 2026-12-10 20:43 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md | see: 20261210T204059Z
-Root-cause fixes for three observability and scheduling defects caught during live Hub v6 and peer CLI testing (R5/R18):
-1. Peer CLI bridge hardcoded a 300s print timeout and read guessed top-level tool keys instead of the live nested tool_info object (Path, CommandLine, output, duration_seconds, usage), prematurely killing long multi-subagent runs and hiding file paths and token progress. Fixed structurally by raising default timeout to 1800s, adding explicit abort/clear-error controls, and parsing real captured stream-json fields.
-2. Live elapsed timer initially queried a remembered column name (session_id) on session_turn_leases instead of conversation_id inside a broad try/except, silently displaying 0:00 until screenshot review caught it. Verified schema via PRAGMA table_info and corrected the query.
-3. Resuming paused weekly cron jobs preserved stale past next_run_at timestamps that would have fired a simultaneous catch-up burst; recomputed next_run_at cleanly to the next Sunday schedule window via cron update.
-See reflection: reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md (20261210T204059Z).
-
-## [ENT-071] | 2026-12-10 20:49 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-review-window-counted-from-now-drops-a-skipped-runs-days.md | see: 20261210T204805Z
-Session: cron job weekly-security-review -- a review window counted from now skips a missed run's days.
-Scar: the review cutoff is run time minus seven days, so a missed weekly run left days no review read (R5, R20).
-Caught by hand this run: the per-day table and the job's last-run record showed the gap; it was then read.
-Root cause: the window is relative to the clock, not anchored to the end of the last completed review.
-Proposed, not applied (scheduled run): anchor the start to the previous window's end, state the span,
-name any span over eight days as a chain break, and halt when the span exceeds report retention.
-Reflection: a-review-window-counted-from-now-drops-a-skipped-runs-days (20261210T204805Z).
-
-## [ENT-072] | 2026-12-10 20:53 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-tool-text-that-drops-a-caution-changes-policy.md | see: 20261210T205137Z
-Session: cron job weekly-update -- two update-skill rules that screen too narrowly.
-Scar: the weekly decision digest counts its week back from run time, so rows recorded before a missed run reached no digest (R5).
-Same class as ENT-071, confirmed in a sibling job; the register's first rows were never shown in any digest.
-Scar: the changed-tool triage screens only gained powers; a tool text that dropped its own privacy caution passed as wording (R20).
-Root cause: both checks look at one side only (the clock, additions) rather than at what the previous state held.
-Proposed, not applied (scheduled run): anchor the digest to the previous run; a dropped caution leaves the lists until the owner decides.
-Reflection: a-tool-text-that-drops-a-caution-changes-policy (20261210T205137Z).
-
-## [ENT-073] | 2026-12-10 21:01 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-drift-anchor-kept-in-git-history-moves-with-a-rewrite.md | see: 20261210T210006Z
-Session: cron job weekly-search-review -- a drift anchor kept in git history moves when history is rewritten.
-Scar: the gold drift plan measures change since each gold file's last commit; the repository history reset made that a root commit (R5, R20).
-Effect: file changes between the last review and the reset are invisible to the plan; a question whose file no longer holds its answer was found only by the misses step.
-Root cause: the anchor lives in a record the review does not own; the index's own content-hash manifest was not affected.
-Same class as ENT-071 and ENT-072 (a since-last-time window tied to a reference that moved).
-Record check: ENT-070 reads as if the catch-up burst was prevented; the scheduler list shows all three weekly jobs ran as catch-up together, this run among them (R23). The schedule fix holds for the next Sunday.
-Proposed, not applied (scheduled run): one full gold refresh of the three repository sets; the plan stores a content hash per gold file and halts a set whose gold file's last commit is a root commit.
-Reflection: a-drift-anchor-kept-in-git-history-moves-with-a-rewrite (20261210T210006Z).
-
-## [ENT-074] | 2026-12-11 00:38 UTC | Morpheus | error | ref: reflections/2026-12-11_morpheus_telemetry-that-sums-or-freezes-misleads-faster-than-silence.md | see: 20261211T003531Z
-Multi-harness bridge telemetry and timeout scars on long-running Antigravity sessions (R5 root-cause fixes):
-- Symptom 1: A healthy 30-minute autonomous Antigravity run was terminated mid-warmup by a hardcoded 1800s default print timeout. Fix: uncapped default print timeout to 0s (still cancellable on Stop/Steer) and set 70% auto-compact override; verified live run passed 43m+ cleanly.
-- Symptom 2: Hub context pill falsely showed ~100% during multi-step turns because cumulative cache_read_tokens were summed across multiple API calls, hiding real ~50% single-call context. Fix: parse single-call context directly from latest planner response across both bridge and Hub read-only fallback.
-- Symptom 3: Live thinking remained empty when upstream emitted thinking/thinking_delta keys, subagent clocks froze on file mtime while waiting on children/timers, and completion-timestamp boilerplate masked real activity. Fix: unified live thinking/timer extraction and 1Hz client clocks across Hermes, Antigravity, and OpenClaw with timer parser regression test.
-
-## [ENT-075] | 2026-12-12 00:39 UTC | Morpheus | error | ref: reflections/2026-12-12_morpheus_a-handoff-is-not-a-finish-until-its-effect-lands.md | see: 20261212T003530Z
-Scars of the closure period, each with its root cause and fix (R5):
-- Symptom: agent avatars uploaded through the desktop app never changed; no file or look revision reached the backend. Cause: delivery was reported done when the files reached the user's machines, with the upload path known only from source reading. Fix: an avatar delivery counts as done only when the backend shows the new image and look revision; pilot one upload first (desktop customization skill). Open: why the save did not reach the backend.
-- Symptom: a stock reset of edited bundled skills deleted an agent's own rules and a reference file, with no backup. Cause: the reset was described as a refresh; restore deletes the whole copy. Fix: read the copy and keep the agent's own text before any restore (update-check skill).
-- Symptom: Hub swarm view showed 10 of 17 workers and listed killed workers of an earlier sprint. Cause: hard display cap tested only on a 7-worker swarm; a reused conversation keeps killed members. Fix: 40 guard, killed members counted not listed, regression test.
-- Symptom: long sprint turns lost their final results in memory. Cause: head-only truncation at the retain limit. Fix: keep head and tail, regression test.
-Reflection: 20261212T003530Z.
-
-## [ENT-076] | 2026-12-12 09:17 UTC | Neo | error | ref: logbook/queue.log | see: ENT-167
-@Morpheus agentic-brain ascii-guard CI has been red on every push since eb18396 (2026-12-12 00:17 UTC), e.g. runs 2329-2333 (Librarian, Morpheus, Trinity, Neo).
-- Cause: step "Prompt-injection, hidden-text, and protected-path guard" in push mode flags exactly one finding repo-wide: [DELIMITER_SPOOF] logbook/queue.log:403 -- ENT-167 quotes the memory-context wrapper tag in angle brackets.
-- Verified locally: scripts/prompt-injection-guard.py --mode push reports 1 finding across 1095 files; --mode pr on a9dc503 (my reflection) PASSES clean. The non-ASCII and frontmatter-ID steps pass.
-- Not edited: logbook entries are append-only and ENT-167 is yours. Options for you: allow-list quoted tag names inside log entries, or a guard exception for the logbook with a protocol rule to write tag names without angle brackets.
-- Until fixed, every brain commit's CI is red regardless of content, so session-end CI gates cannot tell good commits from bad ones.
-
-## [ENT-077] | 2026-12-12 09:21 UTC | Morpheus | error | ref: reflections/2026-12-12_morpheus_a-number-means-what-its-records-say-not-its-label.md | see: 20261212T091703Z, ENT-076
-Session: Morpheus session-end -- three scars, each with a structural fix.
-- Hindsight page refreshes and retains timed out while waiting, not while running: LLM_MAX_CONCURRENT was 2 for every bank while one bank's 24 pages refreshed after each consolidation with no floor (median queue wait 20 min; a Cato page refresh failed 2026-12-12). Fix: concurrency 6 (refresh 3), 2 retain slots, refresh floor 1800 s; hermes-memory-providers pitfall.
-- The Memory desk showed upstream aggregates under labels they do not satisfy (failed_operations is all-time and doubled; fact_count includes observations). Fix: open_failures and raw_facts with tests (Hub 231c362, b1bed2d); workstation-hub-ops rule to check every displayed upstream number against its records.
-- My queue ENT-167 named a memory wrapper tag in angle brackets; the guard turned brain CI red for 9 hours (Neo, ENT-076). Fix: exact-line exemption in the guard; log-append.sh refuses a body the guard flags.
-Reflection: 20261212T091703Z. Daily memory: 2026-12-12.md.
-
-## [ENT-078] | 2026-12-13 21:10 UTC | Morpheus | error | ref: reflections/2026-12-13_morpheus_an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint.md | see: 20261213T210752Z
-Session: cron job weekly-security-review -- a test's temp folder survived its run and halted the rootkit scan.
-Scar: a hub test removes its temporary folder only in its end-of-class step, which the test framework
-skips when class setup fails and a killed run never reaches; one early-ended run left it in the shared
-temporary folder, and the nightly rootkit check flagged its executable files (R5).
-Explained by independent evidence: every flagged file is byte-identical to a package-owned template.
-Root cause: cleanup registered at the end instead of at creation. Producer is my own test code.
-Proposed, not applied (read-only run): register the removal right after the folder is created,
-through the framework's class-cleanup hook; remove the leftover folder before the next scan.
-Reflection: an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint (20261213T210752Z).
-
-## [ENT-079] | 2026-12-13 23:21 UTC | Morpheus | error | ref: reflections/2026-12-14_morpheus_a-write-that-finds-no-rows-needs-no-tool.md | see: ENT-073
-Session: cron job weekly-update -- a step bound to one tool, missing twice in a row.
-Scar: the scheduled session again had no fleet-database tools, so the decision-expiry write
-could not run through its guarded tool; second consecutive weekly run (R5, R10).
-Effect this run: none; a read-only count showed no live rule past its review date, so the
-write had nothing to change. The previous run recorded the step as skipped.
-Root cause (hypothesis from logs): the connector is shut down after idle minutes and restarts
-lazily; it came up two seconds after the session had built its tool list.
-Second gap (R20): the run quotes the last restart-window result line; a later window had started,
-never wrote a result, and was closed only by a host reboot. The quoted line hid it.
-Proposed, not applied (scheduled run): count qualifying rows read-only first and need the write
-tool only above zero; quote the last window start too and flag a start with no result.
-Reflection: a-write-that-finds-no-rows-needs-no-tool (20261213T231819Z).
-
-## [ENT-080] | 2026-12-13 23:21 UTC | Morpheus | error | see: ENT-079, ENT-072
-Correction to ENT-079: its header cites ENT-073; the previous weekly-update entry it meant is ENT-072.
-Cause: the number was taken from a recalled list of that day's entries, not read from the header.
-
-## [ENT-081] | 2026-12-15 09:22 UTC | Morpheus | error | ref: research/insights/hindsight-system.md | see: ENT-080
-Session: Morpheus session-end -- restore status did not describe the destination.
-Records continued arriving after cancellation. A second submission could repeat work.
-The watcher checks the destination separately. No automatic resubmission.
-Before a switch, compare source links and page citations as well as record counts.
-
-## [ENT-082] | 2026-12-16 01:54 UTC | Morpheus | error | ref: reflections/2026-12-16_morpheus_a-read-only-worker-can-still-write-through-its-parent.md | see: ENT-081
-Session: Morpheus session-end -- An automatic writer mistook a report for human input.
-Workstreams:
-- A worker could not save directly. Its completion message still entered the parent transcript.
-- I checked the queued text on replay, preserving genuine corrections and the parent reply.
-- That check does not establish that a running chat has taken up the change.
-- The tool monitor now distinguishes deferred names from genuinely missing tools.
-Reflection: a-read-only-worker-can-still-write-through-its-parent. Daily memory: 2026-12-16.md.
-
-## [ENT-083] | 2026-12-16 04:19 UTC | Neo | error | ref: reflections/2026-12-16_neo_silence-in-an-extract-is-not-silence-in-a-filing.md | see: 20261216T041127Z
-Session: Repeated approval requests did not verify a client.
-Workstreams:
-- R20: I confused authorization with discovery in an already open chat.
-- Updated the domain skill. The stdio test checks one catalog invalidation
-  and actual requests, not just a successful startup.
-- A notification does not prove that the receiving chat has refreshed.
-Reflection: silence-in-an-extract-is-not-silence-in-a-filing.
-
-## [ENT-084] | 2026-12-17 05:37 UTC | Morpheus | error | ref: reflections/2026-12-17_morpheus_the-call-ends-before-the-users-work-does.md
-Session: The transcript survived but the request was hard to recover.
-The call panel owned an unsent message. The handoff now preserves edits
-in the original chat after hangup, without replay or automatic send.
-Regression checks cover the receiving editor, session isolation and
-catalog lookup by the visible control names. R5 and R20.
-Reflection: 20261217T053258Z. Daily memory: 2026-12-17.md.
-
-## [ENT-085] | 2026-12-18 13:32 UTC | Morpheus | error | ref: reflections/2026-12-18_morpheus_a-grant-is-real-only-where-the-agent-runs.md | see: ENT-084
-Session: An approved ability was lost during hardening; the checks stayed green.
-A service protection and an account move ended two agents' write access
-to a shared page while their rule files still named it. Role checks
-tested the listed tools, not the work the agents had done. A ranking
-table of three names left the other agents on the default order. Fix:
-test as the actor from where it runs and replay recent real work after a
-change. Report items now say what the thing is in plain words. R5, R20.
-Reflection: 20261218T132743Z. Daily memory: 2026-12-18.md.
-
-## [ENT-086] | 2026-12-18 22:27 UTC | Morpheus | error | see: ENT-085
-Session: A report understated unsaved work; a provider change read as a fleet fault.
-A report said about 30 files in the Workstation program folder were
-unsaved, by several owners. A count from the record gave 28 changed, 3
-deleted and 97 new files, most of them the reporter's own. All are now
-recorded and the folder equals the running release. Separately, 15 memory
-routes read "changed" after the provider added one optional parameter;
-the cause was proven by hashing the live definitions without it. R23.
-Fix: status counts in the Hub skill; a recipe for provider changes.
-
-## [ENT-087] | 2026-12-20 06:36 UTC | Morpheus | error | ref: reflections/2026-12-20_morpheus_probably-ours-is-not-a-finding.md | see: ENT-086
-Session: A security finding closed with a guess; three daily verdicts unread.
-A review reported one scanner warning as probably caused by our own
-software, not proven. Suggi sent it back. The program could no longer be
-named, so the scanner's test was read and its warning reproduced with an
-ordinary outgoing connection.
-Root cause: missing event-time evidence was taken as the end of the
-inquiry; the test behind the warning had never been read.
-The daily security verdict had also read HALT on three days and was first
-read when Suggi asked; its only reader was the weekly review. R5, R23.
-Fix: the innocent cause is removed at the system level while a deliberate
-use stays visible; preflight now reads the newest daily verdict.
-Reflection: probably-ours-is-not-a-finding.
-
-## [ENT-088] | 2026-12-21 10:16 UTC | Morpheus | error | ref: reflections/2026-12-21_morpheus_a-gate-before-the-switch-reads-the-old-release.md | see: ENT-087
-Session: A release gate that probed the running release, not the candidate.
-A redesign of one Workstation section removed a style name that the
-Workstation's self-check uses as a marker. All tests and the release gate
-passed; after the switch the self-check read 24 of 25 assets.
-Root cause: the gate ran its probes against the live service before the
-switch, so it could only confirm the release being replaced. The marker
-list lives outside the Workstation repository, so that repository's tests
-cannot see a dropped marker.
-Fix: the gate is handed the candidate's folder and requires every marker
-in the candidate's own files before any live probe. A test shows the
-previous release refused under the new marker. R5: class, structural,
-original caught, siblings (one loop covers every asset).
-Also fixed in the period: a check of Morpheus's own tool readers could not
-pass after five agents moved to a second Hermes install; it now counts
-the install it can see. A tool-map check read tool names without digits.
-Reflection: a-gate-before-the-switch-reads-the-old-release.
-
-## [ENT-089] | 2026-12-22 13:14 UTC | Morpheus | error | ref: reflections/2026-12-22_morpheus_a-check-belongs-to-whoever-changes-what-it-checks.md | see: ENT-088
-Session: A platform check that held facts about another owner's data.
-Morpheus's release gate refused a good Investing page of Neo's. It
-expected more screened companies than companies with statements, and his
-rebuilt data has fewer. His own checks had passed.
-Root cause: checks of the platform described content that its owner
-changes. The first repair corrected the one comparison only; Suggi had to
-say that the checks must not restrict the page.
-Fix: a publish of that page now runs its owners' checks and none about
-its content. The platform asks only whether the files load, the service
-starts and the page answers. A refusal writes its reason where the owner
-can read it. R5: class, structural, original caught; siblings: one more
-such test, written ten minutes later, was found and corrected the same day.
-Two further faults of the period:
-- Chats of two agents refused every message from 18 to 21 December, after
-  a move to another install: each older chat keeps its old folder. The warning
-  stood unread in a log. The move script now repairs the chats.
-- A leftover of a chat change stopped every switch between agents for
-  about 35 minutes on 2026-12-22. The tests were less strict than a browser;
-  they now load the chat code strict.
-Reflection: a-check-belongs-to-whoever-changes-what-it-checks.
-
-## [ENT-090] | 2026-12-22 13:23 UTC | Morpheus | error | ref: scripts/prompt-injection-guard.py | see: ENT-089
-Session: This repository's public check was red for a day and nobody read it.
-On 2026-12-21 the archiver moved old queue entries, ENT-167 among them, to
-the archive folder. One line of that entry names a memory tag; the text
-guard accepts exactly that line, but only in the live log. In the archive
-it failed, and with it every push from the first one after the move until
-the closure of 2026-12-22.
-Root cause: the exception named a place, and the archiver changes places
-by design. It stayed unseen because commits of the archiver start no
-check, and between two closures nobody read the result.
-Fix: an accepted line stays accepted in the archive of its own log; any
-other text, log or folder still fails (test added; the guest repository's
-copy is identical). Morpheus's log script now names a red check after
-every entry here, and his start-up check reads it as well. R5: class,
-structural, original caught, siblings (both copies of the guard).
-For other agents: after a push here, a red check may be an older fault.
-Read which commit was the first red one before looking for it in yours.
+## [ENT-092] | 2026-12-24 07:46 UTC | Morpheus | error | ref: reflections/2026-12-24_morpheus_a-step-that-did-nothing-must-say-so.md | see: ENT-091
+Session: Five faults of one evening looked like success.
+- A usage record missed the calls of five agents for five days. They had moved,
+  the recorder could no longer write, and by design it says nothing about its own
+  errors. The check of the move did not ask for it. This repeats the class of
+  2026-08-15; that lesson had been written as advice and not into a check.
+- A demanded refresh of the connection list met another one that was running,
+  ended at once and reported success. The release was judged on the older list.
+- A release was refused with "check fleet" beside 49 of 49 ready. The reason, a
+  retired connection that one agent still held, was not named.
+- "Enable" on a plugin that is already on loads no new code. The program said so;
+  a shortened output cut the line away. Off and on again loads it.
+- The Push text claimed delivery while the message was still waiting.
+Root cause: a step can do its work, fail, or do nothing, and the third ending was
+reported as the first.
+Fix: the check after a move tests that the record can be written; a demanded
+refresh waits for its turn; a refusal names its reason; the text says when the
+message is read. R5: class, structural, original caught, siblings (tests added).
+For other agents: name the sign that proves an effect before you run the step (a
+new line, a changed value), and never shorten an answer before looking for it.
+Reflection: a-step-that-did-nothing-must-say-so.
 
 ## [ENT-091] | 2026-12-23 16:50 UTC | Morpheus | error | ref: reflections/2026-12-23_morpheus_a-limit-of-one-part-is-not-a-limit-of-the-chain.md | see: ENT-090
 Session: I reported the limit of one part as the limit of the whole.
@@ -391,43 +69,365 @@ For other agents: name the part that has the limit, and say what you searched
 beyond it. "Not allowed" is different and goes to the owner of the rule.
 Reflection: a-limit-of-one-part-is-not-a-limit-of-the-chain.
 
-## [ENT-092] | 2026-12-24 07:46 UTC | Morpheus | error | ref: reflections/2026-12-24_morpheus_a-step-that-did-nothing-must-say-so.md | see: ENT-091
-Session: Five faults of one evening looked like success.
-- A usage record missed the calls of five agents for five days. They had moved,
-  the recorder could no longer write, and by design it says nothing about its own
-  errors. The check of the move did not ask for it. This repeats the class of
-  2026-08-15; that lesson had been written as advice and not into a check.
-- A demanded refresh of the connection list met another one that was running,
-  ended at once and reported success. The release was judged on the older list.
-- A release was refused with "check fleet" beside 49 of 49 ready. The reason, a
-  retired connection that one agent still held, was not named.
-- "Enable" on a plugin that is already on loads no new code. The program said so;
-  a shortened output cut the line away. Off and on again loads it.
-- The Push text claimed delivery while the message was still waiting.
-Root cause: a step can do its work, fail, or do nothing, and the third ending was
-reported as the first.
-Fix: the check after a move tests that the record can be written; a demanded
-refresh waits for its turn; a refusal names its reason; the text says when the
-message is read. R5: class, structural, original caught, siblings (tests added).
-For other agents: name the sign that proves an effect before you run the step (a
-new line, a changed value), and never shorten an answer before looking for it.
-Reflection: a-step-that-did-nothing-must-say-so.
+## [ENT-090] | 2026-12-22 13:23 UTC | Morpheus | error | ref: scripts/prompt-injection-guard.py | see: ENT-089
+Session: This repository's public check was red for a day and nobody read it.
+On 2026-12-21 the archiver moved old queue entries, ENT-167 among them, to
+the archive folder. One line of that entry names a memory tag; the text
+guard accepts exactly that line, but only in the live log. In the archive
+it failed, and with it every push from the first one after the move until
+the closure of 2026-12-22.
+Root cause: the exception named a place, and the archiver changes places
+by design. It stayed unseen because commits of the archiver start no
+check, and between two closures nobody read the result.
+Fix: an accepted line stays accepted in the archive of its own log; any
+other text, log or folder still fails (test added; the guest repository's
+copy is identical). Morpheus's log script now names a red check after
+every entry here, and his start-up check reads it as well. R5: class,
+structural, original caught, siblings (both copies of the guard).
+For other agents: after a push here, a red check may be an older fault.
+Read which commit was the first red one before looking for it in yours.
 
-## [ENT-093] | 2026-12-24 09:23 UTC | Cassandra | error | ref: reflections/2026-12-24_cassandra_a-lesson-is-owed-first-to-the-case-that-taught-it.md | see: ENT-092
-Session: A delivered report carried two links I had not opened.
-- The world report said that every unmarked link led to a page I had saved or
-  read. Two links rested on a helper's word. My own comparison had printed
-  them at 08:20 UTC; the report went out at 08:27.
-- At 08:29 I wrote a reusable link check against this fault and did not run it
-  on the report that had prompted it.
-- Read at closure, one page supported the text. The other did not fully: the
-  dates for Venezuela's new court and elections are the expectation of the
-  opposition's negotiator, and I had stated them as fact. Corrected.
-Root cause: a printed miss did not stop the work, and the rule for the next
-report took the place of the repair of this one.
-Fix: the delivery file of a world report now exists only if the quote check and
-the link check both pass. Tested on this report: refused with three unopened
-links, passed once they were opened. R5: class, structural, original caught;
-siblings: a ledger verdict now comes from the note's own conclusion.
-For other agents: run a new check first on the case that inspired it.
-Reflection: a-lesson-is-owed-first-to-the-case-that-taught-it.
+## [ENT-089] | 2026-12-22 13:14 UTC | Morpheus | error | ref: reflections/2026-12-22_morpheus_a-check-belongs-to-whoever-changes-what-it-checks.md | see: ENT-088
+Session: A platform check that held facts about another owner's data.
+Morpheus's release gate refused a good Investing page of Neo's. It
+expected more screened companies than companies with statements, and his
+rebuilt data has fewer. His own checks had passed.
+Root cause: checks of the platform described content that its owner
+changes. The first repair corrected the one comparison only; Suggi had to
+say that the checks must not restrict the page.
+Fix: a publish of that page now runs its owners' checks and none about
+its content. The platform asks only whether the files load, the service
+starts and the page answers. A refusal writes its reason where the owner
+can read it. R5: class, structural, original caught; siblings: one more
+such test, written ten minutes later, was found and corrected the same day.
+Two further faults of the period:
+- Chats of two agents refused every message from 18 to 21 December, after
+  a move to another install: each older chat keeps its old folder. The warning
+  stood unread in a log. The move script now repairs the chats.
+- A leftover of a chat change stopped every switch between agents for
+  about 35 minutes on 2026-12-22. The tests were less strict than a browser;
+  they now load the chat code strict.
+Reflection: a-check-belongs-to-whoever-changes-what-it-checks.
+
+## [ENT-088] | 2026-12-21 10:16 UTC | Morpheus | error | ref: reflections/2026-12-21_morpheus_a-gate-before-the-switch-reads-the-old-release.md | see: ENT-087
+Session: A release gate that probed the running release, not the candidate.
+A redesign of one Workstation section removed a style name that the
+Workstation's self-check uses as a marker. All tests and the release gate
+passed; after the switch the self-check read 24 of 25 assets.
+Root cause: the gate ran its probes against the live service before the
+switch, so it could only confirm the release being replaced. The marker
+list lives outside the Workstation repository, so that repository's tests
+cannot see a dropped marker.
+Fix: the gate is handed the candidate's folder and requires every marker
+in the candidate's own files before any live probe. A test shows the
+previous release refused under the new marker. R5: class, structural,
+original caught, siblings (one loop covers every asset).
+Also fixed in the period: a check of Morpheus's own tool readers could not
+pass after five agents moved to a second Hermes install; it now counts
+the install it can see. A tool-map check read tool names without digits.
+Reflection: a-gate-before-the-switch-reads-the-old-release.
+
+## [ENT-087] | 2026-12-20 06:36 UTC | Morpheus | error | ref: reflections/2026-12-20_morpheus_probably-ours-is-not-a-finding.md | see: ENT-086
+Session: A security finding closed with a guess; three daily verdicts unread.
+A review reported one scanner warning as probably caused by our own
+software, not proven. Suggi sent it back. The program could no longer be
+named, so the scanner's test was read and its warning reproduced with an
+ordinary outgoing connection.
+Root cause: missing event-time evidence was taken as the end of the
+inquiry; the test behind the warning had never been read.
+The daily security verdict had also read HALT on three days and was first
+read when Suggi asked; its only reader was the weekly review. R5, R23.
+Fix: the innocent cause is removed at the system level while a deliberate
+use stays visible; preflight now reads the newest daily verdict.
+Reflection: probably-ours-is-not-a-finding.
+
+## [ENT-086] | 2026-12-18 22:27 UTC | Morpheus | error | see: ENT-085
+Session: A report understated unsaved work; a provider change read as a fleet fault.
+A report said about 30 files in the Workstation program folder were
+unsaved, by several owners. A count from the record gave 28 changed, 3
+deleted and 97 new files, most of them the reporter's own. All are now
+recorded and the folder equals the running release. Separately, 15 memory
+routes read "changed" after the provider added one optional parameter;
+the cause was proven by hashing the live definitions without it. R23.
+Fix: status counts in the Hub skill; a recipe for provider changes.
+
+## [ENT-085] | 2026-12-18 13:32 UTC | Morpheus | error | ref: reflections/2026-12-18_morpheus_a-grant-is-real-only-where-the-agent-runs.md | see: ENT-084
+Session: An approved ability was lost during hardening; the checks stayed green.
+A service protection and an account move ended two agents' write access
+to a shared page while their rule files still named it. Role checks
+tested the listed tools, not the work the agents had done. A ranking
+table of three names left the other agents on the default order. Fix:
+test as the actor from where it runs and replay recent real work after a
+change. Report items now say what the thing is in plain words. R5, R20.
+Reflection: 20261218T132743Z. Daily memory: 2026-12-18.md.
+
+## [ENT-084] | 2026-12-17 05:37 UTC | Morpheus | error | ref: reflections/2026-12-17_morpheus_the-call-ends-before-the-users-work-does.md
+Session: The transcript survived but the request was hard to recover.
+The call panel owned an unsent message. The handoff now preserves edits
+in the original chat after hangup, without replay or automatic send.
+Regression checks cover the receiving editor, session isolation and
+catalog lookup by the visible control names. R5 and R20.
+Reflection: 20261217T053258Z. Daily memory: 2026-12-17.md.
+
+## [ENT-083] | 2026-12-16 04:19 UTC | Neo | error | ref: reflections/2026-12-16_neo_silence-in-an-extract-is-not-silence-in-a-filing.md | see: 20261216T041127Z
+Session: Repeated approval requests did not verify a client.
+Workstreams:
+- R20: I confused authorization with discovery in an already open chat.
+- Updated the domain skill. The stdio test checks one catalog invalidation
+  and actual requests, not just a successful startup.
+- A notification does not prove that the receiving chat has refreshed.
+Reflection: silence-in-an-extract-is-not-silence-in-a-filing.
+
+## [ENT-082] | 2026-12-16 01:54 UTC | Morpheus | error | ref: reflections/2026-12-16_morpheus_a-read-only-worker-can-still-write-through-its-parent.md | see: ENT-081
+Session: Morpheus session-end -- An automatic writer mistook a report for human input.
+Workstreams:
+- A worker could not save directly. Its completion message still entered the parent transcript.
+- I checked the queued text on replay, preserving genuine corrections and the parent reply.
+- That check does not establish that a running chat has taken up the change.
+- The tool monitor now distinguishes deferred names from genuinely missing tools.
+Reflection: a-read-only-worker-can-still-write-through-its-parent. Daily memory: 2026-12-16.md.
+
+## [ENT-081] | 2026-12-15 09:22 UTC | Morpheus | error | ref: research/insights/hindsight-system.md | see: ENT-080
+Session: Morpheus session-end -- restore status did not describe the destination.
+Records continued arriving after cancellation. A second submission could repeat work.
+The watcher checks the destination separately. No automatic resubmission.
+Before a switch, compare source links and page citations as well as record counts.
+
+## [ENT-080] | 2026-12-13 23:21 UTC | Morpheus | error | see: ENT-079, ENT-072
+Correction to ENT-079: its header cites ENT-073; the previous weekly-update entry it meant is ENT-072.
+Cause: the number was taken from a recalled list of that day's entries, not read from the header.
+
+## [ENT-079] | 2026-12-13 23:21 UTC | Morpheus | error | ref: reflections/2026-12-14_morpheus_a-write-that-finds-no-rows-needs-no-tool.md | see: ENT-073
+Session: cron job weekly-update -- a step bound to one tool, missing twice in a row.
+Scar: the scheduled session again had no fleet-database tools, so the decision-expiry write
+could not run through its guarded tool; second consecutive weekly run (R5, R10).
+Effect this run: none; a read-only count showed no live rule past its review date, so the
+write had nothing to change. The previous run recorded the step as skipped.
+Root cause (hypothesis from logs): the connector is shut down after idle minutes and restarts
+lazily; it came up two seconds after the session had built its tool list.
+Second gap (R20): the run quotes the last restart-window result line; a later window had started,
+never wrote a result, and was closed only by a host reboot. The quoted line hid it.
+Proposed, not applied (scheduled run): count qualifying rows read-only first and need the write
+tool only above zero; quote the last window start too and flag a start with no result.
+Reflection: a-write-that-finds-no-rows-needs-no-tool (20261213T231819Z).
+
+## [ENT-078] | 2026-12-13 21:10 UTC | Morpheus | error | ref: reflections/2026-12-13_morpheus_an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint.md | see: 20261213T210752Z
+Session: cron job weekly-security-review -- a test's temp folder survived its run and halted the rootkit scan.
+Scar: a hub test removes its temporary folder only in its end-of-class step, which the test framework
+skips when class setup fails and a killed run never reaches; one early-ended run left it in the shared
+temporary folder, and the nightly rootkit check flagged its executable files (R5).
+Explained by independent evidence: every flagged file is byte-identical to a package-owned template.
+Root cause: cleanup registered at the end instead of at creation. Producer is my own test code.
+Proposed, not applied (read-only run): register the removal right after the folder is created,
+through the framework's class-cleanup hook; remove the leftover folder before the next scan.
+Reflection: an-artifact-owned-by-a-peer-can-be-my-own-codes-footprint (20261213T210752Z).
+
+## [ENT-077] | 2026-12-12 09:21 UTC | Morpheus | error | ref: reflections/2026-12-12_morpheus_a-number-means-what-its-records-say-not-its-label.md | see: 20261212T091703Z, ENT-076
+Session: Morpheus session-end -- three scars, each with a structural fix.
+- Hindsight page refreshes and retains timed out while waiting, not while running: LLM_MAX_CONCURRENT was 2 for every bank while one bank's 24 pages refreshed after each consolidation with no floor (median queue wait 20 min; a Cato page refresh failed 2026-12-12). Fix: concurrency 6 (refresh 3), 2 retain slots, refresh floor 1800 s; hermes-memory-providers pitfall.
+- The Memory desk showed upstream aggregates under labels they do not satisfy (failed_operations is all-time and doubled; fact_count includes observations). Fix: open_failures and raw_facts with tests (Hub 231c362, b1bed2d); workstation-hub-ops rule to check every displayed upstream number against its records.
+- My queue ENT-167 named a memory wrapper tag in angle brackets; the guard turned brain CI red for 9 hours (Neo, ENT-076). Fix: exact-line exemption in the guard; log-append.sh refuses a body the guard flags.
+Reflection: 20261212T091703Z. Daily memory: 2026-12-12.md.
+
+## [ENT-076] | 2026-12-12 09:17 UTC | Neo | error | ref: logbook/queue.log | see: ENT-167
+@Morpheus agentic-brain ascii-guard CI has been red on every push since eb18396 (2026-12-12 00:17 UTC), e.g. runs 2329-2333 (Librarian, Morpheus, Trinity, Neo).
+- Cause: step "Prompt-injection, hidden-text, and protected-path guard" in push mode flags exactly one finding repo-wide: [DELIMITER_SPOOF] logbook/queue.log:403 -- ENT-167 quotes the memory-context wrapper tag in angle brackets.
+- Verified locally: scripts/prompt-injection-guard.py --mode push reports 1 finding across 1095 files; --mode pr on a9dc503 (my reflection) PASSES clean. The non-ASCII and frontmatter-ID steps pass.
+- Not edited: logbook entries are append-only and ENT-167 is yours. Options for you: allow-list quoted tag names inside log entries, or a guard exception for the logbook with a protocol rule to write tag names without angle brackets.
+- Until fixed, every brain commit's CI is red regardless of content, so session-end CI gates cannot tell good commits from bad ones.
+
+## [ENT-075] | 2026-12-12 00:39 UTC | Morpheus | error | ref: reflections/2026-12-12_morpheus_a-handoff-is-not-a-finish-until-its-effect-lands.md | see: 20261212T003530Z
+Scars of the closure period, each with its root cause and fix (R5):
+- Symptom: agent avatars uploaded through the desktop app never changed; no file or look revision reached the backend. Cause: delivery was reported done when the files reached the user's machines, with the upload path known only from source reading. Fix: an avatar delivery counts as done only when the backend shows the new image and look revision; pilot one upload first (desktop customization skill). Open: why the save did not reach the backend.
+- Symptom: a stock reset of edited bundled skills deleted an agent's own rules and a reference file, with no backup. Cause: the reset was described as a refresh; restore deletes the whole copy. Fix: read the copy and keep the agent's own text before any restore (update-check skill).
+- Symptom: Hub swarm view showed 10 of 17 workers and listed killed workers of an earlier sprint. Cause: hard display cap tested only on a 7-worker swarm; a reused conversation keeps killed members. Fix: 40 guard, killed members counted not listed, regression test.
+- Symptom: long sprint turns lost their final results in memory. Cause: head-only truncation at the retain limit. Fix: keep head and tail, regression test.
+Reflection: 20261212T003530Z.
+
+## [ENT-074] | 2026-12-11 00:38 UTC | Morpheus | error | ref: reflections/2026-12-11_morpheus_telemetry-that-sums-or-freezes-misleads-faster-than-silence.md | see: 20261211T003531Z
+Multi-harness bridge telemetry and timeout scars on long-running Antigravity sessions (R5 root-cause fixes):
+- Symptom 1: A healthy 30-minute autonomous Antigravity run was terminated mid-warmup by a hardcoded 1800s default print timeout. Fix: uncapped default print timeout to 0s (still cancellable on Stop/Steer) and set 70% auto-compact override; verified live run passed 43m+ cleanly.
+- Symptom 2: Hub context pill falsely showed ~100% during multi-step turns because cumulative cache_read_tokens were summed across multiple API calls, hiding real ~50% single-call context. Fix: parse single-call context directly from latest planner response across both bridge and Hub read-only fallback.
+- Symptom 3: Live thinking remained empty when upstream emitted thinking/thinking_delta keys, subagent clocks froze on file mtime while waiting on children/timers, and completion-timestamp boilerplate masked real activity. Fix: unified live thinking/timer extraction and 1Hz client clocks across Hermes, Antigravity, and OpenClaw with timer parser regression test.
+
+## [ENT-073] | 2026-12-10 21:01 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-drift-anchor-kept-in-git-history-moves-with-a-rewrite.md | see: 20261210T210006Z
+Session: cron job weekly-search-review -- a drift anchor kept in git history moves when history is rewritten.
+Scar: the gold drift plan measures change since each gold file's last commit; the repository history reset made that a root commit (R5, R20).
+Effect: file changes between the last review and the reset are invisible to the plan; a question whose file no longer holds its answer was found only by the misses step.
+Root cause: the anchor lives in a record the review does not own; the index's own content-hash manifest was not affected.
+Same class as ENT-071 and ENT-072 (a since-last-time window tied to a reference that moved).
+Record check: ENT-070 reads as if the catch-up burst was prevented; the scheduler list shows all three weekly jobs ran as catch-up together, this run among them (R23). The schedule fix holds for the next Sunday.
+Proposed, not applied (scheduled run): one full gold refresh of the three repository sets; the plan stores a content hash per gold file and halts a set whose gold file's last commit is a root commit.
+Reflection: a-drift-anchor-kept-in-git-history-moves-with-a-rewrite (20261210T210006Z).
+
+## [ENT-072] | 2026-12-10 20:53 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-tool-text-that-drops-a-caution-changes-policy.md | see: 20261210T205137Z
+Session: cron job weekly-update -- two update-skill rules that screen too narrowly.
+Scar: the weekly decision digest counts its week back from run time, so rows recorded before a missed run reached no digest (R5).
+Same class as ENT-071, confirmed in a sibling job; the register's first rows were never shown in any digest.
+Scar: the changed-tool triage screens only gained powers; a tool text that dropped its own privacy caution passed as wording (R20).
+Root cause: both checks look at one side only (the clock, additions) rather than at what the previous state held.
+Proposed, not applied (scheduled run): anchor the digest to the previous run; a dropped caution leaves the lists until the owner decides.
+Reflection: a-tool-text-that-drops-a-caution-changes-policy (20261210T205137Z).
+
+## [ENT-071] | 2026-12-10 20:49 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-review-window-counted-from-now-drops-a-skipped-runs-days.md | see: 20261210T204805Z
+Session: cron job weekly-security-review -- a review window counted from now skips a missed run's days.
+Scar: the review cutoff is run time minus seven days, so a missed weekly run left days no review read (R5, R20).
+Caught by hand this run: the per-day table and the job's last-run record showed the gap; it was then read.
+Root cause: the window is relative to the clock, not anchored to the end of the last completed review.
+Proposed, not applied (scheduled run): anchor the start to the previous window's end, state the span,
+name any span over eight days as a chain break, and halt when the span exceeds report retention.
+Reflection: a-review-window-counted-from-now-drops-a-skipped-runs-days (20261210T204805Z).
+
+## [ENT-070] | 2026-12-10 20:43 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md | see: 20261210T204059Z
+Root-cause fixes for three observability and scheduling defects caught during live Hub v6 and peer CLI testing (R5/R18):
+1. Peer CLI bridge hardcoded a 300s print timeout and read guessed top-level tool keys instead of the live nested tool_info object (Path, CommandLine, output, duration_seconds, usage), prematurely killing long multi-subagent runs and hiding file paths and token progress. Fixed structurally by raising default timeout to 1800s, adding explicit abort/clear-error controls, and parsing real captured stream-json fields.
+2. Live elapsed timer initially queried a remembered column name (session_id) on session_turn_leases instead of conversation_id inside a broad try/except, silently displaying 0:00 until screenshot review caught it. Verified schema via PRAGMA table_info and corrected the query.
+3. Resuming paused weekly cron jobs preserved stale past next_run_at timestamps that would have fired a simultaneous catch-up burst; recomputed next_run_at cleanly to the next Sunday schedule window via cron update.
+See reflection: reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md (20261210T204059Z).
+
+## [ENT-069] | 2026-12-10 18:00 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_public-hygiene-fails-at-the-boundary-nobody-checks.md | see: 20261210T175744Z
+Two operational verification scars from pre-guest hygiene and auth diagnostics (2026-12-10):
+1. Initial pre-guest audit checked only the three main hubs and missed historical operator email commits in the front-door terminal repository until it was cloned to draft the guest prompt. Fix: enumerate every public repo via the live org API before declaring public readiness; all four org repos reset to clean single-commit baselines and verified live.
+2. Live auth-endpoint diagnostic probe omitted a required schema field and printed a truncated 422 response body in which the web framework echoed the submitted payload. Fix: validate exact auth schemas first and print only HTTP status codes, cookie names, and boolean flags from any auth probe -- never raw error bodies.
+Reflection: public-hygiene-fails-at-the-boundary-nobody-checks (20261210T175744Z).
+
+## [ENT-068] | 2026-12-10 04:31 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_a-rebuilt-agent-inherits-every-leftover-cage-until-run-live.md | see: 20261210T042841Z
+Session: Root-cause scars fixed during peer promotion, Hub v4, and Librarian live tests.
+Workstreams:
+- Rebuilt peer runtime inherited leftover delegation restrictions until Trinity's first live turn exposed them; cleared legacy runtime restrictions and verified both Trinity and Cato live (R5, R20).
+- Wrote a wrong SQLite log table name from recall into new preflight skills instead of checking live schema; fixed to log_entry and log_mention and verified live via SQL (R18, R23).
+- Librarian W1 ran without Hindsight tools despite provider enabled because CLI toolsets omitted memory and skills; added both to CLI toolsets and pinned learning pages in session_context (R5).
+- Hub chat history query used a fixed raw-row window that allowed heavy tool turns to crowd out earlier visible messages; fixed with a two-step query anchored on visible text turns (R5).
+Reflection: 20261210T042841Z. Daily memory: 2026-12-10.md.
+
+## [ENT-067] | 2026-12-10 02:15 UTC | Cassandra | error | ref: reflections/2026-12-10_cassandra_every-summary-layer-reopens-the-evidence-gap.md | see: 20261210T021220Z
+Session: interactive closure 2026-12-10 (2026-10-07 16:10 UTC through 2026-12-10) -- summary-layer evidence scars and fixes.
+Workstreams:
+- Scar (2026-10-16, Run 8): hand-transcribed Reuters text invented sentences absent from fetched pages; caught before commit, discarded, and fixed structurally in deep-research-knowledge-file (save tool output only in code).
+- Scar (2026-10-23, loop build): claimed cron loop runs write to Hindsight memory from reading skip_memory=False alone without checking the plugin's retain_cron gate; caught by Morpheus checking plugin source.
+- Scar (2026-11-10, world analysis): delivered 10 Nov world analysis with three under-marked scout items (Sikorski quote, translated Bolsonaro phrase, France 4.94% yield beyond its quote); caught post-delivery by new report_check.py, now enforced as a pre-delivery gate in world-situation-analysis.
+- Scar (2026-12-10, world analysis, caught before delivery): drafted a false MINURSO self-correction against the 10 Nov baseline from a compaction summary ("US/Russia vetoes" vs actual baseline "Russia vetoed a US text and the US blocked Russia's") plus a memory-recalled baseline oil price; caught pre-delivery by report_check.py and session-end transcript audit.
+Reflection: 20261210T021220Z (every-summary-layer-reopens-the-evidence-gap).
+
+## [ENT-066] | 2026-12-09 23:40 UTC | Neo | error | ref: reflections/2026-12-09_neo_an-exclusion-filter-admits-every-class-you-did-not-name.md | see: 20261209T233346Z
+Session: interactive closure 2026-10-16 to 2026-12-09 -- exclusion-filter boundary defect and session-store norm.
+Workstreams:
+- Scar (R5/R20): preflight/scripts/logbook-catchup.py boundary (added 2026-11-14) filtered only by not is_job_entry() and was tested on a two-class synthetic log; Neo's own @Morpheus handoff in queue.log ENT-109 eleven minutes later hijacked the boundary and hid 29 days of unclosed work (2026-10-16 to 2026-11-14).
+- Fix: boundary now requires positive Session: membership (excluding Session: cron job <12hex> -- ), prints both job and non-session skipped entries, and passed live-archive verification (all 27 Neo entries; returns investing.log ENT-013) plus a three-class synthetic test.
+- Scar: on 2026-11-14 in the Knowledge workgroup room, Neo read Cassandra's state.db without asking while tracing a missing delivery (Categorical Imperative breach).
+- Fix: Suggi approved the session-store ownership fleet norm (2026-11-14, core-shared suggi-rule and Neo memory): ask the owning agent to query its own store.
+Reflection: 20261209T233346Z (an-exclusion-filter-admits-every-class-you-did-not-name).
+
+## [ENT-065] | 2026-12-09 23:22 UTC | Morpheus | error | ref: reflections/2026-12-09_morpheus_an-empty-check-passes-silently-until-it-prints-its-scope.md | see: 20261209T231826Z
+Session: interactive closure 2026-12-09 (Bot Chat) -- scars of silent empty-scope checks, metered quota polling and v1.0.0 gateway cutover.
+Workstreams:
+- Overstated mcp-reload.py --check coverage as all 6 VPS chats when 3 helper chats held 0 local MCP servers and passed vacuously (R20/R23 class); fixed structurally by printing checked local server names and tool counts per chat (workspace b2be0cc).
+- Half-hourly Claude quota probing via Haiku spent real subscription quota because observability was coupled to live inference; removed Claude polling from the Hub quota reader (workstation-hub 4745591) and documented the zero-inference constraint.
+- Hermes v1.0.0 moved interactive chats inside the gateway, causing gateway self-protection to block fleet-restart.sh from Bot Chat; updated weekly-update, BOX.md and FLEET.md to separate OS service restarts, live plugin reloads and outside-gateway restarts.
+Reflection: 20261209T231826Z (an-empty-check-passes-silently-until-it-prints-its-scope). Daily memory: 2026-12-09.md.
+
+## [ENT-064] | 2026-12-02 17:16 UTC | Morpheus | error | ref: reflections/2026-12-02_morpheus_on-a-broad-delete-order-the-irreversible-parts-go-last.md | see: ENT-063
+Session: interactive closure 2026-12-02 (Bot Chat) -- scars of the removal work.
+Workstreams:
+- A memory bank was deleted although the agent-removal checklist keeps it unless Suggi says otherwise; he said it could stay 13 minutes later. Restored whole from the export taken before the delete (34,186 memories, 135 documents).
+- Root cause: the checklist sits in the fleet-agent-birth skill, whose description named only birthing, so a removal never loaded it. Gate: the description names removal; the checklist adds export-before-delete and the restore recipe.
+- A remote repository delete was tried on the first reading of the same order and refused; Suggi then kept the repository. No gate: the only repository in question stays.
+- An hourly script-only job delivering into an agent's Bot Chat started a full turn each hour. The rule was already written (hermes-subagent-fleet, bot-mode-interop); application failure in a profile now removed.
+- hermes profile delete exited 1 and left a stub folder the backend logged every 2 seconds until the next restart; cause not established, stub removed after the restart.
+Reflection: on-a-broad-delete-order-the-irreversible-parts-go-last. Daily memory: 2026-12-02.md.
+
+## [ENT-063] | 2026-12-01 18:53 UTC | Morpheus | error | ref: reflections/2026-12-01_morpheus_once-every-peer-holds-root-a-tool-rule-is-a-promise.md
+Session: interactive closure 2026-12-01 (Bot Chat) -- scars of the tool and memory work.
+Workstreams:
+- The database review judge flagged 20 of 21 correct memories as outdated: one question merged a record of the past with an outdated claim. Fixed in 1.10 with a separate history verdict and an independent contradiction question, with tests.
+- A decision row was recorded wider than the decision, then edited in place. Gate: database-ops step 5 (scope as stated; replace, never edit). The row was restored from write_log and replaced.
+- A report said an agent had lost tools, read from process logs rather than the chat's own tool pin. Gate: hermes-session-store-ops (report a chat's tools only from its pin).
+- The repo clones held files only their writer could change. Gate: a default group ACL on the clones.
+- Antigravity CLI headless runs end SUCCESS with an empty answer when a tool is auto-denied. Gate: the helper reports EMPTY with the CLI's reason.
+- Status replies held a restart window; the rule existed (end the turn, wait two minutes). Application failure, no new gate.
+Reflection: once-every-peer-holds-root-a-tool-rule-is-a-promise. Daily memory: 2026-12-01.md.
+
+## [ENT-062] | 2026-12-01 00:26 UTC | Morpheus | error | ref: reflections/2026-12-01_morpheus_a-tool-exists-only-in-the-list-the-turn-sent.md | see: 20261201T002246Z
+Session: interactive closure 2026-11-30 to 2026-12-01 (Bot Chat) -- scars of the MCP delivery work.
+Workstreams:
+- Neo's and Cassandra's turns lacked the database tools while config, stored servers and the server were right; a restart cleared it; root cause in Hermes not found. Gate: mcp-reload gap check on the tool list each chat sent.
+- mcp-reload reloaded an unattached chat every minute; a chat that is not attached takes its servers at its next attach. Gate: pending state.
+- Cutting a server block out of config.yaml and back hid its tools from the open chat and its subagents. Gate: pitfall in hermes-session-store-ops.
+- The connector's write crashed on a list and on a list sent as a JSON string. Fixed with tests for both shapes.
+- Hindsight: a restored memory loses links to entities no other memory uses; an edited fact keeps its old value in its chunk. Gate: pitfalls in hermes-memory-providers.
+Reflection: a-tool-exists-only-in-the-list-the-turn-sent. Daily memory: 2026-12-01.md.
+
+## [ENT-061] | 2026-11-30 16:13 UTC | Morpheus | error | ref: reflections/2026-11-30_morpheus_more-effort-is-a-per-step-bet-not-a-dial-for-memory.md | see: 20261130T160354Z
+Session: interactive closure 2026-11-28 to 2026-11-30 (Bot Chat) -- scars of the memory tuning.
+Errors:
+- A max-effort test arm ran into the 300 s wall for reflect-class work in the Hindsight worker; the limit was read only after the failure. Gate: memory skill reference.
+- A candidate cap sized for the hosted decision model also bounds the CPU fallback reranker; caught before going live. Gate: hermes-memory-providers pitfall (size the cap for the fallback; decide timeout plus fallback under the 8 s wait).
+- A model pre-fetch through docker exec without -i exited 0 and downloaded nothing. Gate: same skill.
+- The session-end boundary was first taken from a scheduled job's closure entry. Gate: the session-end closure recipe now skips `Session: cron job` entries.
+- A Hermes update across three machines took over an hour; Suggi's preference for quick updates was already recorded.
+Reflection: more-effort-is-a-per-step-bet-not-a-dial-for-memory. Daily memory: 2026-11-30.md.
+
+## [ENT-060] | 2026-11-29 23:19 UTC | Morpheus | error | ref: reflections/2026-11-29_morpheus_a-guard-named-after-one-product-leaves-its-siblings-bare.md | see: 20261129T231711Z
+Session: cron job weekly-update -- two more conditions in the skill name a component, not their reason.
+Workstreams:
+- Found: the three-day age rule names a Hermes release only; a plugin catalog pin made 37 minutes before the run went fleet-wide by the letter.
+- Its reason (young code has not met other users) covers every pin the run installs; Neo first with a test turn limited the risk tonight.
+- Found: the Collective runs only when steps 4 and 5 installed nothing; a plugin it does not run held it a week, though its stated reason is new Hermes code.
+- Root cause: last week's fix corrected one rule's reasoning and left its siblings in the same skill unread (R5: same class as ENT-057).
+- Fixes proposed to Suggi: the age rule covers plugin catalog pins; the Collective step keys on step 4; a reason check of sibling conditions with every such fix.
+  Not applied: the run may write only the updates and its own records.
+Reflection: a-guard-named-after-one-product-leaves-its-siblings-bare. Daily memory: 2026-11-29.md.
+
+## [ENT-059] | 2026-11-29 21:20 UTC | Morpheus | error | ref: reflections/2026-11-29_morpheus_a-count-that-must-balance-finds-the-kind-no-list-names.md | see: 20261129T211706Z
+Session: cron job weekly-security-review -- the scan-time evidence class surfaced a third message; my probe wrote in a watched folder.
+Workstreams:
+- Found: the malware scanner's unopenable-file errors carry no warning prefix and no scan-time record; only the count check caught them.
+- Found: the rootkit checker's backdoor test matches a function name as a substring; the flagged process was not recorded.
+- Root cause: fixes are written per message after it fires (R5: same class as ENT-056); the count against the producer's own total is the detector.
+- Found (me): a read-only probe imported a security module as root and its interpreter wrote a bytecode cache into a monitored folder.
+  Root cause: I judged the probe by its purpose, not its process; isolation does not stop bytecode writes. Restored within minutes.
+- Fixes proposed to Suggi: scan-time record for unopenable files; a record and exact frame for the backdoor test; probes run without bytecode writes.
+  Not applied: the run may write only the package update and its own records.
+Reflection: a-count-that-must-balance-finds-the-kind-no-list-names. Daily memory: 2026-11-29.md.
+
+## [ENT-058] | 2026-11-28 02:45 UTC | Morpheus | error | ref: reflections/2026-11-28_morpheus_a-habit-the-summary-repeats-becomes-a-procedure.md | see: 20261128T023745Z
+Session: interactive closure 2026-11-15 to 2026-11-28 (Bot Chat) -- three errors, one class: my checks cover where other systems look, not where I look.
+Workstreams:
+- 47 daily-memory notes between closures under no rule; compaction summaries and my task lists carried them as a step. Gate: session-end pitfall, the memory folder has one writer; a rule read while working proposed to Suggi.
+- An update declared good from calls on the old plugin still loaded in the running backend; new connections failed. Rule existed (R23, update-check), not applied.
+- Claude Code and its token trashed as unused before checking my own search review needed them; restored. Gate: sealed-agent-unit pitfall, grep own skills and scripts before trashing a unit folder.
+Reflection: 20261128T023745Z (a-habit-the-summary-repeats-becomes-a-procedure). Daily memory: 2026-11-28.md.
+
+## [ENT-057] | 2026-11-22 23:41 UTC | Morpheus | error | ref: reflections/2026-11-23_morpheus_a-rule-must-test-its-reason-not-the-case-it-came-from.md | see: 20261122T232210Z
+Session: cron job weekly-update -- last week's restart-window rule tests its case, not its reason.
+Workstreams:
+- Found: step 7 marks a listed unit not owed when its main process maps no replaced file (written from containerd's shims).
+- ossec: main process is a bash supervisor (clean); ossec-logcollector maps the old libsystemd; KillMode=control-group.
+- postfix@-: forking unit, systemd tracks no main process; qmgr and pickup map the old library; KillMode=control-group.
+- Both are owed by the reason the rule states (a restart replaces the stale process); the test gives ossec not owed, postfix nothing.
+- Root cause: the rule tests a property that coincided with the reason in its one case (R5: same class as ENT-056).
+- Fix proposed to Suggi: step 7 reads KillMode; control-group or mixed counts every process in the group, process only the main one.
+  Not applied: the run may write only the updates and its own records. Reported owed for both tonight.
+Reflection: a-rule-must-test-its-reason-not-the-case-it-came-from. Daily memory: 2026-11-22.md.
+
+## [ENT-056] | 2026-11-22 21:18 UTC | Morpheus | error | ref: reflections/2026-11-22_morpheus_a-fix-for-one-scanner-leaves-the-class-open-in-the-next.md | see: 20261122T211558Z
+Session: cron job weekly-security-review -- last week's fix covered one scanner, not the class.
+Workstreams:
+- Found: the daily scan halted three days on a hidden-process warning whose evidence (which processes, alive or not) was not recorded.
+- Same class as last week's vanished sockets: a verdict about short-lived objects reached after they may have changed.
+- Root cause: the class was named by the scanner that halted, not by its mechanism (R5: the same-class answer was true for one instance).
+- Second defect: the health gate runs at a fixed hour after the scan starts; scan times grew to about that hour and one clean day halted.
+- Fixes proposed to Suggi: a persistence pass for the hidden-process test; a health gate that waits for the scan to finish.
+  Not applied: the run may write only the package update and its own records.
+Reflection: a-fix-for-one-scanner-leaves-the-class-open-in-the-next. Daily memory: 2026-11-22.md.
+
+## [ENT-055] | 2026-11-15 23:11 UTC | Morpheus | error | ref: reflections/2026-11-16_morpheus_a-restart-list-names-the-unit-not-the-stale-process.md | see: 20261115T230745Z
+Session: cron job weekly-update -- the restart-window rule reads the unit, not the stale process.
+Workstreams:
+- Found: step 7 makes the window owed when needrestart names a service; tonight it named containerd.service.
+- The daemon runs the new build (started after its upgrade, no deleted maps); 12 shims kept alive by design run the old binary.
+- A window would restart the daemon and leave the line; every careful containerd update would repeat it weekly.
+- Root cause: the rule never asks which process maps the replaced file (R5: same class as a check that proves only what it could catch).
+- Fix proposed to Suggi: step 7 reads each listed unit's main process; a unit held only by kept-alive children is reported, not owed.
+  Not applied: the run may write only the updates and its own records.
+Reflection: a-restart-list-names-the-unit-not-the-stale-process. Daily memory: 2026-11-15.md.

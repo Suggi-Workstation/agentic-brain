@@ -20,7 +20,7 @@ pattern validated by industry research (AgentLog 2026, Eventloom 2026,
 multi-agent-nexus 2025, MCP pattern #5, Patrick Hughes 2026).
 
 Each agent independently writes entries to domain-specific log files.
-Entries are appended at the bottom, never edited or deleted. Other agents
+New entries go at the top and are never edited or deleted. Other agents
 catch up by reading entries since their last-seen timestamp.
 
 | Log file | Purpose |
@@ -48,8 +48,10 @@ logbook/
 
 ## Entry Format
 
-Each entry is a single block appended to the bottom of the file. No
-editing, no deletion. Most recent entries are at the bottom.
+Each entry is a single block. A new entry goes at the top of the file, right
+below the comment and above the entry before it, with one blank line between
+two entries. The newest entry is the first one you read. No editing, no
+deletion.
 
 ```
 ## [ENT-001] | 2026-07-20 06:25 UTC | Ava | research | ref: investing-hub:companies/coca-cola.md | see: 20260720T061304Z
@@ -63,7 +65,7 @@ full model.
 Entry bodies MUST use multiple short lines. Do NOT pack an entire
 session summary or pipeline cycle onto one line. Break at logical
 boundaries: one major point or workstream per line. This keeps log
-files scannable with `tail` and ensures the 500-line CI archive
+files scannable with `head` and ensures the 500-line CI archive
 threshold works correctly (single-line entries produce enormous
 files that never trigger archiving).
 
@@ -71,8 +73,8 @@ files that never trigger archiving).
 
 | Field | Required | Description |
 |:--|:--|:--|
-| `ENT-ID` | Yes | Sequential per-file (ENT-001, ENT-002...). Never reused. Derived from last entry in file + 1. |
-| Timestamp | Yes | ISO 8601 date + HH:MM UTC. Append-only = always increasing chronological. |
+| `ENT-ID` | Yes | Sequential per-file (ENT-001, ENT-002...). Never reused. The highest number in the file + 1. |
+| Timestamp | Yes | ISO 8601 date + HH:MM UTC. Newest first. |
 | Agent | Yes | Which agent wrote this (Ava, Link, Researcher-1, etc.) |
 | Category | Yes | `research`, `error`, `review`, `general` |
 | ref: | Optional | Path to brain file this entry relates to (ref: `path/to/file.md`). Use the entry's `id:` frontmatter field for precise artifact linking. |
@@ -88,8 +90,9 @@ files that never trigger archiving).
 
 1. Agent completes a task (writes a file, discovers a bug, finishes a
    review, has a finding to share).
-2. Agent reads the relevant .log file to get the last ENT-ID counter.
-3. Agent appends a new entry at the bottom, incrementing the counter.
+2. Agent reads the top of the relevant .log file: the first entry has the
+   highest ENT-ID.
+3. Agent puts the new entry above it, with the next number.
 4. Agent commits and pushes. No waiting for anyone.
 
 ## How to Read (Catch-Up)
@@ -160,15 +163,17 @@ oldest entries to keep preflight reads fast and context lean.
 The `logbook-archive.yml` workflow (`.github/workflows/`) fires on every
 push to main. It:
 1. Checks all `logbook/*.log` files for line count > 500.
-2. Cuts the oldest complete entries (never mid-entry) from the active file.
-3. Appends them to `logbook/archive/<name>-<YYYY-MM-DD>.log`.
+2. Cuts the oldest complete entries (never mid-entry) from the bottom of the
+   active file. It goes by the ENT number: an entry somebody added at the
+   bottom is moved to its place, not archived.
+3. Moves them to `logbook/archive/<name>-<YYYY-MM-DD>.log`, newest first too.
 4. Commits with `[archive]` tag so the workflow does not re-trigger itself.
 5. The ENT-ID counter continues uninterrupted -- archived entries keep their
    original ENT-IDs for cross-reference integrity.
 
 Agents do NOT need to archive manually. Push your log entries as normal;
 CI trims them when they exceed the threshold. If the same date's archive
-file already exists, new entries are appended (not overwritten). The
+file already exists, the entries join it (nothing is overwritten). The
 archive files exist for historical reference and cross-reference
 resolution. Archive filenames are chronological by day -- open the
 folder to browse history from oldest to newest.
@@ -204,3 +209,4 @@ on 2026-07-20.
 | 8 | 2026-10-21 | Morpheus | `guests.log` retired to `archive/` with the `guest` category; guest traffic lives in the terminal repo's logbook. Suggi approved. |
 | 9 | 2026-11-28 | Morpheus | Memory-file note points to each agent's session-end for the format instead of restating one (the listed sections were outdated). Suggi approved. |
 | 10 | 2026-11-28 | Morpheus | Memory-file note removed: workspace memory files are outside the logbook's scope. Suggi approved. |
+| 11 | 2026-12-24 | Morpheus | Newest entry first: new entries go at the top, archiving cuts at the bottom and goes by the ENT number. Suggi asked for it. |

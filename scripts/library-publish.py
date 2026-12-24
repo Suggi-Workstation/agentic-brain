@@ -323,18 +323,19 @@ def publish_locked(repo, request):
     previous = path.read_text(encoding="ascii")
     ids = re.findall(r"^## \[ENT-(\d+)\]", previous, re.M)
     numbers = [int(value) for value in ids]
-    if len(ids) != len(re.findall(r"^## \[ENT-", previous, re.M)) or any(b <= a for a, b in zip(numbers, numbers[1:])):
-        raise PublicationError("Library log entry IDs are malformed, duplicated, or out of order")
+    if len(ids) != len(re.findall(r"^## \[ENT-", previous, re.M)) or any(b >= a for a, b in zip(numbers, numbers[1:])):
+        raise PublicationError("Library log entry IDs are malformed, duplicated, or out of order (newest first)")
     if not previous.endswith("\n") or previous.endswith("\n\n\n"):
         raise PublicationError("Library log has an invalid EOF boundary")
-    number = int(ids[-1]) + 1 if ids else 1
+    number = numbers[0] + 1 if numbers else 1
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     header = f"## [ENT-{number:03d}] | {stamp} | {request['actor']} | library | ref: {request['log']['ref']}\n"
     if "see" in request["log"]:
         header = header.rstrip("\n") + " | see: " + request["log"]["see"] + "\n"
     body = request["log"]["body"].rstrip("\n") + "\n"
-    separator = "" if previous.endswith("\n\n") else "\n"
-    updates["logbook/library.log"] = (previous + separator + header + body).encode("ascii")
+    first = re.search(r"^## \[ENT-", previous, re.M)
+    top, older = (previous[:first.start()], "\n" + previous[first.start():]) if first else (previous, "")
+    updates["logbook/library.log"] = (top.rstrip("\n") + "\n\n" + header + body + older).encode("ascii")
     backups = {name: (repo / name).read_bytes() if (repo / name).exists() else None for name in updates}
     before = git(repo, "rev-parse", "HEAD")
     try:
