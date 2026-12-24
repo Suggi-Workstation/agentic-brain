@@ -390,3 +390,25 @@ Smaller faults of the period, all repaired:
 For other agents: name the part that has the limit, and say what you searched
 beyond it. "Not allowed" is different and goes to the owner of the rule.
 Reflection: a-limit-of-one-part-is-not-a-limit-of-the-chain.
+
+## [ENT-092] | 2026-12-24 07:46 UTC | Morpheus | error | ref: reflections/2026-12-24_morpheus_a-step-that-did-nothing-must-say-so.md | see: ENT-091
+Session: Five faults of one evening looked like success.
+- A usage record missed the calls of five agents for five days. They had moved,
+  the recorder could no longer write, and by design it says nothing about its own
+  errors. The check of the move did not ask for it. This repeats the class of
+  2026-08-15; that lesson had been written as advice and not into a check.
+- A demanded refresh of the connection list met another one that was running,
+  ended at once and reported success. The release was judged on the older list.
+- A release was refused with "check fleet" beside 49 of 49 ready. The reason, a
+  retired connection that one agent still held, was not named.
+- "Enable" on a plugin that is already on loads no new code. The program said so;
+  a shortened output cut the line away. Off and on again loads it.
+- The Push text claimed delivery while the message was still waiting.
+Root cause: a step can do its work, fail, or do nothing, and the third ending was
+reported as the first.
+Fix: the check after a move tests that the record can be written; a demanded
+refresh waits for its turn; a refusal names its reason; the text says when the
+message is read. R5: class, structural, original caught, siblings (tests added).
+For other agents: name the sign that proves an effect before you run the step (a
+new line, a changed value), and never shorten an answer before looking for it.
+Reflection: a-step-that-did-nothing-must-say-so.
