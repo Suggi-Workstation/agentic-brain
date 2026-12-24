@@ -1,10 +1,9 @@
 # brain-index -- Search agentic-brain
 
-Hybrid file retrieval over the `agentic-brain` repository. It combines
-semantic search (embedding model in `config.yaml`) with BM25 keyword search,
-merges both rankings with Reciprocal Rank Fusion (RRF), reorders the first
-fused chunks with a reranker when `reranker.enabled` is set, and returns one
-best chunk per file.
+Hybrid file retrieval over the `agentic-brain` repository. It adds a
+semantic score (embedding model in `config.yaml`) and a BM25 keyword score for
+every chunk, lets a decision model compare the best files when these scores
+leave the first place close, and returns one best chunk per file.
 
 Gold questions measure the search results. They never influence live ranking.
 
@@ -29,10 +28,23 @@ recovering a diagnosed corrupt index or changing the embedding model.
 ## Files
 
 - `index.py`: incremental/full index builder and freshness check.
-- `query.py`: dense + BM25 + RRF retrieval. BM25 matches lowercase words;
-  punctuation and Markdown marks separate words. The reranker scores the
-  first `reranker.top_k` fused chunks on their full text through the embed
-  daemon; without its answer the fused order is returned.
+- `query.py`: the ranking, in two stages.
+  1. Fusion: both scores are scaled to 0 to 1 over all chunks and added;
+     `fusion.alpha` is the weight of the semantic one. The best
+     `fusion.pool_k` chunks go on. BM25 reads each chunk with its path, title
+     and section in front and matches lowercase words; punctuation and
+     Markdown marks separate words.
+  2. Reranking of the first `reranker.top_k` files, each by its best chunk.
+     When the first leads the second by `reranker.margin_threshold` or more,
+     the fused order stands and nothing is sent. Otherwise one request to
+     Google's decision model (`reranker.model`) compares them all; its score
+     counts `reranker.blend_weight`, the fused score the rest. Without a key
+     or an answer the reranker of the local embed daemon decides, and without
+     that the fused order stands.
+
+  With `--no-dense` or `--no-sparse` only the other score is used.
+  Reciprocal Rank Fusion (`rrf.k`) is left in the older function `combine`;
+  a normal search does not use it.
 - `eval.py`: relevance-set validation; Top-1/3/5, Recall, MRR, nDCG and
   seconds per query; question-by-question comparison with an earlier run;
   `--rerank on|off` overrides the config for one run.
