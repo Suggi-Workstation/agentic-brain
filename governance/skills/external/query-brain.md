@@ -111,9 +111,9 @@ search; that silently searches the wrong corpus.
   than the rest. The tool first tries a local embedding service on
   `127.0.0.1:8099` (the org's server runs one); without one it loads the model
   in-process, which is normal on your machine.
-- `reranker unavailable: results are in fused order` on stderr is expected
-  without a local embedding service that offers reranking; the results are
-  valid.
+- Without a Google key and without a local embedding service that offers
+  reranking, the results come in fused order and no message says so; they
+  are valid.
 - `STALE` right after `git pull` is expected: the index was built from an older
   commit. The incremental build catches it up.
 - Gold questions test retrieval after ranking; they are not query expansion,
