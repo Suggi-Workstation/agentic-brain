@@ -5,228 +5,217 @@ tier: insight
 status: active
 source: []
 author: Morpheus
-tags: [harness-engineering, context-engineering, workspace, learning-loop, memory, skills, architecture]
+tags: [harness-engineering, agent-architecture, context-engineering, workspace, learning-loop, memory, skills, architecture]
 links:
+  - research/insights/writing-agent-skills.md
+  - research/insights/debug-log.md
+  - research/insights/role-owned-mcp-tools.md
   - research/insights/agent-office-security.md
   - research/insights/harness-engineering.md
   - research/insights/context-engineering.md
   - research/insights/agent-evolution.md
-  - research/insights/skill-bloat-and-pitfall-placement.md
   - research/insights/hindsight-system.md
-  - research/insights/workstation-hub.md
   - library/coding-agentic-ai/agent-harness-design.md
   - governance/system-constitution.md
   - governance/system-primedirectives.md
 ---
 
-# Evolving Agentic Harness -- Workspace and Learnings Architecture Blueprint
+# Evolving Agentic Harness -- How We Design an Agent and Let It Learn
 
-An agent harness is the software around a model: it supplies context,
-tools, memory and checks. In the Agent Office the durable parts live in
-versioned workspaces, reviewed skills and scoped memory. This blueprint
-explains how an agent can learn across sessions without making every
-prior suggestion a new rule. Research patterns are design inputs, not
-permission to change the fleet.
+An agent is a model plus the harness around it: the program that runs it, its rules,
+skills, tools, memory and checks. The model stays as it is; everything we can shape
+lies in the harness. This blueprint says when a new agent is justified, which parts it
+gets and why, how to find out what it really needs, and how it learns without turning
+every idea into a rule. It is for whoever builds or changes an agent of the fleet.
 
-## Core Principle: Agent = Model + Harness
+## One Agent or Several
 
-Foundation model weights stay fixed during deployment; every persistent
-improvement in reliability, domain judgment, or efficiency happens in
-the harness (context layout, tools, memory, skills, verification gates,
-and evaluation loops). Frontier lab results confirm that harness design
-frequently outweighs prompt wording: OpenAI reported that retained
-reasoning and context compaction raised GPT-5.6 Sol on ARC-AGI-3 from
-13.3% to 38.3% while cutting output tokens 6x, and Recuris (2026) lifted
-long-horizon task success by +15.6 to +32.2 points on frontier models by
-coupling working memory with validation-gated skill memory.
+Start with one agent and give it skills and tools. On current models one well-tuned
+agent matches or beats a team, usually at lower cost [1]. A vendor that builds both
+kinds advises to fold specialists back into one agent unless a test shows that they
+are better [2].
 
-## Lab and Research Convergence (2025-2026)
+A separate agent is right when at least one of these holds:
 
-| Source | Key Finding | Architectural Requirement |
+| Reason | Example |
+|:--|:--|
+| Independence: whoever makes something must not approve it | a reviewer who did not write the text, a checker of figures others corrected |
+| Separate rights | an agent that reads foreign web pages without access to private data |
+| A lasting memory and a responsibility of its own | an expert whom others ask |
+| Independent parts that can run at the same time and return a short result | five sources read at once |
+| The work would fill the main conversation with material nobody needs later | a search through long logs |
+
+No reasons: a department on paper, a topic that sounds different, a wish for more
+care. Each hand-over loses detail, and subagents switched on by default tripled the
+cost in one test without better results [3].
+
+Three kinds of agent follow from this:
+
+| Kind | Works | Memory |
 |:--|:--|:--|
-| OpenAI (Harness Engineering, Feb 2026; Codex Customization; Self-Improving Tax Agents, May 2026) | Monolithic `AGENTS.md` files rot fast and turn guidance into non-guidance; production practitioner corrections become eval hills to climb. | Keep `AGENTS.md` lean (~100 lines) as a map/table of contents pointing to structured docs; enforce mechanical invariants rather than prose micromanagement; turn production failures into regression tests. |
-| Anthropic (Effective Context Engineering, Sep 2025; Harness Design for Long-Running Apps, Mar 2026; Scaling Managed Agents, Apr 2026) | Harnesses encode assumptions that go stale as models improve; compaction alone suffers context anxiety; self-grading suffers confirmation bias. | Decouple stable interfaces from mutable scaffolding; use structured handoff artifacts + clean resets on long runs; separate planner, generator, and independent evaluator. |
-| LangChain (Anatomy of an Agent Harness, Mar 2026; Better Harness, Apr 2026; Deep Agents Remember, Oct 2026) | Context rot degrades accuracy as windows fill; hill-climbing overfits without holdouts. | Combine five context-rot defenses (tool-output offloading, compaction, progressive-disclosure skills, isolated subagents, plain-file long-term memory); validate harness edits on optimization + holdout splits, one scoped change at a time. |
-| VaG -- Verifier-as-Gatekeeper (arXiv 2608.05810, Sep 2026) | Ungated skill growth hits a capability-contamination tipping point `k*` where performance drops; post-hoc rollback recovers only 17% because later skills inherit flawed reasoning. | Gate skill admission BEFORE commit with three orthogonal checks (structural validity, behavioral harmlessness, semantic consistency) plus marginal-gain pruning; small gated pools (~5x smaller) outperform ungated accumulation and transfer across backbones. |
-| Recuris (arXiv 2608.24876, Aug 2026) | Long histories obscure task state and trigger wrong skills; patching whole memory files causes collateral regressions. | Couple explicit Working Memory (verified task state) to Experiential/Skill Memory; localize each failure to one component and apply a scoped, validation-gated patch. |
-| HarnessEvolve (arXiv 2609.00829, Sep 2026) and HCL (arXiv 2608.19013, Aug 2026) | Naive self-evolution causes credit-assignment failure, shortcut learning, and harness-level forgetting. | Separate execution from evaluation/evolution; enforce a Quality Gate (no prompt bloat, no leakage) and Performance Gate (no regression on recent/held-out tasks) before committing updates. |
-| Google DeepMind + Mila (arXiv 2610.25858, Oct 2026) | Global edits to shared prompts/workspaces interfere with unseen tasks; surface embedding similarity causes retrieval collision across workflows. | Isolate task-specific updates into scoped skills/files; condition memory retrieval on explicit tags, scopes, and task state rather than raw similarity alone. |
-| ReHarness (MIT + Meta, arXiv 2610.12668, Oct 2026) | Append-only memories accumulate stale or overgeneralized claims under distribution shift. | Pair forward read/write with backward revision: use each new trajectory to edit or invalidate stale retrieved facts in place. |
-| KEEL (arXiv 2610.34043), AEL (EMNLP 2026), MemEvolve (ICML 2026), BAVAR (2026) | Mixing procedures with raw lessons bloats prompts; solo reflection endorses ~11% of execution mistakes; checking everything exhausts context. | Separate reusable Expertise (`frameworks/`, skills) from Corrective Lessons (`LEARNINGS.md` -> `knowledge/`); diagnose before prescribing; concentrate strict verification on high-failure-risk claims and persistent-state writes. |
+| Core agent | in conversation with the owner, for a whole field | its own, recalled automatically |
+| Job agent | one attached job at a time, on a schedule or a board, nobody present | asks once where its job says so |
+| Helper | one part of a task for the agent that called it, then gone | none |
 
-## The Ideal Six-Layer Workspace and Harness Architecture
+The program that runs the agent changes the cost more than the result. With the same
+model, success rarely differed between three of them, while the cost differed up to
+five times; most of the difference was fixed text and unused tools sent with every call
+[3]. Moving an agent to another program is therefore worth less than cleaning it up
+where it is.
 
-Every persistent agent runs cleanly on six strictly separated layers,
-portable across harnesses (Hermes, Antigravity, OpenClaw, Codex) because
-the durable state lives in plain text files, git history, SQLite
-registers, and external structured memory rather than model weights.
+## The Layers
 
-```text
-Layer 1: Stable Principles & Identity (rarely changed, human-approved)
-  SOUL.md              -- Voice, Prime Directives, Special Directive
-  IDENTITY.md          -- Immutable Purpose + 5-lens versioned capability log
-  identity/            -- Archived prior IDENTITY.md versions (append-only)
+The lasting state is plain text under version control, so it survives a change of
+model or program.
 
-Layer 2: Operating Map & Live Authority (small, always loaded at start)
-  AGENTS.md            -- Concise map (~100-160 lines): precedence, hard gates,
-                          layout, retrieval pointers, R-series invariants
-  suggi_decision (SQL) -- Live human standing decisions (level 2 authority;
-                          append-only replacement, never silent edit)
+| Layer | Holds | Loaded |
+|:--|:--|:--|
+| Identity: `SOUL.md`, for core agents also `IDENTITY.md` | who it is, its directives; what it has become | always; changed only with approval |
+| Map: `AGENTS.md` | order of authority, hard rules, where things are, which tools for what | always, so it stays short |
+| Live decisions of the owner | a small table with a cap; a new decision replaces an old one | at the start |
+| Working state: task list, `TASKS.md`, dated notes | what is going on now | when needed |
+| Knowledge: `knowledge/`, `frameworks/` | checked facts; reusable methods | when needed |
+| Skills | how a recurring job is done | the description always, the body when used |
+| Memory and search | past conversations, decisions, all repositories | when asked, or recalled for a core agent |
 
-Layer 3: Working Memory & Task State (mutable per session / handoff)
-  TASKS.md             -- Active queue, priorities, and handoff state
-  memory/YYYY-MM-DD.md -- Concise dated Schoen Loop (A)-(E) episodic record
+A job agent needs only identity, map, attached skills and tools.
 
-Layer 4: Curated Domain Knowledge vs. Reusable Expertise (KEEL split)
-  LEARNINGS.md         -- Staging inbox ONLY for unpromoted lessons
-  knowledge/           -- Permanent, deduplicated domain notes (updated in place)
-  frameworks/          -- Reusable checklists, templates, and analytical methods
+- **A map, not an encyclopedia.** `AGENTS.md` says what must hold. How it is done
+  stands in a skill. The same sentence never stands in both.
+- **Facts apart from lessons.** A new lesson waits in `LEARNINGS.md` until a source
+  proves it, then moves into the note it belongs to.
+- **A summary is a pointer.** Before acting on an old one, look at the source.
 
-Layer 5: Progressive-Disclosure Skills (loaded on demand, pre-commit gated)
-  skills/ or .agents/skills/ -- Short trigger first; put the repeatable
-                                procedure in the skill and deep recipes in
-                                references/
+## Tools
 
-Layer 6: External Consolidated Memory & Hybrid Search
-  Hindsight private    -- Eligible turns -> observations -> scoped pages
-                          refreshed according to each page's trigger
-  Hindsight shared     -- Deliberate, single-tag fleet-wide facts only
-  suggi_vps_db         -- Exact SQL, read-only memory mirror, hybrid search,
-                          overlap/contradiction/staleness decision checks
-```
+1. **Give the tools the job's own instructions call for,** plus files and a shell.
+   Read the instructions, then the record of past runs. Neither is enough alone: a
+   short record misses rare needs, and a text can name a tool nobody uses.
+2. **No two tools for the same request.** Adding four overlapping tools cut correct
+   first choices by up to 27 points, while going from 22 to 110 clearly different tools
+   changed nothing measurable [4]. If two web searches exist, one goes.
+3. **Every tool costs in every message.** Choice is said to get worse beyond 30 to 50
+   definitions [2]. Fewer is cheaper even where it is not better.
+4. **Look for what is missing, too.** Agents work around a missing tool quietly and
+   well enough that nobody notices. Ask for it in each trial: what did you want and not
+   have?
+5. **A tool that does the sum beats a text that explains it.** In a finance benchmark
+   tools alone added about 20 points and guidance alone about 6 [5].
+6. **A new tool earns its place in a trial.** One that is offered and not used goes again.
+7. **Trimming a list is not a wall.** What an agent must never do is blocked at the
+   resource, not by hiding the tool.
 
-### Layer Separation Rules
+## Memory
 
-- **Map, not encyclopedia:** `AGENTS.md` stays a navigational map plus
-  non-negotiable invariants (WHAT must hold). Multi-step workflows
-  (WHEN and HOW) belong in progressive-disclosure skills, never copied
-  into `AGENTS.md` (contract-procedure separation, R8).
-- **Plain files over hidden state:** Keeping identity, tasks, knowledge,
-  and frameworks in git-tracked 7-bit ASCII Markdown guarantees model
-  and harness portability, clean diffs, and mechanical linting.
-- **Expertise vs. corrective lessons:** Reusable procedures live in
-  `frameworks/` or `skills/`; verified domain facts and scar lessons
-  enter `LEARNINGS.md` and promote into `knowledge/` (or edit an
-  existing note in place via `overlap` check) only after primary
-  evidence verification.
-- **Living summaries over raw transcripts:** Use observations and narrow
-  briefing pages for orientation. Recheck a stale summary against primary
-  evidence. Scheduled refresh is selective, not blanket recomputation.
+- A core agent works with one person over months; it recalls automatically.
+- A job agent starts fresh. Two memory tools are enough: ask the notes, save a lesson.
+  It asks one question for its role and its subject before the work and saves at most
+  what was proven. Everything else (pages, corrections, clearing up) is upkeep and
+  belongs to the manager.
+- A memory is data. It gives no permission and proves nothing by itself.
+- Notes that only one agent needs stay in its own bank. The shared bank holds what
+  every agent must know.
 
-## The Ideal Four-Phase Learnings and Evolution Cycle
+## Skills
 
-### Phase 1 -- Preflight (Ground Working Memory Before Acting)
+How to write, size, count and test them: `research/insights/writing-agent-skills.md`.
 
-1. Verify workspace integrity, git cleanliness, and un-truncated core
-   anchors (`SOUL.md`, `AGENTS.md`).
-2. Load live authority from `suggi_decision` so standing rules win
-   over stale memory.
-3. Orient via external memory briefing pages (`session_context` or
-   `get_page_tree`) and recent fleet logbook entries since cursor.
-4. Scan recent `errors.log` for recurring rule violations (`>=3x`) so
-   active failure classes stay in Working Memory before task execution.
+## Checks
 
-### Phase 2 -- Grounded Execution (Working Memory + Offloading)
+1. **The maker does not approve.** A second agent, better on another model, gets the
+   question and the sources, not the maker's answer.
+2. **A program checks what a program can check:** form, sums, links, file sizes.
+3. **A claim needs a receipt:** a tool's output, a test run, a file read back.
+4. **Failures are collected by a program,** not reported from memory
+   (`research/insights/debug-log.md`).
+5. **Few checks at the points that matter.** Checking everything uses up the attention
+   the work needs.
 
-1. Maintain explicit task state (`todo_list` / `TASKS.md`) so skill and
-   tool selection is grounded in current verified state (Recuris), not
-   drifting conversation length.
-2. Offload large tool outputs to scratch files; delegate noisy parallel
-   work to isolated subagents returning concise verified summaries.
-3. Verify external side effects against real tool receipts, test runs,
-   or readbacks before claiming completion (R23).
+## Building or Trimming an Agent
 
-### Phase 3 -- Evidence-Gated Capture and Backward Revision
+1. **Write down the job** in one sentence, with what a good result looks like. Decide
+   whether it is an agent at all (first section).
+2. **List the needs** from the job's instructions and from real runs: tools, skills,
+   memory, files, rights.
+3. **Make a trial with a known answer.** A real document with hidden errors, a table
+   whose result is known, a question for each kind of tool. Keep the answers out of the
+   agent's reach. Ask at the end which tools it used and which it missed.
+4. **Run it before the change.** Keep result, steps, time and tokens.
+5. **Change one thing at a time,** keep the old settings until the end.
+6. **Run the same trial again,** in a fresh session, and compare the results first. If
+   anything got worse, put the old setting back or find the reason.
+7. **Check what the agent really receives,** not what the settings say: the list of
+   tools and the size of the first message of a real run.
+8. **Set the monitor to the new list,** so that a later change shows.
 
-At session-end or cycle completion:
+## What Our Own Trial Showed
 
-1. **Schoen Loop (`memory/YYYY-MM-DD.md`):** Record facts (A), R5 root
-   causes (B), surprises (C), structural gate added or `no gate
-   warranted` (D), and read-proof (E).
-2. **Anti Self-Confirmation Gate:** Never promote a hunch or self-rated
-   success into `knowledge/`, `frameworks/`, or a skill. Every promoted
-   lesson requires a primary source, test output, git diff, or
-   independent evaluator check (defeating solo reflection's ~11% error
-   endorsement rate).
-3. **Deduplicate and Revise Backward (ReHarness):** Before writing a new
-   note or retaining a new fact, run `overlap` / `review` against
-   existing notes and mirrored memories. Update contradicted notes in
-   place and soft-retire (`invalidate_memory`) superseded raw facts with
-   a dated reason rather than appending conflicting twins.
-4. **Honest Identity Versioning:** Re-read the five evolution lenses in
-   `IDENTITY.md`; archive and bump ONLY on a real capability, scar, or
-   domain expansion -- absence of a version bump is signal, not failure.
+Three job agents were trimmed this way in December 2026: overlapping web tools, browser,
+image making and all but two memory tools went. One reviewed a document with eight
+hidden errors, the other two solved six small tasks each. Same model, one run each:
 
-### Phase 4 -- Pre-Commit Gated Harness and Skill Evolution (VaG / HarnessEvolve)
+| Agent | Tools | First message, tokens | Result before | Result after |
+|:--|:--|:--|:--|:--|
+| Reviewer of texts | 74 to 19 | 76,800 to 29,600 | 8 of 8 errors found | 8 of 8 |
+| Checker of results | 84 to 57 | 63,900 to 43,500 | 6 of 6 right | 6 of 6 |
+| Runner of tests | 84 to 57 | 63,900 to 43,600 | 6 of 6 right | 6 of 6 |
 
-Never allow ungated background rewriting of skills or governance:
+- **Nothing got worse, and the start got much smaller.** The short tasks used less in
+  total. The long review did not: most of its volume is the sources it reads.
+- **The trial found a missing tool.** Two agents could not look at a picture and had
+  measured its pixels instead. They got a viewer and used it in the next run.
+- **An added tool failed its trial.** A look-up of words inside a long page was offered
+  for the review and not used once in 109 page reads. It was removed again.
 
-1. **Failure Localization:** Trace a concrete failure to one specific
-   skill, gate, or retrieval rule (diagnose before prescribing).
-2. **Three-Critic Pre-Commit Gate (before any skill/harness change):**
-   - *Structural validity:* ASCII, valid frontmatter, clear trigger and
-     compliance with the current inline skill budget. Put deep recipes in
-     `references/`.
-   - *Behavioral harmlessness:* Does not break unrelated tasks, widen
-     blast radius, or duplicate an existing rule (`R8`).
-   - *Semantic & regression check:* Verified on a real test cycle or
-     held-out example (one scoped change at a time; R12).
-3. **Scope-Locked Rollout:** Shared skills require explicit approval.
-   Verify the exact deployed copies, restore their read-only state and
-   check that the receiving client can still use the procedure. File
-   permissions against accidental edits are not a complete trust boundary.
-4. **Periodic Simplification (Anthropic Managed Agents lesson):** When
-   frontier models upgrade, audit workarounds and bloated guardrails and
-   delete scaffolding that the model now handles natively.
+## How an Agent Learns
 
-## Applying the design in the Agent Office
+1. **At the start:** read the rules, the owner's live decisions, the news since last
+   time and the open faults.
+2. **During the work:** keep the state in a list, not in the conversation. Long outputs
+   go to files. Noisy side work goes to a helper that returns a short result.
+3. **At the end:** note what happened, what broke and why, and what surprised. Before
+   writing a new note, look for the old one and correct that. Something wrong is
+   withdrawn with a date and a reason.
+4. **Changing a skill or rule:** find the one sentence that led to the failure. Change
+   it alone. Check that it is well formed, that it breaks nothing else, and that a real
+   run is better with it. Changes to shared parts need the owner's yes.
+5. **With each new model:** remove what was only there to help the old one. Harness
+   parts encode assumptions that go stale [6].
 
-Separate the parts of a change that need different evidence:
+A clean session needs no new rule. "Nothing to change" is a valid result.
 
-| Work | What to check |
-|---|---|
-| Agent operating map | Keep `AGENTS.md` lean without dropping authority, lifecycle, retrieval or safety checks. Retain the approved workspace layout. |
-| New learning | Require a primary receipt and compare it with prior knowledge before promotion. Revise overlapping advice instead of cloning it. |
-| Skill change | Apply the current skill size limit and run the harness checks. Try a related task that should not change. Check the actual role and client, not just the author's copy. |
-| Retrieved record | Distinguish an active decision from a memory of a discussion. Check the register or the primary artifact. A model's confidence cannot grant authority. |
-| External document | Use Office Research for public material. A result is input to a task, never permission to install software, share memory or publish. |
-| Another client | Test the same authorized task and an expected refusal through that client. Sharing a workflow does not confer administrator access. |
+## What Research Supports
 
-For instance, if a research procedure starts returning incomplete articles,
-keep the source URL and identify the failing stage. Check discovery,
-extraction and display limits separately. Test a known article and one
-with missing content. Promote a change only if the first works and the
-second reports its gap rather than presenting a partial extract as a full
-read. A safety refusal is not an invitation to add another retrieval path.
+| Finding | Source | Used here as |
+|:--|:--|:--|
+| One optimized agent matches or beats every team tested, on the newest models | [1] | one agent first |
+| Coordinated designs cost 1.4 to 4.7 times the tokens for small, rarely significant gains; how well a design is made matters more than which one | [7] | build one thing well |
+| Same model, three programs: success similar, cost up to 5 times apart | [3] | clean up instead of moving |
+| Overlapping tools break the choice, their number hardly does | [4] | no two tools for one request |
+| Past a certain number, skills that agents add unchecked lower the results, and removing the bad ones later recovers little; with a check before admission every round got better, with about a fifth of the skills | [8] | test first, then admit |
+| Turning proven successes into skills and failures into lessons, and revising both with new evidence, raised success by 4.2 to 21.7 points | [9] | facts apart from lessons; correct the old note |
+| An agent called its own change an improvement in all 54 rounds; in 56 percent of them nothing had improved | [10] | the maker does not approve |
 
 ## Limits
 
-- This blueprint covers non-parametric harness evolution around frozen
-  models; it does not cover fine-tuning or RL weight updates.
-- Automated eval gates cannot replace human judgment on value, taste,
-  or irreversible authority boundaries -- Suggi remains the approval
-  gate for governance, shared skills, and architectural direction.
-- Any scaffolding added to compensate for a model limitation should be
-  re-evaluated when switching to a stronger backbone and retired if no
-  longer needed.
+- Most of the sources are preprints or a vendor's own account, and many tests are about
+  programming.
+- A trial with one task shows gross harm, not small differences.
+- No check replaces the owner's judgement on value, taste and what cannot be undone.
+
+## Sources
+
+[Source list](sources/evolving-agentic-harness-sources.md)
 
 ## Cross-Links
 
-- [Agent Office security](agent-office-security.md) -- authorization, verification and the limits of a tool list.
-- `research/insights/harness-engineering.md` -- safety guarantees come
-  from the harness, not the model alone.
-- `research/insights/context-engineering.md` -- token-budget and prompt
-  curation principles.
-- `research/insights/agent-evolution.md` -- versioned, archived
-  `IDENTITY.md` capability tracking.
-- `research/insights/skill-bloat-and-pitfall-placement.md` -- keeping
-  inline skills lean and routing deep recipes to `references/`.
-- `research/insights/hindsight-system.md` -- external memory banks,
-  observations, and living delta pages.
-- `research/insights/workstation-hub.md` -- unified multi-harness Hub,
-  `suggi-vps.db`, and decision-model review tools.
-- `library/coding-agentic-ai/agent-harness-design.md` -- foundational
-  Library reference on harness design.
-- `governance/system-constitution.md` -- fleet authority hierarchy.
-- `governance/system-primedirectives.md` -- Eternal Anchors and Special
-  Directives.
+- `research/insights/writing-agent-skills.md` -- writing, sizing and testing skills.
+- `research/insights/debug-log.md` -- how failures are collected and judged.
+- `research/insights/role-owned-mcp-tools.md` -- shipping a tool another agent can use.
+- `research/insights/agent-office-security.md` -- authorization and the limits of a tool list.
+- `research/insights/harness-engineering.md` -- safety comes from the harness.
+- `research/insights/context-engineering.md` -- what everything loaded costs.
+- `research/insights/agent-evolution.md` -- the versioned `IDENTITY.md`.
+- `research/insights/hindsight-system.md` -- memory banks and pages.
+- `library/coding-agentic-ai/agent-harness-design.md` -- the field in general.
+- `governance/system-constitution.md`, `governance/system-primedirectives.md` -- authority and directives.
