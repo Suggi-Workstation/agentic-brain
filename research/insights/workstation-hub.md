@@ -382,6 +382,15 @@ path; `read` retrieves a section or successive pages. Request `logbook`
 explicitly for events. Use `schema` and `sql` for exact questions. Owned
 table writes stay in authorized agent clients, outside the console.
 
+The Investing reader serves selected figures and calculations. The source
+catalog records what each supplier or filing called a line. The report
+library holds the documents actually collected. A filing link is not a
+local document, and a working figure is not necessarily a printed one.
+For a cross-check, the owners match the catalog release to the one named
+by the working database. A mismatch stops the comparison. A match identifies
+the release, not whether the accounting is right. Coverage and
+correction rules belong in the private Investing database manual.
+
 Google's `gemini-decision-2` is the default for optional checks: `screen`
 ranks items, `check` tests claims, `overlap` flags duplication or conflict,
 and `review` flags possibly outdated memories. Judging sends text to a
