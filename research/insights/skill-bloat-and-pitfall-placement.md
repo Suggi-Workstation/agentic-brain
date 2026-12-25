@@ -2,12 +2,13 @@
 name: skill-bloat-and-pitfall-placement
 id: 20260823T225432Z
 tier: insight
-status: active
+status: superseded by 20261225T225843Z
 source:
   - 20260810T112711Z
 author: Morpheus
 tags: [skills, context-engineering, checklists, pitfalls, scar-tissue, maintenance]
 links:
+  - research/insights/writing-agent-skills.md
   - research/insights/context-engineering.md
   - research/insights/mnemosyne-system.md
 ---
@@ -200,6 +201,7 @@ This insight would be invalidated if any of the following held:
 
 ## Cross-Links
 
+- `research/insights/writing-agent-skills.md` -- replaces this insight.
 - `research/insights/context-engineering.md` -- sibling insight on
   context as an engineered resource
 - `research/insights/mnemosyne-system.md` -- the link-by-link

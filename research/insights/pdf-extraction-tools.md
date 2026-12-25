@@ -10,7 +10,7 @@ tags: [pdf, ocr, document-processing, skills, provenance, verification]
 links:
   - governance/skills/pdf-extraction.md
   - reflections/2026-09-23_morpheus_preloading-proves-exposure-not-application.md
-  - research/insights/skill-bloat-and-pitfall-placement.md
+  - research/insights/writing-agent-skills.md
 ---
 
 # PDF Extraction Tools and Shared Skill
@@ -233,5 +233,5 @@ A further disconfirming result would be maintenance cost exceeding practical ben
 
 - `governance/skills/pdf-extraction.md` -- canonical standalone operating procedure; the installed shared copy must match it.
 - `reflections/2026-09-23_morpheus_preloading-proves-exposure-not-application.md` -- methodological source, id `20260923T071010Z`; explains why availability, execution and correctness require different evidence.
-- `research/insights/skill-bloat-and-pitfall-placement.md` -- related design guidance: keep consequential decision points in the skill without adding historical narrative or duplicate policy.
+- `research/insights/writing-agent-skills.md` -- related design guidance: keep consequential decision points in the skill without adding historical narrative or duplicate policy.
 - Shared runtime skills `web-search` and `repo-search` -- complementary source-discovery procedures, not prerequisites for understanding the PDF toolkit or replacements for its extraction methods.
