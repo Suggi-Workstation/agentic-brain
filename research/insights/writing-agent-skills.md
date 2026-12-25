@@ -131,8 +131,9 @@ carry nothing, or move whole sections unchanged into `references/`.
 A long list hurts in two ways. The larger one is silent: the agent opens no skill at
 all. With 100 unrelated skills added, needed skills were opened in 53 instead of 74
 percent of cases, and runs without any skill rose from 9 to 28 percent [16]. The
-other is a wrong pick between two that look alike [4][17]. The text length is not the
-cause: with the foreign descriptions blanked out, most of the loss disappeared [16].
+other is a wrong pick between two that look alike [4][15][17]. The text length is not
+the cause: with the foreign descriptions blanked out, most of the loss disappeared [16].
+Among 34,000 public skills the gain from having skills nearly vanished [5].
 
 The result often hides it. A strong model solved nearly as many tasks with 1,000
 unrelated skills, while it opened the needed ones in 31 instead of 81 percent of cases
