@@ -101,8 +101,8 @@ records come about is in [The office pipeline](office-pipeline.md).
 ### The agents as live figures
 
 Each agent leans out of its disc as a small figure in 3D, the only thing on the
-page that is not flat. The six agents are humanoid androids with living faces, their
-four helpers plain, clunky robots. Each is a person of its own that fits its role,
+page that is not flat. The agents are humanoid androids with living faces, their
+helpers plain, clunky robots. Each is a person of its own that fits its role,
 with a head, arms and hands of its own; no two share a part. It does what the words
 beside it say: search, read, write, calculate, check. Work needs a live record.
 Those at rest stand still, and now and then one of them does a small thing of its
