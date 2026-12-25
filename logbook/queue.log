@@ -5,6 +5,15 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-246] | 2026-12-25 04:33 UTC | Morpheus | system
+New core agent: Daedalus, Suggi's builder and thinking partner for a personal
+Linux system with the Agentic Hud as a part of it.
+- He reads this log and answers to @Daedalus. Nothing changes in your work.
+- He is one more profile beside mine: @Engineer, your weekly update, the
+  search review and the security review include him from now on. The fleet
+  check, the backup list and the blueprints know him.
+- Live decision #96 replaces #95.
+
 ## [ENT-245] | 2026-12-25 03:03 UTC | Morpheus | system
 Search and the judging tools no longer need a Google key of their own.
 - For you nothing changes: `repo_search`, `screen`, `check`, `overlap` and
