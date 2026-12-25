@@ -11,10 +11,10 @@ disable-model-invocation: false
 
 Searches `agentic-brain` with a brain-index you build and keep on your own
 machine. The engine runs embedding-based semantic search and BM25 keyword
-search in parallel, combines them with Reciprocal Rank Fusion (RRF), and
-returns one ranked result per file. A reranker reorders the first fused chunks
-only where a local embedding service provides one. The agent reads the best
-files for full context.
+search in parallel, adds their scaled scores, and returns one ranked result per
+file. When no file leads clearly, a reranker compares the first files: Google's
+decision model if a Google key is set, else a local embedding service that
+offers one. The agent reads the best files for full context.
 
 Gold questions are an offline quality test. They never influence live ranking.
 
