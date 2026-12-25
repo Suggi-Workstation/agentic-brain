@@ -10,10 +10,10 @@ disable-model-invocation: false
 ## Purpose
 
 Searches `agentic-brain` with the watcher-maintained VPS index. The engine runs
-embedding-based semantic search and BM25 keyword search in parallel, combines
-them with Reciprocal Rank Fusion (RRF), reorders the first fused chunks with a
-reranker when `reranker.enabled` is set in the tool's `config.yaml`, and returns
-one ranked result per file. The agent reads the best files for full context.
+embedding-based semantic search and BM25 keyword search in parallel and adds
+their scaled scores with the weight set in the tool's `config.yaml`. When no file
+leads clearly, a reranker compares the first files and reorders them. The result
+is one ranked entry per file. The agent reads the best files for full context.
 
 Gold questions are an offline quality test. They never influence live ranking.
 
@@ -138,9 +138,9 @@ config says.
   training data, or a runtime answer key.
 - The shared `brain-embed.service` name is historical; it serves embedding
   and reranking for all three repository indexes.
-- With the reranker on, a query takes several seconds. `reranker unavailable:
-  results are in fused order` on stderr means the service gave no reranker
-  answer; the results are valid, ranked without it.
+- A query takes several seconds. The reranker is Google's decision model; without
+  a key or an answer the local one decides, and without that the fused order
+  stands. No message says so; the results are valid either way.
 - A snippet is candidate evidence, never the complete source.
 
 ## Related

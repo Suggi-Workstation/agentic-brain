@@ -1,6 +1,6 @@
 ---
 name: brain-index
-description: "Build, query, eval, and maintain your own agentic-brain hybrid search index. Covers index.py (full + incremental), query.py (dense + BM25 + RRF, optional rerank), eval.py (Top-1/3/5, recall@20, MRR, nDCG, baseline comparison), gold queries, freshness heartbeat."
+description: "Build, query, eval, and maintain your own agentic-brain hybrid search index. Covers index.py (full + incremental), query.py (dense + BM25, weighted fusion, optional rerank), eval.py (Top-1/3/5, recall@20, MRR, nDCG, baseline comparison), gold queries, freshness heartbeat."
 user-invocable: true
 disable-model-invocation: false
 ---
@@ -20,9 +20,9 @@ searching follows `agentic-brain:governance/skills/external/query-brain.md`.
 ```
 agentic-brain/brain-index/          (tool code -- committed to repo)
   index.py            Build index: full (--force) or incremental
-  query.py            Query: hybrid (dense+BM25+RRF; optional rerank), --no-dense, --no-sparse
+  query.py            Query: hybrid (dense+BM25, weighted; optional rerank), --no-dense, --no-sparse
   eval.py             Eval: Top-1/3/5, recall@20, MRR, nDCG against gold queries; --baseline
-  config.yaml         Embedding model, chunking, RRF, reranker, data path
+  config.yaml         Embedding model, chunking, fusion, reranker, data path
   gold-queries.yaml   Test queries with one or more relevant files
   self-test.py        Package contract and regression tests
   requirements.txt    sentence-transformers, pyyaml, numpy
@@ -93,7 +93,7 @@ Reports whether the index is current without embedding anything.
 ## Query Modes
 
 ```bash
-# Hybrid (default) -- dense + BM25 + RRF fusion (reranker when enabled and served)
+# Hybrid (default) -- dense + BM25, weighted fusion (reranker when enabled)
 python brain-index/query.py "your question" --top-k 20
 
 # Vector-only (semantic)
@@ -104,11 +104,20 @@ python brain-index/query.py "your question" --no-dense
 ```
 
 Results show file path, domain, score, and snippet. Deduplicated by
-file (one result per file, highest scoring chunk). When
-`reranker.enabled` is true in config.yaml, the first `reranker.top_k`
-fused chunks go with their full text to the embedding service's
-reranker and are reordered by its scores; without that service the
-fused order is returned and `query.py` says so on stderr.
+file (one result per file, highest scoring chunk).
+
+Ranking has two stages, both set in `config.yaml`:
+
+1. **Fusion:** the semantic and the keyword score are scaled to 0 to 1
+   and added; `fusion.alpha` is the weight of the semantic one.
+2. **Reranking** (`reranker.enabled`): when the first file leads the
+   second by `reranker.margin_threshold` or more, the fused order stands.
+   Otherwise the question and a passage of each of the first
+   `reranker.top_k` files go to Google's decision model
+   (`reranker.model`), if `GOOGLE_API_KEY` or `GEMINI_API_KEY` is set. Its
+   score counts `reranker.blend_weight`, the fused score the rest.
+   Without a key or an answer the embedding service's reranker decides;
+   without that service the fused order stands.
 
 ## Embedding Service
 
@@ -118,8 +127,8 @@ org's server runs one to keep the model loaded. Without a service they
 load the model in-process, which is the normal case on your machine.
 
 The same service answers `POST /rerank` (`{"query": ..., "texts": [...]}`
--> `{"scores": [...]}`). The reranker runs only there; `query.py` never
-loads one in-process.
+-> `{"scores": [...]}`). The local reranker runs only there; `query.py`
+never loads one in-process.
 
 ## Eval Gate
 
@@ -157,9 +166,9 @@ from the index.
 | Component | Choice |
 |---|---|
 | Embedding | model and dimension named in `config.yaml` |
-| Reranker | served by the embedding service; config-gated (`reranker.enabled`, `reranker.top_k`); scores the first fused chunks on full text |
+| Reranker | Google's decision model for the first files when no file leads clearly; fallback: the embedding service's reranker, then the fused order |
 | Keyword | BM25 over lowercase word tokens (inline implementation; k1=1.5, b=0.75) |
-| Fusion | RRF (k=60) |
+| Fusion | weighted sum of the scaled scores (`fusion.alpha`) |
 | Chunking | paragraphs up to 1500 chars; 200-char overlap for oversized paragraphs |
 | Storage | JSONL + NPY files |
 
@@ -188,11 +197,10 @@ before pulling, or keep it on a branch.
 - **One build at a time.** Two `index.py` processes embed the same
   chunks at half speed each. Check with `ps aux | grep index.py`; if two
   run, stop both and start one.
-- **The reranker needs the service.** Without an embedding service that
-  offers `/rerank`, `query.py` prints `reranker unavailable: results are
-  in fused order` and returns the fused ranking; `eval.py` with the
-  reranker on then stops with `reranker is on but gave no scores`
-  (run it with `--rerank off`).
+- **A missing reranker is silent.** Without a key and without an embedding
+  service that offers `/rerank`, `query.py` returns the fused order and
+  prints no message, and `eval.py` scores that order. Use `--rerank off`
+  when you mean to measure the search without a reranker.
 - **Queries and documents are encoded differently.** The tool uses
   `encode_query` / `encode_document`; plain `encode` silently lowers
   quality.
