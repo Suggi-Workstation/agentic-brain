@@ -285,6 +285,15 @@ works for it. Hanging up cancels no work and moves no text: it already
 stands where you type. Sending each request at once is a setting, off at
 first, because a misheard sentence would start work.
 
+The voice menu is a short list, not a panel: one click on a row starts the
+call, so no second button is needed. Names, keys and one word on the price
+stand there; explanations are tooltips. Each key takes Alt, so typing never
+starts a call, and stands beside the command it belongs to. The same key hangs
+up. A running call is one low bar: who speaks, the newest words, microphone,
+screen, a red way out. It can be pulled off the message box and stays where it
+was put. Test pulling over links and menus: the browser would rather drag what
+lies underneath.
+
 A voice that sees can look at a shared window. That is a switch, off at the
 start of every call, with a small picture of what the voice sees. The voice
 only looks: it cannot click, the agent never gets the picture, and what
