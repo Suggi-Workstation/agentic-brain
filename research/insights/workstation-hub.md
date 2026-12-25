@@ -69,7 +69,7 @@ orange for research, green for investing.
 
 | Section | Path | Shows |
 |:--|:--|:--|
-| Home | `/` | One row of news from the last 24 hours, six items at most, each gone after a day. Then the office as one flow chart, its agents as live figures, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. A fault is a few red words at its agent, never a banner. |
+| Home | `/` | The last 24 hours as one row of small steps, each at its own time, twelve at most, each gone after a day. Then the office as one flow chart, its agents as live figures, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. A fault is a few red words at its agent, never a banner. |
 | Chat | `/chat` | One route per direct conversation. Focus and Split show the agent on the left, user on the right, and the work of a finished turn in one line above its answer. A running turn keeps its own order: notes, steps, current status, newest thinking. The pane beside it holds context, step bars, plan, helpers and processes. Rooms address members independently. Attachments support drop, paste and picker. |
 | Jobs | `/jobs` | All schedules, grouped by agent, each tagged with its harness. Inspect state and next run before switching or starting work. |
 | Chat: files | `/workspaces` | An agent's own files: tree in the menu, text with outline and facts. |
@@ -100,30 +100,37 @@ records come about is in [The office pipeline](office-pipeline.md).
 
 ### The agents as live figures
 
-Each agent leans out of its disc as a small android in 3D, the only thing on the
-page that is not flat. Each is a person of its own that fits its role: some have a
-living face in glass, metal or ceramic, some are plain machines. It does what the
-words beside it say: search, read, write, calculate, check. Work needs a live
-record. Those at rest stand still, and now and then one of them does a small thing
-of its own, which claims nothing. What made it work:
+Each agent leans out of its disc as a small figure in 3D, the only thing on the
+page that is not flat. The six agents are humanoid androids with living faces, their
+four helpers plain, clunky robots. Each is a person of its own that fits its role,
+with a head, arms and hands of its own; no two share a part. It does what the words
+beside it say: search, read, write, calculate, check. Work needs a live record.
+Those at rest stand still, and now and then one of them does a small thing of its
+own, seldom a joke, which claims nothing. What made it work:
 
-- **Build the figure in a modelling program, move it in the browser.** Models,
-  joints and baked shading come from Blender as small files. Joints on springs and
-  short scripts make the motion. A film loop repeats and cannot look at anyone.
+- **Make the shapes from formulas, move them in the browser.** Nothing is bought or
+  downloaded. A modelling program only thins the points and bakes the shading into
+  small files. Joints on springs and short scripts make the motion. A film loop
+  repeats and cannot look at anyone.
+- **A face is measurements first.** Half widths and depths of a skull at some heights,
+  marks for brow, cheek and chin, then nose, lips and lids with a few numbers each. A new
+  person is other numbers. Judge it as bare clay from three sides before any paint.
 - **Match the light to the modelling program** with a chart of thousands of color
   patches rendered both ways. A common shortcut formula was visibly too bright.
+- **Living skin is matt,** with soft and even redness. More gloss reads as varnished wood.
+  A face always ends at a frame: a seam, hair, a collar.
 - **Still at rest, clear at work.** Figures that sway all day tire the reader and hide
   who works. A breath, a blink and one small act every half minute are enough.
-- **Real faces need real faces as a start.** Two free human models with the same points
-  give every face between them. A face always ends at a frame: a seam, hair, a collar.
 - **Small pictures need wider reflections.** One dot covers much of a curve; without
   that correction the lamps flash as a speckled rim around every head.
 - **Eyes make it alive.** They lead, the head follows, and small quick jumps
   between two points beat a smooth glide.
-- **Draw in a thread of its own,** on one canvas over the page. The page kept 60
-  pictures a second on an ordinary graphics card with ten figures.
+- **Draw in a thread of its own,** on one canvas over the page. It kept 60 pictures a
+  second on an ordinary graphics card with ten figures. Count the pictures in that
+  thread: the page itself also runs smoothly when no figure is drawn at all.
 - **Plan the way out first.** A still picture stands there without 3D, on a slow
-  machine and under reduced motion. Out of sight nothing is drawn.
+  machine and under reduced motion. Out of sight nothing is drawn. A small button
+  pauses everything that moves, and each computer remembers it.
 - **Measure what covers what.** A test runs every act and fails when a held object
   hides the words beside it; by eye it was seen only after the release.
 
