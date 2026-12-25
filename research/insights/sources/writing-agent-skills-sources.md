@@ -17,3 +17,6 @@ The source list of [writing-agent-skills.md](../writing-agent-skills.md).
 13. OpenAI, Testing agent skills with evals. https://developers.openai.com/blog/eval-skills
 14. FinSkillBench, arXiv 2610.03564. https://arxiv.org/abs/2610.03564
 15. Skill selection in single agents with large skill libraries, arXiv 2601.04748v2. https://arxiv.org/abs/2601.04748
+16. Lost in Implicit Routing: How LLM Agents Fail to Load Relevant Skills at Scale, arXiv 2610.18522v1. https://arxiv.org/abs/2610.18522
+17. The Scaling Laws of Skills in LLM Agent Systems, arXiv 2605.16508v1. https://arxiv.org/abs/2605.16508
+18. SkillSeam: Six Principles for Auditing Agent Skill Collections, arXiv 2609.13321v1 (one author, 32 tasks per step, small models). https://arxiv.org/abs/2609.13321

@@ -128,17 +128,30 @@ carry nothing, or move whole sections unchanged into `references/`.
 
 ## How Many
 
-More skills make an agent worse when it has to choose among them: in one study
-success fell by up to 21 percent between a small set of useful skills and a library
-of 202. The cause was picking the wrong one, not the longer text [4]. How alike the
-skills are matters more than the number alone [15]. When agents had to find a
-fitting skill among 34,000 public ones, the gain nearly disappeared [5].
+A long list hurts in two ways. The larger one is silent: the agent opens no skill at
+all. With 100 unrelated skills added, needed skills were opened in 53 instead of 74
+percent of cases, and runs without any skill rose from 9 to 28 percent [16]. The
+other is a wrong pick between two that look alike [4][17]. The text length is not the
+cause: with the foreign descriptions blanked out, most of the loss disappeared [16].
 
-- An agent sees only the skills its role needs. A job agent sees none: its job
+The result often hides it. A strong model solved nearly as many tasks with 1,000
+unrelated skills, while it opened the needed ones in 31 instead of 81 percent of cases
+[16]. What gets lost first are our own rules and checks, so count opened skills, not
+only solved tasks. A reminder to look at the skills first helps less than a shorter
+list [16].
+
+- **An agent sees only the skills its role needs.** Around a hundred is the size at
+  which the authors advise to choose beforehand [16]. A job agent sees none: its job
   attaches the few it needs. Tasks with four or more skills gained about half as much
   as those with one to three [1].
-- Merge skills with overlapping triggers, or rewrite their descriptions until a
-  stranger could tell them apart.
+- **Hide before deleting.** A skill nobody opened leaves the list, its file stays.
+- **Sharpen the descriptions next.** Rewriting those that were confused brought the
+  largest gain in one study, removing vague catch-all skills the second largest [17].
+- **Merge only what has the same trigger** and is opened together anyway. In one test
+  a skill merged and another split at the wrong place cost 12.5 points [18]. Likeness
+  of topic is no reason, and two large skills stay two.
+- **Merge without loss:** the old texts move unchanged into `references/`, the new
+  `SKILL.md` says which one to read when, and a program checks that no line is missing.
 - A new skill is checked against the descriptions already in the list, not only on
   its own.
 
