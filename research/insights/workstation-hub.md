@@ -261,15 +261,28 @@ that arrives in pieces is typed out in the page, never replayed, and shown
 at once under reduced motion. Verify cold reconnect, a same-ID edit, empty
 history, rapid pane switches and a notification during a running task.
 
+## What an agent hands over
+
+Every harness writes a finished picture or film as a line of text: a tag with
+the path, or a Markdown image. A chat that only prints text shows the path, and
+the work is invisible. Read all these forms in one place and show pictures,
+films and sound where the agent put them; every other file becomes a link.
+Serve only media types through that address, answer byte ranges so films can be
+wound, and give drawings a policy that runs no script. A picture from the web
+stays a link: loading it would tell a stranger that the message was read.
+
 ## From speech to a task
 
 Open Chat's handbook section **Talk to
 a direct chat** in `workstation/mission.md`. Rooms do not take calls.
 
-**Mic** writes down what you say. The device's own recognition keeps the
+One button serves speech: its menu dictates or calls. Two buttons for one
+thing only made people choose twice.
+
+**Dictate** writes down what you say. The device's own recognition keeps the
 sound at home; a cloud service can write through pauses, learn names and
 change the text on request. Either way only the submitted text goes to the
-agent. **Voice** opens a call. The Hub sets it up and keeps credentials on
+agent. A **call** talks to the agent. The Hub sets it up and keeps credentials on
 the server. Where a harness brings a voice of its own, that voice is the
 agent; a provider's voice is a helper that writes down what you want.
 
