@@ -100,20 +100,28 @@ records come about is in [The office pipeline](office-pipeline.md).
 
 ### The agents as live figures
 
-Each agent leans out of its disc as a small robot in 3D, the only thing on the
-page that is not flat. It does what the words beside it say: search, read, write,
-calculate, check. Work needs a live record; those at rest look around, play or
-doze, and that play claims nothing. What made it work:
+Each agent leans out of its disc as a small android in 3D, the only thing on the
+page that is not flat. Each is a person of its own that fits its role: some have a
+living face in glass, metal or ceramic, some are plain machines. It does what the
+words beside it say: search, read, write, calculate, check. Work needs a live
+record. Those at rest stand still, and now and then one of them does a small thing
+of its own, which claims nothing. What made it work:
 
 - **Build the figure in a modelling program, move it in the browser.** Models,
   joints and baked shading come from Blender as small files. Joints on springs and
   short scripts make the motion. A film loop repeats and cannot look at anyone.
 - **Match the light to the modelling program** with a chart of thousands of color
   patches rendered both ways. A common shortcut formula was visibly too bright.
+- **Still at rest, clear at work.** Figures that sway all day tire the reader and hide
+  who works. A breath, a blink and one small act every half minute are enough.
+- **Real faces need real faces as a start.** Two free human models with the same points
+  give every face between them. A face always ends at a frame: a seam, hair, a collar.
+- **Small pictures need wider reflections.** One dot covers much of a curve; without
+  that correction the lamps flash as a speckled rim around every head.
 - **Eyes make it alive.** They lead, the head follows, and small quick jumps
   between two points beat a smooth glide.
 - **Draw in a thread of its own,** on one canvas over the page. The page kept 60
-  pictures a second on an ordinary graphics card with eight figures at work.
+  pictures a second on an ordinary graphics card with ten figures.
 - **Plan the way out first.** A still picture stands there without 3D, on a slow
   machine and under reduced motion. Out of sight nothing is drawn.
 - **Measure what covers what.** A test runs every act and fails when a held object
