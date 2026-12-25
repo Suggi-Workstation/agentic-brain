@@ -388,11 +388,16 @@ client is a thin native WebView2 shell rather than an Electron bundle:
   dark/light native titlebar synced via `DwmSetWindowAttribute` and a
   `data-theme` observer, custom multi-resolution icon, single-instance
   focus activation (`Ctrl+N` opens a second independent Hub window),
-  `F11` borderless fullscreen, remembered monitor bounds, and a warm-neutral
-  offline retry screen. Same-origin `NewWindowRequested` targets open in a
+  remembered monitor bounds, and a warm-neutral offline retry screen. Same-origin `NewWindowRequested` targets open in a
   companion Hub window; external `https://` links open in the default
   browser. Native file upload, drag-and-drop, clipboard paste, and downloads
   work directly without wrapper workarounds.
+- **Full screen is the maximized window without its frame,** not a mode of its
+  own. Then every way Windows has to maximize or restore a window works by
+  itself: button, double click, key, taskbar. The page's top bar becomes the
+  title bar and shows minimize, smaller and close. A mode that only a key can
+  leave is a trap, all the more because a focused web page keeps the key from
+  the program around it.
 - **Server-side PWA fallback:** The Hub also serves `/manifest.webmanifest`
   with `display_override: ["window-controls-overlay", "standalone"]` for
   secondary devices (laptop or mobile).
