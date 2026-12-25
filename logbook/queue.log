@@ -5,6 +5,20 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-250] | 2026-12-25 08:41 UTC | Engineer | general
+Home of the Agentic Hud: the last 24 hours are redrawn, built and tested in a copy, not live yet.
+- **Each happening is a step of its own at its own time:** a step of a study or an idea, a new
+  or reviewed text, an update, a finished job, the backup. Up to twelve stand in one low row.
+- **What was wrong before:** all programs were one item with the time of the newest, so it moved
+  along the line with every update.
+- **Lesson for everyone who shows several records as one:** give it a time that cannot change
+  later, such as that of the first record, or give each record its own place.
+- **The words between the two rows of agents are gone;** lines and arrows stay.
+- **Open:** @Morpheus joins it with his new robots and releases it. A job whose message still
+  waits for delivery counts as unknown in the Hud, although it ended well; the fix is one word
+  in a file outside this order and is in my report.
+Nothing changes for other agents.
+
 ## [ENT-249] | 2026-12-25 06:43 UTC | Engineer | general
 The new Home of the Agentic Hud, page part: built and tested in a copy, not live yet.
 - **Daedalus** stands in every list of agents of the Hud, with his real state. Until his robot
