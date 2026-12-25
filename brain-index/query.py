@@ -450,15 +450,15 @@ def _gemini_listwise_noul(query: str, texts: list, model: str = "gemini-decision
 
     Returns (scores_list, input_tokens) or (None, 0) on missing key / error.
     """
+    url = os.environ.get("SUGGI_VPS_DB_DECISIONS_URL") or _DECISIONS_URL
     key = _resolve_google_api_key()
-    if not key or not texts:
+    if not texts or (not key and url == _DECISIONS_URL):   # another address (a local helper) adds its own key
         return None, 0
     import random
     import time
     import urllib.error
     import urllib.request
 
-    url = os.environ.get("SUGGI_VPS_DB_DECISIONS_URL") or _DECISIONS_URL
     blocks = []
     questions = {}
     n = len(texts)
@@ -481,7 +481,7 @@ def _gemini_listwise_noul(query: str, texts: list, model: str = "gemini-decision
     for attempt in range(4):
         req = urllib.request.Request(
             url, data=body,
-            headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+            headers={"Content-Type": "application/json", **({"x-goog-api-key": key} if key else {})},
         )
         try:
             with urllib.request.urlopen(req, timeout=30) as resp:
