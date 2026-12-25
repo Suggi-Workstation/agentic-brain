@@ -219,12 +219,10 @@ the template determine which evidence counts.
 
 **Private notes route:** Only when acting as Librarian with the assigned
 `private-librarian` bank, ask the notes once per cycle, before research:
-Hermes `hindsight_recall`, AGY `hindsight_private` `recall` with
-`max_tokens` 2000. Name the role's question and the domain, for example
+`recall` of `hindsight_private` with `max_tokens` 2000. Name the role's question and the domain, for example
 "errors reviews caught in finance topics and how to prevent them". Do not
 open the bank's pages: they are far longer than one read returns. Retain
-warranted lessons with Hermes
-`hindsight_retain` or AGY `hindsight_private` `retain`. Never substitute
+warranted lessons with `retain` of `hindsight_private`. Never substitute
 another bank or copy private notes into public artifacts. Report unavailable
 tools and respect the caller's required checks.
 
