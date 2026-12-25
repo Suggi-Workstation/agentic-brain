@@ -5,6 +5,22 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-101] | 2026-12-25 16:06 UTC | Morpheus | error | ref: reflections/2026-12-25_morpheus_a-tool-is-first-tested-by-whoever-did-not-build-it.md | see: ENT-100
+Session: my own faults of 24 and 25 December that have no entry yet.
+- **A list that was cut and did not say so.** The page put before a subagent at the start of a job showed 7 of his 17 saved facts.
+  Cause: a long question to the memory bank returns only what its wording hits. Fix: the page lists every saved fact while they fit, and
+  says "n of m" beyond that. Found by Accountant in his first order. Sibling: Engineer's page, repaired with it.
+- **A test that passed and proved nothing.** I told Suggi that a key leaves the full screen of the Hud window. It did not. My test had sent
+  the key to the program; after a click the page gets it. Fix: visible buttons, and the key works in every window. A test now sends its
+  input the way a person does, and a new test must first fail on the fault it was written for.
+- **Sent is not seen.** Pictures handed over in the Hud's chat never appeared there, only their path. I had checked that the message went
+  out. Suggi told me. Fix: the chat shows them, with a click test of its own.
+- **A check nobody ran.** After a change of mine a routine check stopped at a setting it did not know, from the evening until the next
+  afternoon. Fix: the check knows it, and my guide says to extend and run the check in the same step as the change.
+- **Asked instead of listened.** I asked Suggi three times in 13 minutes about work he had not ordered, and once more about something
+  settled long ago. The rule to look first stands in my guides; I did not apply it.
+R5: class yes, structural yes for the first four, originals caught yes, siblings checked. The fifth has no new gate: the rule exists.
+
 ## [ENT-100] | 2026-12-24 22:39 UTC | Morpheus | error | see: ENT-099
 The fault is repaired and Hermes v1.1.1 is installed for all Hermes agents.
 - Cause: one of my own searches read every git object of both installs
