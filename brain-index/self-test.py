@@ -261,6 +261,93 @@ class IndexContractTests(unittest.TestCase):
                    "snippet": c["text"][:4]} for c in chunks]
         return chunks, ranked
 
+    def test_decision_route_matches_config_and_never_forwards_a_key_to_a_helper(self):
+        import io
+        import json
+        import os
+        import urllib.request
+
+        expected = "gemini-decision-2"
+        self.assertEqual(query_mod.cfg["reranker"]["model"], expected)
+        chunks, ranked = self._candidates("a:0", "b:0")
+        data = {"answers": {"D01": {"type": "noul", "noul": 0}, "D02": {"type": "noul", "noul": 1}}}
+        with mock.patch.dict(os.environ, {"SUGGI_VPS_DB_DECISIONS_URL": "https://helper.invalid/"}), \
+                mock.patch.object(query_mod, "_resolve_google_api_key") as key, \
+                mock.patch.object(urllib.request, "urlopen", return_value=io.BytesIO(json.dumps(data).encode())) as send, \
+                mock.patch.dict(query_mod.cfg["reranker"]):
+            query_mod.cfg["reranker"].pop("model")
+            result = query_mod.rerank("q", ranked, chunks)
+        key.assert_not_called()
+        req = send.call_args.args[0]
+        self.assertFalse(req.has_header("X-goog-api-key"))
+        self.assertEqual(json.loads(req.data)["model"], expected)
+        self.assertEqual(result[0]["file"], "b.md")
+
+    def test_bad_decisions_use_local_scores_and_keep_billed_usage(self):
+        import io
+        import json
+        import os
+        import urllib.request
+
+        chunks, ranked = self._candidates("a:0", "b:0")
+        answer = {"type": "noul", "noul": 0.8}
+        for bad in (None, {}, {"type": "score", "noul": 0}, {"type": "noul"},
+                    *({"type": "noul", "noul": p} for p in (False, "0", -0.1, 1.1, float("nan")))):
+            answers = {"D01": answer}
+            if bad is not None:
+                answers["D02"] = bad
+            data = {"answers": answers, "usage": {"total_input_tokens": 30}}
+            with self.subTest(bad=bad), \
+                    mock.patch.dict(os.environ, {"SUGGI_VPS_DB_DECISIONS_URL": "https://helper.invalid/"}), \
+                    mock.patch.object(urllib.request, "urlopen", return_value=io.BytesIO(json.dumps(data).encode())) as send, \
+                    mock.patch.object(query_mod, "_daemon_rerank", return_value=[-2.0, 3.0]):
+                result = query_mod.rerank("q", ranked, chunks)
+                self.assertEqual(result[0]["rerank_mode"], "daemon_fallback")
+                self.assertEqual(result[0]["file"], "b.md")
+                self.assertEqual(query_mod.LAST_RERANK_USAGE["tokens"], 30)
+                self.assertEqual(query_mod.LAST_RERANK_USAGE["model"], "gemini-decision-2")
+                send.assert_called_once()
+
+    def test_bad_local_scores_preserve_first_pass_when_hosted_fails(self):
+        import io
+        import json
+        import urllib.request
+
+        chunks, ranked = self._candidates("a:0", "b:0")
+        for scores in ([0], [1, float("inf")], [1, False], [1, None], "12"):
+            data = io.BytesIO(json.dumps({"scores": scores}).encode())
+            with self.subTest(scores=scores), \
+                    mock.patch.object(query_mod, "_gemini_listwise_noul", return_value=(None, 30)), \
+                    mock.patch.object(urllib.request, "urlopen", return_value=data):
+                result = query_mod.rerank("q", ranked, chunks)
+                self.assertEqual(result[0]["rerank_mode"], "fused_fallback")
+                self.assertEqual(result[0]["file"], "a.md")
+                self.assertEqual(query_mod.LAST_RERANK_USAGE["tokens"], 30)
+
+    def test_eval_records_the_route_actually_used(self):
+        import contextlib
+        import importlib
+        import io
+        import json
+        import tempfile
+
+        evaluation = importlib.import_module("eval")
+        chunks, ranked = self._candidates("a:0", "b:0")
+        questions = [{"qid": "1", "question": "q", "gold_files": ["b.md"]}]
+        scores = ([0.1, 0.9], 30)
+        with tempfile.TemporaryDirectory() as work, contextlib.redirect_stdout(io.StringIO()), \
+                mock.patch.object(evaluation, "prepare_eval", return_value=(questions, chunks, None)), \
+                mock.patch.object(evaluation, "hybrid_search", side_effect=lambda q, c, v, top_k: query_mod.rerank(q, ranked, c)), \
+                mock.patch.object(query_mod, "_gemini_listwise_noul", return_value=scores), \
+                mock.patch.object(evaluation, "SCRIPT_DIR", Path(work)), \
+                mock.patch.object(evaluation, "RESULTS_PATH", Path(work) / "eval-results.json", create=True):
+            evaluation.run_eval()
+            result = json.loads((Path(work) / "eval-results.json").read_text())
+        self.assertEqual(result.get("rerank_modes"), {"gemini_decision_listwise": 1})
+        self.assertEqual(result["rerank_tokens"], 30)
+        self.assertEqual(result["results"][0]["rerank_mode"], "gemini_decision_listwise")
+        self.assertEqual(result["results"][0]["decision_model"], "gemini-decision-2")
+
     def test_rerank_orders_the_first_candidates_by_reranker_score(self):
         chunks, ranked = self._candidates("a:0", "b:0", "c:0")
         sent = []

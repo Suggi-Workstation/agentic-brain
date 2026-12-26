@@ -221,9 +221,10 @@ def run_eval(verbose: bool = False):
         if not results:
             raise ValueError("hybrid_search returned no candidates")
         require_reranked(results)
-        m = _qmod.LAST_RERANK_USAGE.get("mode", "unknown")
+        usage = _qmod.LAST_RERANK_USAGE
+        m = usage.get("mode", "unknown")
         mode_counts[m] = mode_counts.get(m, 0) + 1
-        total_tokens += int(_qmod.LAST_RERANK_USAGE.get("tokens", 0))
+        total_tokens += int(usage.get("tokens", 0))
 
         relevant = query["gold_files"]
         recall = recall_at_k(relevant, results)
@@ -239,6 +240,8 @@ def run_eval(verbose: bool = False):
         ndcg_sum += ndcg
         details.append({
             "qid": query["qid"],
+            "rerank_mode": m,
+            "decision_model": usage.get("model") if m == "gemini_decision_listwise" else None,
             "question": query["question"],
             "gold_files": relevant,
             "found": found,
@@ -283,6 +286,9 @@ def run_eval(verbose: bool = False):
         "mrr": round(mrr, 4),
         "ndcg_at_20": round(ndcg, 4),
         "reranker": bool(cfg.get("reranker", {}).get("enabled")),
+        "configured_reranker": cfg.get("reranker", {}).get("model"),
+        "rerank_modes": mode_counts,
+        "rerank_tokens": total_tokens,
         "seconds_per_query": round(seconds, 2),
         "results": details,
     }

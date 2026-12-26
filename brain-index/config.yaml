@@ -1,5 +1,5 @@
 # brain-index config
-# Dense retrieval + breadcrumb BM25 + convex fusion + margin-gated gemini-decision-1.
+# Dense retrieval + breadcrumb BM25 + convex fusion + margin-gated reranking.
 
 embedding:
   model: IEITYuan/Yuan-embedding-2.0-en
@@ -9,7 +9,7 @@ embedding:
 reranker:
   enabled: true
   provider: gemini-decision
-  model: gemini-decision-1
+  model: gemini-decision-2
   top_k: 20
   margin_threshold: 0.08
   blend_weight: 0.75

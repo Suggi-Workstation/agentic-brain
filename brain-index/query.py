@@ -369,7 +369,12 @@ def _daemon_rerank(query: str, texts: list):
             _EMBED_DAEMON_URL.rsplit("/", 1)[0] + "/rerank", data=payload,
             headers={"Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=120) as resp:
-            return json.loads(resp.read().decode("utf-8"))["scores"]
+            scores = json.loads(resp.read().decode("utf-8"))["scores"]
+            if not isinstance(scores, list) or len(scores) != len(texts):
+                return None
+            if not all(type(s) in (int, float) and math.isfinite(s) for s in scores):
+                return None
+            return scores
     except Exception:
         return None
 
@@ -386,9 +391,10 @@ def _full_text(chunks: list) -> dict:
 
 
 
-# --- Convex score fusion + margin-gated single-call listwise gemini-decision-1 ---
+# --- Convex score fusion + margin-gated single-call listwise reranking ---
 
 _DECISIONS_URL = "https://generativelanguage.googleapis.com/v1beta/decisions"
+_DEFAULT_DECISION_MODEL = "gemini-decision-2"
 LAST_RERANK_USAGE = {"tokens": 0, "mode": "none", "model": ""}
 
 
@@ -444,15 +450,16 @@ def fuse_convex(dense_results: list, sparse_results: list, alpha: float = 0.65) 
     return ranked
 
 
-def _gemini_listwise_noul(query: str, texts: list, model: str = "gemini-decision-1",
+def _gemini_listwise_noul(query: str, texts: list, model: str = _DEFAULT_DECISION_MODEL,
                           max_chars: int = 1700):
     """Single-call listwise noul reranking over <=25 candidate passages.
 
-    Returns (scores_list, input_tokens) or (None, 0) on missing key / error.
+    Return scores or None, plus known input tokens even for an unusable reply.
     """
     url = os.environ.get("SUGGI_VPS_DB_DECISIONS_URL") or _DECISIONS_URL
-    key = _resolve_google_api_key()
-    if not texts or (not key and url == _DECISIONS_URL):   # another address (a local helper) adds its own key
+    # A configured helper owns authentication; never send it a caller credential.
+    key = _resolve_google_api_key() if url == _DECISIONS_URL else ""
+    if not texts or (not key and url == _DECISIONS_URL):
         return None, 0
     import random
     import time
@@ -486,14 +493,27 @@ def _gemini_listwise_noul(query: str, texts: list, model: str = "gemini-decision
         try:
             with urllib.request.urlopen(req, timeout=30) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
-            answers = data.get("answers") or {}
+            if not isinstance(data, dict):
+                return None, 0
             usage = data.get("usage") or {}
-            tokens = int(usage.get("total_input_tokens") or usage.get("total_tokens") or 0)
+            tokens = usage.get("total_input_tokens") or usage.get("total_tokens") or 0
+            if type(tokens) is not int or tokens < 0:
+                tokens = 0
+            answers = data.get("answers")
+            if not isinstance(answers, dict) or answers.keys() != questions.keys():
+                return None, tokens
             scores = []
-            for i in range(1, n + 1):
-                a = answers.get(f"D{i:02d}") or {}
-                scores.append(float(a.get("noul") or 0.0))
+            for tag in questions:
+                answer = answers[tag]
+                if not isinstance(answer, dict) or answer.get("type") != "noul":
+                    return None, tokens
+                score = answer.get("noul")
+                if type(score) not in (int, float) or not 0 <= score <= 1:
+                    return None, tokens
+                scores.append(float(score))
             return scores, tokens
+        except (ValueError, AttributeError):
+            return None, 0
         except urllib.error.HTTPError as exc:
             if exc.code in (429, 500, 502, 503, 504) and attempt < 3:
                 time.sleep(0.5 * (2 ** attempt) + random.random() * 0.3)
@@ -536,7 +556,7 @@ def rerank(query: str, ranked: list, chunks: list) -> list:
 
         bc = _breadcrumb_map(chunks, REPO_ROOT) if cfg.get("fusion", {}).get("breadcrumbs", True) else _full_text(chunks)
         texts = [bc.get(r["chunk_id"], r.get("snippet", "")) for r in head]
-        model = rc.get("model", "gemini-decision-1")
+        model = rc.get("model", _DEFAULT_DECISION_MODEL)
         max_chars = int(rc.get("max_chars_per_doc", 1700))
         scores, tokens = _gemini_listwise_noul(query, texts, model=model, max_chars=max_chars)
         if scores is not None and len(scores) == len(head):
@@ -556,12 +576,12 @@ def rerank(query: str, ranked: list, chunks: list) -> list:
         # Graceful fallback: local daemon reranker -> convex fused order
         d_scores = _daemon_rerank(query, texts)
         if d_scores is not None and len(d_scores) == len(head):
-            LAST_RERANK_USAGE = {"tokens": 0, "mode": "daemon_fallback", "model": "local"}
+            LAST_RERANK_USAGE = {"tokens": tokens, "mode": "daemon_fallback", "model": model if tokens else "local"}
             out = [dict(r, rerank_score=float(s), rerank_mode="daemon_fallback")
                    for r, s in zip(head, d_scores)]
             out.sort(key=lambda r: r["rerank_score"], reverse=True)
             return out + tail
-        LAST_RERANK_USAGE = {"tokens": 0, "mode": "fused_fallback", "model": ""}
+        LAST_RERANK_USAGE = {"tokens": tokens, "mode": "fused_fallback", "model": model if tokens else ""}
         return [dict(r, rerank_score=round(fv, 4), rerank_mode="fused_fallback")
                 for r, fv in zip(head, fused_vals)] + tail
 
@@ -582,7 +602,7 @@ def rerank(query: str, ranked: list, chunks: list) -> list:
 
 def hybrid_search(query: str, chunks: list, vectors: np.ndarray, top_k: int = 20) -> list:
     """Full-corpus hybrid retrieval: exact convex score fusion (dense + breadcrumb BM25),
-    then margin-gated single-call listwise gemini-decision-1 reranking."""
+    then margin-gated single-call listwise reranking."""
     fc = cfg.get("fusion", {})
     alpha = float(fc.get("alpha", 0.65))
     pool_k = max(top_k, int(fc.get("pool_k", 50)))

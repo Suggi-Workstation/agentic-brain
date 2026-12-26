@@ -20,6 +20,7 @@ tags:
 links:
   - research/insights/stale-index-problem.md
   - research/insights/workspace-search-system.md
+  - research/insights/search-model-weight-editing.md
   - research/insights/vps-brainclone-plus-index.md
   - research/insights/workstation-hub.md
   - governance/template-library.md
@@ -75,22 +76,22 @@ Every search runs the same two-stage pipeline (`hybrid_search` in `query.py`):
      candidate files (so one long file cannot crowd out sibling candidates).
 
 2. **Stage 2 -- Margin-Gated Single-Call Listwise Reranking:**
-   - **Margin gate (`margin_threshold = 0.08`):** Computes `gap = top1 - top2`
-     on the Stage-1 convex score. When `gap >= 0.08` (clear local winner,
-     roughly 70%+ of Brain queries), no external call is made and Stage-1
-     ranking returns immediately (`rerank_mode: gated_local`, zero API cost).
-   - **Single-call listwise `gemini-decision-1` `noul`:** When `gap < 0.08`,
-     `query.py` packs all `<=20` unique candidate files' breadcrumb text (up to
-     1,700 chars each, ~8k tokens total) into **one** Google Decisions API
-     request with 20 `noul` questions (`D01..D20`), letting the model compare
-     all candidates side by side in ~340 ms.
+   - **Margin gate:** Compare the best two distinct files. A lead of at least
+     `margin_threshold` (0.08), or a single file, keeps the first order
+     (`gated_local`). A wide lead is not proof the first file is right.
+   - **Close calls:** The CLI, evaluation and database search use
+     `gemini-decision-2`. The index reads `reranker.model`; the connector
+     supplies its selected model to enabled Gemini routes. One request
+     contains up to 20 files, each represented by its best passage with
+     headings (up to 1,700 characters) and one yes/no (`noul`) question.
    - **Score blend:** Final rank combines `0.75 * decision_norm + 0.25 * fused_norm`
      (`rerank_mode: gemini_decision_listwise`). When invoked via `suggi_vps_db
-     search`, input tokens are logged to `calls.db` for spend tracking.
-   - **Automatic graceful fallback:** If no API key is configured or the API
-     call fails, `query.py` automatically falls back to the local daemon's ONNX
-     `cross-encoder/ettin-reranker-150m-v1` over the breadcrumb passages, and if
-     the daemon reranker is unavailable, returns the Stage-1 convex order.
+     repo_search`, input tokens are logged to `calls.db` for spend tracking.
+   - **Fallback:** A missing reply, mismatched labels, wrong answer type or
+     invalid probability discards the whole comparison. Zero is a valid
+     probability, not a substitute for missing data. Try local Ettin
+     (`daemon_fallback`); if that fails to give one finite score per
+     passage, keep the first order (`fused_fallback`).
 
 ## Corpus Scope and Exclusions
 
@@ -158,7 +159,10 @@ Every index is fail-closed before retrieval (`research/insights/stale-index-prob
 - **`eval.py`:** Runs the exact production `hybrid_search` path against
   `gold-queries.yaml`, validating every gold target exists in the live index
   before scoring Top-1/3/5, Complete@20, Recall@20 (fails nonzero below 80%),
-  MRR, nDCG@20, rerank mode breakdown, and latency. `--baseline` runs a paired
+  MRR, nDCG@20, rerank mode breakdown, and latency. In `eval-results.json`,
+  `configured_reranker` is the setting, not proof of use. Check `rerank_modes`,
+  `rerank_tokens` and each result's `rerank_mode` and `decision_model`.
+  A fallback is not a Gemini ranking. `--baseline` runs a paired
   95% confidence interval comparison on reciprocal rank.
 
 ### Historical Gold-Set Results
@@ -186,10 +190,9 @@ Every index is fail-closed before retrieval (`research/insights/stale-index-prob
 
 ## Limits
 
-- External `gemini-decision-1` reranking sends candidate passages from the
-  public repositories to Google's paid Decisions API (not used for training);
-  offline machines or callers without a key drop cleanly to local CPU `ettin`
-  or convex fusion without failing.
+- Hosted reranking sends the question and candidate passages to Google's
+  Decisions API. Only use it within the authorized data scope. A local-only
+  experiment must disable the external route before it reads private data.
 - Changing the embedding model, vector dimension, or chunking parameters
   invalidates chunk reuse and requires a full rebuild (`index.py --force`) plus
   gold-set evaluation.
@@ -198,6 +201,8 @@ Every index is fail-closed before retrieval (`research/insights/stale-index-prob
 
 ## Cross-Links
 
+- [Search model weight editing](search-model-weight-editing.md) -- how to
+  isolate retrieval, ranking and routing errors before changing weights.
 - `research/insights/workspace-search-system.md` -- identical retrieval engine
   deployed per agent workspace
 - `research/insights/vps-brainclone-plus-index.md` -- watcher sync and
