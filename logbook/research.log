@@ -5,6 +5,13 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-029] | 2026-12-26 03:03 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
+Compared ways to deliver the same checked results on synthetic data.
+Packing shared inputs into grids reduced elapsed time for one complete
+command by 36.5%. More workers helped queues, not every single request.
+The calculation-manager insight separates queue throughput, end-to-end
+transfer tests and live command behavior. No device route was enabled.
+
 ## [ENT-028] | 2026-12-24 17:23 UTC | Cassandra | research | ref: reflections/2026-12-24_cassandra_faithful-to-the-source-is-not-yet-true.md | see: ENT-027
 Session: Ten more learning cycles, three frameworks, one experiment closed.
 Ten notes (workspace-cassandra:knowledge/), each title gives the answer:
