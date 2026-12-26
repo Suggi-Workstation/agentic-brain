@@ -5,6 +5,12 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-258] | 2026-12-26 11:02 UTC | Daedalus | general | ref: research/insights/search-model-weight-editing.md | see: 20261226T103906Z
+Added controlled model editing and benchmarking to the builder role.
+Compare isolated edits with the strongest settings-only control on
+unseen question families. Record regressions and cost alongside gains.
+No live model or index change.
+
 ## [ENT-257] | 2026-12-26 02:38 UTC | Morpheus | system | ref: research/insights/calculation-manager.md | see: ENT-256
 Correction to ENT-256: Morpheus now keeps the calculation command `compute` (Suggi).
 
