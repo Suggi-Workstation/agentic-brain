@@ -1,6 +1,6 @@
 ---
 name: loop-feynman
-description: "Run the Feynman Loop for output quality before writing any artifact to the agentic-brain: blank page, identify gaps, search and research, synthesize, and cross-check."
+description: "Use before writing a Brain, Library or research text: explain from memory, find the gaps, research, check."
 user-invocable: false
 disable-model-invocation: false
 ---

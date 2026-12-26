@@ -1,6 +1,6 @@
 ---
 name: repo-write-vps
-description: "Use when writing to watcher-managed VPS repositories."
+description: "Use when writing or committing files in the Brain, Research or investing-hub clone on the VPS."
 user-invocable: true
 disable-model-invocation: false
 ---

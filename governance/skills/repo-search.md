@@ -1,6 +1,6 @@
 ---
 name: repo-search
-description: "Use for Library topics, prior work, research or investing."
+description: "Use when looking for earlier work in our repositories: Library topics, insights, studies, companies, portfolios."
 user-invocable: true
 disable-model-invocation: false
 ---

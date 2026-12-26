@@ -1,6 +1,6 @@
 ---
 name: fleet-database
-description: "Use when querying fleet data, workspaces or memory mirrors."
+description: "Use when asking suggi-vps.db with SQL or its tools: decisions, logs, workspaces, memory mirrors, counts."
 user-invocable: true
 disable-model-invocation: false
 ---
