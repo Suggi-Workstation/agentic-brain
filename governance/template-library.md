@@ -60,12 +60,11 @@ in the published topic file.
 - [ ] `## Implications` section present -- why the topic matters, practical application. Contains substantive content -- at least 900 words. (G12) (PASS / HALT)
 - [ ] Written for the reader (G13): plain meaning before figures, only the deciding numbers, terms explained (PASS / HALT)
 - [ ] `python3 scripts/library-check.py <draft>` (a review adds `--review <captured topic>`) exits 0; every sentence its `--strong` list shows was compared with the source (PASS / HALT)
-- [ ] Section minimums verified by word count on the extracted section text:
-      `awk '/^## /{sec=$2; next} {c[sec]+=NF} END{for (s in c) print s, c[s]}' <topic-file>` (PASS / HALT)
+- [ ] The measured prose meets the section minimums and the total range in Writing for the reader, including optional prose, on both writes and reviews (PASS / HALT)
 - [ ] Domain-specific body sections (if any) positioned correctly: between Core Concepts and Evidence, or between Implications and Sources (PASS / HALT)
 - [ ] Body sections follow order: Background -> Core Concepts -> (domain sections) -> Evidence -> Implications -> (optional sections) -> Sources -> See Also. No content after `## See Also`. (G11) (PASS / HALT)
 - [ ] Optional supplementary sections (if any) cover the topic itself, not the writer's research process (PASS / HALT)
-- [ ] `## Sources` section present with 8+ sources. Each source annotated with authority rating (high/medium/low). At least 6 of 8+ sources are high. (G4) (PASS / HALT)
+- [ ] The final list meets the source range and authority minimum below. Every entry is a distinct work, rated once and cited where it supports the text. No unused entries (G4) (PASS / HALT)
 - [ ] Every cited source read as its whole unit per Reading sources; no abstracts, snippets or AI-generated text cited; open wikis cited only when no better source exists and rated `[low]`; second-hand claims attributed through the source read (G4) (PASS / HALT)
 - [ ] `## See Also` section present with at least 1 cross-reference to a related library topic or brain artifact (G5) (PASS / HALT)
 - [ ] Cross-reference targets verified: each path in `## See Also` and `links:` frontmatter confirmed to exist in the brain clone via `ls <path>` before committing (G5) (PASS / HALT)
@@ -167,9 +166,12 @@ Write for an intelligent reader who is new to the field.
 - Choose the numbers. Give the one or two results that decide the point,
   with unit, sample and period. Leave test statistics, robustness variants
   and subsample tables in the source unless they change the conclusion.
-- Body length: 4000 to 6500 words, from the opening paragraph to the last
-  section before Sources, tables not counted. More sources are no reason
-  for a longer text.
+- Body length: 5000 to 6000 words, for new and reviewed topics alike.
+  Count the opening and all section prose, including optional sections and
+  list text, but not headings, tables, code blocks, citation numbers,
+  Sources or See Also. Section floors count the same prose.
+  Explain the main argument, how the evidence bears on it and where it
+  stops applying. Cut repetition before cutting useful examples or caveats.
 
 ### Sections in Order
 
@@ -206,7 +208,8 @@ Use `###` level-3 headings for sub-sections within body content sections.
 Avoid going deeper than level-3.
 
 Every factual claim must be traceable to a source in the Sources
-section. If a claim is the author's synthesis or interpretation, label
+section. In a review, apply G3 to determine which claims to check.
+If a claim is the author's synthesis or interpretation, label
 it as such: "The author's assessment is..." or "This suggests that..."
 
 **Inline citations:** Use `[1]` for one source and `[1][3]` for multiple
@@ -252,8 +255,12 @@ Authority ratings:
   unattributed content, sources with no identifiable author or
   institution.
 
-At least 8 sources required. At least 6 of 8+ sources must be `[high]`.
-A topic with fewer than 6 `[high]` authority sources fails G4.
+Final list: 15 to 20 distinct sources. At least 6 must be `[high]`.
+The same range applies to a new topic and a review. Cite each entry in
+context. Prefer original evidence for decisive claims and good syntheses
+for context. Count a work once, not its versions, mirrors or pages.
+Read further when necessary; the cap is on what you cite, not what you
+can consult. Do not pad the list or omit important contrary evidence.
 
 ### Reading sources
 
@@ -283,9 +290,12 @@ no better source supports the claim, and rate it `[low]`.
 
 ### Checking claims
 
-Compare every figure, name, date, quote and causal claim with the passage
-in the cited source, not with your notes or memory. Mistakes that keep
-coming back:
+For a new topic, check all factual claims. For a review, check the
+main argument, its essential support and limits in every section and
+all added or changed claims (G3). Correct other errors you encounter;
+do not audit every unchanged aside. Within this scope compare figures,
+names, dates, quotes and causal claims with the cited passage, not with
+your notes or memory. Mistakes that keep coming back:
 
 - a figure from another sample, year, table, unit or measure, such as raw
   beside adjusted, or a share or multiple nobody recalculated
@@ -356,11 +366,11 @@ and preserves the required structure during rewrites.
   the Reviewer checks (the essential arguments, findings and figures of
   every section) and to text it adds or rewrites; other unchanged text
   keeps its existing citations.
-- **G4 -- Sources Have Authority Ratings:** Every source entry includes
-  a `[high]`, `[medium]`, or `[low]` rating. At least 6 of the 8+
-  sources must be `[high]`. A topic with fewer than 6 `[high]`
-  authority sources fails this gate. Every cited source was read and
-  cited as Reading sources defines.
+- **G4 -- Sources Have Authority Ratings:** Apply the final list range and
+  authority minimum under Sources. Each work has exactly one `[high]`,
+  `[medium]` or `[low]` rating. Read and cite it as Reading sources defines.
+  Check that key sources are still current, including later corrections,
+  withdrawals or superseding editions. Do not rely on withdrawn evidence.
 - **G5 -- Cross-references Exist AND Are Valid:** At least one link to a
   related library topic or brain artifact. Zero links = isolated knowledge
   that does not compound. Every cross-referenced path MUST point to a file
@@ -398,11 +408,12 @@ and preserves the required structure during rewrites.
   this section, they would learn something. Word count alone does
   not pass this gate: the section must develop its concepts, not
   pad to reach the floor.
-- **G13 -- Written for the Reader:** The text follows Writing for the
-  reader. A new topic keeps its limits for sentences and body length. A
-  review applies the rules to the text it adds or rewrites and does not
-  restyle the rest. It leaves the topic no longer and no harder to read
-  than these limits, or than it was before if it was beyond them.
+- **G13 -- Written for the Reader:** Apply the body range to the entire
+  finished topic, including older work on review. Keep sound prose. Bring
+  short topics up to length through explanation and evidence, not filler;
+  condense long ones without losing essential reasoning or qualifications.
+  Apply the sentence guidance to new and changed prose. Where an old text
+  already exceeds the long-sentence limit, do not increase that share.
 
 ## Anti-patterns
 
@@ -410,7 +421,7 @@ and preserves the required structure during rewrites.
 |---|---|---|
 | Title as label | "Loss Aversion" -- nothing to agree or disagree with. | Make a claim: "Loss Aversion -- Why Losses Hurt Twice as Much as Gains" |
 | Sourceless claims | "Research shows that..." without a citation. | Every claim traces to a source in the Sources section. |
-| All low-authority sources | Every source is a blog or forum post. | At least 6 of 8+ sources must be high authority. |
+| All low-authority sources | Every source is a blog or forum post. | Apply G4 and choose the best evidence for each claim. |
 | No cross-references | Topic floating in isolation. | Link to at least one related topic or brain artifact. |
 | Topic outside anchor scope | Writer did not read the domain anchor before writing. | Read anchor-<domain>.md before writing. Verify In/Out scope. |
 | Missing frontmatter fields | `domain` or `tags` omitted. | All 7 creation fields mandatory. `reviewed` OMITTED from the initial write (added later by Reviewer). |
@@ -423,8 +434,8 @@ and preserves the required structure during rewrites.
 
 ## Example -- Abbreviated Structural Example
 
-Illustrates structure only; it does not meet the word minimums and is not
-a complete topic for publication.
+Illustrates structure only; deliberately abridged below the prose and source
+minimums. Do not publish this example as a complete topic.
 
 ```markdown
 ---
@@ -587,7 +598,7 @@ sometimes have a similar impact, and sometimes loom smaller [9].
 
 | Version | Date | Author | Change |
 |:--|:--|:--|:--|
-| 8 | 2026-12-24 | Morpheus | The publisher stores the source list in `sources/` beside the topic. |
+| 9 | 2026-12-26 | Morpheus | Bound length and cited works for new and reviewed topics. |
 
 ---
 

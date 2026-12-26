@@ -65,9 +65,9 @@ instead of a review stamp. HALT on failure; a logged ERROR is not a review.
 - [ ] Procedure completed: select one topic in step 2, read template, review and correct in step 4, re-read template and verify checklist, stamp reviewed date, log, publish (PASS / HALT)
 - [ ] Template read in full before reviewing and re-read before final checklist verification (PASS / HALT)
 - [ ] Topic selected per step 2; its frontmatter confirms eligibility (PASS / HALT)
-- [ ] Full anchor read; no topic body, Sources or excerpts exposed before independently reading 8+ distinct sources, at least 6 high, as the template's Reading sources defines (PASS / HALT)
-- [ ] Captured topic read in full; core statements of every section checked against that research and their cited sources as step 4 specifies; replaced or orphaned sources removed; new sources follow the template; every citation resolves (PASS / HALT)
-- [ ] Whole final topic passes the Library Topic Checklist, including measured section word counts; G3 applied as the template scopes it for review; creation-only actions excluded as specified below (PASS / HALT)
+- [ ] Full anchor read; no topic body, Sources or excerpts before independently meeting the template's reading and authority minimums (PASS / HALT)
+- [ ] Captured topic read in full; main argument, essential support, limits and current evidence checked; corrections consistent throughout (PASS / HALT)
+- [ ] Final draft meets the same prose and source ranges as a new topic, including optional prose. Each listed work is distinct, read, rated and cited. All citations resolve (PASS / HALT)
 - [ ] `reviewed: <YYYY-MM-DD>` added or updated in frontmatter of each reviewed topic (PASS / HALT)
 - [ ] Every correction and addition checked as the template's Checking claims defines; no correct, useful content lost (PASS / HALT)
 - [ ] Changes limited to corrections, rewrites the findings require, additions whose absence left the topic wrong or seriously incomplete, and template compliance; no padding or cosmetic rewrites (PASS / HALT)
@@ -92,13 +92,13 @@ VPS-connected agents: use the same clone through the approved route above.
 
 ### 2. Select one topic
 
-1. Read `library/index-library.md`. For each domain, never-reviewed =
-   Topics - Reviewed (the number before the parentheses).
-2. If any domain has never-reviewed topics, take the domain with the
-   highest count (tie: domain name). In its `index-<domain>.md`, select
-   the first topic from the top tagged `[reviewed: never]`.
-3. Otherwise, select the eligible topic with the oldest `reviewed:` date
-   across all domains (tie: topic path).
+1. Read `library/index-library.md`. Check its overdue counts first. Use
+   the domain indexes of affected domains to find the oldest eligible
+   `reviewed:` date across the library (tie: topic path).
+2. If any dated review is due, select that oldest topic. Do not let a
+   continuing supply of new topics postpone overdue corrections.
+3. Otherwise take the largest never-reviewed backlog (Topics minus Reviewed,
+   tie: domain name), then the first `[reviewed: never]` topic in its index.
 4. Confirm eligibility from frontmatter only. Parse between the opening
    and closing `---` and show only name, domain and review date, never a
    fixed line count. If the index is stale or shows no eligible topic,
@@ -121,37 +121,33 @@ As Librarian, ask the notes for errors reviews caught in this domain
    straight to private cycle storage. It includes the full topic. Check
    status, identity and eligibility without displaying the body. Read the
    captured anchor in full. Keep the topic's original `expected` hash.
-2. Follow `web-search` for Office Research. Search with public terms from
-   the domain and topic title within the index summary's scope. Open the
-   sources with `read`. Never send private notes or drafts. Do not preview
-   the topic, its Sources or repository excerpts. Independently found
-   sources may overlap the topic's own. Stop on a refusal, stop signal or
-   budget limit; do not bypass it.
-3. Keep researching until you have read 8+ distinct sources of your own
-   (at least 6 high, template G4) as the template's Reading sources defines.
-   Only then open the captured topic and read it in full. Snippets,
-   abstracts, duplicate pages and later citation checks do not count.
-   If blocked, unable to meet the minimum or exposed to the body early,
-   record ERROR and leave the topic unchanged.
-4. **Prioritized 4-Target Falsification Audit:** Check the core statements
-   of every section, not incidental phrasing. For the title, opening,
-   Background, Core Concepts, Evidence, Implications and optional sections,
-   apply these four targets in order:
-   - **Target 1 -- Quantitative, Trial, and Date Claims:** Check every
-     key figure, percentage, sample size, effect size, p-value, date,
-     and named study outcome against your research or its cited source.
-   - **Target 2 -- Causal and Scope Overgeneralizations:** Hunt for
-     unconditional language ("always", "every", "same as", "proves",
-     implied chronological order) where the primary source states a
-     conditional, bounded, or statistically non-significant result.
-   - **Target 3 -- Counter-Evidence, Replications, and Boundaries:**
-     Check whether major contradicting findings, failed replications,
-     or explicit scope limits surfaced by your independent research are
-     missing or downplayed.
-   - **Target 4 -- Citation-to-Claim Integrity:** Verify that every
-     high-risk factual claim actually appears in its cited entry in
-     `## Sources` (catch wrong paper, misread version, or uncited
-     figures) and that every inline `[n]` resolves cleanly.
+2. Use `web-search` for Office Research. Search the title and domain within
+   the index summary's scope. Look for current authoritative accounts,
+   original evidence, important disagreements, corrections, retractions
+   and later findings that could change the explanation. Use `paper_search`
+   for papers and `read` for the text. Do not send private material or open
+   the topic, source list or repository excerpts. Never bypass a refusal,
+   stop signal or budget limit.
+3. Before opening the topic, independently find and read at least the
+   minimum number of distinct works and high-authority sources required
+   by the template's final list. Apply Reading sources. Works found this
+   way may overlap the topic's own. Later citation checks do not count
+   toward this minimum. If blocked or exposed early, log ERROR and stop.
+4. Open the complete snapshot, including Sources. In your own words, trace
+   the main argument from the title and opening through each section,
+   including optional ones, to the implications. A point is essential if
+   changing it would alter that explanation, the evidence for it or what
+   a reader should conclude. Check these points and anything you change,
+   not every incidental statement. Use these checks where relevant:
+   - **Target 1 -- Facts:** Verify the pivotal figures, dates, examples,
+     comparisons, definitions and study findings in their original context.
+   - **Target 2 -- Logic:** Does each conclusion follow? Check causal claims,
+     qualifications, scope and exceptions. Distinguish evidence from inference.
+   - **Target 3 -- Freshness:** Compare with current evidence. Check what
+     has changed, been corrected or contradicted. Keep valid older findings
+     in their historical setting. Newer does not automatically mean better.
+   - **Target 4 -- Attribution:** Verify the cited work and version support
+     each essential or changed point. Check all citation numbers mechanically.
 
    For each core statement and any text added or rewritten, verify what
    the cited source actually says. If your own reading has not established
@@ -170,11 +166,13 @@ As Librarian, ask the notes for errors reviews caught in this domain
      if the cited source supports it. Otherwise search for a source that
      does; if none is found, remove the statement, or label it as
      synthesis if it is the topic's own reasoning.
-5. Correct any other text your research shows is wrong the same way. Add
-   new material only where its absence leaves the topic wrong or
-   seriously incomplete. Write it as the template's Writing for the reader
-   asks, and cut what a correction makes redundant. A review corrects a
-   topic; it does not enlarge it with everything you read.
+5. Update the main explanation and every dependent passage where the
+   evidence changes it. Correct any other error you encounter. Preserve
+   useful examples and qualifications. Do not append a running news list.
+   Keep the template and optional sections. For a short older topic, develop
+   an underexplained point with evidence; for a long one, merge repetition
+   and condense detail. For a topic in range, prefer a targeted replacement
+   over expansion. Do not rewrite merely to sound different.
    Your own corrections are claims too: check them as the template's
    Checking claims defines. Change an author, title or date only after
    seeing it in the work itself, on its title page or in its PDF; a web
@@ -183,17 +181,15 @@ As Librarian, ask the notes for errors reviews caught in this domain
    Rewrite a passage only where a finding or the template requires it. If
    the check in step 5 notes that less than half of the old sentences
    remain, do what the note says before you publish.
-6. Keep Sources consistent. Support each statement with one verified
-   source unless it reports findings from several. Cite an existing entry
-   when it is the source you verified; add an entry only for a source not
-   yet listed. Remove a source once no citation uses it because you
-   replaced it or removed its statement, including a listed but uncited
-   source that only backed a statement you rewrote or removed. Keep other
-   listed sources the original never cited inline. Write each new source
-   in the template's Sources format, including the parts used for long
-   works but no reading notes. Renumber so every citation resolves.
-   Keep the section structure unless new content needs a new section.
-   Keep the original ID and author. ASCII only.
+6. Reconcile the entire list with the template's final range. Read retained
+   works as Reading sources defines. Reuse sound citations. Replace weaker
+   or superseded works where warranted, not just because you found others.
+   Consolidate redundant references only if the retained work supports the
+   affected statements. Keep material disagreement. For an uncited entry,
+   verify and cite it where it contributes or remove it. Never pad the list.
+   Renumber and check that every entry is cited and every citation resolves.
+   Prepare the whole list under Sources in the draft; the publisher splits
+   it. Keep the original ID and author. ASCII only.
 7. If you find a problem you cannot resolve, record ERROR and leave the
    topic unchanged.
 

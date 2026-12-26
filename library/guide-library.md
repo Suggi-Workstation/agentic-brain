@@ -57,6 +57,9 @@ verifies existing content and corrects every identified mismatch.
 title + domain anchor. Performs web search, synthesizes knowledge,
 writes a markdown topic file to the domain folder. Checks anchor
 compliance, topic similarity, and source credibility before writing.
+Use `governance/template-library.md` for the final prose and source ranges,
+section floors, optional sections, reading units and citation rules. Both
+writing and review use that same template.
 
 **Invocation:** When asked to write a library topic. Each cycle selects
 the first proposed candidate in queue order, researches it, and publishes
@@ -86,25 +89,23 @@ do not move a candidate. Incomplete research is ERROR, not a disposition.
 
 ### Review process
 
-**Purpose:** Read existing topics in full, verify the core statements of
-every section and the sources cited for them against independent research,
-and correct every identified mismatch while preserving accurate material,
-the domain scope, and the topic format. No accuracy percentage excuses
-leaving known errors in place. Unresolved discrepancies are logged; the
-affected topic is not stamped or published as reviewed.
+**Purpose:** Independently research what is current. Read the whole topic,
+then check the main explanation, its essential claims, evidence, limits
+and implications in every section. Correct dependent passages too. Do not
+re-audit each unchanged aside. Preserve accurate material and optional
+sections. Log unresolved discrepancies without stamping the topic.
 
 **Invocation:** When asked to review library topics. Attempt at most one
-topic per cycle, with no replacement if blocked. Select the domain by the
-largest never-reviewed backlog (`Topics - Reviewed`), then select a
-never-reviewed topic from its domain index. Only after no never-reviewed
-topics remain anywhere in the reviewable library, select the oldest review
-at least six calendar months old, using the current UTC date. Index counts
-and tags are shortlisting aids; actual topic frontmatter determines
-eligibility. The reviewer skill defines selection and stale-index handling.
+topic per cycle, with no replacement if blocked. Take the oldest review
+at least six calendar months old, using the current UTC date. If none is
+past due, select a never-reviewed topic from the domain with the largest
+never-reviewed backlog (`Topics - Reviewed`). Frontmatter determines
+eligibility; the reviewer skill defines selection and stale-index handling.
 
-**Completion:** Correct errors and substantive gaps, reconcile stale sources
-and citations, then re-read the template and verify the whole final topic
-against its Library Topic Checklist, including measured section word counts.
+**Completion:** Update stale facts and fix errors. Replace or consolidate
+citations, retain material disagreement and remove unused entries. Verify
+the entire draft against the Library Topic Checklist, including body and
+section word counts, source range, authority ratings and citation numbers.
 Add/update `reviewed: YYYY-MM-DD` only after the applicable checks pass.
 Preserve the topic's id, name, domain, tier, and original author. The review
 does not create new topics, remove candidates, move topics into quarantine,
@@ -308,9 +309,11 @@ tools and respect the caller's required checks.
    This workflow has one discoverer at a time and no manual additions.
    Discovery decisions and balance scores use the captured research snapshot;
    a queued topic becoming written or an index refresh does not invalidate
-   them. The helper validates current queue operations and topic destinations,
-   not whole-library freshness. Agents still own semantic duplicate checks,
-   research, source quality, and the full skill/template checklists.
+   them. For writing and review the helper runs the same `library-check.py`
+   on the final draft before making any change. An unchanged source list need
+   not be rewritten. A failed check cannot consume a candidate or stamp a
+   review. The helper also validates queue operations and topic destinations;
+   agents still own research quality, semantic checks and the full checklist.
 
 3. Publish only after those checks pass:
 

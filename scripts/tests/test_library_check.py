@@ -12,7 +12,7 @@ SHORT = "This plain sentence has about ten words in it now [1]. "
 LONG = "This one " + "runs on " * 22 + "and ends here [2]. "
 
 
-def topic(core=1500, sentence=SHORT, cite="", links="library/a/b.md", sources=8):
+def topic(core=2400, sentence=SHORT, cite="", links="library/a/b.md", sources=15):
     def fill(words):
         return sentence * (words // len(sentence.split()) + 1)
     used = "".join("[%d]" % n for n in range(1, sources + 1))
@@ -39,7 +39,7 @@ class LibraryCheck(unittest.TestCase):
 
     def test_each_rule_catches_its_fault(self):
         for text, word in ((topic(core=300), "Core Concepts"), (topic(core=6000), "body length"), (topic(sentence=LONG), "sentences"),
-                           (topic(cite="[12]"), "citations resolve"), (topic(sources=7), "sources"), (topic(links="library/a/none.md"), "cross-references"),
+                           (topic(cite="[999]"), "citations resolve"), (topic(sources=7), "sources"), (topic(links="library/a/none.md"), "cross-references"),
                            (topic().replace("claim", "cla\u00efm"), "plain ASCII"), (topic() + "\n## More\n\ntext\n", "section order"),
                            (topic().replace("author: Librarian\n", ""), "creation fields")):
             self.assertTrue(any(word in m for m in self.failed(text)), word)
@@ -63,11 +63,30 @@ class LibraryCheck(unittest.TestCase):
         self.assertEqual([r[0] for r in line(old.replace("This plain", "That simple"))], ["NOTE"])
         self.assertFalse([r for r in tool.check(old, TEMPLATE, self.brain.name) if r[1].startswith("old text:")])
 
-    def test_a_review_may_not_make_a_topic_longer_or_harder_than_limit_and_old_version(self):
-        long, longer = topic(core=6000), topic(core=7000)
-        self.assertEqual(self.failed(long, old=long), [])
-        self.assertTrue(any("body length" in m for m in self.failed(longer, old=long)))
-        self.assertTrue(any("body length" in m for m in self.failed(long, old=topic())))
+    def test_bounds_apply_to_writing_and_review_including_optional_prose(self):
+        for total in (4999, 5000, 6000, 6001):
+            draft = topic(core=1500)
+            n = tool.reading(tool.before_sources(draft), 40)[0]
+            extra = ('word word here. ' * ((total - n) // 3) + 'word ' * ((total - n) % 3)).strip()
+            draft = draft.replace('## Sources', '## Criticisms\n\n' + extra + '\n\n## Sources')
+            for old in (None, topic(core=7000)):
+                self.assertEqual(bool(self.failed(draft, old)), not 5000 <= total <= 6000, total)
+        for count in (14, 15, 20, 21):
+            for old in (None, topic(sources=25)):
+                self.assertEqual(bool(self.failed(topic(sources=count), old)), not 15 <= count <= 20, count)
+
+    def test_orphans_inflation_missing_ratings_and_duplicate_entries_fail(self):
+        for invalid in (topic().replace('[15]', ''), topic().replace('15. Work 15.', '15. Work 14.'),
+                        topic().replace('1. Work 1. [high]', '1. Work 1. [high] [high]').replace('2. Work 2. [high]', '2. Work 2.'),
+                        topic().replace('[high]', '[low]', 10), topic().replace('## Background', '## Overview'),
+                        topic().replace('## Evidence', '## Evidence\n\n## Evidence')):
+            for old in (None, topic()):
+                self.assertTrue(self.failed(invalid, old))
+        self.assertFalse(self.failed(topic().replace('Core Concepts', 'Core Principles').replace('## Evidence', '## Empirical Support')))
+
+    def test_sentence_rule_and_hard_body_limit_are_separate(self):
+        long = topic(core=6000)
+        self.assertTrue(any("body length" in m for m in self.failed(long, old=long)))
         self.assertTrue(any("sentences" in m for m in self.failed(topic(sentence=LONG), old=topic())))
 
 

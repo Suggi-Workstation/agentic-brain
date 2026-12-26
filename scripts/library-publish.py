@@ -10,6 +10,7 @@ import json
 import os
 from pathlib import Path
 import re
+import runpy
 import stat
 import subprocess
 import sys
@@ -208,8 +209,6 @@ def move_lists(updates):
     """Topics are drafted whole; they are stored with their numbered list in `sources/` beside them."""
     for name in [name for name in updates if name.count("/") == 2]:
         text = updates[name].decode("ascii")
-        if sources.is_split(text, Path(name).stem):
-            raise PublicationError("The draft holds only the link to its sources; prepare it from the snapshot")
         parts = sources.cut(text, Path(name).stem)
         if parts:
             updates[name] = parts[0].encode("ascii")
@@ -242,6 +241,19 @@ def validate_topics(repo, request, updates):
                 raise PublicationError("Review must preserve topic identity and original author")
             if meta.get("reviewed") != datetime.now(timezone.utc).date().isoformat():
                 raise PublicationError("Review must stamp the current UTC date")
+        # Check the identical bytes we will split and publish, not a second read of a mutable draft.
+        text = updates[name].decode("ascii")
+        if sources.is_split(text, Path(name).stem):
+            raise PublicationError("The draft holds only the link to its sources; prepare it from the snapshot")
+        template = (repo / "governance/template-library.md").read_text(encoding="utf-8")
+        check = runpy.run_path(str(Path(__file__).with_name("library-check.py")))["check"]
+        try:
+            checks = check(text, template, repo, original if request["kind"] == "review" else None)
+        except SystemExit as exc:
+            raise PublicationError(str(exc)) from exc
+        errors = [message for status, message in checks if status == "FAIL"]
+        if errors:
+            raise PublicationError("Topic failed library-check: " + "; ".join(errors))
 
 
 def git(repo, *args):
@@ -366,13 +378,16 @@ def publish_locked(repo, request):
     top, older = (previous[:first.start()], "\n" + previous[first.start():]) if first else (previous, "")
     updates["logbook/library.log"] = (top.rstrip("\n") + "\n\n" + header + body + older).encode("ascii")
     backups = {name: (repo / name).read_bytes() if (repo / name).exists() else None for name in updates}
+    # A review may keep every source. Git cannot stage identical bytes.
+    # Still verify the complete topic and source list after the commit.
+    changed = {name for name, data in updates.items() if data != backups[name]}
     before = git(repo, "rev-parse", "HEAD")
     try:
-        for name, data in updates.items():
-            replace_file(repo / name, data)
-        git(repo, "add", "--", *sorted(updates))
+        for name in sorted(changed):
+            replace_file(repo / name, updates[name])
+        git(repo, "add", "--", *sorted(changed))
         staged = set(git(repo, "diff", "--cached", "--name-only").splitlines())
-        if staged != set(updates):
+        if staged != changed:
             raise PublicationError("Staged paths do not match this publication")
         git(repo, "-c", "user.name=" + request["actor"], "-c", "user.email=" + request["email"],
             "-c", "author.name=" + request["actor"], "-c", "author.email=" + request["email"],
@@ -398,7 +413,7 @@ def publish_locked(repo, request):
     if identity != [request["actor"], request["email"]] * 2:
         raise PublicationError("Commit exists but identity read-back failed; inspect before any retry: " + commit)
     committed = set(git(repo, "show", "--format=", "--name-only", commit).splitlines())
-    if committed != set(updates) or git(repo, "status", "--porcelain") or any(
+    if committed != changed or git(repo, "status", "--porcelain") or any(
             (repo / name).read_bytes() != data for name, data in updates.items()):
         raise PublicationError("Commit exists but read-back failed; inspect before any retry: " + commit)
     return {"status": "PASS", "commit": commit, "entry": f"ENT-{number:03d}"}

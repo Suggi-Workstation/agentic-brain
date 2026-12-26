@@ -4,8 +4,8 @@
 usage: library-check.py [--strong] [--review OLD] [--brain DIR] DRAFT
 
 The limits are read from the template, never kept here. Prints one PASS, FAIL or NOTE line per rule and exits 1 on
-a FAIL. A review names the captured old topic with --review: the draft may then be as long and as hard to read as
-the limits allow or as the old topic was, whichever is more, because a review corrects and does not restyle.
+a FAIL. A review names the captured original with --review. Only the share of long sentences can be carried
+forward from the old text. Final length, authority, citation and source bounds are the same in both roles.
 It cannot judge whether a source supports a claim: that stays the reader's work. With --strong it only lists the
 cited sentences whose wording is absolute (must, only, always, because ...), in a review those new or changed, for
 comparison with their sources.
@@ -34,10 +34,13 @@ def limits(template):
         if not found:
             raise SystemExit("HALT: the template no longer states a limit: " + pattern)
         return [int(n) for n in found.groups()]
-    return {"sections": {m[1]: int(m[2]) for m in re.finditer(r"(?m)^- `## (\w+)[^`]*` \(>= (\d+) words", template)},
+    floors = {m[1]: int(m[2]) for m in re.finditer(r"(?m)^- `## (\w+)[^`]*` \(>= (\d+) words", template)}
+    if list(floors) != ["Background", "Core", "Evidence", "Implications"]:
+        raise SystemExit("HALT: check the mandatory section names and word floors in the template")
+    return {"sections": floors,
             "body": number(r"Body length: (\d+) to (\d+) words"),
             "long": number(r"at most (\d+) percent of sentences run over (\d+) words"),
-            "sources": number(r"At least (\d+) of (\d+)\+ sources must be `\[high\]`")}
+            "sources": number(r"Final list: (\d+) to (\d+) distinct sources\. At least (\d+) must be `\[high\]`")}
 
 
 def prose(body):
@@ -97,20 +100,21 @@ def check(text, template, brain, old=None):
     sections = {n: body[m.end():(cut[i + 1].start() if i + 1 < len(cut) else len(body))] for i, (n, m) in enumerate(zip(names, cut))}
     order = []
     for name, floor in lim["sections"].items():
-        hit = next((n for n in names if n.split()[0] == name), None)
-        words = len(sections[hit].split()) if hit else 0
+        matches = [n for n in names if n.partition(" ")[0] == name or
+                   (name == "Evidence" and n.startswith("Empirical Support"))]
+        hit = matches[0] if matches else None
+        words = sum(len(p.split()) for p in prose(sections[hit])) if hit else 0
         order.append(names.index(hit) if hit else -1)
-        rule(words >= floor, "%s: %d words, at least %d" % (hit or name + " (heading not found; a varied title needs a check by eye)", words, floor),
-             soft=hit is None)
-    known = [n for n in order if n >= 0]
-    rule(known == sorted(known) and names[-2:] == ["Sources", "See Also"], "section order, Sources and See Also last")
+        rule(words >= floor, "%s: %d words, at least %d" % (hit or name + " (heading missing)", words, floor))
+    rule(len(names) == len(set(names)) and order == sorted(order) and names[-2:] == ["Sources", "See Also"],
+         "section order, distinct headings, Sources and See Also last")
 
     main = body[:cut[names.index("Sources")].start()] if "Sources" in names else body
     (low, high), (share, size) = lim["body"], lim["long"]
     words, average, over = reading(main, size)
     if review:
         was = reading(before_sources(old), size)
-        high, share = max(high, was[0]), max(share, was[2])
+        share = max(share, was[2])
     rule(low <= words <= high, "body length: %d words, %d to %d" % (words, low, high))
     rule(over <= share, "sentences: %.0f words on average, %.0f percent run over %d words, at most %.0f percent"
          % (average, over, size, share))
@@ -122,16 +126,22 @@ def check(text, template, brain, old=None):
              ("" if kept >= 50 else "; go through the old topic section by section, put back what is right and useful, name in the log what you dropped and why"),
              soft=True)
 
-    listed = [int(n) for n in re.findall(r"(?m)^(\d+)\. ", sections.get("Sources", ""))]
-    cited = {int(n) for n in re.findall(r"\[(\d+)\]", main)}
+    entries = re.findall(r"(?ms)^(\d+)\.[ \t]+(.*?)(?=^\d+\.[ \t]+|\Z)", sections.get("Sources", ""))
+    listed = [int(n) for n, _ in entries]
+    cited = {int(n) for n in re.findall(r"\[(\d+)\]", re.sub(r"(?ms)^```.*?^```", "", main))}
     rule(listed == list(range(1, len(listed) + 1)) and cited <= set(listed), "citations resolve" +
          (": not listed %s" % sorted(cited - set(listed)) if cited - set(listed) else ""))
     unused = sorted(set(listed) - cited)
-    rule(not unused, "every source is cited" + (": never cited %s" % unused if unused else ""), soft=review)
-    top, floor = lim["sources"]
-    rated = re.findall(r"\[(high|medium|low)\]", sections.get("Sources", ""))
-    rule(len(listed) >= floor and rated.count("high") >= top and len(rated) == len(listed),
-         "sources: %d listed, %d rated, %d high; at least %d with %d high" % (len(listed), len(rated), rated.count("high"), floor, top))
+    rule(not unused, "every source is cited" + (": never cited %s" % unused if unused else ""))
+    floor, cap, top = lim["sources"]
+    rating = re.compile(r"\[(high|medium|low)\]")
+    marks = [rating.findall(entry) for _, entry in entries]
+    works = {" ".join(rating.sub("", entry).casefold().split()) for _, entry in entries}
+    high_count = marks.count(["high"])
+    rule(floor <= len(entries) <= cap and high_count >= top and all(len(m) == 1 for m in marks),
+         "sources: %d listed, %d high; %d to %d with at least %d high and one rating each" %
+         (len(entries), high_count, floor, cap, top))
+    rule("" not in works and len(works) == len(entries), "sources have distinct, nonempty entries")
     links = [l.strip() for l in meta.get("links", "").strip(" []").split(",") if l.strip()]
     paths = sorted(set(links) | set(re.findall(r"`((?:library|research|governance|reflections)/[\w./-]+\.md)`", sections.get("See Also", ""))))
     gone = [p for p in paths if not (pathlib.Path(brain) / p).is_file()]

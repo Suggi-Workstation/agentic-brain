@@ -58,15 +58,13 @@ core match (0.35) + scope fit (0.35) + knowledge value (0.20) + source
 authority (0.10). Minimum threshold: 7.0/10.0.
 
 **2. Review process.** Attempts at most one topic per cycle, without replacing
-a blocked topic. Selects the domain with the largest never-reviewed backlog,
-then a never-reviewed topic from its index. Only when none remain anywhere
-in the reviewable library does it select the oldest review at least six
-calendar months old. Reads the topic and its domain anchor in full, verifies
-the core statements of every section and their cited sources against
-independent research, replaces citations its research supersedes, corrects errors
-and substantive gaps, and reconciles stale sources and citations. Re-reads
-the template and verifies the whole final topic against its checklist,
-including measured section word counts. Accurate content is preserved.
+a blocked topic. Checks the oldest overdue review first, then the backlog
+of topics not yet reviewed. Reads the anchor, independently researches the
+subject before opening the topic and checks the central explanation through
+every section, including the decisive evidence, qualifications and contrary
+findings. It corrects outdated or unsupported statements and passages that
+depend on them. It does not recheck every unchanged aside. It preserves sound
+material while keeping the same template, length and source limits as writing.
 A completed review stamps `reviewed:` with
 the UTC date; unresolved discrepancies prevent that topic's publication
 and review stamp. No accuracy percentage permits known errors to remain.
@@ -114,9 +112,9 @@ The master table has four columns:
 | Reviewed | Count reviewed at least once, followed by the overdue subset in parentheses. Overdue topics are included in Reviewed, not an additional group. |
 | Description | First paragraph under `## Anchor` in the domain anchor. |
 
-The never-reviewed backlog is `Topics - Reviewed`. The reviewer uses this
-absolute backlog to choose a domain before opening its domain index to
-select one topic. Equal domain backlogs are ordered by domain name; topic
+The never-reviewed backlog is `Topics - Reviewed`. When no dated review is
+overdue, the reviewer uses this backlog to choose a domain. Equal domain
+backlogs are ordered by domain name; overdue review
 ties use repository-relative paths. The index exposes coverage; it does
 not select or execute reviews itself. Selection and stale-index handling
 remain defined by `governance/skills/library-reviewer.md`.
@@ -204,9 +202,11 @@ new-topic absence, but unrelated catalogue/index changes do not invalidate
 snapshot-based discovery decisions. The reviewer preserves topic identity
 and checks current eligibility before applying its draft.
 
-Drafts are written and checked whole, with their list under `## Sources`. The
-publisher checks that draft, then stores the topic and its list as two files in the
-same commit (`scripts/sources.py`). A reviewer gets both parts back as one text.
+Drafts are written and checked whole, with their list under `## Sources`.
+The publisher checks the draft against the template with `scripts/library-check.py`
+before splitting it (`scripts/sources.py`). Only changed files enter the
+commit. Review can therefore keep the same source list, and a failed check
+changes neither topic nor review date. The snapshot rejoins the two parts.
 The index counts topics only, and search leaves the lists out.
 
 Unexpected dirty/staged work or conflicting operations cause HALT, not a reset or

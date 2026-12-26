@@ -88,9 +88,8 @@ VPS-connected agents: use the same clone through the approved route above.
 
 Read `governance/template-library.md` BEFORE writing. It
 defines the body structure (mandatory sections in order), frontmatter
-schema (7 required creation fields plus optional `reviewed` metadata
-added later by the Reviewer), quality gates (G1-G12),
-anti-patterns, the complete example, and the Library Topic Checklist.
+schema, quality gates, anti-patterns, an abbreviated example, and the
+Library Topic Checklist. The Reviewer adds the review date later.
 That checklist is the format gate for this skill. Follow the template
 exactly. Do not substitute your own section order or naming -- the
 template is the single source of format truth.
@@ -129,13 +128,17 @@ are non-negotiable.
 As Librarian, ask the notes for errors reviews caught in this domain
 (Library Guide, private notes route).
 
-Follow `web-search` for Office Research. Search with public terms from
-the domain and topic title; never send drafts, private notes or the queue.
-Open the sources with `read`. Count distinct works, not calls, snippets,
-abstracts or repeated pages. Read and cite 8+ sources (at least 6 high
-authority, per template G4) as the template's Reading sources defines.
-Stop on a refusal, stop signal or budget limit. If research is blocked
-or the reading minimum is unmet, record ERROR and keep the candidate.
+Use `web-search` for Office Research. Search the domain, topic and key
+terms, including contrary findings, corrections and recent evidence.
+Use `paper_search` for scholarly work and `read` to open the sources.
+Use only public terms, never drafts, private notes or the queue.
+
+Read enough distinct works to meet the template's final list range and
+high-authority minimum before drafting. Follow Reading sources. Search
+hits, abstracts, multiple versions and pages of one work do not count as
+separate evidence. Keep the strongest sources for the central explanation,
+its limits and alternatives. Stop on a refusal, stop signal or budget
+limit. If the evidence falls short, record ERROR and keep the candidate.
 Evaluate source quality:
 - **High authority (8-10):** academic papers, reputable publications,
   primary sources, official data.
@@ -190,7 +193,11 @@ Never type the ID digits by hand. The exec output is authoritative.
 Prepare the topic draft in OS temporary storage, not the workspace or live
 clone. Its final destination is ONLY the agentic-brain library. Follow
 the body structure and section order specified in
-`governance/template-library.md` exactly.
+`governance/template-library.md` exactly. Develop one connected explanation:
+what the topic means, why it works, what the evidence establishes, where it
+fails and what follows. Use optional sections when they clarify that line
+of thought. They count toward the same length, not an extra allowance.
+Draft the numbered Sources list inline; the publisher separates it.
 
 Path (relative to the brain root): `library/<domain>/<topic-slug>.md`
 
@@ -203,8 +210,11 @@ domain. Derive from the topic title.
 
 ### 8b. Check the draft against the sources
 
-Check the whole draft as the template's Checking claims defines. Then run
-`python3 scripts/library-check.py <draft>` and fix every FAIL.
+Check the whole draft as the template's Checking claims defines. Keep only
+works cited in context. Reconcile all citation numbers, then run
+`python3 scripts/library-check.py <draft>` and fix every FAIL. If the
+body is too short, explain a gap with evidence or a worked example. If
+long, cut repetition. Never pad citations or prose to pass.
 
 ### 9. Verify cross-references
 
@@ -279,7 +289,7 @@ route only when useful beyond this cycle. Skip routine runs.
 
 ## Related
 
-- `agentic-brain:governance/template-library.md` -- format specification and compliance validator (Library Topic Checklist, quality gates G1-G12, anti-patterns, examples)
+- `agentic-brain:governance/template-library.md` -- format, quality gates and Library Topic Checklist
 - `agentic-brain:governance/skills/library-reviewer.md` -- reviewer skill (refreshes existing topics)
 - `agentic-brain:governance/skills/library-discoverer.md` -- discoverer skill (proposes candidates)
 - `agentic-brain:library/guide-library.md` -- pipeline architecture, v2 weights, anchor format

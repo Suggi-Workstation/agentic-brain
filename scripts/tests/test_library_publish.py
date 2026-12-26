@@ -34,6 +34,9 @@ class PublisherTests(unittest.TestCase):
         (self.repo / "logbook").mkdir()
         (self.repo / "logbook/library.log").write_text(
             "<!-- fixture -->\n\n## [ENT-009] | fixture\nEarlier record.\n", encoding="ascii")
+        (self.repo / "governance").mkdir()
+        template = Path("governance/template-library.md")
+        (self.repo / template).write_bytes((SCRIPT.parents[1] / template).read_bytes())
         (self.repo / "library/science").mkdir(parents=True)
         (self.repo / "library/science/anchor-science.md").write_text("# Science\n", encoding="ascii")
         (self.repo / "library/candidate-queue.md").write_text("# Candidate queue\n", encoding="ascii")
@@ -45,7 +48,10 @@ class PublisherTests(unittest.TestCase):
         source = self.root / "source/scripts"
         tests = source / "tests"
         tests.mkdir(parents=True)
-        for name in (SCRIPT.name, "sources.py"):
+        (source.parent / "governance").mkdir()
+        template = Path("governance/template-library.md")
+        (source.parent / template).write_bytes((SCRIPT.parents[1] / template).read_bytes())
+        for name in (SCRIPT.name, "sources.py", "library-check.py"):
             (source / name).write_bytes((SCRIPT.parent / name).read_bytes())
         test_script = tests / Path(__file__).name
         test_script.write_bytes(Path(__file__).read_bytes())
@@ -83,9 +89,14 @@ class PublisherTests(unittest.TestCase):
         git(self.repo, "commit", "-qm", "fixture candidate")
         self.baseline = git(self.repo, "rev-parse", "HEAD")
         draft = self.root / "topic.md"
+        prose = "An example makes the point clear. " * 220
+        sections = "".join("\n## %s\n\n%s\n" % (heading, prose) for heading in
+                           ("Background", "Core Concepts", "Evidence", "Implications"))
+        citations = "".join("[%d]" % n for n in range(1, 16))
         draft.write_text("---\nname: fixture-topic\nid: 20260101T123456Z\ntier: library-topic\n"
                          "domain: science\nauthor: Test Agent\ntags: [fixture, transaction, test]\n"
-                         "links: [library/science/anchor-science.md]\n---\n# Fixture Topic\n\nFixture body.\n", encoding="ascii")
+                         "links: [library/science/anchor-science.md]\n---\n# Fixture Topic\n\nFixture body.\n\n"
+                         + citations + "\n" + sections + self.LISTED, encoding="ascii")
         return self.request(kind="write", queue={"remove": hashlib.sha256(block.strip().encode("ascii")).hexdigest()},
                             expected={"library/science/fixture-topic.md": None},
                             writes={"library/science/fixture-topic.md": str(draft)},
@@ -182,18 +193,40 @@ class PublisherTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(git(self.repo, "rev-list", "--count", self.baseline + "..HEAD"), "1")
         self.assertEqual(set(git(self.repo, "show", "--format=", "--name-only", "HEAD").splitlines()),
-                         {"library/science/fixture-topic.md", "library/candidate-queue.md", "logbook/library.log"})
+                         {"library/science/fixture-topic.md", "library/science/sources/fixture-topic-sources.md",
+                          "library/candidate-queue.md", "logbook/library.log"})
         self.assertNotIn("## Candidate:", (self.repo / "library/candidate-queue.md").read_text())
-        self.assertEqual((self.repo / "library/science/fixture-topic.md").read_bytes(),
-                         Path(request["writes"]["library/science/fixture-topic.md"]).read_bytes())
+        name = "library/science/fixture-topic.md"
+        self.assertEqual(self.snapshot(name)["files"][name], Path(request["writes"][name]).read_text())
 
-    LISTED = "\n## Sources\n\n1. One. https://example.test/a [high]\n2. Two. [low]\n\n## See Also\n\n- `library/science/anchor-science.md` -- x\n"
+    LISTED = ("\n## Sources\n\n1. One. https://example.test/a [high]\n2. Two. [low]\n"
+              + "".join("%d. Work %d. [high]\n" % (n, n) for n in range(3, 16))
+              + "\n## See Also\n\n- `library/science/anchor-science.md` -- x\n")
+
+    def test_writer_and_review_fail_closed_outside_the_template(self):
+        writer = self.prepare_write()
+        draft = self.root / "topic.md"
+        whole = draft.read_text()
+        draft.write_text(whole.replace('15. Work 15. [high]', '').replace('[15]', ''))
+        self.assert_rejected_unchanged(writer, 'sources:')
+        draft.write_text(whole)
+        self.assertEqual(self.run_request(writer).returncode, 0)
+        name = 'library/science/fixture-topic.md'
+        shot = self.snapshot(name)
+        today = datetime.now(timezone.utc).date().isoformat()
+        update = whole.replace('\ntags:', '\nreviewed: %s\ntags:' % today)
+        review = self.request(kind='review', expected=shot['expected'], writes={name: str(draft)},
+                              log={'ref': name, 'body': 'REVIEWED: fixture.\n'})
+        draft.write_text(update.replace('## Sources', '## Criticisms\n\n' + 'Extra words here. ' * 500 + '\n\n## Sources'))
+        self.assert_rejected_unchanged(review, 'body length:')
+        extra = ''.join('%d. Work %d. [high]\n' % (n, n) for n in range(16, 22))
+        draft.write_text(update.replace('## See Also', extra + '\n## See Also').replace('[15]', '[15][16][17][18][19][20][21]'))
+        self.assert_rejected_unchanged(review, 'sources:')
 
     def test_a_written_topic_is_stored_with_its_list_beside_it(self):
         data = self.prepare_write()
         draft = self.root / "topic.md"
-        whole = draft.read_text() + self.LISTED
-        draft.write_text(whole)
+        whole = draft.read_text()
         result = self.run_request(data)
         self.assertEqual(result.returncode, 0, result.stderr)
         text = (self.repo / "library/science/fixture-topic.md").read_text()
@@ -215,7 +248,6 @@ class PublisherTests(unittest.TestCase):
     def test_a_review_changes_text_and_list_together_and_sees_a_changed_list(self):
         data = self.prepare_write()
         name, draft = "library/science/fixture-topic.md", self.root / "topic.md"
-        draft.write_text(draft.read_text() + self.LISTED)
         self.assertEqual(self.run_request(data).returncode, 0)
         shot = self.snapshot(name)
         today = datetime.now(timezone.utc).date().isoformat()
@@ -235,7 +267,7 @@ class PublisherTests(unittest.TestCase):
     def test_a_draft_with_only_the_link_is_rejected(self):
         data = self.prepare_write()
         draft = self.root / "topic.md"
-        draft.write_text(draft.read_text() + "\n## Sources\n\n[Source list](sources/fixture-topic-sources.md)\n")
+        draft.write_text(draft.read_text().split("## Sources")[0] + "## Sources\n\n[Source list](sources/fixture-topic-sources.md)\n")
         self.assert_rejected_unchanged(data, "prepare it from the snapshot")
 
     def test_changed_candidate_cannot_overwrite_a_peer_change(self):
@@ -565,7 +597,7 @@ class PublisherTests(unittest.TestCase):
     def prepare_review(self):
         self.assertEqual(self.run_request(self.prepare_write()).returncode, 0)
         path = "library/science/fixture-topic.md"
-        original = (self.repo / path).read_text()
+        original = self.snapshot(path)["files"][path]
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         draft = self.root / "review.md"
         draft.write_text(original.replace("\n---\n", f"\nreviewed: {today}\n---\n", 1)
@@ -579,12 +611,23 @@ class PublisherTests(unittest.TestCase):
         path = "library/science/fixture-topic.md"
         result = self.run_request(request)
         self.assertEqual(result.returncode, 0, result.stderr)
-        self.assertEqual((self.repo / path).read_bytes(), Path(request["writes"][path]).read_bytes())
+        self.assertEqual(self.snapshot(path)["files"][path], Path(request["writes"][path]).read_text())
         self.assertIn("author: Test Agent\n", (self.repo / path).read_text())
         self.assertEqual(set(git(self.repo, "show", "--format=", "--name-only", "HEAD").splitlines()),
                          {path, "logbook/library.log"})
         repeated = self.run_request(request)
         self.assertNotEqual(repeated.returncode, 0)
+
+    def test_current_topic_can_be_stamped_without_changing_its_sources(self):
+        request = self.prepare_review()
+        name = "library/science/fixture-topic.md"
+        draft = Path(request["writes"][name])
+        draft.write_text(draft.read_text().replace("Corrected fixture body.", "Fixture body."))
+        result = self.run_request(request)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.snapshot(name)["files"][name], draft.read_text())
+        self.assertEqual(set(git(self.repo, "show", "--format=", "--name-only", "HEAD").splitlines()),
+                         {name, "logbook/library.log"})
 
     def test_log_and_review_cannot_supply_queue_operations(self):
         review = self.prepare_review()
@@ -620,7 +663,7 @@ class PublisherTests(unittest.TestCase):
 
     def test_review_batch_limit_rejects_two_and_accepts_one(self):
         self.assertEqual(self.run_request(self.prepare_write()).returncode, 0)
-        base = (self.repo / "library/science/fixture-topic.md").read_text()
+        base = self.snapshot("library/science/fixture-topic.md")["files"]["library/science/fixture-topic.md"]
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         expected, writes, originals = {}, {}, {}
         for index in range(2):
@@ -651,7 +694,7 @@ class PublisherTests(unittest.TestCase):
         accepted = self.run_request(request)
         self.assertEqual(accepted.returncode, 0, accepted.stderr)
         self.assertEqual(set(git(self.repo, "show", "--format=", "--name-only", "HEAD").splitlines()),
-                         set(writes) | {"logbook/library.log"})
+                         set(writes) | {"logbook/library.log", "library/science/sources/review-fixture-0-sources.md"})
         self.assertEqual((self.repo / omitted).read_text(), originals[omitted])
 
     def test_deliberate_duplicate_disposition_removes_only_candidate_and_logs(self):
@@ -745,7 +788,7 @@ class PublisherTests(unittest.TestCase):
         queue = self.repo / "library/candidate-queue.md"
         self.assertEqual(queue.read_text(), "# Candidate queue\n\n" + self.candidate("Second Topic"))
         name = "library/science/fixture-topic.md"
-        self.assertEqual((self.repo / name).read_bytes(), Path(writer["writes"][name]).read_bytes())
+        self.assertEqual(self.snapshot(name)["files"][name], Path(writer["writes"][name]).read_text())
         log = (self.repo / "logbook/library.log").read_text()
         for request in (writer, discoverer):
             self.assertEqual(log.count(request["log"]["body"]), 1)
@@ -921,7 +964,7 @@ class PublisherTests(unittest.TestCase):
         git(self.repo, "commit", "-qm", "fixture already reviewed")
         draft = self.root / "recent.md"
         draft.write_text(old.replace("Fixture body.", "Should not be applied."), encoding="ascii")
-        result = self.run_request(self.request(kind="review", expected={name: hashlib.sha256(old.encode()).hexdigest()},
+        result = self.run_request(self.request(kind="review", expected=self.snapshot(name)["expected"],
                                                writes={name: str(draft)}, log={"ref": name, "body": "Review cycle: fixture.\n"}))
         self.assertNotEqual(result.returncode, 0)
         self.assertEqual((self.repo / name).read_text(), old)
