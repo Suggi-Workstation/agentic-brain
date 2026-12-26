@@ -1,6 +1,6 @@
 # Education Learning -- Topics
 
-19 topics (7 reviewed, 12 unreviewed). Anchor: [anchor-education-learning.md](anchor-education-learning.md)
+20 topics (7 reviewed, 13 unreviewed). Anchor: [anchor-education-learning.md](anchor-education-learning.md)
 
 - [Assessment and Testing -- Score Meaning Depends on What a Test Samples and How Its Results Are Used](assessment-and-testing.md) -- [reviewed: 2026-09-23] -- Assessment shapes what learners practice, but a score is not a direct reading of knowledge. Its meaning depends on a coordinated model of learning, tasks that elicit relevant evidence, a defensible interpretation process, and evidence that the proposed use is valid, reliable, and fair ([1] [2]). The practical objective is therefore not to choose one universally superior format, but to build an...
 
@@ -23,6 +23,8 @@
 - [Differentiated Instruction Works When It Removes Learning Barriers Without Lowering the Goal](learning-disabilities-and-differentiated-instruction.md) -- [reviewed: never] -- Learning disabilities can make particular academic processes persistently difficult without defining a learner's overall capacity or justifying a less ambitious curriculum. Effective differentiation therefore preserves the intended learning goal, identifies the barrier between the learner and that goal, applies an evidence-based support, and uses progress data to decide whether the support should continue, change, or intensify ([1] [2] [3] [12]).
 
 - [Metacognition and Self-Regulated Learning Work Only When Monitoring Changes What the Learner Does Next](metacognition-and-self-regulated-learning.md) -- [reviewed: never] -- Metacognition makes a learner's knowledge, task, and strategy choices available for inspection, while self-regulated learning turns that inspection into a cycle of goals, action, feedback, and revision ([1] [2] [4]). The central claim is that awareness alone is insufficient: monitoring has educational value only when it changes strategy, effort, help seeking, task choice, or the decision to continue ([3] [9]).
+
+- [Montessori and Alternative Education Models -- Montessori Has the Best Trial Evidence, but the Label Alone Says Little About a School](montessori-and-alternative-education-models.md) -- [reviewed: never] -- Montessori, Waldorf, Reggio Emilia, and democratic schools all offer an alternative to conventional schooling, but they disagree about what should replace it. Montessori is the only one of the four with several randomized studies in the evidence reviewed here, and these most consistently show better early reading by the end of kindergarten, while effects on other skills vary and large pooled averages are inflated by weak studies [1][2][5].
 
 - [Durable Engagement Grows When Learners Expect Progress, Value the Work, Belong, and Retain Agency](motivation-and-engagement-in-learning.md) -- [reviewed: never] -- Motivation initiates and directs learning, while engagement is the behavioral, emotional, cognitive, and agentic activity through which motivation becomes observable. Durable engagement is therefore not produced by rewards, entertainment, pressure, or learner choice alone; it is more likely when learners can see a credible path to competence, find value in the work, experience belonging, pursue meaningful goals, and act with support rather than coercion [1][2][3][4].
 
