@@ -24,3 +24,5 @@ The source list of [calculation-manager.md](../calculation-manager.md).
 [20] https://docs.python.org/3/library/fractions.html -- Python: rational arithmetic and round to nearest, ties to even
 [21] https://duckdb.org/docs/2.0/sql/query_syntax/filter -- DuckDB: FILTER and boolean aggregation
 [22] https://duckdb.org/docs/2.0/guides/performance/how_to_tune_workloads -- DuckDB: workload tuning and thread counts
+[23] https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html -- NVIDIA: data transfers and coalesced memory access
+[24] https://docs.nvidia.com/cuda/nvrtc/index.html -- NVIDIA: compiling CUDA C++ into executable GPU code

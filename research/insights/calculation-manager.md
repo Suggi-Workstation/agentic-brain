@@ -372,14 +372,26 @@ fetch). Start with six for this shape, not a global setting.[22]
 
 ### Operator-only routing pilot
 
-Without an operator-supplied channel, jobs stay on the VPS. `profiles.json`
-contains measured shapes, widths, rates and exact synthetic input and output
-fingerprints. No real job qualifies for export. The pilot excludes annual
-counts and the PC. A laptop needs a ready, warm channel, an idle signal,
-mains power, a spare slot, at least 2,500 MiB free, a temperature of 1 to
-58 C and telemetry at most 30 seconds old. Missing signals keep the job local.
+Production stays on the VPS. The three-site lab adapter considers either a
+laptop or a desktop only for identified synthetic test cases. No job can
+select its destination. Database counts stay local. The adapter sends a
+case identifier and fingerprint over a preauthenticated, one-use channel.
+The worker reconstructs the fixed inputs. This tests placement, not data
+rights. A missing build match, profile, guardian or live sensor holds the
+site. Require recent, measured trips for this protocol; neither byte echoes
+nor a different worker protocol are eligible calibration data.
 
-An echo is not a worker. For a warm route, time encoding, transmission,
+The supervisor reserves capacity, checks power, user activity, memory,
+temperatures, total utilization and measured fan rotation before starting,
+then monitors the numerical child until it exits. Reject samples over a
+second old. A requested fan speed is not an RPM reading. A zero reading
+can be deliberate at idle but still blocks the pilot. On signal loss or
+an unsafe reading, terminate the child, discard the answer and check one
+local fallback. This requires an external resource guard; sampling alone
+cannot enforce a device-wide utilization cap. Local socket tests exercise
+both remote roles; they do not prove physical availability.
+
+**Separate full-payload test.** Time encoding, transmission,
 calculation, reply and verification together. A temporary laptop worker
 returns the known result in all nine synthetic trials. Each row gives
 three trials in milliseconds. Local is a checked in-process VPS call,
@@ -402,6 +414,22 @@ Bind each reply to its request ID, exact inputs, version and known answer.
 A temporary probe over a private connection is not a permanent worker, an
 access grant or a test of automatic failover. If a probe fails, discard it.
 The production command has no remote route.
+
+### Is a graphics processor worth using?
+
+A CUDA experiment computes portfolio return numerators with signed integer
+products. For nonnegative weights summing to 10,000 and returns bounded by
+100,000 basis points in magnitude, every partial sum is bounded by 10^9.
+Do not use the same fixed-width accumulator for squared risk moments.
+
+One thread handles each period and portfolio. Compare consecutive periods
+stored together for each asset with the usual period rows. Adjacent reads
+can use fewer memory transactions, but a transpose costs time.[23] Both
+kernels compile offline with NVIDIA's runtime compiler.[24] The common dot
+product passes host-side checks. Neither result measures GPU performance.
+Time preparation, transfer, synchronized execution, return and verification
+on the target before considering this route. Keep it off without a measured
+end-to-end gain and verified safety controls.
 
 ### Release checks
 
