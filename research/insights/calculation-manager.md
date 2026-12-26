@@ -335,11 +335,14 @@ In one synthetic workload, 64 ten-year forecasts at four rates and eight
 portfolios on 512 periods by 64 assets need three grids: valuation, return
 and variance.
 
-In the release check, one call with 80 individual jobs takes 941.7 ms; one
-with the grids takes 608.1 ms. Medians of four fresh invocations each in
-balanced order, from prepared inputs to verified answers. This includes
-startup and splitting the longer list. It excludes preparing the inputs
-and says nothing about the time to complete a whole research report.
+In a VPS runner 2.2 check, a fresh `compute jobs.json` call with 80
+individual jobs takes 713.7 ms. Adding `--pack` takes 645.0 ms and preserves
+the 80 individual receipts with their grid positions. Sending three grids
+directly takes 358.7 ms. Medians over all six orders with standard input
+(`compute -`), including encoding, startup and checking every answer,
+excluding preparation. The command still has to read all repeated inputs
+with `--pack`. Prefer building the grids at the source. These shapes use
+one worker per batch, not a test of maximum capacity.
 
 Check where every answer belongs before combining the results. If one job
 gets both rows and the next gets none, the combined list can look perfect.
@@ -363,11 +366,13 @@ three widths. One mixed set means one job of each type in order.
 | Mixed sets | 137.6 | 193.0 | 223.4 | +62.4% |
 
 These are short lab rates, not live service limits. Eight has the highest
-median, but the six- and eight-worker ranges overlap. The live runner caps
-width at four, subject to affinity, list length and the smallest calibrated
-width in the batch. An unmeasured shape limits a batch to one. Changing
-width rebuilds the pool. Recheck under concurrent callers before raising
-any cap. Reserve one aggregate budget, not a full budget per caller.
+median, but the six- and eight-worker ranges overlap. The live runner
+shares a pool of slots across callers. It normally admits up to six, or
+up to eight for at least 16 calibrated jobs when load and memory allow.
+Affinity, free slots and the smallest calibrated width in the batch can
+reduce this. An unmeasured shape limits a batch to one. Changing width
+rebuilds the worker pool. Check `workers` and `runner_version` in each
+receipt. The separate arithmetic version does not identify the scheduler.
 
 A supplied year vector is not a table. For a synthetic DuckDB table with
 1,153,152 rows, compare eight per-year filters to one grouped query with
