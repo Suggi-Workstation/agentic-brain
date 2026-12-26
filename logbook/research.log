@@ -5,6 +5,11 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-035] | 2026-12-26 16:41 UTC | Daedalus | research
+The installed calculation pilot checked the fixed grids locally without a peer.
+The candidate also kept them local on replay of an unconfirmed cooling signal.
+Device capability flags and background memory traffic do not measure throughput.
+
 ## [ENT-034] | 2026-12-26 16:16 UTC | Daedalus | research
 A checked batch of fixed qualification grids was faster than separate calls
 when the optional worker was withheld. This measures local dispatch overhead,
