@@ -5,6 +5,11 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-034] | 2026-12-26 16:16 UTC | Daedalus | research
+A checked batch of fixed qualification grids was faster than separate calls
+when the optional worker was withheld. This measures local dispatch overhead,
+not a remote speedup. The shared calculation service is unchanged.
+
 ## [ENT-033] | 2026-12-26 10:43 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
 Passive cooling checks now distinguish a quiet idle reading from lost
 rotation or unavailable sensors in the test build. None grants admission.
