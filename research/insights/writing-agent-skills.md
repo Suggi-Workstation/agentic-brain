@@ -33,9 +33,10 @@ one shared folder that all of them read.
 | `references/<topic>.md` | when the body sends the agent there | hold what only some runs need |
 | `scripts/<name>` | run, not read | do what must come out the same every time |
 
-Hermes cuts the description in its list after 60 characters, although the format
-allows 1,024 [9]. The first 60 characters must therefore carry the trigger. A job
-that attaches its skill needs no list at all.
+The format allows 1,024 characters for the description [9]. The lists of our agents
+show the first 120; Hermes shows 60 unless it is told otherwise. So the situation
+comes first, and what sets the skill apart from its neighbour second. A job that
+attaches its skill needs no list at all.
 
 ## When to Write One
 
@@ -60,7 +61,10 @@ finance benchmark they added half a point where tested packages added sixteen [1
 1. **One job per skill.** If the description needs an "and" between two jobs, it is
    two skills. If two skills would answer the same request, it is one.
 2. **Description:** "Use when <situation>." Name the situation, not the topic. It
-   must differ clearly from every neighbour in the same list.
+   must differ clearly from every neighbour in the same list. Write it from the text
+   of the skill, not from its title, and against the nearest neighbour: in a library
+   that grew to 731 skills, names and descriptions rewritten this way led to all
+   needed skills for 76 percent of the requests, the original ones for 36 [19].
 3. **Procedure first.** Numbered steps in the order of the work: what to look at,
    what to do, how to see that it worked. This is the part that carries most of the
    effect [3].
@@ -154,7 +158,41 @@ list [16].
 - **Merge without loss:** the old texts move unchanged into `references/`, the new
   `SKILL.md` says which one to read when, and a program checks that no line is missing.
 - A new skill is checked against the descriptions already in the list, not only on
-  its own.
+  its own (next section).
+
+We tested this on four agents. Hiding what their roles do not need, sharper
+descriptions and three merges cut their lists from 503 to 203 skills together. Fresh
+agents got the same 104 requests in everyday words before and after: they opened the
+right skill for 100 of them before and for 102 after. Nothing was lost; a difference
+of two is chance.
+
+## The Gate
+
+A list grows back by itself, so a program looks at every write of a `SKILL.md` before
+it happens, in both agent programs we use. The need is common: of 138,133 public skill
+files 91.8 percent had at least one defect, and weak names and descriptions were among
+the most frequent [20]. Google lets fixed checks, an AI reviewer and a person look at
+every change of its skills [21].
+
+| Check | Applies to | Refused when |
+|:--|:--|:--|
+| Size | every write | the file is over the limit and larger than before |
+| Form | a new skill, a changed description | it has fewer than 20 or more than 120 characters, or does not begin with the situation ("Use when", also for, to, only, at, before, after) |
+| Meaning | a new skill, a changed description | a decision model that reads description and text puts the chance that it names the situation below 0.30 |
+| Double | a new skill | the same model puts the chance that one of its three nearest neighbours does the same job at 0.80 or more |
+| List | a new skill | the agent already sees 100 skills |
+
+The two cut-offs come from a trial with our own skills. At 0.30 the model refused none
+of 140 real descriptions, all 140 empty phrases, 136 of 140 descriptions taken at
+random from another skill, and 102 of 140 taken from the nearest neighbour. At 0.80 it
+caught 13 of 13 known doubles and refused 2 of 282 pairs of neighbours, both times the
+same pair, which was a real double.
+
+What the program cannot work out lets the write through, also when the model does not
+answer. It keeps lists short and descriptions honest. Whether a skill is right or
+useful it does not know; that takes the test below. A report of the same program shows
+for each agent the length of the list, the hidden and the idle skills and the
+descriptions that fail.
 
 ## How to Test
 
@@ -197,7 +235,8 @@ included: they are a known way to smuggle instructions into an agent [3].
 ## Checklist
 
 - [ ] The task comes back, and a run without the skill showed what is missing.
-- [ ] The first 60 characters of the description say when to use it.
+- [ ] The description has 20 to 120 characters, begins with the situation and says
+      what sets the skill apart from its neighbour.
 - [ ] No other skill in the same list answers the same request.
 - [ ] Steps are numbered, each with an action and a visible result.
 - [ ] Every command was run as the account that will use it.
@@ -216,6 +255,9 @@ included: they are a known way to smuggle instructions into an agent [3].
   4.2 percent [7]. The fit between skill and task explains more than the format.
 - One study reports slightly better results from shorter skills [8], another none
   [2]. Both agree that text without instructions can go.
+- Our own test ran each request once. A model wrote the requests from the texts of the
+  skills that stayed, so they are easier than real ones and say nothing about what
+  only a hidden skill could have answered.
 
 ## Sources
 

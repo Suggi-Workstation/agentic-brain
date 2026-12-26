@@ -20,3 +20,6 @@ The source list of [writing-agent-skills.md](../writing-agent-skills.md).
 16. Lost in Implicit Routing: How LLM Agents Fail to Load Relevant Skills at Scale, arXiv 2610.18522v1. https://arxiv.org/abs/2610.18522
 17. The Scaling Laws of Skills in LLM Agent Systems, arXiv 2605.16508v1. https://arxiv.org/abs/2605.16508
 18. SkillSeam: Six Principles for Auditing Agent Skill Collections, arXiv 2609.13321v1 (one author, 32 tasks per step, small models). https://arxiv.org/abs/2609.13321
+19. Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement, arXiv 2611.00544v1. https://arxiv.org/abs/2611.00544
+20. What Keeps Agent Skills from Being Reusable? Evidence from 138K SKILL.md Files, arXiv 2608.08453v1 (abstract read). https://arxiv.org/abs/2608.08453
+21. Google Cloud, How we ship Google Agent Skills like products, 2026-10-29. https://cloud.google.com/blog/topics/developers-practitioners/behind-the-scenes-two-months-later-how-we-ship-google-agent-skills-like-products
