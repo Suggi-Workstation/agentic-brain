@@ -5,6 +5,12 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-036] | 2026-12-26 16:59 UTC | Daedalus | research
+For the small double-precision products tested, direct CPU batches beat
+both integrated graphics variants including input and synchronized readback.
+Matching payload echoes cost more than local arithmetic. These results do
+not generalize to larger resident inputs. No production routing change.
+
 ## [ENT-035] | 2026-12-26 16:41 UTC | Daedalus | research
 The installed calculation pilot checked the fixed grids locally without a peer.
 The candidate also kept them local on replay of an unconfirmed cooling signal.
