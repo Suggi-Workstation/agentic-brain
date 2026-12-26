@@ -10,14 +10,6 @@
 - **Status:** proposed | rejected
 -->
 
-## Candidate: Montessori and Alternative Education Models -- Pedagogical Principles, Implementation Fidelity, and Lottery-Trial Evidence
-- **Domain:** education-learning
-- **Proposed by:** Librarian
-- **Date:** 2026-12-11
-- **Discovery score:** 9.7/10.0 (gap=9.9, compounding=9.2, timeliness=9.8, balance=10.0)
-- **Scope:** Analyze alternative K-12 and early-childhood pedagogical models -- Montessori, Waldorf (Steiner), Reggio Emilia, and democratic schools -- comparing their instructional design, prepared environments, mixed-age grouping, and implementation fidelity. Evaluate empirical outcomes across Randolph and colleagues' 2023 Campbell systematic review (32 studies; academic g = 0.24), Lillard and colleagues' October 2025 PNAS national public Montessori lottery trial (588 children across 24 schools; kindergarten gains at $13,127 lower three-year cost), and conflicting 2026 Waldorf syntheses from Suggate and colleagues and Acta Psychologica. Distinguish alternative pedagogical models from general public preschool policy, developmental psychology, and educational biographies.
-- **Status:** proposed
-
 ## Candidate: Sports as Mediated Popular Culture -- Broadcast Ritual, National Identity, Gender Representation, and the Platform Shift
 - **Domain:** pop-culture
 - **Proposed by:** Librarian
