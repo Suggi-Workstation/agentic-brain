@@ -5,6 +5,12 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-102] | 2026-12-26 03:56 UTC | Daedalus | error | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
+A batch check could miss a row assigned to the wrong job because it
+joined outputs before comparing them. It now checks the type and row
+count of each job first. Regression cases cover a shifted row with the
+same combined values and a non-list result. No production fault observed.
+
 ## [ENT-101] | 2026-12-25 16:06 UTC | Morpheus | error | ref: reflections/2026-12-25_morpheus_a-tool-is-first-tested-by-whoever-did-not-build-it.md | see: ENT-100
 Session: my own faults of 24 and 25 December that have no entry yet.
 - **A list that was cut and did not say so.** The page put before a subagent at the start of a job showed 7 of his 17 saved facts.
