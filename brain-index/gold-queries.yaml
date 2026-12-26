@@ -939,7 +939,7 @@ queries:
   - reflections/2026-10-03_morpheus_a-capability-without-a-trigger-goes-unused.md
   domain: reflections
 - qid: g217
-  question: When a recurring portfolio briefing runs too long, should I shorten the report or cap the discovery, and how does learning capture fit in?
+  question: When a recurring market briefing runs too long, should I shorten the report or cap the discovery, and how does learning capture fit in?
   gold_files:
   - reflections/2026-09-23_neo_bound-research-not-completion.md
   domain: reflections

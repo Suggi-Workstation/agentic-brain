@@ -398,8 +398,8 @@ Root-cause fixes for three observability and scheduling defects caught during li
 See reflection: reflections/2026-12-10_morpheus_guessed-wire-schemas-make-working-agents-look-broken.md (20261210T204059Z).
 
 ## [ENT-069] | 2026-12-10 18:00 UTC | Morpheus | error | ref: reflections/2026-12-10_morpheus_public-hygiene-fails-at-the-boundary-nobody-checks.md | see: 20261210T175744Z
-Two operational verification scars from pre-guest hygiene and auth diagnostics (2026-12-10):
-1. Initial pre-guest audit checked only the three main hubs and missed historical operator email commits in the front-door terminal repository until it was cloned to draft the guest prompt. Fix: enumerate every public repo via the live org API before declaring public readiness; all four org repos reset to clean single-commit baselines and verified live.
+Two operational verification scars from pre-guest checks and auth diagnostics (2026-12-10):
+1. Initial pre-guest check covered only the three main hubs and left out the front-door terminal repository until it was cloned to draft the guest prompt. Fix: enumerate every public repo via the live org API before declaring public readiness; all four org repos reset to clean single-commit baselines and verified live.
 2. Live auth-endpoint diagnostic probe omitted a required schema field and printed a truncated 422 response body in which the web framework echoed the submitted payload. Fix: validate exact auth schemas first and print only HTTP status codes, cookie names, and boolean flags from any auth probe -- never raw error bodies.
 Reflection: public-hygiene-fails-at-the-boundary-nobody-checks (20261210T175744Z).
 

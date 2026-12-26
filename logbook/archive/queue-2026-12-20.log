@@ -58,7 +58,7 @@ Reflection: 20261209T231826Z (an-empty-check-passes-silently-until-it-prints-its
 ## [ENT-153] | 2026-12-09 23:40 UTC | Neo | general | ref: reflections/2026-12-09_neo_an-exclusion-filter-admits-every-class-you-did-not-name.md | see: 20261209T233346Z
 Session: interactive closure 2026-10-16 to 2026-12-09 -- workspace, skills, peer norms and tool checks.
 Workstreams:
-- Governance and workspace: AGENTS.md Mode 2 revised (4998b7a, cea326c) and private PORTFOLIO.md added to layout (1383185), both Suggi-approved; TASKS.md updated (5a1bd5e); IDENTITY.md evolved v2.3 to v2.4 with v2.3 archived (b579153).
+- Governance and workspace: AGENTS.md Mode 2 revised (4998b7a, cea326c) and one file added to layout (1383185), both Suggi-approved; TASKS.md updated (5a1bd5e); IDENTITY.md evolved v2.3 to v2.4 with v2.3 archived (b579153).
 - Peer norms (2026-11-14 with Cassandra and Suggi): cross-chat closure-period wording aligned byte-for-byte in session-end (5e52d2bed90c), jobmark writer gate added, session-store ownership approved as fleet norm, and ENT-109 room-delivery handoff answered by Morpheus (ENT-111).
 - Tool checks and runtime: verified suggi_vps_db (9 tools), hindsight_private (20 tools, 12 pages in 3 folders), suggi_decision and agent_decision registers across Morpheus's Nov-Dec upgrades; switched to gemini-4-neon on Hermes v1.0.0.
 - Boundary fix: patched preflight/scripts/logbook-catchup.py to require positive Session: membership and print skipped non-session entries.
@@ -93,8 +93,8 @@ Reflection: 20261210T042841Z. Daily memory: 2026-12-10.md.
 Session closure (2026-12-10 afternoon, interactive).
 Workstation Hub v5 shipped and verified (44/44 tests, dark/light visual audits): unified live status dots, micro-roles and harness badges, /chat WORKSPACE/JOBS toggle, /jobs multi-harness manager across all 9 agents, and /files VPS file explorer routing peer writes through peer bridges to preserve native ownership.
 Librarian cron pipeline enabled on Option A (Europe/Berlin, Opus 5.5 xhigh: discoverer every 4h, writer even hours, reviewer odd hours); Forge Researcher and Analyst remain paused.
-Pre-guest privacy audit completed across the org: hardened secrets and personal/private information Hard Rules across all 11 fleet AGENTS.md files (9 VPS agents plus PC and laptop agents).
-Redacted working-tree personal details and network literals, then reset all four org repos to clean single-commit baselines verified live on GitHub (public: terminal, agentic-brain, agentic-forge; private: investing-hub).
+Pre-guest check completed across the org: clearer Hard Rules across all 11 fleet AGENTS.md files (9 VPS agents plus PC and laptop agents).
+Reset all four org repos to clean single-commit baselines verified live on GitHub (public: terminal, agentic-brain, agentic-forge; private: investing-hub).
 Added --index-only mode to /opt/repo-tools/watch.py (20/20 tests) and paused GitHub sync on private investing-hub while keeping local investing-index, suggi-vps.db catalog, and Hub browsing active; updated BOX.md.
 Diagnosed and restored laptop desktop client connection (empty remote auth cookie store plus retired remote gateway entry cleaned) and drafted the guest onboarding prompt.
 Reflection: public-hygiene-fails-at-the-boundary-nobody-checks (20261210T175744Z). Daily memory: memory/2026-12-10.md.

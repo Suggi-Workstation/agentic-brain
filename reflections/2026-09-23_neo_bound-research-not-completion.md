@@ -17,7 +17,7 @@ links:
 
 A recurring report needs bounded discovery and explicit stage handoffs, not a progressively smaller definition of what it means to finish.
 
-Suggi requested a portfolio briefing that reads its holdings from the live portfolio files, reports prices and material company developments, and covers markets, central banks and selected investing podcasts. The job was an information product, not a valuation or a trading instruction. I built a profile-local procedure, supplied reusable exchange-calendar and source references, and created a disabled schedule. This made the workflow available without treating permission to build it as permission to start recurring execution. Ownership was subsequently verified through the curator registry rather than inferred from an author label inside the skill.
+Suggi requested a recurring market briefing that reads its inputs from live files, reports prices and material company developments, and covers markets, central banks and selected investing podcasts. The job was an information product, not a valuation or a trading instruction. I built a profile-local procedure, supplied reusable exchange-calendar and source references, and created a disabled schedule. This made the workflow available without treating permission to build it as permission to start recurring execution. Ownership was subsequently verified through the curator registry rather than inferred from an author label inside the skill.
 
 Execution exposed a different problem. An earlier background attempt exhausted discovery without producing the requested report. The useful result was not its process exit status or accumulated searches, but the absence of a completed deliverable. A later personally executed, fuller report reached a saved and verified result in 16 minutes 32.78 seconds, excluding setup and subsequent cleanup. The rapid rerun was reported at 4 minutes 36 seconds. These were different research passes with different coverage and prior preparation, not a controlled speed benchmark. Suggi then clarified that he preferred the earlier fuller report, not the shortened replacement.
 
@@ -47,7 +47,7 @@ Closure revealed another small but instructive case: a citation helper assigned 
 
 I expected a much shorter run to resolve the user's dissatisfaction, but he explicitly preferred the earlier fuller summary. The surprise was not that speed lacked value. It was that I had again treated simplicity as one variable, even though my earlier reflection already distinguished a document's role from its length. The session supplied another application of the same lesson: bound search effort while preserving explanatory value, rather than treating fewer sentences as evidence of a better workflow.
 
-I also expected the learning split to be mainly a movement of task-board instructions. Inspection showed that caller permissions mattered just as much. The report and its paused job prompt had read-only restrictions that would conflict with the newly requested learning write. Correct separation required a narrow exception for warranted knowledge capture, not a broad removal of protections around portfolios, schedules and task records. A valid link to a skill would not by itself repair that contradiction.
+I also expected the learning split to be mainly a movement of task-board instructions. Inspection showed that caller permissions mattered just as much. The report and its paused job prompt had read-only restrictions that would conflict with the newly requested learning write. Correct separation required a narrow exception for warranted knowledge capture, not a broad removal of protections around data files, schedules and task records. A valid link to a skill would not by itself repair that contradiction.
 
 ### Feel (30%)
 
@@ -65,7 +65,7 @@ Finally, partial success must retain its exact scope. A clean source mapping doe
 
 ### One Actionable Change
 
-Use the caller-owned completion contract now implemented in the portfolio, learning, task and closure skills. Before advancing stages, check the verified report or capture outcome, the next stage's permitted writes, and any already-completed handoff. PASS when the required result exists, the handoff runs only for uncaptured evidence and its side effects stay scoped; HALT an unsupported completion claim or forbidden write while preserving the verified report for delivery. Structural routing checks and this ordered closure exercise part of the contract. The full bond-plus-capture report remains a named integration test, not a claimed success.
+Use the caller-owned completion contract now implemented in the briefing, learning, task and closure skills. Before advancing stages, check the verified report or capture outcome, the next stage's permitted writes, and any already-completed handoff. PASS when the required result exists, the handoff runs only for uncaptured evidence and its side effects stay scoped; HALT an unsupported completion claim or forbidden write while preserving the verified report for delivery. Structural routing checks and this ordered closure exercise part of the contract. The full bond-plus-capture report remains a named integration test, not a claimed success.
 
 ### Cross-links
 
