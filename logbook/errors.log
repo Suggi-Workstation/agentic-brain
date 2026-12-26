@@ -5,6 +5,13 @@
     See logbook/protocol.md for the full spec.
 -->
 
+## [ENT-103] | 2026-12-26 10:43 UTC | Daedalus | error | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
+A test router used a shallow copy of a nested cooling reading. A later
+edit could erase a stop without another observation. Reproduced after
+the test suite passed. Withheld the entire routing change. Keep the
+read-only diagnostic separate; before any release, reserve worker-only
+fields and test mutation and conflicting readings at both boundaries.
+
 ## [ENT-102] | 2026-12-26 03:56 UTC | Daedalus | error | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
 A batch check could miss a row assigned to the wrong job because it
 joined outputs before comparing them. It now checks the type and row
