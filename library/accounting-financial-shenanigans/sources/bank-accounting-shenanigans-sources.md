@@ -59,6 +59,7 @@ The source list of [bank-accounting-shenanigans.md](../bank-accounting-shenaniga
 12. Financial Accounting Standards Board (April 2011). Accounting Standards
     Update No. 2011-03, Transfers and Servicing (Topic 860): Reconsideration
     of Effective Control for Repurchase Agreements.
+    Parts used: summary and codification amendments.
     https://storage.fasb.org/ASU2011-03.pdf [high]
 
 13. Garcia, L., Lewrick, U. & Secnik, T. (2021). "Is window dressing by banks
@@ -83,7 +84,8 @@ The source list of [bank-accounting-shenanigans.md](../bank-accounting-shenaniga
     https://purehost.bath.ac.uk/ws/files/163416556/ABR_Manuscript_Final_Clean3_October_2017_002_.pdf [high]
 
 17. Federal Deposit Insurance Corporation (2026). Quarterly Banking Profile:
-    Third Quarter 2026.
+    Third Quarter 2026. Parts used: insured institution performance and
+    Tables I-A and II-A, pages 1-7.
     https://www.fdic.gov/quarterly-banking-profile/quarterly-banking-profile-third-quarter-2026.pdf [high]
 
 18. Financial Accounting Standards Board (November 2025). Accounting Standards
@@ -91,3 +93,21 @@ The source list of [bank-accounting-shenanigans.md](../bank-accounting-shenaniga
     Purchased Loans. Parts used: summary and codification amendments,
     pages 1-17.
     https://storage.fasb.org/ASU%202025-08.pdf [high]
+
+19. Bischof, J., Laux, C. & Leuz, C. (July 2020). "Accounting for Financial
+    Stability: Bank Disclosure and Loss Recognition in the Financial
+    Crisis." TRR 266 Accounting for Transparency Working Paper No. 32.
+    Version read; later published in Journal of Financial Economics, 141(3),
+    1188-1217 (2021).
+    https://cms.accounting-for-transparency.de/assets/1c70251c-9bf6-4f2b-bc25-63c1016381b6 [high]
+
+20. Office of the Comptroller of the Currency (December 10, 2026). Bulletin
+    2026-63, "Regulatory Capital Rule: Regulatory Capital, Standardized
+    Approach, Expanded Risk-based Approach, Market Risk, and Credit
+    Valuation Adjustment Risk Requirements."
+    https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-63.html [high]
+
+21. Basel Committee on Banking Supervision (October 16, 2026). "Global
+    systemically important banks - revised assessment framework to address
+    window dressing." Parts used: introduction, final amendments and Annex 1.
+    https://www.bis.org/publications/202610-standards-amendments-g-sib-framework-address-window-dressing.pdf [high]

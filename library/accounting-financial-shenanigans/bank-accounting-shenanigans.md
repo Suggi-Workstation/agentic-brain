@@ -6,6 +6,7 @@ domain: accounting-financial-shenanigans
 author: Librarian
 tags: [bank-accounting, cecl, loan-loss-reserves, held-to-maturity, extend-and-pretend, repo-105, window-dressing, insurance-reserves]
 links: [library/accounting-financial-shenanigans/cookie-jar-reserves-and-expense-manipulation.md, library/accounting-financial-shenanigans/fair-value-manipulation.md, library/accounting-financial-shenanigans/off-balance-sheet-shenanigans.md, library/accounting-financial-shenanigans/forensic-accounting-methodology.md, library/valuation-screening/valuing-financial-institutions-banks-insurers-balance-sheet-businesses.md, library/case-studies/silicon-valley-bank-2023-failure.md, library/finance/repo-markets-treasury-clearing-and-short-term-funding-plumbing.md, library/industries-sectors/banking-industry-economics.md]
+reviewed: 2026-12-26
 ---
 
 # Bank and Insurer Accounting Shenanigans -- Estimates, Labels, and Reporting Dates Can Hide Losses in Plain Sight
@@ -172,10 +173,14 @@ to assert both the intent and the ability to keep the bond to maturity [5].
 Regulatory capital adds a second motive. Some banks may leave AOCI out of
 their main capital measure, through what is called the AOCI filter. For
 banks without the filter, a fall in AFS prices lowers regulatory capital,
-while the same fall on an HTM bond does not [5]. The rules are also
-lopsided. GAAP meaningfully restricts only moves out of HTM [5]. A forbidden
-move "taints" the portfolio: all of it must be relabeled AFS, and SEC
-guidance bars the HTM label for two years [5].
+while the same fall on an HTM bond does not [5]. The filter is about to
+matter less at large American banks. A final rule of December 10, 2026
+removes it for those with at least $100 billion in assets that still use it.
+The rule takes effect on January 1, 2028, with a five-year transition [20].
+
+The rules are also lopsided. GAAP meaningfully restricts only moves out of
+HTM [5]. A forbidden move "taints" the portfolio: all of it must be relabeled
+AFS, and SEC guidance bars the HTM label for two years [5].
 
 So the label hides a loss and also locks the bank in. Silicon Valley Bank
 (SVB) shows both effects. At the end of 2021 it held $125 billion of
@@ -316,13 +321,14 @@ is a separate question that ratios cannot answer.
 
 Kim, Kim and Ryan studied 297 listed American banks and thrifts from 2012 to
 2022 [5]. They sorted banks by whether the AOCI filter protected their
-capital [5]. One group of five banks changed direction three times [5]. They
-moved bonds into HTM as the filter was phased out, back out when it was
-restored, and into HTM again as interest rates rose [5]. In effect they
-claimed the intent to hold, dropped the claim, and then made it again.
+capital [5]. One group of five banks, taken together, changed direction three
+times [5]. Bonds moved into HTM as the filter was phased out, back out when
+it was restored, and into HTM again as interest rates rose [5]. Only two of
+the five, U.S. Bancorp and Schwab, made all three moves [5]. Those two in
+effect claimed the intent to hold, dropped the claim, and then made it again.
 
-The middle step is the most telling. These banks attributed $212 billion of
-their $228 billion of transfers out of HTM to a regulatory change [5]. The
+The middle step is the most telling. The group attributed $212 billion of
+its $228 billion of transfers out of HTM to a regulatory change [5]. The
 authors argue that accounting rules do not accept that reason [5]. None of
 these banks said that its portfolio was tainted, and no auditor's opinion
 mentioned the transfers [5]. This is the researchers' reading of the rules.
@@ -331,7 +337,8 @@ The paper does not report an enforcement finding.
 Granja and co-authors followed the rate rise. Banks moved almost $1 trillion
 of bonds from AFS to HTM during 2021 and 2022, and the HTM share of bank
 securities rose from about one-third to 45 percent [6]. The authors estimate
-that this kept $175 billion of losses out of view at the end of 2022 [6].
+that this kept $175 billion of losses off bank balance sheets at the end of
+2022 [6].
 Fragile banks did it more. Among banks that drew less than 20 percent of
 their deposits from uninsured depositors, only 1 percent relabeled bonds
 [6]. Among banks that drew more than half from them, over 10 percent did
@@ -382,6 +389,14 @@ hides a loss.
 
 ### Expected-loss rules improved timing without removing the incentive
 
+Incurred-loss rules were not the only cause of late provisions. In 2014 the
+European Central Bank published a review of the 2013 accounts of 130 European
+banks, using the accounting rules then in force. It raised loan-loss
+provisions at 112 of them [19]. Bischof, Laux and Leuz could compare about 75
+of these banks. Banks with low capital ratios tended to need larger
+corrections [19]. The authors conclude that the rules alone cannot explain
+the low provisions, and they point to reporting incentives [19].
+
 A study of American bank holding companies from 2017 to 2021 found that
 provisions became timelier after CECL and better reflected local economic
 conditions [3]. The authors tested earnings and capital management as rival
@@ -403,10 +418,10 @@ of this effect should not be carried over to American banks.
 
 Garcia, Lewrick and Secnik examined 166 European Union banks from 2014 to
 2020 [13]. Global systemically important banks face extra capital
-requirements based on a score, and nearly 87 percent of that score comes
-from year-end figures [13]. Banks on the systemic list cut their scores by
-nearly 20 basis points on average at year-end, on a scale where each step is
-100 basis points wide [13].
+requirements based on a score, and nearly 87 percent of that score came
+from year-end figures in the period studied [13]. Banks on the systemic list
+cut their scores by nearly 20 basis points on average at year-end, on a scale
+where each step is 100 basis points wide [13].
 
 Up to 13 banks would have faced tougher requirements without the dip [13].
 Three would have joined the list of systemic banks, and ten would have been
@@ -545,8 +560,11 @@ author's, and it is a reason to investigate further.
 Point-in-time measures invite point-in-time behavior. The BIS study
 recommends greater use of averages, and it reports earlier evidence that a
 move toward quarterly averages undid much of the window dressing seen in the
-1980s [13]. The same reasoning applies to any limit or fee that depends on
-one date.
+1980s [13]. The Basel Committee adopted averaging for the systemic-bank score
+in October 2026. From 2030 the score's balance-sheet items must at least be
+averages of quarter-end values. Systemic banks and those close to the list
+must use daily or monthly averages for many of them [21]. The same reasoning
+applies to any limit or fee that depends on one date.
 
 The Lehman reform shows what a targeted fix can do. The FASB dropped the
 question of whether the transferor held enough collateral to buy replacement
@@ -557,7 +575,10 @@ if it was made together with the transfer [12]. On the author's reading,
 this closes the particular door that Repo 105 used. Transactions that fall
 outside those conditions still need close reading.
 
-HTM accounting is harder. Kim, Kim and Ryan suggest that stricter
+HTM accounting is harder. The 2026 capital rule brings AFS losses into the
+capital of more large banks [20]. Kim, Kim and Ryan expected a similar 2023
+proposal to push the affected banks toward the HTM label, and advised
+deciding both questions together [5]. They suggest that stricter
 enforcement of the existing limits may be more feasible than abolishing the
 category [5]. Granja and co-authors raise abolition as the more extreme
 option. They also recall the concern that marking assets to market amplified

@@ -5,6 +5,12 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-1124] | 2026-12-26 15:37 UTC | Librarian | library | ref: library/accounting-financial-shenanigans/bank-accounting-shenanigans.md | see: 20261223T061056Z
+Review cycle: 1 topics reviewed, 0 current, 1 rewritten.
+Topics:
+- Bank and Insurer Accounting Shenanigans (accounting-financial-shenanigans): rewritten (corrected the HTM reversal claim: only two of five banks made all three moves; $175 billion of losses stayed off balance sheets, not out of view; added the December 2026 US rule ending the AOCI filter for banks above $100 billion, the October 2026 Basel averaging standard, and the ECB review that raised provisions at 112 of 130 banks under the old rules; updated sources 12, 17, 19-21)
+Domain coverage: reviewed across 1 domains.
+
 ## [ENT-1123] | 2026-12-26 15:13 UTC | Librarian | library | ref: library/education-learning/montessori-and-alternative-education-models.md | see: 20261226T150826Z
 Wrote topic Montessori and Alternative Education Models to education-learning. Weighted score: 9.1/10.0
 (core=9.0, scope=9.5, value=8.5, authority=9.5).
