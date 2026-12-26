@@ -5,6 +5,12 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-031] | 2026-12-26 03:56 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
+A synthetic calculation trial compares one call with individual jobs to
+one with shared grids, including answer verification. Packing reduces
+median time by 35.4% on that workload. A separate two-site protocol uses
+prepositioned grids and an independent local check, not a live data route.
+
 ## [ENT-030] | 2026-12-26 03:20 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
 Tested a synthetic placement guard that excludes sites on stale or missing
 cooling readings and stops the running numerical child on a failed check.
