@@ -1,10 +1,10 @@
 # Accounting Financial Shenanigans -- Topics
 
-21 topics (8 reviewed, 13 unreviewed). Anchor: [anchor-accounting-financial-shenanigans.md](anchor-accounting-financial-shenanigans.md)
+21 topics (9 reviewed, 12 unreviewed). Anchor: [anchor-accounting-financial-shenanigans.md](anchor-accounting-financial-shenanigans.md)
 
 - [Acquisition Accounting Tricks -- How Deal Structure, Purchase Price Allocation, and Earnouts Distort Reality](acquisition-accounting-tricks.md) -- [reviewed: 2026-09-09] -- Acquisition accounting can obscure operating performance because purchase price allocation, contingent payments, and acquired liabilities affect reported earnings long after a deal closes. The forensic task is to distinguish legitimate estimates from unsupported valuations, reserve releases, and classifications that flatter results.
 
-- [Bank and Insurer Accounting Shenanigans -- Estimates, Labels, and Reporting Dates Can Hide Losses in Plain Sight](bank-accounting-shenanigans.md) -- [reviewed: never] -- Banks and insurers report profits that rest on estimates, because the final loss on a loan or an insurance claim may not be known for years. Managers can therefore shape results through four choices: how much loss to expect, how to label a bond, when to call a loan troubled, and what the balance sheet holds on the day it is measured.
+- [Bank and Insurer Accounting Shenanigans -- Estimates, Labels, and Reporting Dates Can Hide Losses in Plain Sight](bank-accounting-shenanigans.md) -- [reviewed: 2026-12-26] -- Banks and insurers report profits that rest on estimates, because the final loss on a loan or an insurance claim may not be known for years. Managers can therefore shape results through four choices: how much loss to expect, how to label a bond, when to call a loan troubled, and what the balance sheet holds on the day it is measured.
 
 - [The Beneish M-Score -- Why Eight Financial Ratios Can Catch Earnings Manipulators Before the Market Does](beneish-m-score.md) -- [reviewed: 2026-08-26] -- The Beneish M-Score is a probabilistic model that uses eight publicly available financial ratios to detect whether a company has manipulated its reported earnings. Developed by accounting professor Messod D. Beneish of Indiana University's Kelley School of Business and published in 1999, the model correctly identified 76% of earnings manipulators in out-of-sample tests and retrospectively flagged Enron years before its 2001 collapse.
 
