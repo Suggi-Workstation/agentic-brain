@@ -40,9 +40,10 @@ Studies: QUESTION -> PLAN -> PLAN REVIEW -> ANALYSIS -> CHECK -> PAPER -> PAPER 
 
 | Who | In the Forge | In a study |
 |:--|:--|:--|
-| Author or lead: a core agent, for itself or for the owner | writes the idea with its success and failure criteria | asks the question and writes the paper |
+| Author or lead: a core agent, for itself or for the owner | writes the idea with its success and failure criteria | asks the question and decides any change to it |
 | Researcher | plans the test, runs it | plans the study, does the calculations |
 | Analyst | reviews the plan, judges the result | reviews the plan, repeats the calculations, reviews the paper |
+| Professor | no role | writes and corrects the paper from checked evidence |
 
 The lead of a study is the expert on its subject, and the question stands as he
 wrote it. Planner and reviewer decide how it is answered; whether it is worth
@@ -57,15 +58,19 @@ the study.
 A question is written as single lines: what is expected, what would speak
 against it, what would leave it open, which conditions hold, and what has to be
 shown at the end. The plan carries every line word for word under a number, the
-analysis and the paper answer every number, and a program compares them. So
-nobody can drop, soften or forget one on the way.
+analysis and the paper answer each point. A program checks the lines in the
+plan and looks for the numbered findings in the paper. The reviewer must
+check that the text actually answers them.
 
 Each run does one stage and starts fresh from the repository, so nothing
 depends on what a conversation still remembers. A review can send the work back
 for named changes: twice per idea; in a study twice until the calculations are
 accepted and twice for the paper. After that the idea is declined; a study goes
-on, and its paper names the open points as limits. Every result becomes a paper,
-also an empty or unwelcome one.
+on, and the first page of the paper states any unresolved objections. Finished
+means the review is over, not that every claim survived. Report an unwelcome
+result. Distinguish evidence against the expectation from an estimate too
+imprecise to decide, or a question the available data cannot answer. Say what
+changed, what did not and what evidence would change the answer.
 
 ## Kinds
 
@@ -116,7 +121,8 @@ calculate in a study:
 3. The first programs freeze the sample. Everything after reads only the frozen
    copy, because the database changes every night.
 4. Data held back for the final test stays out of sight until a run asks for
-   it, and each opening is recorded.
+   it. The paper check counts access across rounds, failed runs included.
+   Repeated access requires an exploratory label, not a fresh confirmation.
 5. Every figure is reported by a program under a name. The paper's appendix
    names the value and the run behind each figure, and a check compares them.
 6. The reviewer runs the recorded programs again and compares every value.
@@ -131,7 +137,10 @@ that reads is tested first: an agent reads a random part of the same texts befor
 it, and the paper shows how often the two agree. "The data does not exist" may be
 said only after looking in all these places.
 
-No program can tell whether a figure means what the sentence says. In papers by
+Before drafting, the Professor pairs each main claim with the permitted
+conclusion, statistic, group, dates, unit and run or original source. Trace the
+abstract and conclusion as carefully as the results. A matching number alone
+cannot tell whether a figure means what the sentence says. In papers by
 AI agents most unsupported figures did exist in the files, but came from another
 run, measure or experiment [4]. That question is the reviewer's main work.
 
@@ -153,17 +162,19 @@ run, measure or experiment [4]. That question is the reviewer's main work.
    With `--hold` the row waits until someone lets it go.
 2. A small dispatcher program sees the commit, reads the board and gives each
    free worker the row that has waited longest. There is no schedule and no
-   model call in that choice. Researcher and Analyst work at the same time, each
-   on one idea or study.
+   model call in that choice. Researcher, Analyst and Professor can work in
+   parallel on separate projects, one assignment per worker.
 3. The worker reads its stage procedure, does that one stage and writes only in
    the folder of its project. One program commits it: it checks the file, its
    verdict and the next stage, updates the row, writes the log entry, and holds a
    lock only for that moment. The commit starts the next step.
-4. A study that is ready for its paper waits for its lead. The dispatcher calls
-   the lead in its own chat, also when the paper was sent back, when a line of the
-   question needs a decision and when the study or idea has ended. A busy lead
-   gets the message when it is free; a repeated call arrives once; a step that
-   stays open brings one reminder, then a call to the operator. Other rows go on.
+4. After the Analyst clears the analysis, the dispatcher assigns a Kanban card
+   to the Professor (`study-paper`). The Analyst reviews the paper on a
+   different model family. A writing correction returns to the Professor. A
+   missing calculation goes to the Researcher and through a fresh check; the
+   writer does not change the evidence. Only a question needing a decision
+   or the final outcome goes to the lead's chat. An unresolved question
+   brings one reminder and then a call to the operator. Other work continues.
 5. Every ending, and every run that got stuck, is also written once to the shared
    logbook. A run that fails or leaves the board unchanged holds only its own
    row, and the operator is called.

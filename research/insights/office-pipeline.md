@@ -38,7 +38,7 @@ one reader, and never the source of truth itself [1].
  owner --asks--> core agent --submit--> repository: folder, board, log
                      ^                      |  a commit
       message in     |                      v
-      its own chat   +------------- dispatcher --starts--> Researcher, Analyst
+      its own chat   +------------- dispatcher --starts--> Researcher, Analyst, Professor
                                         |                       |
                                         | status file           | one commit per step
                                         v                       v
@@ -66,19 +66,18 @@ to be kept in step by hand.
 
 1. A core agent submits its question. One commit adds the folder, the row on the
    board and the log entry. Submitted on hold, it waits until someone says go.
-2. The commit wakes the dispatcher. It makes no model call. The Researcher and
-   the Analyst each get the row that waited longest for them, one row each, so
-   two projects move at the same time. This is a pull system with a limit of one
-   per worker: new work is taken only when a worker is free [2].
-3. The kind of the project decides in which harness, and so on which model
-   family, a step runs. The work and its review never share one.
+2. The commit wakes the dispatcher. It chooses without a model call. Each of
+   Researcher, Analyst and Professor takes one eligible row, oldest first.
+   This is a pull system: a worker takes new work only when free [2].
+3. The kind decides which program runs the analysis and which checks it.
+   Professor receives drafts and corrections on Kanban. Analyst reviews each
+   paper on a different model family, regardless of who asked the question.
 4. The worker reads the procedure of its step, does this one step, writes one
    file and calls the commit program. That commit is the signal for the next step.
-5. Steps of the lead are a message in the lead's own chat, sent through the
-   Hud's chat route: the paper is due, it was sent back, a line of the question
-   needs a decision, or the project has ended. A busy agent gets it when it is
-   free. A repeated message arrives once. After three hours comes a reminder,
-   after six the operator.
+5. The lead gets a chat message for an unworkable requirement or the final
+   result. An unanswered question brings a reminder after three hours, then
+   an operator call after six. Drafts never wait on a chat. A missing
+   calculation returns to analysis and another check.
 6. The last step writes the finished paper into the folder and removes the row.
    The ending is also noted in the shared logbook, and every agent's search finds
    the paper.
@@ -94,7 +93,7 @@ commit or a restart of the server.
 | working | an agent is at this step now | the mark of the run moves, the worker's box is lit and names step and subject |
 | waiting | the step is ready, its worker is busy elsewhere | still, with the step it waits at |
 | on hold | nothing starts until someone says go | still, and says so |
-| lead | the paper or a decision is the lead's | names the lead |
+| lead | a condition of the question needs a decision | names the lead |
 | stopped | a run failed or left nothing | stands out, the operator knows |
 | not known | the status file is missing, malformed, or older than five minutes although it says somebody works | says "not known", never "idle" |
 
@@ -126,8 +125,9 @@ failed request leaves the last picture standing.
   own. Home draws its steps in the same way, with the state of the jobs as the record.
 - **Investing:** its page, data and tools belong to the investing agents. Studies
   read this data, whole annual reports included, and change nothing there.
-- **Jobs:** lists what runs on a schedule. Research is not there, because a
-  commit starts it, not a clock.
+- **Jobs:** lists workers, but Professor has no scheduled job or job controls.
+  A committed study step starts the assignment, not a clock. The activity
+  history uses the recorded writer, not the current assignment rule.
 - **Knowledge and search:** papers, plans and reviews enter the catalog with the
   next index pass, so the next question starts from what is known.
 
