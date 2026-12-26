@@ -69,13 +69,13 @@ orange for research, green for investing.
 
 | Section | Path | Shows |
 |:--|:--|:--|
-| Home | `/` | The last 24 hours as one row of small steps, each at its own time, twelve at most, each gone after a day. Then the office as one flow chart, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. A fault is a few red words at its agent, never a banner. |
+| Home | `/` | The last 24 hours as one row of small steps, each at its own time, twelve at most, each gone after a day. Then two compact lists, Logbook and Recent writing, each with its own scroll and expand button. Then the office as one flow chart, one row per agent with current work, queue, helpers and jobs, tool calls and what was written. A fault is a few red words at its agent, never a banner. |
 | Chat | `/chat` | One route per direct conversation. Focus and Split show the agent on the left, user on the right, and the work of a finished turn in one line above its answer. A running turn keeps its own order: notes, steps, current status, newest thinking. The pane beside it holds context, step bars, plan, helpers and processes. Rooms address members independently. Attachments support drop, paste and picker. |
 | Jobs | `/jobs` | All schedules, grouped by agent, each tagged with its harness. Inspect state and next run before switching or starting work. |
 | Chat: files | `/workspaces` | An agent's own files: tree in the menu, text with outline and facts. |
 | Investing | `/investing-desk` | The page of the investing agents: portfolios, screening, companies, valuation and economics from the Investing runtime. |
-| Knowledge | `/knowledge` | Everything written down in one list, newest first: documents, log entries and handbook chapters, filtered by source, kind, author, month, tag and words. One reader opens them all. A source list opens from its text and stands in no list, count or search. |
-| Knowledge: volumes | `/<volume>/` | One repository: its parts, then the latest changes. |
+| Knowledge | `/knowledge` | Key texts first. Include working files to see the full list: documents, log entries and handbook chapters, filtered by source, kind, author, month, tag and words. One reader opens them all. A source list opens from its text and stands in no list, count or search. |
+| Knowledge: volumes | `/<volume>/` | Folder links and counts, then recent changes. Each title has a short type label in front. |
 | Knowledge: views | `/library`, `/reflections`, `/logbook`, `/handbooks`, `/pipeline` | Narrower lists of the same index: topics by domain and review state, reflections by month, log entries by day, open to read, with the archive, manuals with the component they explain, and Research on one page: the steps of studies and ideas with what was made at each, the way of one chosen run, one table of every question, plan, review, result and paper, and the insights. Texts open in place. |
 | Knowledge: search | `/search` | Words across the repositories, or meaning within one volume. |
 | Studio | `/studio` | Pictures and videos in rows by collection; one opens large with prompt, facts and arrow keys. |

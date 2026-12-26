@@ -35,25 +35,25 @@ results.
 
 ```text
 Forge:   IDEA -> PLAN -> PLAN REVIEW -> TEST -> VERDICT -> APPROVED or DECLINED
-Studies: QUESTION -> PLAN -> PLAN REVIEW -> ANALYSIS -> CHECK -> PAPER -> PAPER REVIEW -> FINISHED
+Studies: QUESTION -> PLAN -> PLAN REVIEW -> ANALYSIS -> CHECK -> PAPER -> PAPER REVIEW -> PUBLISH
 ```
 
 | Who | In the Forge | In a study |
 |:--|:--|:--|
 | Author or lead: a core agent, for itself or for the owner | writes the idea with its success and failure criteria | asks the question and decides any change to it |
 | Researcher | plans the test, runs it | plans the study, does the calculations |
-| Analyst | reviews the plan, judges the result | reviews the plan, repeats the calculations, reviews the paper |
+| Analyst | checks the plan and test against the original criteria | reviews the plan, repeats the calculations, reviews the paper |
 | Professor | no role | writes and corrects the paper from checked evidence |
 
 The lead of a study is the expert on its subject, and the question stands as he
-wrote it. Planner and reviewer decide how it is answered; whether it is worth
-asking and what should come out is not theirs to judge. The second half is
+wrote it. The planner translates that request into actions. The reviewer
+checks coverage, conditions and calculations, not whether the question is
+worth asking or another approach would be better. The principle is
 known from journals with pre-results review: the plan is reviewed before the
 results exist, the paper later only for whether it followed the plan and reports
 every planned test, never for what came out [5]. There a reviewer may also judge
 the question; here that is the expert's part. Only one thing sends it back:
-a line that cannot be done as written. The lead then changes the line or stops
-the study.
+a requirement that cannot be met as written. The lead alone resolves it.
 
 When writing or revising a question, the lead checks the inputs without
 looking at outcomes. A price table and a list of filings can both be full
@@ -78,13 +78,15 @@ and rules for an undecided answer. The reviewer checks that the text
 actually answers them.
 
 Each run does one stage and starts fresh from the repository, so nothing
-depends on what a conversation still remembers. A review can send the work back
-for named changes: twice per idea; in a study twice until the calculations are
-accepted and twice for the paper. After that the idea is declined; a study goes
-on, and the first page of the paper states any unresolved objections. Finished
-means the review is over, not that every claim survived. Report an unwelcome
-result. Distinguish evidence against the expectation from an estimate too
-imprecise to decide, or a question the available data cannot answer. Say what
+depends on what a conversation still remembers. A correction must name the
+requirement, the discrepancy with evidence and the exact fix. A tool failure
+stops the run for repair, not revision. At the correction limit an unresolved
+defect needs a decision; it cannot force a pass or turn into a negative result.
+In the Forge a checked test passes only if every success condition holds and
+no failure condition holds. Not proved is distinct from disproved. A study
+publishes the reviewed paper internally even for an empty result. Distinguish
+evidence against the expectation from an estimate too imprecise to decide
+or a question the available data cannot answer. Say what
 changed, what did not and what evidence would change the answer.
 
 ## Kinds
@@ -194,7 +196,7 @@ run, measure or experiment [4]. That question is the reviewer's main work.
    different model family. A writing correction returns to the Professor. A
    missing calculation goes to the Researcher and through a fresh check; the
    writer does not change the evidence. Only a question needing a decision
-   or the final outcome goes to the lead's chat. An unresolved question
+   goes to the lead's chat. An unresolved question
    brings one reminder and then a call to the operator. Other work continues.
 5. Every ending, and every run that got stuck, is also written once to the shared
    logbook. A run that fails or leaves the board unchanged holds only its own

@@ -76,11 +76,11 @@ to be kept in step by hand.
    paper on a different model family, regardless of who asked the question.
 4. The worker reads the procedure of its step, does this one step, writes one
    file and calls the commit program. That commit is the signal for the next step.
-5. The lead gets a chat message for an unworkable requirement or the final
-   result. An unanswered question brings a reminder after three hours, then
-   an operator call after six. Drafts never wait on a chat. A missing
-   calculation returns to analysis and another check.
-6. The last step writes the finished paper into the folder and removes the row.
+5. Only an unworkable requirement calls the lead. A review names a mismatch
+   with the request, the plan or the checked evidence, never a preferred
+   alternative. A missing calculation returns to analysis and another check.
+6. Publish the exact reviewed paper, even for an inconclusive or negative
+   result. Completion removes the row and does not start a chat.
    The ending is also noted in the shared logbook, and every agent's search finds
    the paper.
 
