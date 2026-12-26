@@ -61,7 +61,13 @@ yet have no companies in common on the date that matters. Under Material
 the lead cites the coverage, explains when the inputs were available, names
 gaps, allowed alternatives and dependencies. The submission and revision
 programs check for that record, not its truth. The Researcher checks the
-evidence independently.
+evidence independently. A claim about all cases needs a check of the
+starting list before any filters are applied.
+
+The checks follow the evidence, not the subject. For a review without
+calculations the Analyst repeats the selection of sources and checks the
+passages behind the findings. For company histories the checks include
+filing dates and companies that disappeared.
 
 A question is written as single lines: what is expected, what would speak
 against it, what would leave it open, which conditions hold, and what has to be
@@ -143,8 +149,11 @@ decision model answer the same questions about many reports. The workers
 themselves also search papers, the web and our own repositories. What a program
 got from outside is frozen like the rest, answers of the model included. A model
 that reads is tested first: an agent reads a random part of the same texts before
-it, and the paper shows how often the two agree. "The data does not exist" may be
-said only after looking in all these places.
+it, and the paper shows how often the two agree. Each role checks its own
+access on the first necessary read. An empty answer calls for a check of the
+source and filters. If a required read fails and no permitted equivalent
+works, that project stops for repair. It is not evidence that records are
+missing or a reason to send the question back.
 
 Before drafting, the Professor pairs each main claim with the permitted
 conclusion, statistic, group, dates, unit and run or original source. Trace the
