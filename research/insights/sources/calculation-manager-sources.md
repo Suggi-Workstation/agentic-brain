@@ -1,0 +1,18 @@
+# Sources: Calculation Manager: choose the method before the machine
+
+The source list of [calculation-manager.md](../calculation-manager.md).
+
+[1] https://cvw.cac.cornell.edu/parallel/efficiency/amdahls-law -- Cornell Center for Advanced Computing: Amdahl's Law
+[2] https://distributed.dask.org/en/stable/locality.html -- Dask: Data Locality
+[3] https://distributed.dask.org/en/stable/efficiency.html -- Dask: Efficiency
+[4] https://numpy.org/numpy-financial/latest/_api_stubs/numpy_financial.npv.html -- NumPy Financial: Net present value and time zero
+[5] https://numpy.org/doc/stable/reference/generated/numpy.matmul.html -- NumPy: Matrix product
+[6] https://docs.nersc.gov/tools/performance/roofline -- NERSC: Roofline Performance Model
+[7] https://numpy.org/doc/stable/reference/generated/numpy.cov.html -- NumPy: Covariance and normalization
+[8] https://numpy.org/doc/stable/reference/generated/numpy.linalg.multi_dot.html -- NumPy: Matrix chain evaluation order
+[9] https://www.sqlite.org/eqp.html -- SQLite: EXPLAIN QUERY PLAN
+[10] https://duckdb.org/docs/2.0/guides/performance/indexing -- DuckDB: Indexing, zonemaps and ART scans
+[11] https://numpy.org/doc/stable/reference/generated/numpy.isclose.html -- NumPy: Numerical tolerances
+[12] https://distributed.dask.org/en/stable/resilience.html -- Dask: Resilience
+[13] https://numpy.org/doc/stable/reference/random/parallel.html -- NumPy: Parallel random number generation
+[14] https://numpy.org/doc/stable/reference/random/compatibility.html -- NumPy: Random stream compatibility
