@@ -5,6 +5,14 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-033] | 2026-12-26 10:43 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
+Passive cooling checks now distinguish a quiet idle reading from lost
+rotation or unavailable sensors in the test build. None grants admission.
+Replaying the idle trace through both client paths kept all three synthetic
+operations on the server. No worker connection was attempted.
+A separate check of disclosed finance examples rejected a return above
+the search range instead of reporting the endpoint. No study was started.
+
 ## [ENT-032] | 2026-12-26 10:10 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
 Replayed a stopped fan reading against the installed qualification guard
 with other admission conditions favorable. All three synthetic operations
