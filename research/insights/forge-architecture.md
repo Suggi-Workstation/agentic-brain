@@ -55,12 +55,21 @@ the question; here that is the expert's part. Only one thing sends it back:
 a line that cannot be done as written. The lead then changes the line or stops
 the study.
 
+When writing or revising a question, the lead checks the inputs without
+looking at outcomes. A price table and a list of filings can both be full
+yet have no companies in common on the date that matters. Under Material
+the lead cites the coverage, explains when the inputs were available, names
+gaps, allowed alternatives and dependencies. The submission and revision
+programs check for that record, not its truth. The Researcher checks the
+evidence independently.
+
 A question is written as single lines: what is expected, what would speak
 against it, what would leave it open, which conditions hold, and what has to be
 shown at the end. The plan carries every line word for word under a number, the
 analysis and the paper answer each point. A program checks the lines in the
-plan and looks for the numbered findings in the paper. The reviewer must
-check that the text actually answers them.
+plan and looks for each number in the paper's body, including conditions
+and rules for an undecided answer. The reviewer checks that the text
+actually answers them.
 
 Each run does one stage and starts fresh from the repository, so nothing
 depends on what a conversation still remembers. A review can send the work back
