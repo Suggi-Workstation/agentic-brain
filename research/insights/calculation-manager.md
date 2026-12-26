@@ -16,11 +16,12 @@ links:
 
 # Calculation Manager: choose the method before the machine
 
-The Calculation Manager is a design for investment agents that need a checked
-answer quickly. It lives in this blueprint. Its proposed home is beside the
-read-only data service on the virtual private server (VPS). The manager picks
-an algorithm, a batch size and a place to run it. The calculations have been
-tested; the dispatcher and remote workers are not deployed.
+Compute is a shared calculation tool for investment agents on a virtual
+private server (VPS). Its job is to return a checked answer and a receipt,
+or explain why it cannot. The server build works in a test client. Operator
+installation and verification in the intended clients remain open. The
+Calculation Manager below describes both that working core and the proposed
+extensions for data retrieval and remote workers.
 
 **Default: compute where the data lives.** If the question is how many firms
 pass a screen in each year, ask the database for one row per year. Do not send
@@ -28,7 +29,57 @@ the entire history to a second computer to count it. A better candidate for a
 spare machine is a long simulation that needs only a small, approved set of
 parameters and returns a small summary.
 
-## Follow one request
+## What works in the VPS build
+
+One Model Context Protocol (MCP) tool, `compute`, accepts a named operation
+and bounded integer arrays. The client launches a local process and exchanges
+newline-delimited messages on standard input and output (stdio).[15][16]
+The tool cannot take SQL, code, paths or a destination. It operates on inputs
+the caller already has. It does not open a live database or call other machines.
+
+| Operation | Inputs and convention | Answer in input order |
+|:--|:--|:--|
+| `present_value` | `unit=cents_bps`, one three-letter `currency` label, `years` 1 through H, `cash` rows in cents, `rates` in annual basis points | Cents by forecast and rate; no terminal value |
+| `returns` | `unit=bps`, `periods` 1 through N, rows of `returns` by asset, rows of `weights` by portfolio; both in basis points | Fractional return by portfolio and period |
+| `variance` | Same as returns; fixed nonnegative weights sum to 10,000 per portfolio | Population variance in squared fractional units |
+| `annual_counts` | `unit=year`, contiguous known coverage `years` and one `row_years` entry per supplied row | Row count for each covered year, including known zeros |
+
+A basis point is 1/10,000. Discounting 11,000 and 12,100 cents at the ends
+of years one and two at 1,000 basis points gives 20,000 cents.
+The caller must align asset columns and establish coverage, scale, currency
+and data version. A missing year inside the declared calendar fails. A false
+claim of coverage cannot be detected from row years alone.
+
+**How the second check works.** For a rate `b` in basis points and horizon H,
+put each year-t cash flow over the common denominator `(10000+b)^H`. Its
+numerator is `cash[t] * 10000^t * (10000+b)^(H-t)`. Sum integers, then round
+once to the nearest cent, ties to even. Compare the binary candidate as its
+exact integer ratio by cross-multiplication. Reject different rounded cents
+or error over 0.001 cent. Rounding both sides to floating point first can
+hide a discrepancy.
+
+For portfolio checks, the dot product of integer returns and weights gives
+`u[t]` in units of `1/10^8`. Use integer sums before the final division:
+
+    population variance = (N * sum(u^2) - sum(u)^2) / (N^2 * 10^16)
+
+The checked build bounds each product sum and uses arbitrary precision before
+squaring. Against the floating calculation, reject absolute errors above
+`1e-12` for fractional returns or `1e-14` for variance. For counts, compare
+a fixed grouped query over an in-memory column with an independent counter.
+External access is disabled; the engine's settings do not replace process
+isolation.[18]
+
+**Limits and recovery.** One request at a time per session, 60 admissions per
+rolling minute, a 512 KiB input frame and four seconds for a worker exchange.
+The worker and host each have a 768 MiB virtual address ceiling, distinct from
+resident memory.[19] Enforce a separate shared budget across clients. A bad
+argument gets an error without a result. A broken frame ends input. A timeout
+discards the child; the next valid call starts a new one. Check the receipt's
+input fingerprint, operation, version, shape, method, thread limit, error and
+timings. They establish what was calculated, not whether an assumption is true.
+
+## Proposed full route: follow one request
 
 An analyst asks for the present value of several cash-flow forecasts at a
 range of discount rates. The agent specifies the question. Code does the math.
@@ -209,16 +260,48 @@ both runs. Yet a second thread on the VPS helps variance (0.1962 to 0.0957 ms)
 and hurts the valuation grid (0.0941 to 0.1071 ms). The repeat confirms both
 directions. A single thread setting does not suit both questions.
 
-**Measure the real reader separately.** A read-only DuckDB test on the VPS
-counts annual financial statement rows, coverage of revenue, operating income
-and net income, and rows with all three positive, by period-end year. Eight
-annual requests take a median 421.7 ms; grouping the same eight years in one
-request takes 55.9 ms (7.54x faster). All eight result rows match exactly in
-six alternating pairs. Timing includes opening, fetching and closing each
-reader, not an agent's full response. Check whether a real screen repeats
-these calls before changing it. Preserve its date and missing-year rules.
+### Which setting survives the full request?
+
+Test the numerical library's thread limit, not just the number of Python
+processes. Linear algebra backends can run their own threads.[17] In a
+synthetic VPS calibration, compare two, three and four threads, then repeat
+in reverse order. Starting at two, spend more only if the median time falls
+at least 10% in both rounds. Each cell below shows the two warm medians in ms.
+
+| Calculation alone | Two | Three | Four | Pick |
+|:--|--:|--:|--:|--:|
+| Valuation batch above | 0.1233 / 0.1047 | 0.1171 / 0.0785 | 5.2528 / 0.0794 | 2 |
+| Portfolio histories above | 0.5774 / 0.5465 | 0.4955 / 0.3775 | 0.3328 / 0.3318 | 4 |
+| Direct variance above | 0.1109 / 0.1018 | 0.1536 / 0.0666 | 0.1068 / 0.1038 | 2 |
+| DuckDB: group 1,048,576 synthetic rows into eight years | 5.1753 / 3.3599 | 4.1115 / 2.4957 | 3.2283 / 4.1872 | 3 |
+
+The slow four-thread valuation is included; its cause is unknown. These
+timings exclude input preparation, caller transport and independent checks.
+They are not service throughput. At the smaller request sizes below, neither
+three nor four beats two reliably for the complete checked function. The
+build uses a reviewed table by operation and shape, with two as fallback.
+It does not learn during a call or promise an optimum for unmeasured shapes.
+
+| Checked synthetic job | Direct function, ms | Local MCP, ms |
+|:--|--:|--:|
+| 64 forecasts, two years, four rates | 0.90 | 4.77 |
+| 1,024 periods, 64 assets, eight portfolios | 11.70 | 39.79 |
+| Same asset returns, one variance | 10.74 | 32.58 |
+| 32,768 row years, eight groups | 27.89 | 41.78 |
+
+These are medians of nine warm calls in each of two fresh sessions pooled
+per route, from invocation through caller verification. The local MCP route
+includes serialization, a process boundary and receipt checks. It is slower
+in every row. Use direct checked calls inside an existing program. Use MCP
+when an agent needs a common contract. Group at the source rather than
+transmitting thousands of rows to count them. No live agent timing is implied.
 
 ### First deployment decision
+
+Before release, verify discovery, permissions, a known answer, a refusal and
+recovery in each intended client. An operator must check the actual installed
+build, and an intended user must try a representative request. Until then the
+development client is the only proven route.
 
 Only pilot remote execution if a representative job still misses its target.
 Run synthetic jobs in parallel with a trusted local reference and discard the

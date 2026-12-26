@@ -16,3 +16,8 @@ The source list of [calculation-manager.md](../calculation-manager.md).
 [12] https://distributed.dask.org/en/stable/resilience.html -- Dask: Resilience
 [13] https://numpy.org/doc/stable/reference/random/parallel.html -- NumPy: Parallel random number generation
 [14] https://numpy.org/doc/stable/reference/random/compatibility.html -- NumPy: Random stream compatibility
+[15] https://modelcontextprotocol.io/specification/2026-07-28/server/tools -- Model Context Protocol: Tools, errors and security
+[16] https://modelcontextprotocol.io/specification/2026-07-28/basic/transports/stdio -- Model Context Protocol: stdio
+[17] https://numpy.org/doc/stable/reference/global_state.html -- NumPy: Global configuration options, linear algebra threads
+[18] https://duckdb.org/docs/2.0/operations_manual/securing_duckdb/overview -- DuckDB: Securing DuckDB, restricting external access
+[19] https://docs.python.org/3/library/resource.html -- Python: resource limits, RLIMIT_AS
