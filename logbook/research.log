@@ -5,6 +5,12 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-032] | 2026-12-26 10:10 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
+Replayed a stopped fan reading against the installed qualification guard
+with other admission conditions favorable. All three synthetic operations
+returned checked local answers without opening a device connection.
+An idle zero is a reason to hold the worker, not a diagnosis of a fault.
+
 ## [ENT-031] | 2026-12-26 03:56 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
 A synthetic calculation trial compares one call with individual jobs to
 one with shared grids, including answer verification. Packing reduces
