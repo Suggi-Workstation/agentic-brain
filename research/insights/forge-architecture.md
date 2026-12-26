@@ -160,14 +160,17 @@ run, measure or experiment [4]. That question is the reviewer's main work.
    checks the form, the sources and the criteria, then publishes the file, its
    row on the board and the log entry in one commit.
    With `--hold` the row waits until someone lets it go.
-2. A small dispatcher program sees the commit, reads the board and gives each
-   free worker the row that has waited longest. There is no schedule and no
-   model call in that choice. Researcher, Analyst and Professor can work in
-   parallel on separate projects, one assignment per worker.
-3. The worker reads its stage procedure, does that one stage and writes only in
-   the folder of its project. One program commits it: it checks the file, its
-   verdict and the next stage, updates the row, writes the log entry, and holds a
-   lock only for that moment. The commit starts the next step.
+2. The dispatcher reads the committed board and assigns the oldest eligible
+   row to each free session, without a model call. Studies and Forge share up
+   to two Researcher sessions, two Analyst sessions and one Professor session.
+   A project has one active step. Only one test, analysis or calculation check
+   runs at once, since the check repeats the calculation.
+3. Each session writes in its own project folder. Shared paper records and
+   lessons start as private drafts. The commit program checks that no one has
+   changed the same shared file since the draft began. If someone has, the
+   writer rereads that file and reconciles the draft. The program checks the
+   verdict and next stage, updates the row and writes the log under one short
+   lock. The commit signals the next step.
 4. After the Analyst clears the analysis, the dispatcher assigns a Kanban card
    to the Professor (`study-paper`). The Analyst reviews the paper on a
    different model family. A writing correction returns to the Professor. A

@@ -94,8 +94,10 @@ remains as knowledge. The server draws it as plain HTML. The browser asks for
 the moving part again when the pipelines report a change, and every 20 seconds.
 A box or a step is lit only while a live record names that worker and that step;
 everything else stays quiet. All boxes have one size and say what the agent does
-now. Several runs can be open: each has its own line and color. Click an agent for
-its chat, a subagent for its jobs, a step for the texts it produced. How the
+now. Studies and Forge show each running project in the same color on its step
+and worker. The badge counts running jobs, not people, queued work or texts
+already written. Click an agent for its chat, a subagent for its jobs, a step
+for the texts it produced. How the
 records come about is in [The office pipeline](office-pipeline.md).
 
 ### Tried and taken out: agents as live figures

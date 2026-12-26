@@ -53,7 +53,7 @@ one reader, and never the source of truth itself [1].
 | Board | `agentic-research:STATUS.md` | What comes next? One row per open project: step, active or on hold, newest file. |
 | Log | `agentic-research:logbook/progress.log` | What happened? One entry per finished step, with who did it and the verdict. |
 | Commit program | `agentic-research:scripts/board.py` | None; it is the only way to move a project. It checks file, verdict and next step, then writes folder, board and log in one commit. |
-| Dispatcher | a system service of the server | Who does it now? It reads the board and gives each free worker one row. |
+| Dispatcher | a system service of the server | Who does it now? It gives each free session one eligible project. |
 | Status file | written by the dispatcher | What is happening at this moment? Every open run with its state, worker and start time. |
 | Steps as data | `hub_research.py` in the Hud | What does a pipeline consist of? Names, order, roles and words of all steps, once for every page. |
 | Drawing | `hub_flow.py`, `hub_map.py`, `hub_pipeline.py` in the Hud | How does it look? The server writes the picture as plain HTML. |
@@ -66,9 +66,11 @@ to be kept in step by hand.
 
 1. A core agent submits its question. One commit adds the folder, the row on the
    board and the log entry. Submitted on hold, it waits until someone says go.
-2. The commit wakes the dispatcher. It chooses without a model call. Each of
-   Researcher, Analyst and Professor takes one eligible row, oldest first.
-   This is a pull system: a worker takes new work only when free [2].
+2. The commit wakes the dispatcher. It chooses without a model call, oldest
+   eligible first. Researcher and Analyst can each take two different projects
+   in separate sessions, Professor one. Both sections share these limits and
+   only one heavy calculation runs at a time. A session must be free before
+   it takes new work [2].
 3. The kind decides which program runs the analysis and which checks it.
    Professor receives drafts and corrections on Kanban. Analyst reviews each
    paper on a different model family, regardless of who asked the question.
@@ -90,8 +92,8 @@ commit or a restart of the server.
 
 | State | It means | The screen |
 |:--|:--|:--|
-| working | an agent is at this step now | the mark of the run moves, the worker's box is lit and names step and subject |
-| waiting | the step is ready, its worker is busy elsewhere | still, with the step it waits at |
+| working | a job is running now | the step and worker show the active count and every running title in its project color |
+| waiting | work has not started, even if a place is reserved | still, with the step it waits at |
 | on hold | nothing starts until someone says go | still, and says so |
 | lead | a condition of the question needs a decision | names the lead |
 | stopped | a run failed or left nothing | stands out, the operator knows |
