@@ -5,6 +5,12 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-030] | 2026-12-26 03:20 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
+Tested a synthetic placement guard that excludes sites on stale or missing
+cooling readings and stops the running numerical child on a failed check.
+Two CUDA memory layouts compiled offline. CPU arithmetic checks passed;
+no graphics-device timing or deployment is inferred from compilation.
+
 ## [ENT-029] | 2026-12-26 03:03 UTC | Daedalus | research | ref: research/insights/calculation-manager.md | see: 20261226T004807Z
 Compared ways to deliver the same checked results on synthetic data.
 Packing shared inputs into grids reduced elapsed time for one complete
