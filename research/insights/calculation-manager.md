@@ -333,11 +333,18 @@ repeated validation and input bytes.
 
 In one synthetic workload, 64 ten-year forecasts at four rates and eight
 portfolios on 512 periods by 64 assets need three grids: valuation, return
-and variance. One invocation with 80 individual jobs takes 880.5 ms; one
-with the grids takes 558.7 ms. Medians of four fresh invocations each,
-from encoding to verified answers. Same ordered numbers. This includes
-client and worker startup and splitting the longer list; it does not
-measure the speed of a whole research report.
+and variance.
+
+In the release check, one call with 80 individual jobs takes 941.7 ms; one
+with the grids takes 608.1 ms. Medians of four fresh invocations each in
+balanced order, from prepared inputs to verified answers. This includes
+startup and splitting the longer list. It excludes preparing the inputs
+and says nothing about the time to complete a whole research report.
+
+Check where every answer belongs before combining the results. If one job
+gets both rows and the next gets none, the combined list can look perfect.
+Require one result list per job with one row per forecast or portfolio,
+then compare the labels, values and order against an independent answer.
 
 ### Which setting clears a queue?
 
@@ -372,8 +379,11 @@ fetch). Start with six for this shape, not a global setting.[22]
 
 ### Operator-only routing pilot
 
-Production stays on the VPS. The three-site lab adapter considers either a
-laptop or a desktop only for identified synthetic test cases. No job can
+Production stays on the VPS. The two-site candidate admits only approved
+synthetic grids already present at both ends. The laptop calculates the
+values; the VPS checks the entire answer independently. This tests the
+route and detects disagreement, not a way to avoid local verification.
+The desktop and GPU are outside this candidate. No job can
 select its destination. Database counts stay local. The adapter sends a
 case identifier and fingerprint over a preauthenticated, one-use channel.
 The worker reconstructs the fixed inputs. This tests placement, not data
@@ -388,8 +398,8 @@ second old. A requested fan speed is not an RPM reading. A zero reading
 can be deliberate at idle but still blocks the pilot. On signal loss or
 an unsafe reading, terminate the child, discard the answer and check one
 local fallback. This requires an external resource guard; sampling alone
-cannot enforce a device-wide utilization cap. Local socket tests exercise
-both remote roles; they do not prove physical availability.
+cannot enforce a device-wide utilization cap. Local socket tests with injected
+sensor readings do not prove physical availability.
 
 **Separate full-payload test.** Time encoding, transmission,
 calculation, reply and verification together. A temporary laptop worker
