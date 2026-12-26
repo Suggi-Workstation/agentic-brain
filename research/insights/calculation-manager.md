@@ -16,11 +16,11 @@ links:
 
 # Calculation Manager: choose the method before the machine
 
-Compute is a shared calculation tool for investment agents on a virtual
-private server (VPS). Its job is to return a checked answer and a receipt,
-or explain why it cannot. The direct Python interface and the batch command
-work in development. Operator installation and verification by each intended
-caller remain open. Only synthetic probes qualify for the routing pilot.
+Compute is the shared calculation command on the virtual private server
+(VPS). An agent supplies authorized numbers and receives a checked answer
+and a receipt, or a reason for refusal. The operator maintains the live
+command. Callers group related work; the runner chooses how many
+processes to use. Production runs locally. Remote execution is a synthetic experiment only.
 
 **Default: compute where the data lives.** If the question is how many firms
 pass a screen in each year, ask the database for one row per year. Do not send
@@ -30,19 +30,17 @@ parameters and returns a small summary.
 
 ## What works in the VPS build
 
-Use the direct interface, not a Model Context Protocol (MCP) server. The
-operator supplies the same reviewed build to each authorized caller. In an
-isolated Python worker, import `routing` and call `routing.dispatch(job)`.
-For other programs, use `python -IB direct.py` from the reviewed build with
-its Python environment. Send one compact JSON object or list of independent
-objects per line on standard input. Read one line on standard output. Close
-input to stop. The caller cannot supply SQL, code, paths or a destination.
-There is no live database connection or automatic remote enrollment.
+Use `compute jobs.json` or `compute -` for standard input. See the shared
+`compute` skill for the client contract. This is a local command, not a
+Model Context Protocol (MCP) server. The job is numeric JSON; it cannot
+specify code, SQL, a file to open or a destination. The calculator has no
+live database connection.
 
-A single request returns `result` and `receipt`. A batch returns `answers`
-in input order, `lanes` (worker processes) and `batch_ms`. Reject the whole
-frame on an error, never substitute zero. The library raises an exception on
-refusal; the command returns an `error` instead. For example:
+One object returns `result` and `receipt`. A list returns `answers` in
+input order. The client checks the count, check flags and input fingerprints.
+Exit 0 means success. On refusal (1), fix the indicated input. On a client
+or delivery error (2), check the call and retry at most once on unchanged
+inputs. Never substitute zero or accept a partial set. Example job:
 
 ```json
 {"operation":"present_value","unit":"cents_bps","currency":"EUR","years":[1,2],"cash":[[11000,12100]],"rates":[1000]}
@@ -64,10 +62,18 @@ claim of coverage cannot be detected from row years alone.
 **How the second check works.** For a rate `b` in basis points and horizon H,
 put each year-t cash flow over the common denominator `(10000+b)^H`. Its
 numerator is `cash[t] * 10000^t * (10000+b)^(H-t)`. Sum integers, then round
-once to the nearest cent, ties to even. Compare the binary candidate as its
-exact integer ratio by cross-multiplication. Reject different rounded cents
-or error over 0.001 cent. Rounding both sides to floating point first can
-hide a discrepancy.
+once to the nearest cent, ties to even. The exact integer is authoritative.
+Compare the floating estimate to the rational sum using its integer ratio.
+For present value (PV) the implementation allows a difference in cents of
+`0.001 + 4*H*2^(-53)*PV(abs(cash))` at the same rate. The absolute cash
+flows account for cancellation. This is a diagnostic tolerance, not a
+permission to round an approximate answer or a proof for every input.
+
+Check independently by starting `v=0`, visiting payments last to first and
+setting `v=(cash[t]+v)*10000/(10000+b)` with exact fractions.[20] Round
+only at the end. In 1,200 synthetic 60-year cases spanning both signs and
+four scales, 1,131 returned the same cents and 69 exceeded the output limit.
+The latter were all refused. A refusal is not a successful valuation.
 
 For portfolio checks, the dot product of integer returns and weights gives
 `u[t]` in units of `1/10^8`. Use integer sums before the final division:
@@ -82,16 +88,22 @@ often each offset occurs. Check each bin against a separate counter. This
 path needs no database. A database comparison requires its own access limits
 and isolation.[18]
 
-**Limits and recovery.** The command accepts one frame at a time, at most 60
-per rolling minute per session. Allow 1 to 64 jobs, 512 KiB per compact job
-and 4 MiB per frame. The four-second result budget includes pool startup but
-not output delivery. A timeout discards the pool. Bad framing ends input.
-Each command process has a 768 MiB virtual address ceiling or a tighter
-inherited limit, distinct from resident memory.[19] The operator enforces an
-aggregate CPU and memory budget across callers, an outer deadline and process
-isolation. A library call relies on its host for all such limits. Check a local receipt's
-input fingerprint, operation, version, shape, method, thread limit, error and
-timings. They establish what was calculated, not whether an assumption is true.
+**Limits and recovery.** For present values allow at most 512 forecasts,
+60 years, 32 distinct rates (-1000 to 10000 basis points), 4096 answers,
+10^14 cents per payment in absolute value and 2^53-1 per rounded answer.
+For portfolios allow 2 to 4096 periods, up to 256 assets and 16 portfolios,
+65536 return cells and 8192 projected cells. Use whole basis points. Do not
+silently change scale or precision to fit. Split independent forecast or
+portfolio rows, not an individual history whose variance needs all periods.
+
+The client splits a list into at most 40 parts, each with at most 64 jobs
+and a target of 3,500,000 encoded bytes. The worker checks 512 KiB per
+compact job and 4 MiB per frame. A worker's four-second result budget is
+not a caller deadline. Allow for startup, retries, transfer and checks.
+The per-process virtual address limit (at most 768 MiB) is not a bound on
+aggregate resident memory.[19] Enforce CPU and memory across callers.
+Check operation, version, shape, method, thread limit, error and timings.
+A receipt cannot verify the economic assumptions.
 
 ## Proposed full route: follow one request
 
@@ -311,42 +323,52 @@ slower in every row. The table compares interfaces on a fixed control, not
 the speed of the direct batch command. A command also pays for transferring
 arrays. Keep data in the program that already holds it when possible.
 
-### Which machine clears a queue?
+### Pack a request before adding workers
 
-These are checked jobs per second, not individual outputs. Repeat a prepared
-synthetic job in independent processes. Count completed jobs, divide by the
-wall time until the last worker finishes, take the lower of two trials in
-opposite sweep orders and round down. One job has the dimensions above.
-Every timed answer passes the arithmetic checks and matches an expected
-output. All systems agree on input and result fingerprints.
+For one caller and snapshot, combine forecasts sharing a calendar, currency
+and rates. Combine weight rows sharing the exact same return matrix, asset
+order and periods. Restore caller labels after checking dimensions. Never
+combine unrelated clients. A list saves command launches; a grid also saves
+repeated validation and input bytes.
 
-| Job | VPS, 1 worker | VPS, 4 | Laptop, 4 | Laptop, 6 | PC, 1 only |
-|:--|--:|--:|--:|--:|--:|
-| Present values | 1731 | 6785 | 4591 | 3596 | 799 |
-| Return histories | 99 | 350 | 212 | 162 | 40 |
-| Single variance | 104 | 417 | 230 | 178 | 47 |
-| Counts by year | 213 | 711 | 509 | 362 | 99 |
+In one synthetic workload, 64 ten-year forecasts at four rates and eight
+portfolios on 512 periods by 64 assets need three grids: valuation, return
+and variance. One invocation with 80 individual jobs takes 880.5 ms; one
+with the grids takes 558.7 ms. Medians of four fresh invocations each,
+from encoding to verified answers. Same ordered numbers. This includes
+client and worker startup and splitting the longer list; it does not
+measure the speed of a whole research report.
 
-These short, warm trials exclude startup, delivery and fetching. A faster
-process can begin warming its next job before the last process finishes in
-these samples; use an end barrier for recalibration. The VPS sweep covers
-one through four workers, its test allocation. The laptop sweep covers two,
-four and six. Four wins both times on each. Six means more logical CPUs,
-not more physical cores. The PC lacks a reliable temperature reading, so
-its single-worker reference is not a capacity measurement. Do not rank its
-maximum or multiply the one-worker number by its CPU count.
+### Which setting clears a queue?
 
-The command takes the smallest of four limits: jobs in the batch, available
-CPU affinity, four processes and the smallest calibrated width among the
-jobs. An unmeasured shape limits a batch to one; group like jobs. Changing
-width restarts the pool. This policy maximizes neither sustained speed nor
-energy efficiency by assumption. Repeat the sweep after a build or host change.
+Run independent processes on distinct logical CPUs, one numerical thread
+each. Use the four synthetic shapes in the transport table. Start together
+after warm-up; finish all workers before preparing the next test. Divide
+verified jobs by time to last finish. Median across all six orderings of
+three widths. One mixed set means one job of each type in order.
 
-For supplied years, a separate two-CPU server test compares a checked
-in-memory grouped query with the checked histogram. Time per job falls from
-30.45 to 5.34 ms and from 31.01 to 5.61 ms on repeat. The command takes
-13.36 and 13.58 ms per item in four-job batches. This comparison says
-nothing about reading a live table. Group there before moving rows.
+| Warm VPS jobs or sets per second | 4 workers | 6 | 8 | 8 vs 4 |
+|:--|--:|--:|--:|--:|
+| PV grid | 5120.0 | 8512.2 | 9630.5 | +88.1% |
+| Histories | 322.1 | 460.2 | 556.2 | +72.7% |
+| Variance | 342.6 | 510.6 | 575.3 | +67.9% |
+| Year counts | 727.2 | 1129.6 | 1354.9 | +86.3% |
+| Mixed sets | 137.6 | 193.0 | 223.4 | +62.4% |
+
+These are short lab rates, not live service limits. Eight has the highest
+median, but the six- and eight-worker ranges overlap. The live runner caps
+width at four, subject to affinity, list length and the smallest calibrated
+width in the batch. An unmeasured shape limits a batch to one. Changing
+width rebuilds the pool. Recheck under concurrent callers before raising
+any cap. Reserve one aggregate budget, not a full budget per caller.
+
+A supplied year vector is not a table. For a synthetic DuckDB table with
+1,153,152 rows, compare eight per-year filters to one grouped query with
+`sum(x > 0)` for positive counts.[21] Also return row count, non-null count
+and weighted sum. Join the grouped result to the coverage calendar; fill
+missing counts with zero, not missing sums. Six threads: 13.78 vs 4.14 ms;
+eight: 15.67 vs 4.30 ms (18 warm timings per method and width, including
+fetch). Start with six for this shape, not a global setting.[22]
 
 ### Operator-only routing pilot
 
@@ -357,24 +379,33 @@ counts and the PC. A laptop needs a ready, warm channel, an idle signal,
 mains power, a spare slot, at least 2,500 MiB free, a temperature of 1 to
 58 C and telemetry at most 30 seconds old. Missing signals keep the job local.
 
-Estimate service milliseconds as `1000 * width / jobs_per_second`, not
-`1000 / jobs_per_second`: each worker contributes only part of the total.
-Add queue time on each side and charge the laptop the slowest observed warm
-byte round trip, rounded up. For the valuation, history and variance probes
-these charges are 31, 207 and 35 ms. The byte probes travel over real links;
-they omit arithmetic, receipt bytes and setup. They are not upper bounds.
-Choose the laptop only if its estimate is below 80% of the local estimate.
-This is a time-saving rule, not a target for CPU utilization.
+An echo is not a worker. For a warm route, time encoding, transmission,
+calculation, reply and verification together. A temporary laptop worker
+returns the known result in all nine synthetic trials. Each row gives
+three trials in milliseconds. Local is a checked in-process VPS call,
+not a fresh command. Worker time is part of the trip, not an extra cost.
 
-The pilot binds one job to one request ID. It checks metadata and the known
-answer and falls back locally once on a bad reply or timeout. Connected local
-sockets exercise this protocol. A live remote calculation service is not
-established by that test. Measure the complete path and enforce continuous
-device guards before considering a real route.
+| Job | Local median | Laptop worker median | Full trip median | Full trip max |
+|:--|--:|--:|--:|--:|
+| PV grid | 1.40 | 1.50 | 32.82 | 34.63 |
+| Histories | 15.25 | 18.59 | 353.28 | 416.63 |
+| Variance | 11.18 | 19.02 | 285.17 | 304.62 |
 
-### First deployment decision
+Keep these jobs local. Four laptop workers also beat six for every shape
+in both short sweeps on the device. This says nothing about sustained
+cooling. To consider overflow, require verified cooling, bounded execution
+and a measured remote finish below 80% of the local estimate, including
+both queues and any cold setup. This is a time-saving rule, not a CPU
+utilization target. Do not use a byte echo as the price of delivery.
 
-Before release, verify permissions, a known answer, a refusal and recovery
+Bind each reply to its request ID, exact inputs, version and known answer.
+A temporary probe over a private connection is not a permanent worker, an
+access grant or a test of automatic failover. If a probe fails, discard it.
+The production command has no remote route.
+
+### Release checks
+
+For each release, verify permissions, a known answer, a refusal and recovery
 from each intended account. Have a user try a representative request. Run
 the seats together under one budget. Remove launcher access to roll back.
 

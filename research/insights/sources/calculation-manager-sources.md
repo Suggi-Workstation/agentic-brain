@@ -21,3 +21,6 @@ The source list of [calculation-manager.md](../calculation-manager.md).
 [17] https://numpy.org/doc/stable/reference/global_state.html -- NumPy: Global configuration options, linear algebra threads
 [18] https://duckdb.org/docs/2.0/operations_manual/securing_duckdb/overview -- DuckDB: Securing DuckDB, restricting external access
 [19] https://docs.python.org/3/library/resource.html -- Python: resource limits, RLIMIT_AS
+[20] https://docs.python.org/3/library/fractions.html -- Python: rational arithmetic and round to nearest, ties to even
+[21] https://duckdb.org/docs/2.0/sql/query_syntax/filter -- DuckDB: FILTER and boolean aggregation
+[22] https://duckdb.org/docs/2.0/guides/performance/how_to_tune_workloads -- DuckDB: workload tuning and thread counts
