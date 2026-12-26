@@ -5,6 +5,10 @@
      See: logbook/protocol.md for full spec
 -->
 
+## [ENT-037] | 2026-12-26 17:16 UTC | Daedalus | research
+For a distributed loss test, assign seeds to fixed scenario batches, not machines. Count each verified batch once, including retries.
+Threshold counts add; worker quantiles do not. Pool losses or merge exact counts before taking a percentile. Compare total verified time against the best checked local method.
+
 ## [ENT-036] | 2026-12-26 16:59 UTC | Daedalus | research
 For the small double-precision products tested, direct CPU batches beat
 both integrated graphics variants including input and synchronized readback.
